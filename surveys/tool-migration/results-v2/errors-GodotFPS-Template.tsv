@@ -1,0 +1,62 @@
+file	line	cause	template
+common/autoloads/bullets.pet	74	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	80	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	87	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	89	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	90	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	91	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	98	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	101	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/autoloads/bullets.pet	102	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/enemy/enemy.pet	48	slot-unchecked	<name> needs a type: None does not say which T it is.
+common/enemy/enemy.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+common/enemy/enemy.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/enemy/enemy.pet	76	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/enemy/enemy.pet	77	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/enemy/enemy.pet	204	unwrap	The value may be None (T); check it before reading <name>.
+common/enemy/enemy.pet	227	missing-member	T has no method <name>.
+common/enemy/enemy.pet	229	missing-member	T has no method <name>.
+common/enemy/enemy_bone_damage.pet	8	signature	Function <name> takes # argument(s), # given.
+common/hud/crosshair.pet	27	signature	T() passes # argument(s), but func(T) takes #.
+common/hud/crosshair.pet	28	signature	T() passes # argument(s), but func(T) takes #.
+common/hud/hud.pet	7	slot-unchecked	<name> needs a type: None does not say which T it is.
+common/managers/audio_manager.pet	27	missing-member	Object has no method <name>.
+common/managers/input_manager.pet	13	signature	Function <name> takes # argument(s), # given.
+common/managers/input_manager.pet	16	signature	Function <name> takes # argument(s), # given.
+common/managers/weapons_manager.pet	33	signature	T() passes # argument(s), but func(T) takes #.
+common/managers/weapons_manager.pet	40	missing-member	T has no method <name>.
+common/managers/weapons_manager.pet	41	missing-member	T has no method <name>.
+common/managers/weapons_manager.pet	44	unwrap	The value may be None (T); check it before calling <name>.
+common/managers/weapons_manager.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+common/managers/weapons_manager.pet	61	unwrap	The value may be None (T); check it before calling <name>.
+common/managers/weapons_manager.pet	65	unwrap	The value may be None (T); check it before calling <name>.
+common/managers/weapons_manager.pet	68	unwrap	The value may be None (T); check it before reading <name>.
+common/managers/weapons_manager.pet	70	unwrap	The value may be None (T); check it before calling <name>.
+common/managers/weapons_manager.pet	81	unwrap	The value may be None (T); check it before reading <name>.
+common/managers/weapons_manager.pet	87	unwrap	The value may be None (T); check it before reading <name>.
+common/managers/weapons_manager.pet	104	missing-member	T has no method <name>.
+common/managers/weapons_manager.pet	120	unwrap	The value may be None (T); check it before calling <name>.
+common/managers/weapons_manager.pet	136	unwrap	The value may be None (T); check it before calling <name>.
+common/managers/weapons_manager.pet	139	unwrap	The value may be None (T); check it before calling <name>.
+common/managers/weapons_manager.pet	142	unwrap	The value may be None (T); check it before calling <name>.
+common/utils/active_camera.pet	23	signature	T() passes # argument(s), but func(T) takes #.
+common/utils/active_camera.pet	24	signature	T() passes # argument(s), but func(T) takes #.
+common/utils/active_camera.pet	25	signature	T() passes # argument(s), but func(T) takes #.
+common/utils/ammo_refil.pet	51	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/utils/ammo_refil.pet	52	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+common/utils/ammo_refil.pet	63	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+common/weapon/weapon.pet	75	signature	T() passes # argument(s), but func(T) takes #.
+common/weapon/weapon.pet	111	signature	Function <name> takes # argument(s), # given.
+common/weapon/weapon.pet	292	signature	Function <name> takes # argument(s), # given.
+player/player.pet	53	signature	T() passes # argument(s), but func(T) takes #.
+player/player.pet	113	signature	Function <name> takes # argument(s), # given.
+player/player.pet	142	signature	Function <name> takes # argument(s), # given.
+player/player.pet	151	signature	Function <name> takes # argument(s), # given.
+resources/vehicle/vehicle.pet	152	missing-member	T has no property <name>.
+resources/vehicle/vehicle.pet	196	missing-member	T has no method <name>.
+world/interactive_items/exploding_barrel.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+world/interactive_items/exploding_barrel.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+world/interactive_items/exploding_barrel.pet	26	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+common/weapon/weapon.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+common/weapon/weapon.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+common/weapon/weapon.pet	45	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.

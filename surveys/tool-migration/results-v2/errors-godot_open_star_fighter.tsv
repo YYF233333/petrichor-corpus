@@ -1,0 +1,45 @@
+file	line	cause	template
+src/autoloads/ship_registry.pet	11	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/autoloads/ship_registry.pet	24	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/autoloads/ship_registry.pet	44	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/levels/modes/level_tdm.pet	124	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+src/menu_ui/mulit_page_ui/manager.pet	17	unwrap	The value may be None (T); check it before reading <name>.
+src/menu_ui/mulit_page_ui/manager.pet	33	missing-member	T has no property <name>.
+src/menu_ui/mulit_page_ui/manager.pet	42	unwrap	The value may be None (T); check it before reading <name>.
+src/menu_ui/mulit_page_ui/manager.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/menu_ui/mulit_page_ui/manager.pet	68	unwrap	The value may be None (T); check it before reading <name>.
+src/menu_ui/mulit_page_ui/manager.pet	69	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/menu_ui/pause_menu/pause_menu.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/menu_ui/pause_menu/pause_menu.pet	15	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	16	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	17	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	63	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/menu_ui/pause_menu/pause_menu.pet	64	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	65	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	66	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/menu_ui/pause_menu/pause_menu.pet	71	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	72	missing-member	T has no property <name>.
+src/menu_ui/pause_menu/pause_menu.pet	73	missing-member	T has no property <name>.
+src/projectiles/blaster_bolt.pet	27	missing-member	T has no method <name>.
+src/projectiles/missile.pet	47	missing-member	T has no method <name>.
+src/ship_controllers/computer/states/attack.pet	44	rule	Cannot assign a value of type T as T.
+src/ship_controllers/computer/states/pursue.pet	12	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+src/ship_controllers/player/hud/hud.pet	57	unwrap	The value may be None (T); check it before calling <name>.
+src/ship_controllers/player/hud/hud.pet	57	unwrap	The value may be None (T); check it before calling <name>.
+src/ship_controllers/player/hud/hud.pet	116	other	T are never the same object, since neither class extends the other.
+src/ship_controllers/player/player.pet	96	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+src/ship_controllers/player/player.pet	97	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+src/ships/ship.pet	151	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/ships/ship.pet	296	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/ships/ship.pet	313	null-literal	Cannot pass a value of type None as T.
+src/state_machine/state_machine.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/weapons/blaster.pet	8	missing-resource	There is no resource at <path>.
+src/ship_controllers/computer/ship_control_computer.pet	2	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+src/ships/ship.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+src/ships/ship.pet	21	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+src/ships/ship.pet	22	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+src/ships/ship.pet	23	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+src/ships/ship.pet	24	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+src/ships/ship.pet	32	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+src/ships/ship.pet	33	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.

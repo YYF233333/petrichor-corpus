@@ -1,0 +1,51 @@
+file	line	cause	template
+classes/EntryPoint.pet	4	cascade	<decl> has errors (<path>).
+classes/Hitbox.pet	8	downcast	T(T) passes T as argument #, which func(T) does not take.
+classes/Interactable.pet	12	downcast	T(T) passes T as argument #, which func(T) does not take.
+classes/Interactable.pet	13	downcast	T(T) passes T as argument #, which func(T) does not take.
+classes/ShakyCamera.pet	16	other	T an expression, found <name>.
+classes/StateMachine.pet	8	unwrap	The value may be None (T); check it before calling <name>.
+classes/StateMachine.pet	22	unwrap	The value may be None (T); check it before calling <name>.
+classes/StateMachine.pet	27	unwrap	The value may be None (T); check it before calling <name>.
+classes/Stats.pet	41	dictionary-member	T has no member <name>.
+classes/Stats.pet	42	dictionary-member	T has no member <name>.
+classes/Stats.pet	43	dictionary-member	T has no member <name>.
+classes/Teleporter.pet	10	cascade	<decl> has errors (<path>).
+enemies/boar.pet	1	cascade	Base script <decl> has errors (line #).
+enemies/boar.pet	37	cascade	<decl> has errors (<path>).
+enemies/boar.pet	86	cascade	<decl> has errors (<path>).
+enemies/boar.pet	91	cascade	<decl> has errors (<path>).
+enemies/boar.pet	106	cascade	<decl> has errors (<path>).
+enemies/boar.pet	106	cascade	<decl> has errors (<path>).
+enemies/boar.pet	108	cascade	<decl> has errors (<path>).
+enemies/boar.pet	108	cascade	<decl> has errors (<path>).
+enemies/enemy.pet	6	other	T an expression, found <name>.
+globals/game.pet	23	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+globals/game.pet	36	unwrap	The value may be None (T); check it before calling <name>.
+globals/game.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+globals/game.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+globals/game.pet	53	missing-member	T has no property <name>.
+globals/game.pet	53	missing-member	T has no property <name>.
+globals/game.pet	57	unwrap	The value may be None (T); check it before calling <name>.
+globals/game.pet	69	unwrap	The value may be None (T); check it before calling <name>.
+globals/game.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+globals/game.pet	78	unwrap	The value may be None (T); check it before reading <name>.
+globals/game.pet	79	unwrap	The value may be None (T); check it before reading <name>.
+globals/game.pet	96	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+globals/game.pet	114	rule	The values have types T and func(), which have no common type; declare the type.
+globals/game.pet	146	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+globals/game.pet	150	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+globals/game.pet	154	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+globals/sound_manager.pet	32	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+player.pet	9	other	T an expression, found <name>.
+ui/game_end_screen.pet	17	missing-resource	There is no resource at <path> # game over T.mp3.
+ui/title_screen.pet	14	missing-resource	There is no resource at <path> # titles T.mp3.
+worlds/cave.pet	1	cascade	Base script <decl> has errors (line #).
+worlds/cave.pet	6	cascade	<decl> has errors (<path>).
+worlds/world.pet	25	cascade	<decl> has errors (<path>).
+worlds/world.pet	28	cascade	<decl> has errors (<path>).
+worlds/world.pet	36	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+worlds/world.pet	46	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+worlds/world.pet	47	dictionary-member	T has no member <name>.
+worlds/world.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+worlds/world.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

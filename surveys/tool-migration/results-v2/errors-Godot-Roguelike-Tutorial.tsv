@@ -1,0 +1,154 @@
+file	line	cause	template
+Characters/Character.pet	19	other	get_node(<name>) is a T in <path> but a T.pet in <path> assign it to a variable typed with a class both extend.
+Characters/Character.pet	37	missing-member	T has no property <name>.
+Characters/Character.pet	37	missing-member	T has no property <name>.
+Characters/Character.pet	37	missing-member	T has no property <name>.
+Characters/Character.pet	37	missing-member	T has no property <name>.
+Characters/Character.pet	46	missing-member	T has no method <name>.
+Characters/Character.pet	46	missing-member	T has no property <name>.
+Characters/Character.pet	49	missing-member	T has no method <name>.
+Characters/Character.pet	49	missing-member	T has no property <name>.
+Characters/Enemies/Bosses/SlimeBoss.pet	1	cascade	Base script <decl> has errors (line #).
+Characters/Enemies/Bosses/SlimeBossFSM.pet	17	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	21	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	22	missing-member	T has no method <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	28	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	30	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	31	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	33	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	34	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	36	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	42	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	44	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	45	missing-member	T has no property <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	46	missing-member	T has no property <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	46	missing-member	T has no property <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	47	missing-member	T has no property <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	47	missing-member	T has no property <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	47	missing-member	T has no property <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	49	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	51	dictionary-member	T has no member <name>.
+Characters/Enemies/Bosses/SlimeBossFSM.pet	56	dictionary-member	T has no member <name>.
+Characters/Enemies/Enemy.pet	3	cascade	Base script <decl> has errors (line #).
+Characters/Enemies/Enemy.pet	12	unwrap	The value may be None (T); check it before taking its method.
+Characters/Enemies/Flying Creature/FlyingCreature.pet	1	cascade	Base script <decl> has errors (line #).
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	11	dictionary-member	T has no member <name>.
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	15	dictionary-member	T has no member <name>.
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	16	missing-member	T has no method <name>.
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	22	dictionary-member	T has no member <name>.
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	24	dictionary-member	T has no member <name>.
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	30	dictionary-member	T has no member <name>.
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	32	dictionary-member	T has no member <name>.
+Characters/Enemies/Flying Creature/FlyingCreatureFSM.pet	34	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/Goblin.pet	1	cascade	Base script <decl> has errors (line #).
+Characters/Enemies/Goblin/Goblin.pet	27	cascade	<decl> has errors (<path>).
+Characters/Enemies/Goblin/Goblin.pet	27	cascade	<decl> has errors (<path>).
+Characters/Enemies/Goblin/Goblin.pet	42	missing-member	T has no method <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	12	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	16	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	17	missing-member	T has no method <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	23	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	24	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	24	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	24	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	24	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	25	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	26	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	27	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	27	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	27	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	27	missing-member	T has no property <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	28	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	29	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	31	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	37	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	39	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	41	dictionary-member	T has no member <name>.
+Characters/Enemies/Goblin/GoblinFSM.pet	43	dictionary-member	T has no member <name>.
+Characters/Hitbox.pet	42	missing-member	T has no method <name>.
+Characters/Player/Player.pet	1	cascade	Base script <decl> has errors (line #).
+Characters/Player/Player.pet	19	missing-member	T has no method <name>.
+Characters/Player/Player.pet	27	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Characters/Player/Player.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Characters/Player/Player.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Characters/Player/Player.pet	30	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Characters/Player/Player.pet	32	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Characters/Player/Player.pet	49	unwrap	The value may be None (T); check it before calling <name>.
+Characters/Player/Player.pet	63	unwrap	The value may be None (T); check it before calling <name>.
+Characters/Player/Player.pet	71	unwrap	The value may be None (T); check it before calling <name>.
+Characters/Player/Player.pet	103	unwrap	The value may be None (T); check it before calling <name>.
+Characters/Player/Player.pet	124	missing-member	T has no method <name>.
+Characters/Player/Player.pet	128	unwrap	The value may be None (T); check it before calling <name>.
+Characters/Player/Player.pet	140	missing-member	T has no property <name>.
+Characters/Player/Player.pet	141	missing-member	T has no property <name>.
+Characters/Player/PlayerFSM.pet	12	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	16	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	16	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	17	missing-member	T has no method <name>.
+Characters/Player/PlayerFSM.pet	23	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	25	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	26	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	28	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	29	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	31	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	37	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	39	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	41	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	43	missing-member	T has no method <name>.
+Characters/Player/PlayerFSM.pet	44	dictionary-member	T has no member <name>.
+Characters/Player/PlayerFSM.pet	46	missing-member	T has no method <name>.
+Items/HealthPotion.pet	8	missing-member	T has no property <name>.
+Rooms.pet	34	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Rooms.pet	35	missing-member	T has no property <name>.
+Rooms.pet	38	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Rooms.pet	44	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Rooms.pet	47	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Rooms.pet	61	missing-member	T has no property <name>.
+Rooms/Furniture and Traps/Spikes.pet	12	missing-member	T has no property <name>.
+Rooms/Furniture and Traps/Spikes.pet	14	missing-member	T has no method <name>.
+Rooms/Room.pet	34	missing-member	T has no method <name>.
+Rooms/Room.pet	39	missing-member	T has no property <name>.
+Rooms/Room.pet	40	missing-member	T has no property <name>.
+Rooms/Room.pet	41	missing-member	T has no property <name>.
+Rooms/Room.pet	48	dictionary-member	T has no member <name>.
+Rooms/Room.pet	52	dictionary-member	T has no member <name>.
+Rooms/Room.pet	54	dictionary-member	T has no member <name>.
+Rooms/Room.pet	55	missing-member	T has no property <name>.
+Rooms/Room.pet	59	missing-member	T has no property <name>.
+Rooms/RoomWithWeapon.pet	9	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Rooms/RoomWithWeapon.pet	11	missing-member	T has no property <name>.
+UI.pet	16	missing-member	T has no property <name>.
+UI.pet	31	missing-member	T has no method <name>.
+UI.pet	32	missing-member	T has no method <name>.
+UI.pet	38	missing-member	T has no method <name>.
+Weapons/Crossbow.pet	9	missing-member	T has no method <name>.
+Weapons/Projectile.pet	34	missing-member	T has no method <name>.
+Weapons/Weapon.pet	76	missing-member	T has no method <name>.
+UI.pet	25	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+UI.pet	30	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+UI.pet	30	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+UI.pet	35	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+UI.pet	41	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Items/HealthPotion.pet	6	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Characters/Hitbox.pet	4	other	<path> and T/T.tscn: the value stored for <name> of <node> does not fit its type: expected T, found null.
+Characters/Hitbox.pet	6	other	<path> and T/T.tscn: the value stored for <name> of <node> does not fit its type: expected T, found null.
+Rooms/Furniture and Traps/Stairs.pet	5	other	<path> and T/T.tscn: the signal <name> of . is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/RoomWithWeapon.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/RoomWithWeapon.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Rooms/Room.pet	64	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Weapons/Weapon.pet	72	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Weapons/Crossbow.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Weapons/Weapon.pet	72	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Weapons/Weapon.pet	72	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+Weapons/Weapon.pet	72	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.

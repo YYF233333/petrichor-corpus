@@ -1,0 +1,33 @@
+file	line	cause	template
+scripts/game.pet	38	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/game.pet	64	missing-member	T has no property <name>.
+scripts/game.pet	65	missing-member	T has no property <name>.
+scripts/game.pet	68	missing-member	T has no property <name>.
+scripts/player.pet	49	unwrap	The value may be None (T); check it before reading <name>.
+scripts/player.pet	57	slot-no-inflow	Parameter <name> needs a type.
+scripts/player.pet	57	slot-no-inflow	Parameter <name> needs a type.
+scripts/player.pet	62	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/wheel.pet	15	slot-no-inflow	Parameter <name> needs a type.
+scripts/wheel.pet	27	missing-member	T has no property <name>.
+scripts/wheel.pet	30	missing-member	T has no property <name>.
+scripts/wheel.pet	33	slot-unchecked	Parameter <name> needs a type.
+scripts/wheel.pet	39	missing-member	T has no property <name>.
+scripts/wheel.pet	42	missing-member	T has no property <name>.
+scripts/wheel.pet	49	missing-member	T has no property <name>.
+scripts/wheel.pet	50	undeclared	T <name> is not declared in the current scope.
+scripts/wheel.pet	61	missing-member	T has no property <name>.
+scripts/wheel.pet	63	missing-member	T has no property <name>.
+scripts/wheel.pet	64	undeclared	T <name> is not declared in the current scope.
+scripts/wheel.pet	84	missing-member	T has no property <name>.
+scripts/wheel.pet	84	missing-member	T has no property <name>.
+scripts/wheel.pet	90	missing-member	T has no property <name>.
+scripts/wheel.pet	91	undeclared	T <name> is not declared in the current scope.
+scripts/wheel.pet	102	missing-member	T has no property <name>.
+scripts/wheel.pet	102	missing-member	T has no property <name>.
+scripts/wheel.pet	104	missing-member	T has no property <name>.
+scripts/wheel.pet	104	missing-member	T has no property <name>.
+scripts/wheel.pet	108	missing-member	T has no property <name>.
+scripts/wheel.pet	114	missing-member	T has no property <name>.
+scripts/wheel.pet	118	missing-member	T has no property <name>.
+scripts/wheel.pet	119	undeclared	T <name> is not declared in the current scope.
+scripts/wheel.pet	120	undeclared	T <name> is not declared in the current scope.

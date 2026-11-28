@@ -1,0 +1,14 @@
+file	line	cause	template
+game/rooms/room06/scenery.pet	43	slot-unchecked	Parameter <name> needs a type.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	13	other	T has no signal <name>.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	15	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	16	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	29	missing-member	T has no property <name>.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	30	missing-member	T has no property <name>.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	31	missing-member	T has no property <name>.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	51	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	52	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	59	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/rooms/room08/puzzle/10_buttons_puzzle.pet	60	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/rooms/room17/r_17_laptop_type.pet	16	missing-member	escoria has no property <name>.
+game/rooms/room17/r_17_laptop_type.pet	32	missing-member	escoria has no property <name>.

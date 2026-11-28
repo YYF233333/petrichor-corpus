@@ -1,0 +1,243 @@
+file	line	cause	template
+AutoLoad/Debug.pet	10	stays-gdscript	T has no constant <name>.
+AutoLoad/Debug.pet	129	missing-member	T has no property <name>.
+AutoLoad/Debug.pet	131	missing-member	T has no property <name>.
+AutoLoad/Debug.pet	141	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+AutoLoad/Debug.pet	148	missing-member	T has no property <name>.
+AutoLoad/Debug.pet	164	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+AutoLoad/Debug.pet	166	variant	The keys of T are T, not Variant.
+AutoLoad/Debug.pet	327	dictionary-member	T has no member <name>.
+AutoLoad/Debug.pet	328	missing-member	T has no property <name>.
+AutoLoad/Debug.pet	334	missing-member	T has no property <name>.
+AutoLoad/Debug.pet	393	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+AutoLoad/Debug.pet	418	variant	A condition must be T, found Variant.
+AutoLoad/Debug.pet	487	dictionary-member	T has no member <name>.
+AutoLoad/Debug.pet	487	dictionary-member	T has no member <name>.
+AutoLoad/Debug.pet	509	missing-member	T has no property <name>.
+AutoLoad/Debug.pet	556	variant	A condition must be T, found Variant.
+AutoLoad/Debug.pet	577	variant	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+AutoLoad/Debug.pet	599	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+AutoLoad/Debug.pet	602	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+AutoLoad/GameState.pet	13	stays-gdscript	T has no constant <name>.
+AutoLoad/GameState.pet	218	other	await expects a T, a signal or a call to T.
+AutoLoad/GameState.pet	242	other	await expects a T, a signal or a call to T.
+AutoLoad/GlobalInput.pet	87	other	T an expression, found <name>.
+AutoLoad/GlobalSonic.pet	12	stays-gdscript	T has no constant <name>.
+AutoLoad/GlobalSonic.pet	75	missing-member	T has no property <name>.
+AutoLoad/GlobalSonic.pet	75	missing-member	T has no property <name>.
+AutoLoad/GlobalSonic.pet	76	missing-member	T has no property <name>.
+AutoLoad/GlobalSonic.pet	76	missing-member	T has no property <name>.
+AutoLoad/GlobalSonic.pet	85	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+AutoLoad/GlobalSonic.pet	104	missing-member	T has no property <name>.
+AutoLoad/GlobalSonic.pet	131	missing-member	T has no property <name>.
+AutoLoad/GlobalSonic.pet	166	missing-member	T has no property <name>.
+AutoLoad/GlobalSonic.pet	261	other	Cannot pass a value of type T as T.
+AutoLoad/GlobalSonic.pet	348	unwrap	The value may be None (T); check it before reading <name>.
+AutoLoad/GlobalUI.pet	73	other	T.pet has no property <name>.
+AutoLoad/GlobalUI.pet	73	other	T.pet has no property <name>.
+AutoLoad/GlobalUI.pet	103	rule	Cannot assign a value of type T as T.
+AutoLoad/GlobalUI.pet	105	rule	Cannot assign a value of type T as T.
+AutoLoad/GlobalUI.pet	108	other	T.pet has no property <name>.
+AutoLoad/GlobalUI.pet	109	other	T.pet has no property <name>.
+AutoLoad/SceneManager.pet	308	missing-member	T has no property <name>.
+AutoLoad/Settings.pet	16	stays-gdscript	T has no constant <name>.
+AutoLoad/Settings.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+AutoLoad/Settings.pet	25	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+AutoLoad/Settings.pet	48	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+AutoLoad/Settings.pet	56	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+AutoLoad/Settings.pet	287	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+AutoLoad/Settings.pet	291	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+AutoLoad/TurnBasedCoordinator.pet	39	stays-gdscript	T has no constant <name>.
+AutoLoad/TurnBasedCoordinator.pet	43	other	<name> is a variable, not a constant.
+AutoLoad/TurnBasedCoordinator.pet	56	other	This is not a constant expression.
+AutoLoad/TurnBasedCoordinator.pet	78	other	This is not a constant expression.
+AutoLoad/TurnBasedCoordinator.pet	171	other	Cannot return a value of type T as T.
+AutoLoad/TurnBasedCoordinator.pet	174	other	Cannot return a value of type T as T.
+AutoLoad/TurnBasedCoordinator.pet	184	rule	Cannot return a value of type None as T.
+AutoLoad/TurnBasedCoordinator.pet	263	other	T() has no member <name>.
+AutoLoad/TurnBasedCoordinator.pet	480	missing-member	T has no property <name>.
+AutoLoad/TurnBasedCoordinator.pet	515	missing-member	T has no property <name>.
+Entities/Characters/PlayerEntity.pet	16	other	Cannot return a value of type T as T.
+Entities/Characters/PlayerEntity.pet	19	other	Cannot return a value of type T as T.
+Entities/Characters/PlayerEntity.pet	22	other	Cannot return a value of type T as T.
+Entities/Characters/PlayerEntity.pet	25	other	Cannot return a value of type T as T.
+Entities/Characters/PlayerEntity.pet	28	other	Cannot return a value of type T as T.
+Entities/Characters/PlayerEntity.pet	31	other	Cannot return a value of type T as T.
+Entities/Characters/PlayerEntity.pet	34	other	Cannot return a value of type T as T.
+Entities/Characters/PlayerEntity.pet	41	missing-member	T has no property <name>.
+Entities/Entity.pet	112	missing-member	T has no property <name>.
+Entities/Entity.pet	112	missing-member	T has no property <name>.
+Entities/Entity.pet	216	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Entities/Entity.pet	250	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Entities/Entity.pet	252	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Entities/Entity.pet	253	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Entities/Entity.pet	379	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Entities/Entity.pet	536	other	Cannot pass a value of type T as T.
+Entities/Entity.pet	666	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+Entities/Entity.pet	704	other	get_node(<name>) is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+Entities/Entity.pet	710	other	<name> is a type, not a value.
+Entities/Entity.pet	724	other	get_node(<name>) is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+Entities/Entity.pet	730	other	<name> is a type, not a value.
+Entities/Entity.pet	741	other	T are unrelated classes; is would always be false.
+Entities/Entity.pet	741	other	T are unrelated classes; is would always be false.
+Entities/Entity.pet	744	other	<name> is a type, not a value.
+Entities/Entity.pet	744	other	<name> is a type, not a value.
+Entities/Entity.pet	759	dictionary-member	T has no member <name>.
+Entities/Entity.pet	761	dictionary-member	T has no member <name>.
+Entities/Entity.pet	764	other	<name> is a type, not a value.
+Entities/Entity.pet	766	other	T are never the same object, since neither class extends the other.
+Entities/Entity.pet	870	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Entities/Entity.pet	875	missing-member	T has no property <name>.
+Entities/Entity.pet	875	missing-member	T has no property <name>.
+Entities/Entity.pet	884	missing-member	T has no property <name>.
+Entities/Entity.pet	890	missing-member	T has no property <name>.
+Entities/Entity.pet	896	missing-member	T has no property <name>.
+Entities/TurnBased/TurnBasedEntity.pet	94	missing-member	T has no property <name>.
+Entities/TurnBased/TurnBasedEntity.pet	94	missing-member	T has no property <name>.
+Entities/TurnBased/TurnBasedEntity.pet	266	other	Cannot pass a value of type T as T.
+Entities/TurnBased/TurnBasedEntity.pet	266	other	T <name> is not declared in the current scope.
+Entities/TurnBased/TurnBasedEntity.pet	280	variant	T has no member <name>.
+Entities/TurnBased/TurnBasedEntity.pet	281	variant	T has no member <name>.
+Entities/TurnBased/TurnBasedEntity.pet	282	variant	T has no member <name>.
+Entities/TurnBased/TurnBasedEntity.pet	283	variant	T has no member <name>.
+Entities/TurnBased/TurnBasedEntity.pet	284	variant	T has no member <name>.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	18	other	Cannot return a value of type T as T.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	21	other	Cannot return a value of type T as T.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	24	other	Cannot return a value of type T as T.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	27	other	Cannot return a value of type T as T.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	30	other	Cannot return a value of type T as T.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	33	other	Cannot return a value of type T as T.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	36	other	Cannot return a value of type T as T.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	43	missing-member	T has no property <name>.
+Entities/TurnBased/TurnBasedPlayerEntity.pet	44	missing-member	T has no property <name>.
+Resources/Abilities/PlatformerDash.pet	19	dictionary-member	T has no member <name>.
+Resources/Abilities/PlatformerDash.pet	20	dictionary-member	T has no member <name>.
+Resources/Collections/TextSequence.pet	35	other	Cannot pass a value of type T as T.
+Resources/Collections/TextSequence.pet	49	other	Cannot pass a value of type T as T.
+Resources/Collections/TextSequence.pet	55	other	Cannot pass a value of type T as T.
+Resources/Payloads/NodePayload.pet	78	missing-member	T has no method <name>.
+Resources/Payloads/Payload.pet	21	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Resources/Payloads/RidePayload.pet	24	other	T <name> is not declared in the current scope.
+Resources/StateMachine.pet	72	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Resources/StateMachine.pet	190	rule	is tests classes, not T.
+Resources/TileMapCellData.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Resources/TimedStateMachine.pet	73	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Resources/TimedStateMachine.pet	77	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Resources/TimedStateMachine.pet	100	other	Cannot return a value of type T as T.
+Resources/TimedStateMachine.pet	104	other	Cannot return a value of type T as T.
+Resources/TimedStateMachine.pet	128	other	Cannot return a value of type T as T.
+Scenes/Debug/TestMode.pet	93	other	T has no member <name>.
+Scenes/Gameplay/PlayerSpawnPosition.pet	58	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/Gameplay/PlayerSpawnPosition.pet	58	other	T <name> is not declared in the current scope.
+Scenes/Gameplay/PlayerSpawnPosition.pet	71	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/Gameplay/PlayerSpawnPosition.pet	71	missing-member	T has no property <name>.
+Scenes/Gameplay/PlayerSpawnPosition.pet	71	other	T <name> is not declared in the current scope.
+Scenes/Gameplay/PopulateArea.pet	118	missing-member	T has no method <name>.
+Scenes/Gameplay/PopulateArea.pet	214	other	is_instance_of() takes a class name, a T* constant or a T, not T; test it with is T first.
+Scenes/Gameplay/SpawnArea.pet	29	missing-member	T has no property <name>.
+Scenes/Gameplay/SpawnArea.pet	36	missing-member	T has no property <name>.
+Scenes/Gameplay/SpawnArea.pet	40	missing-member	T has no property <name>.
+Scenes/Gameplay/SpawnEdge.pet	81	other	T are unrelated classes; is would always be false.
+Scenes/Gameplay/SpawnEdge.pet	144	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/Gameplay/SpawnLocationTrigger.pet	40	missing-member	T has no method <name>.
+Scenes/Gameplay/SpawnLocationTrigger.pet	50	missing-member	T has no method <name>.
+Scenes/Gameplay/SpawnWaveTrigger.pet	73	other	Cannot return a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+Scenes/Gameplay/SpawnWaveTrigger.pet	88	other	Cannot return a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+Scripts/Gameplay/GameOver.pet	31	other	T has no member <name>.
+Scripts/Gameplay/GameOver.pet	81	other	T has no member <name>.
+Scripts/Gameplay/ReplaceWithRandomScene.pet	49	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+Scripts/Visual/Camera.pet	141	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/Visual/Camera.pet	252	variant	T has no member <name>.
+Scripts/Visual/Camera.pet	253	variant	T has no member <name>.
+Scripts/Visual/Camera.pet	254	variant	T has no member <name>.
+Scripts/Visual/Camera.pet	255	variant	T has no member <name>.
+Scripts/Visual/Camera.pet	256	variant	T has no member <name>.
+Scripts/Visual/CopyShapeFromCollisionPolygon.pet	11	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+Scripts/Visual/CopyShapeFromPolygon.pet	11	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+Scripts/Visual/CycleColor.pet	62	other	T.pet and T are unrelated classes; as would always give None.
+Scripts/Visual/FakeParallax.pet	40	other	T.pet has no member <name>.
+Scripts/Visual/MatchSpriteFlip.pet	47	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/Visual/MatchSpriteFlip.pet	48	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/Visual/RandomSpriteFrame.pet	20	other	T.pet and T are unrelated classes; is would always be false.
+Scripts/Visual/RandomSpriteFrame.pet	23	other	T.pet and T are unrelated classes; is would always be false.
+Scripts/Visual/RandomSpriteFrame.pet	26	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+Scripts/Visual/RandomSpriteFrame.pet	29	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+Scripts/Visual/RandomSpriteFrame.pet	48	other	T.pet has no member <name>.
+Tests/Abilities/TestAbilityZoom.pet	8	other	T <name> is not declared in the current scope.
+Tests/AreaTest.pet	15	variant	T has no member <name>.
+Tests/AreaTest.pet	16	variant	T has no member <name>.
+Tests/AreaTest.pet	18	variant	T has no member <name>.
+Tests/AreaTest.pet	19	variant	T has no member <name>.
+Tests/AreaTest.pet	22	variant	T has no member <name>.
+Tests/AreaTest.pet	25	variant	T has no member <name>.
+Tests/AreaTest.pet	28	variant	T has no member <name>.
+Tests/AreaTest.pet	30	variant	T has no member <name>.
+Tests/AreaTest.pet	31	variant	T has no member <name>.
+Tests/AreaTest.pet	32	variant	T has no member <name>.
+Tests/Upgrades/TestAmmoUpgradePayload.pet	6	missing-member	T has no method <name>.
+Tests/Upgrades/TestAmmoUpgradePayload.pet	6	other	T <name> is not declared in the current scope.
+Tests/Upgrades/TestCooldownUpgradePayload.pet	8	missing-member	T has no property <name>.
+Tests/Upgrades/TestCooldownUpgradePayload.pet	8	other	T <name> is not declared in the current scope.
+Tests/Upgrades/TestGunUpgradePayload.pet	8	other	T <name> is not declared in the current scope.
+Tests/Upgrades/TestGunUpgradePayload.pet	9	other	T <name> is not declared in the current scope.
+Tests/Upgrades/TestGunUpgradePayload.pet	10	missing-member	T has no property <name>.
+Tests/Upgrades/TestSpeedUpgradePayload.pet	8	missing-member	T has no property <name>.
+Tests/Upgrades/TestSpeedUpgradePayload.pet	8	other	T <name> is not declared in the current scope.
+UI/Buttons/AbilityButton.pet	41	other	T <name> is not declared in the current scope.
+UI/Buttons/AbilityButton.pet	47	other	T <name> is not declared in the current scope.
+UI/Lists/AbilityButtonsList.pet	36	other	T <name> is not declared in the current scope.
+UI/Lists/AbilityButtonsList.pet	42	other	T <name> is not declared in the current scope.
+UI/Lists/AbilityButtonsList.pet	64	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+UI/Lists/InputActionsList.pet	22	missing-member	T has no method <name>.
+UI/Lists/InventoryList.pet	32	missing-member	T has no property <name>.
+UI/Lists/InventoryList.pet	60	variant	The elements are Variant, which the loop variable of type T cannot hold.
+UI/Lists/StatsList.pet	43	missing-member	T has no property <name>.
+UI/Lists/StatsList.pet	54	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+UI/Lists/TemporaryLabelList.pet	31	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+UI/Lists/TemporaryLabelList.pet	45	other	<name> is a type, not a value.
+UI/Lists/UpgradeChoicesList.pet	46	other	T <name> is not declared in the current scope.
+UI/Lists/UpgradeChoicesList.pet	51	other	T <name> is not declared in the current scope.
+UI/Lists/UpgradeChoicesList.pet	55	other	Cannot return a value of type T as T.
+UI/Menus/OptionsUi.pet	7	rule	Cannot assign a value of type T as T.
+UI/PauseOverlay.pet	13	other	T.pet has no property <name>.
+UI/PauseOverlay.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+UI/UINavigationContainer.pet	80	other	<name> is a type, not a value.
+UI/UINavigationContainer.pet	165	variant	T has no member <name>.
+UI/UINavigationContainer.pet	166	variant	T has no member <name>.
+UI/Views/UpgradeChoiceUI.pet	47	other	T <name> is not declared in the current scope.
+UI/Views/UpgradeChoiceUI.pet	53	other	T <name> is not declared in the current scope.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Entities/Entity.pet	43	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Entities/Entity.pet	49	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Entities/Entity.pet	49	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Entities/Entity.pet	49	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Entities/Entity.pet	49	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Entities/Entity.pet	49	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Entities/Entity.pet	49	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+UI/Lists/StatsList.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Resources/Payloads/StatModifierPayload.pet	11	other	<path>: the value stored for <name> of <node> resource T does not fit its type: T (a key): expected T, found T.
+Resources/Payloads/StatModifierPayload.pet	11	other	<path>: the value stored for <name> of <node> resource T does not fit its type: T (a key): expected T, found T.
+Resources/Payloads/StatModifierPayload.pet	11	other	<path>: the value stored for <name> of <node> resource T does not fit its type: T (a key): expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/CooldownTimer.pet	21	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+UI/Lists/StatsList.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+UI/Lists/InventoryList.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scenes/Gameplay/PopulateArea.pet	68	other	<path>: no node has the unique name %T.
+UI/Lists/StatsList.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+UI/Lists/UpgradeChoicesList.pet	10	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+UI/Labels/TextCyclingLabel.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+UI/SetInitialFocus.pet	4	other	<path>: the signal <name> of T/T is connected to <f>(), which this class does not declare.
+UI/Views/StatPips.pet	12	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+UI/Views/StatPips.pet	15	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

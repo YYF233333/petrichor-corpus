@@ -1,0 +1,378 @@
+file	line	cause	template
+Assets/Audio/Music/GameMusic.pet	7	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Assets/Audio/Music/GameMusic.pet	25	missing-resource	There is no resource at <path>.
+Assets/Player/CameraControls.pet	23	unwrap	The value may be None (T); check it before reading <name>.
+Assets/Player/CameraControls.pet	87	dictionary-member	T has no member <name>.
+Assets/Player/CameraControls.pet	87	dictionary-member	T has no member <name>.
+Assets/Player/CameraControls.pet	113	unwrap	The value may be None (T); check it before reading <name>.
+Assets/Player/Minimap/Minimap.pet	24	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+Assets/Player/Minimap/MinimapShipLayer.pet	20	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/Player/Minimap/MinimapShipLayer.pet	29	other	$T is typed from the scenes that use this script, and no scene does.
+Assets/Player/Minimap/MinimapTerrainLayer.pet	36	unwrap	The value may be None (T); check it before calling <name>.
+Assets/Player/Minimap/MinimapWarehouseLayer.pet	15	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/Player/PlayerHUD2.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/Player/PlayerHUD2.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Assets/UI/BasicControls/OptionButton.pet	11	unwrap	The value may be None (T); check it before calling <name>.
+Assets/UI/BasicControls/OptionButton.pet	11	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/UI/BasicControls/OptionButton.pet	15	unwrap	The value may be None (T); check it before calling <name>.
+Assets/UI/BasicControls/OptionButton.pet	15	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/UI/BasicControls/ResourceSelection.pet	15	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/Cursor.pet	11	missing-resource	There is no resource at <path>.
+Assets/UI/Cursor.pet	12	missing-resource	There is no resource at <path>.
+Assets/UI/Cursor.pet	13	missing-resource	There is no resource at <path>.
+Assets/UI/Cursor.pet	14	missing-resource	There is no resource at <path>.
+Assets/UI/Cursor.pet	15	missing-resource	There is no resource at <path>.
+Assets/UI/InfoWidgets/FinanceAndResourceOverlay.pet	22	cascade	<decl> has errors (<path>).
+Assets/UI/InfoWidgets/ResourcesOverlay.pet	17	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/InfoWidgets/ResourcesOverlay.pet	28	variant	The elements are Variant, which the loop variable of type T cannot hold.
+Assets/UI/InfoWidgets/ResourcesOverlay.pet	29	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+Assets/UI/InfoWidgets/ResourcesOverlay.pet	52	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/InfoWidgets/ResourcesOverlay.pet	59	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/Pages/MainMenuUI/MainMenuUI.pet	34	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/Pages/MainMenuUI/MainMenuUI.pet	36	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/Pages/MainMenuUI/MainMenuUI.pet	37	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/Pages/MainMenuUI/MainMenuUI.pet	43	dictionary-member	T has no member <name>.
+Assets/UI/Pages/MainMenuUI/MainMenuUI.pet	49	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Assets/UI/Pages/MainMenuUI/MainMenuUI.pet	55	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Assets/UI/Pages/NewGameUI/ColorSelection.pet	8	missing-member	T has no property <name>.
+Assets/UI/Pages/NewGameUI/ColorSelection.pet	10	missing-member	T has no property <name>.
+Assets/UI/Pages/NewGameUI/ColorSelection.pet	10	stays-gdscript	The autoload T (<path>) cannot be read.
+Assets/UI/Pages/NewGameUI/ColorSelection.pet	11	missing-member	T has no property <name>.
+Assets/UI/Pages/NewGameUI/ColorSelection.pet	24	stays-gdscript	The autoload T (<path>) cannot be read.
+Assets/UI/Pages/NewGameUI/ColorSelection.pet	24	missing-member	T has no property <name>.
+Assets/UI/Pages/NewGameUI/MapList.pet	46	stays-gdscript	The autoload T (<path>) cannot be read.
+Assets/UI/Pages/NewGameUI/MapList.pet	65	stays-gdscript	The autoload T (<path>) cannot be read.
+Assets/UI/TabWidgets/AllTabs.pet	40	unwrap	The value may be None (T); unwrap it first.
+Assets/UI/TabWidgets/AllTabs.pet	41	unwrap	The value may be None (T); check it before reading <name>.
+Assets/UI/TabWidgets/AllTabs.pet	42	unwrap	The value may be None (T); unwrap it first.
+Assets/UI/TabWidgets/AllTabs.pet	43	unwrap	The value may be None (T); check it before calling <name>.
+Assets/UI/TabWidgets/AllTabs.pet	56	missing-member	T has no property <name>.
+Assets/UI/TabWidgets/AllTabs.pet	81	unwrap	The value may be None (T); check it before calling <name>.
+Assets/UI/TabWidgets/BuildingMenuTabWidget.pet	29	missing-member	T has no property <name>.
+Assets/UI/TabWidgets/InventoryTab.pet	23	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/TabWidgets/InventoryTab.pet	36	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/TabWidgets/ProductionOverviewTab.pet	15	missing-member	T has no property <name>.
+Assets/UI/TabWidgets/ProductionOverviewTab.pet	26	stays-gdscript	T (<path>) cannot be read.
+Assets/UI/TabWidgets/ProductionOverviewTab.pet	26	other	T <name> is not declared in the current scope.
+Assets/UI/TabWidgets/SettlerOverviewTab.pet	20	cascade	<decl> has errors (<path>).
+Assets/UI/TabWidgets/SettlerOverviewTab.pet	28	missing-member	T has no property <name>.
+Assets/UI/TabWidgets/SettlerOverviewTab.pet	33	cascade	<decl> has errors (<path>).
+Assets/UI/TabWidgets/TabWidget.pet	50	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/UI/TabWidgets/TabWidget.pet	53	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/UI/TabWidgets/Views/AccountTab.pet	18	missing-member	T has no property <name>.
+Assets/UI/TabWidgets/Views/AccountTab.pet	21	stays-gdscript	T (<path>) cannot be read.
+Assets/World/Audio.pet	5	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	6	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	9	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	10	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	13	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	14	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	15	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	16	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	17	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	18	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	19	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	20	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	21	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	22	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	23	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	24	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	25	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	26	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	27	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	28	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	29	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	32	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	33	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	34	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	35	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	37	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	38	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	39	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	40	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	42	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	43	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	44	missing-resource	There is no resource at <path>.
+Assets/World/Audio.pet	45	missing-resource	There is no resource at <path>.
+Assets/World/Components/Selectable/Selectable.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/World/Components/Selectable/Selectable.pet	38	unwrap	The value may be None (T); check it before calling <name>.
+Assets/World/Components/Selectable/Selectable.pet	40	unwrap	The value may be None (T); check it before calling <name>.
+Assets/World/Components/Selectable/Selectable.pet	63	unwrap	The value may be None (T); check it before calling <name>.
+Assets/World/Components/Selectable/Selectable.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+Assets/World/Components/Selectable/Selectable.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+Assets/World/Components/Selectable/Selectable.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+Assets/World/Components/Selectable/Selectable.pet	67	unwrap	The value may be None (T); check it before reading <name>.
+Assets/World/Components/Selectable/Selectable.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+Assets/World/Components/Selectable/Selectable.pet	70	unwrap	The value may be None (T); check it before reading <name>.
+Assets/World/Config.pet	9	stays-gdscript	The autoload T (<path>) cannot be read.
+Assets/World/Config.pet	91	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Assets/World/Config.pet	93	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/World/Config.pet	107	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Assets/World/Config.pet	108	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/World/Config.pet	114	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Assets/World/Context/BuildingContext.pet	6	missing-resource	There is no resource at <path>.
+Assets/World/Context/BuildingContext.pet	14	dictionary-member	T has no member <name>.
+Assets/World/Context/BuildingContext.pet	22	dictionary-member	T has no member <name>.
+Assets/World/Context/BuildingContext.pet	26	null-literal	Cannot pass a value of type None as T.
+Assets/World/Context/BuildingContext.pet	65	dictionary-member	T has no member <name>.
+Assets/World/Context/BuildingContext.pet	68	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Assets/World/Context/BuildingContext.pet	72	rule	A value of type T is never None.
+Assets/World/Context/BuildingContext.pet	79	dictionary-member	T has no member <name>.
+Assets/World/Context/BuildingContext.pet	97	unwrap	The value may be None (T); check it before calling <name>.
+Assets/World/Context/BuildingContext.pet	112	unwrap	The value may be None (T); check it before calling <name>.
+Assets/World/Context/BuildingContext.pet	112	other	T <name> is not declared in the current scope.
+Assets/World/Context/BuildingContext.pet	124	dictionary-member	T has no member <name>.
+Assets/World/Context/BuildingContext.pet	128	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/World/Context/BuildingContext.pet	133	unwrap	The value may be None (T); check it before calling <name>.
+Assets/World/Context/BuildingContext.pet	152	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Assets/World/Context/BuildingContext.pet	176	dictionary-member	T has no member <name>.
+Assets/World/Context/BuildingContext.pet	179	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+Assets/World/Context/BuildingContext.pet	180	variant	The elements are Variant, which the loop variable of type T cannot hold.
+Assets/World/Context/BuildingContext.pet	181	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/World/Context/BuildingContext.pet	183	rule	A value of type T is never None.
+Assets/World/Context/BuildingContext.pet	190	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+Assets/World/Context/BuildingContext.pet	191	variant	The elements are Variant, which the loop variable of type T cannot hold.
+Assets/World/Context/BuildingContext.pet	192	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/World/Context/BuildingRoadContext.pet	5	missing-resource	There is no resource at <path>.
+Assets/World/Context/BuildingRoadContext.pet	34	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Assets/World/Context/BuildingRoadContext.pet	73	cascade	This call returns void and has no value.
+Assets/World/Context/BuildingRoadContext.pet	86	cascade	This call returns void and has no value.
+Assets/World/Context/BuildingRoadContext.pet	93	variant	<name> requires T operands, found T and Variant.
+Assets/World/Context/BuildingRoadContext.pet	100	missing-member	T has no method <name>.
+Assets/World/Context/DemolitionContext.pet	6	missing-resource	There is no resource at <path>.
+Assets/World/Context/DemolitionContext.pet	43	null-literal	Cannot pass a value of type None as T.
+Assets/World/Context/ObjectSelectedContext.pet	7	missing-resource	There is no resource at <path>.
+Assets/World/Context/SelectionContext.pet	6	missing-resource	There is no resource at <path>.
+Assets/World/Data/BuildingConfig.pet	74	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	74	other	Cannot put a value of type None in T.
+Assets/World/Data/BuildingConfig.pet	75	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	76	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	76	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	77	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	77	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	78	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	79	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	79	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	80	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	80	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	81	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	81	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	82	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	82	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	83	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	83	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	85	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	85	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	86	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	87	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	87	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	88	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	88	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	89	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	89	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	90	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	90	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	91	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	91	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	92	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	93	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	93	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	94	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	94	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	95	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	96	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	96	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	97	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	98	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	98	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	99	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	100	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	100	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	101	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	101	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	102	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	102	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	103	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	104	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	104	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	105	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	105	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	106	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	107	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	107	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	108	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	109	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	109	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	110	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	110	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	111	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	112	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	112	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	113	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	113	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	114	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	114	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	115	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	115	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	116	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	117	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	118	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	118	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	119	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	120	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	120	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	121	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	121	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	122	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	122	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	123	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	123	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+Assets/World/Data/BuildingConfig.pet	124	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	125	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	126	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	127	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	128	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	129	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	130	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	131	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	132	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	133	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	134	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	135	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	136	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	137	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	210	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	211	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	212	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	213	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	214	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	215	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	216	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	217	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	218	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	219	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	220	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	221	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	222	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	223	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	224	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	225	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	226	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	227	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	228	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	229	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	230	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	231	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	232	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	233	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	234	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	235	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	236	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	237	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	238	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	239	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	240	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	241	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	242	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	243	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	244	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	245	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	246	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	247	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	248	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	249	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	250	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	251	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	252	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	253	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	254	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	255	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	256	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	257	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	258	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	259	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	260	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	261	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	262	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	263	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	264	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	265	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	266	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	267	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	268	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	269	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	270	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	271	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	272	dictionary-member	T has no member <name>.
+Assets/World/Data/BuildingConfig.pet	273	dictionary-member	T has no member <name>.
+Assets/World/Data/UnitData/UnitData.pet	8	exported-scene	An exported scene is written T, with the type of its root.
+Assets/World/GameStatsResource.pet	8	stays-gdscript	T (<path>) cannot be read.
+Assets/World/GameStatsResource.pet	9	stays-gdscript	T (<path>) cannot be read.
+Assets/World/GameStatsResource.pet	10	stays-gdscript	T (<path>) cannot be read.
+Assets/World/GameStatsResource.pet	11	stays-gdscript	T (<path>) cannot be read.
+Assets/World/GameStatsResource.pet	12	stays-gdscript	T (<path>) cannot be read.
+Assets/World/GameStatsResource.pet	15	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	17	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	18	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	19	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Assets/World/GameStatsResource.pet	26	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	27	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	28	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	29	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	30	dictionary-member	T has no member <name>.
+Assets/World/GameStatsResource.pet	46	stays-gdscript	T (<path>) cannot be read.
+Assets/World/Main.pet	16	missing-member	T has no method <name>.
+Assets/World/MainCamera.pet	67	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	46	variant	<name> requires T operands, found T and Variant.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	66	variant	The elements are Variant, which the loop variable of type T cannot hold.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	69	null-literal	Cannot pass a value of type None as T.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	77	missing-member	T has no property <name>.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	105	null-literal	Cannot pass a value of type None as T.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	107	missing-member	T has no property <name>.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	110	downcast	The elements are T, which the loop variable of type T cannot hold.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	118	other	T <name> is not declared in the current scope.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	174	null-literal	Cannot pass a value of type None as T.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	185	dictionary-member	T has no member <name>.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	186	dictionary-member	T has no member <name>.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	187	dictionary-member	T has no member <name>.
+Assets/World/Tilemaps/BuiltTileMap/BuiltTileMap.pet	200	null-literal	Cannot pass a value of type None as T.
+Assets/World/Tilemaps/Pathfinder.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Assets/World/Tilemaps/Pathfinder.pet	39	slot-no-inflow	Parameter <name> needs a type.
+Assets/World/Tilemaps/Pathfinder.pet	41	variant	<name> requires T, found Variant.
+Assets/World/Tilemaps/Pathfinder.pet	62	slot-unchecked	<name> needs a type or an initial value.
+Assets/World/Tilemaps/Pathfinder.pet	63	slot-unchecked	<name> needs a type or an initial value.
+Assets/World/Tilemaps/Pathfinder.pet	87	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Assets/World/Tilemaps/Pathfinder.pet	89	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Assets/World/Tilemaps/Terrain/TerrainTileMap.pet	10	rule	A value of type T is never None.
+Assets/World/Treasury.pet	5	stays-gdscript	T is a class of another language, which has no interfaces.
+Assets/World/Treasury.pet	6	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	7	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	8	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	9	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	10	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	21	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	22	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	23	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	24	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	25	dictionary-member	T has no member <name>.
+Assets/World/Treasury.pet	28	stays-gdscript	T is a class of another language, which has no interfaces.
+Assets/World/Treasury.pet	28	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Assets/World/Treasury.pet	34	stays-gdscript	T is a class of another language, which has no interfaces.
+Assets/World/Treasury.pet	34	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Assets/World/Treasury.pet	43	stays-gdscript	T (<path>) cannot be read.
+Assets/World/Data/UnitData/UnitData.pet	8	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Assets/World/Factions/FactionData.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

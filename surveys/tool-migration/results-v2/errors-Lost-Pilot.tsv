@@ -1,0 +1,72 @@
+file	line	cause	template
+scripts/entities/actors/enemy/actoren.pet	3	undeclared	T <name> is not declared in the current scope.
+scripts/entities/actors/enemy/actoren.pet	9	rule	Cannot assign a value of type T as T.
+scripts/entities/actors/enemy/actoren.pet	11	undeclared	T <name> is not declared in the current scope.
+scripts/entities/actors/enemy/actoren.pet	12	other	$T is typed from the scenes that use this script, and no scene does.
+scripts/entities/actors/enemy/actoren.pet	17	unwrap	The value may be None (map_generator?); check it before calling <name>.
+scripts/entities/actors/enemy/actoren.pet	19	other	$T is typed from the scenes that use this script, and no scene does.
+scripts/entities/actors/enemy/actoren.pet	21	other	T has no method <name>.
+scripts/entities/actors/enemy/test_enemy.pet	10	rule	Cannot assign a value of type T as T.
+scripts/entities/actors/enemy/test_enemy.pet	17	undeclared	T <name> is not declared in the current scope.
+scripts/entities/actors/enemy/test_enemy.pet	18	unwrap	The value may be None (map_generator?); check it before calling <name>.
+scripts/entities/actors/enemy/test_enemy.pet	19	undeclared	T <name> is not declared in the current scope.
+scripts/entities/actors/user/player/player.pet	56	signature	Function <name> takes # argument(s), # given.
+scripts/entities/actors/user/player/player.pet	72	cascade	This call returns void and has no value.
+scripts/entities/actors/user/player/player.pet	80	other	new() needs player = ..., a member of T that must be assigned.
+scripts/entities/actors/user/player/player.pet	93	cascade	This call returns void and has no value.
+scripts/entities/actors/user/player/player.pet	95	unwrap	The value may be None (map_generator?); check it before calling <name>.
+scripts/entities/actors/user/player/player.pet	95	object-none	The value may be None (T); check it before reading <name>.
+scripts/entities/actors/user/player/player.pet	112	unwrap	The value may be None (map_generator?); check it before calling <name>.
+scripts/entities/actors/user/player/player.pet	118	unwrap	The value may be None (map_generator?); check it before calling <name>.
+scripts/entities/actors/user/player/player.pet	123	unwrap	The value may be None (map_generator?); check it before calling <name>.
+scripts/entities/actors/user/player/player.pet	162	slot-no-inflow	Parameter <name> needs a type.
+scripts/entities/actors/user/player/player.pet	170	rule	Cannot assign a value of type T as T.
+scripts/entities/actors/user/player/player.pet	174	unwrap	The value may be None (map_generator?); check it before calling <name>.
+scripts/entities/actors/user/player/player.pet	184	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/global/manager.pet	31	other	preload() takes one literal path, a T.
+scripts/global/manager.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/global/manager.pet	54	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/global/manager.pet	55	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/global/manager.pet	58	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/global/manager.pet	61	missing-member	T has no method <name>.
+scripts/global/manager.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+scripts/global/static/utility_functions.pet	8	slot-unchecked	Parameter <name> needs a type.
+scripts/global/static/utility_functions.pet	18	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+scripts/global/static/utility_functions.pet	24	variant	Cannot return a value of type Variant as T. Convert it first with v as Object, or narrow it with `T`.
+scripts/global/static/world_turn_base.pet	28	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/global/static/world_turn_base.pet	29	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/global/static/world_turn_base.pet	37	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/global/static/world_turn_base.pet	54	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/global/static/world_turn_base.pet	55	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/interaction_system/base/interactable_obj.pet	20	other	Cannot put a value of type T in T.
+scripts/interaction_system/base/interactable_obj.pet	21	other	Cannot put a value of type T in T.
+scripts/interaction_system/base/interactable_obj.pet	22	other	Cannot put a value of type T in T.
+scripts/interaction_system/base/interactable_obj.pet	46	cascade	<decl> has errors (<path>).
+scripts/interaction_system/base/interactable_obj.pet	60	other	The keys of T are T, not T.
+scripts/interaction_system/base/template/obj_template.pet	3	cascade	Base script <decl> has errors (line #).
+scripts/interaction_system/base/template/obj_template.pet	6	other	The override must accept every argument count of its base method.
+scripts/interaction_system/base/template/obj_template.pet	6	other	The override widens its base return type.
+scripts/interaction_system/base/template/obj_template.pet	7	other	Function <name> takes # to # argument(s), # given.
+scripts/interaction_system/base/template/obj_template.pet	11	other	T base implementation of <name>.
+scripts/interaction_system/door.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/interaction_system/door.pet	65	other	T of type T have no methods.
+scripts/interaction_system/door.pet	86	other	Cannot return a value of type T as T.
+scripts/menus/settings_menu.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menus/settings_menu.pet	46	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menus/settings_menu.pet	47	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menus/settings_menu.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menus/settings_menu.pet	53	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menus/settings_menu.pet	54	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menus/settings_menu.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menus/settings_menu.pet	56	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/templates/interactable_object/interactable_object_template.pet	4	cascade	Base script <decl> has errors (line #).
+scripts/templates/interactable_object/interactable_object_template.pet	7	other	The override must accept every argument count of its base method.
+scripts/templates/interactable_object/interactable_object_template.pet	7	other	The override widens its base return type.
+scripts/templates/interactable_object/interactable_object_template.pet	8	other	Function <name> takes # to # argument(s), # given.
+scripts/templates/interactable_object/interactable_object_template.pet	12	other	T base implementation of <name>.
+scripts/ui/base/user_interface.pet	27	other	T <name>, found line break.
+scripts/ui/base/user_interface.pet	28	other	T a declaration, found <name>.
+scripts/ui/base/user_interface.pet	38	other	T <name>, found line break.
+scripts/ui/base/user_interface.pet	39	other	T a declaration, found <name>.
+scripts/ui/base/user_interface.pet	76	other	T an expression, found <name>.
+scripts/interaction_system/door.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

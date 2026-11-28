@@ -1,0 +1,568 @@
+file	line	cause	template
+Scripts/commandsGlobal.pet	36	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	50	missing-member	T has no property <name>.
+Scripts/commandsGlobal.pet	56	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	57	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	59	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	60	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	77	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	80	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/commandsGlobal.pet	101	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	102	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	108	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	108	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/commandsGlobal.pet	128	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	129	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	136	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	137	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	141	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	142	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	146	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	154	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	162	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	163	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	165	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	168	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	169	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	170	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	172	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	183	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	183	cascade	<decl> has errors (<path>).
+Scripts/commandsGlobal.pet	184	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	185	other	T <name> is not declared in the current scope.
+Scripts/impo/audiomanager.pet	33	cascade	<decl> has errors (<path>).
+Scripts/impo/audiomanager.pet	78	cascade	<decl> has errors (<path>).
+Scripts/impo/audiomanager.pet	81	cascade	<decl> has errors (<path>).
+Scripts/impo/audiomanager.pet	83	cascade	<decl> has errors (<path>).
+Scripts/impo/audiomanager.pet	85	cascade	<decl> has errors (<path>).
+Scripts/impo/audiomanager.pet	131	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/behavior.pet	32	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	244	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	252	other	<name> of movement_handler.pet is not pub.
+Scripts/impo/behavior.pet	252	other	movement_handler.pet has no property <name>.
+Scripts/impo/behavior.pet	254	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	280	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	285	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	294	dictionary-member	T has no member <name>.
+Scripts/impo/behavior.pet	295	dictionary-member	T has no member <name>.
+Scripts/impo/behavior.pet	296	dictionary-member	T has no member <name>.
+Scripts/impo/behavior.pet	297	dictionary-member	T has no member <name>.
+Scripts/impo/behavior.pet	298	dictionary-member	T has no member <name>.
+Scripts/impo/behavior.pet	330	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	384	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	409	other	<name> of movement_handler.pet is not pub.
+Scripts/impo/behavior.pet	409	other	movement_handler.pet has no property <name>.
+Scripts/impo/behavior.pet	418	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	420	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	422	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	434	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	435	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	437	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	446	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	450	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	453	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	457	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	460	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	475	other	<name> of movement_handler.pet is not pub.
+Scripts/impo/behavior.pet	475	other	movement_handler.pet has no property <name>.
+Scripts/impo/behavior.pet	504	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	551	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	570	missing-member	T has no property <name>.
+Scripts/impo/behavior.pet	571	missing-member	T has no property <name>.
+Scripts/impo/behavior.pet	574	cascade	<decl> has errors (<path>).
+Scripts/impo/commands.pet	6	cascade	<decl> has errors (<path>).
+Scripts/impo/commands.pet	6	cascade	<decl> has errors (<path>).
+Scripts/impo/commands.pet	8	signature	T(T) passes # argument(s), but func(T) takes #.
+Scripts/impo/det_radius.pet	21	missing-member	T has no property <name>.
+Scripts/impo/dialogueManager.pet	4	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/dialogueManager.pet	29	cascade	<decl> has errors (<path>).
+Scripts/impo/dialogueManager.pet	34	cascade	<decl> has errors (<path>).
+Scripts/impo/dialogueManager.pet	39	cascade	<decl> has errors (<path>).
+Scripts/impo/dialogueManager.pet	46	cascade	<decl> has errors (<path>).
+Scripts/impo/dialogueManager.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/dialogueManager.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/dragEXj_OLD.pet	18	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/dragEXj_OLD.pet	54	other	globalVariable.pet has no method <name>.
+Scripts/impo/dragEXj_OLD.pet	76	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/dragEXj_OLD.pet	82	missing-member	T has no property <name>.
+Scripts/impo/dragEXj_OLD.pet	99	missing-member	T has no property <name>.
+Scripts/impo/dragEXj_OLD.pet	136	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	33	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	51	missing-member	T has no property <name>.
+Scripts/impo/dragExp.pet	82	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	161	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	166	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	171	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	186	variant	Cannot assign a value of type Variant as Object. Convert it first with v as Object, or narrow it with `T`.
+Scripts/impo/dragExp.pet	251	missing-member	T has no method <name>.
+Scripts/impo/dragExp.pet	253	missing-member	T has no method <name>.
+Scripts/impo/dragExp.pet	281	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	296	missing-member	T has no property <name>.
+Scripts/impo/dragExp.pet	317	missing-member	T has no property <name>.
+Scripts/impo/dragObj.pet	35	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	95	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	98	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/impo/dragObj.pet	101	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	186	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	187	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	230	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	270	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObjStatic.pet	136	other	T <name> is not declared in the current scope.
+Scripts/impo/faceSys.pet	36	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	37	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	49	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	56	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	93	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	108	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	6	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/hunger_handler.pet	11	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/hunger_handler.pet	20	cascade	<decl> has errors (<path>).
+Scripts/impo/hunger_handler.pet	25	cascade	<decl> has errors (<path>).
+Scripts/impo/hunger_handler.pet	32	cascade	<decl> has errors (<path>).
+Scripts/impo/hunger_handler.pet	42	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/hunger_handler.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/hunger_handler.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/hunger_handler.pet	51	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	58	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	58	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	59	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	63	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	63	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	64	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/hunger_handler.pet	70	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	71	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	83	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	85	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	87	missing-member	T has no property <name>.
+Scripts/impo/live_body.pet	24	rule	The elements have types T, which have no common type; declare the type.
+Scripts/impo/live_body.pet	25	rule	The elements have types T, which have no common type; declare the type.
+Scripts/impo/live_body.pet	26	rule	The elements have types T, which have no common type; declare the type.
+Scripts/impo/live_body.pet	27	rule	The elements have types T, which have no common type; declare the type.
+Scripts/impo/live_body.pet	28	rule	The elements have types T, which have no common type; declare the type.
+Scripts/impo/live_body.pet	55	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/impo/live_body.pet	152	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	153	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	154	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	155	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	191	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	201	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	205	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	210	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	212	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	240	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	260	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	260	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	268	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	269	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	283	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	287	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	288	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	298	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	300	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	302	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/live_body.pet	305	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	322	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	325	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	325	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	325	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	345	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	359	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	360	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	361	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	413	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	437	variant	A condition must be T, found Variant.
+Scripts/impo/main.pet	4	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	24	other	T <name> is not declared in the current scope.
+Scripts/impo/main.pet	34	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	37	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	40	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	40	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/impo/main.pet	45	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	46	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	76	missing-member	T has no property <name>.
+Scripts/impo/main.pet	105	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	106	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	113	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	114	cascade	<decl> has errors (<path>).
+Scripts/impo/main.pet	126	missing-member	T has no property <name>.
+Scripts/impo/main.pet	127	missing-member	T has no property <name>.
+Scripts/impo/moodSys.pet	19	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	21	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	22	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/moodSys.pet	30	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	35	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	36	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	39	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	41	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	51	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	66	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	74	cascade	<decl> has errors (<path>).
+Scripts/impo/moodSys.pet	82	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/moodSys.pet	82	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/moodSys.pet	86	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	151	missing-member	T has no method <name>.
+Scripts/impo/movement_handler.pet	151	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	153	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	162	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	164	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	201	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	208	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	214	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	220	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	225	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	233	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	267	cascade	<decl> has errors (<path>).
+Scripts/impo/movement_handler.pet	287	missing-member	T has no method <name>.
+Scripts/impo/movement_handler.pet	287	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	290	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	292	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/movement_handler.pet	325	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/movement_handler.pet	334	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	335	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	340	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	341	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	343	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	344	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	446	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/movement_handler.pet	457	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/movement_handler.pet	544	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	7	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	8	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	29	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	31	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	48	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	48	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	50	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	50	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	52	cascade	<decl> has errors (<path>).
+Scripts/impo/otherManager.pet	52	cascade	<decl> has errors (<path>).
+Scripts/impo/recodedBehavior.pet	13	other	$faceHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	14	other	$moodHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	15	other	$movementHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	16	other	$sleepManager is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	17	other	$hungerHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	18	other	$dialogue is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	19	other	$detRadius is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	20	other	$statWatcher is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	21	cascade	<decl> has errors (<path>).
+Scripts/impo/settings.pet	6	cascade	<decl> has errors (<path>).
+Scripts/impo/settings.pet	46	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	65	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	68	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	69	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	72	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	73	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	73	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	77	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/settings.pet	77	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	95	cascade	<decl> has errors (<path>).
+Scripts/impo/settings.pet	101	cascade	<decl> has errors (<path>).
+Scripts/impo/settings.pet	102	cascade	<decl> has errors (<path>).
+Scripts/impo/settings.pet	102	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/impo/settings.pet	127	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/impo/settings.pet	132	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	135	cascade	This call returns void and has no value.
+Scripts/impo/settings.pet	172	cascade	<decl> has errors (<path>).
+Scripts/impo/skinSpawner.pet	42	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/impo/sleep_manager.pet	10	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/sleep_manager.pet	14	cascade	<decl> has errors (<path>).
+Scripts/impo/sleep_manager.pet	18	cascade	<decl> has errors (<path>).
+Scripts/impo/sleep_manager.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/sleep_manager.pet	27	cascade	<decl> has errors (<path>).
+Scripts/impo/smooth_getup.pet	6	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/impo/smooth_getup.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/smooth_getup.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/smooth_getup.pet	30	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	33	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	34	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	38	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	41	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	42	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	42	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	48	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	48	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	60	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	82	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	83	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	84	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	86	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	90	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	94	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	97	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/stat_watcher.pet	28	missing-member	T has no method <name>.
+Scripts/impo/stat_watcher.pet	29	missing-member	T has no property <name>.
+Scripts/impo/talk_icon.pet	4	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	5	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	6	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	7	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	19	cascade	This call returns void and has no value.
+Scripts/impo/talk_icon.pet	36	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/impo/talk_icon.pet	44	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/impo/talk_icon.pet	45	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/impo/yap_handler.pet	17	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/yap_handler.pet	25	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/yap_handler.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	71	cascade	<decl> has errors (<path>).
+Scripts/impo/yap_handler.pet	81	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	86	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	87	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	90	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	110	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	112	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	112	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	120	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	121	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	123	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	124	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	124	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	125	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	147	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	148	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	149	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	149	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	151	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	154	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	156	cascade	<decl> has errors (<path>).
+Scripts/impo/yap_handler.pet	157	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	167	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	170	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	181	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	181	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	183	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	201	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	202	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	202	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	204	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	218	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	219	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	221	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	249	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	260	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	261	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	262	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	273	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	278	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	280	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	298	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	370	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	372	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	382	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	383	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	384	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	385	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	386	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	388	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	399	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	399	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	401	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	420	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	421	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	422	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/impo/yap_handler.pet	428	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	432	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	432	slot-no-inflow	Parameter <name> needs a type.
+Scripts/nimpo/clickArea.pet	24	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	29	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	47	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	52	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	70	other	T <name> is not declared in the current scope.
+Scripts/nimpo/item_spawner.pet	23	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/nimpo/item_spawner.pet	57	missing-member	T has no method <name>.
+Scripts/nimpo/item_spawner.pet	72	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	75	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	76	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	78	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/nimpo/item_spawner.pet	86	other	T <name> is not declared in the current scope.
+Scripts/nimpo/item_spawner.pet	89	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/nimpo/items/sawbody.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/nimpo/items/staticOBJ.pet	28	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	115	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	126	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	144	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	161	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	167	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	245	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	246	other	T <name> is not declared in the current scope.
+Scripts/nimpo/pixeltoggle.pet	5	cascade	<decl> has errors (<path>).
+Scripts/nimpo/popUpTemplate.pet	9	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popUpTemplate.pet	31	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popUpTemplate.pet	37	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popUpTemplate.pet	42	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popUpTemplate.pet	43	cascade	<decl> has errors (<path>).
+Scripts/nimpo/popUpTemplate.pet	43	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/nimpo/popupMenu.pet	9	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popupMenu.pet	29	other	$T/T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popupMenu.pet	30	other	$T/T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popupMenu.pet	31	other	$T/T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/skinmapper.pet	40	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/nimpo/skinmapper.pet	41	cascade	This call returns void and has no value.
+Scripts/nimpo/skinmapper.pet	41	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/nimpo/skinmapper.pet	45	other	Cannot pass a value of type T as T.
+Scripts/nimpo/skinmapper.pet	51	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	56	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	58	rule	The values have types T, which have no common type; declare the type.
+Scripts/nimpo/skinmapper.pet	66	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	68	rule	The values have types T, which have no common type; declare the type.
+Scripts/nimpo/skinmapper.pet	71	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	73	rule	The values have types T, which have no common type; declare the type.
+Scripts/nimpo/warningWindowHandler.pet	43	cascade	<decl> has errors (<path>).
+Scripts/nimpo/warningWindowHandler.pet	43	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/nimpo/windowHandler.pet	37	signature	T(T) passes # argument(s), but func() takes #.
+Scripts/preload/LocalizationManager.pet	11	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	12	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	13	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	15	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	16	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	21	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	22	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/LocalizationManager.pet	55	cascade	<decl> has errors (<path>).
+Scripts/preload/LocalizationManager.pet	56	cascade	<decl> has errors (<path>).
+Scripts/preload/OLDSlS.pet	18	slot-unchecked	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/OLDSlS.pet	20	slot-unchecked	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/OLDSlS.pet	43	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/OLDSlS.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	190	cascade	<decl> has errors (<path>).
+Scripts/preload/OLDSlS.pet	191	cascade	<decl> has errors (<path>).
+Scripts/preload/OLDSlS.pet	191	other	T.pet has no property <name>.
+Scripts/preload/SaveLoadSys.pet	12	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	13	slot-unchecked	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	14	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	22	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/preload/SaveLoadSys.pet	40	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	41	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	44	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	46	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	54	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	55	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	61	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	62	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	81	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	86	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	86	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	99	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	122	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+Scripts/preload/SaveLoadSys.pet	123	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+Scripts/preload/SaveLoadSys.pet	132	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	142	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	148	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	215	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/preload/SaveLoadSys.pet	219	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	219	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/preload/SaveLoadSys.pet	223	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	223	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/preload/SaveLoadSys.pet	234	cascade	This call returns void and has no value.
+Scripts/preload/globalVariable.pet	33	signature	Function <name> takes # argument(s), # given.
+Scripts/preload/globalVariable.pet	90	cascade	<decl> has errors (<path>).
+Scripts/preload/globalVariable.pet	91	cascade	<decl> has errors (<path>).
+Scripts/preload/globalVariable.pet	92	cascade	<decl> has errors (<path>).
+Scripts/preload/globalVariable.pet	93	cascade	<decl> has errors (<path>).
+Scripts/preload/globalVariable.pet	110	slot-unchecked	Parameter <name> needs a type.
+Scripts/preload/versionNotifier.pet	29	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/versionNotifier.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/versionNotifier.pet	41	cascade	<decl> has errors (<path>).
+Scripts/ui/generalSettingsPanel.pet	18	cascade	<decl> has errors (<path>).
+Scripts/ui/persistenceMain.pet	44	cascade	<decl> has errors (<path>).
+Scripts/ui/persistenceMain.pet	44	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/ui/terminal/itemsView.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/ui/terminal/itemsView.pet	72	missing-member	T has no property <name>.
+Scripts/ui/terminal/itemsView.pet	73	missing-member	T has no property <name>.
+Scripts/ui/terminal/itemsView.pet	75	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/ui/terminal/itemsView.pet	80	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/ui/terminal/itemsView.pet	89	missing-member	T has no property <name>.
+Scripts/ui/terminal/skinsView.pet	22	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/ui/terminal/skinsView.pet	54	unwrap	The value may be None (T); check it before calling <name>.
+Scripts/ui/terminal/skinsView.pet	57	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/skinsView.pet	98	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/skinsView.pet	119	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/ui/terminal/skinsView.pet	162	cascade	This call returns void and has no value.
+Scripts/ui/terminal/terminalMain.pet	23	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	24	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	25	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	26	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	28	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	28	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	35	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	50	missing-member	T has no method <name>.
+Scripts/ui/terminal/terminalMain.pet	52	missing-member	T has no method <name>.
+Scripts/ui/widgets/wgExpie.pet	36	null-literal	Cannot pass a value of type None as T.
+Scripts/ui/widgets/wgExpie.pet	39	rule	A value of type T is never None.
+Scripts/ui/windowController.pet	52	slot-unchecked	Parameter <name> needs a type.
+Scripts/ui/windowController.pet	72	other	T <name> is not declared in the current scope.
+Scripts/ui/windowController.pet	96	other	T <name> is not declared in the current scope.
+Scripts/ui/windowController.pet	131	other	T <name> is not declared in the current scope.
+Scripts/ui/windowController.pet	158	cascade	<decl> has errors (<path>).
+Scripts/ui/windowController.pet	159	cascade	<decl> has errors (<path>).
+Scripts/ui/windowController.pet	160	cascade	<decl> has errors (<path>).
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/useVulkan is connected to <f>(), which this class does not declare.
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/expieFontSize is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found settings.pet.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	5	other	<path>: dialogue has no node at <name>.
+Scripts/impo/dragEXj_OLD.pet	18	other	<path>: drag2 has no value for <name>, which must be assigned and is not exported. T it @late if later code assigns it.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of mood is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	5	other	<path>: dialogue has no node at <name>.
+Scripts/impo/dragEXj_OLD.pet	18	other	<path>: drag2 has no value for <name>, which must be assigned and is not exported. T it @late if later code assigns it.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/useVulkan is connected to <f>(), which this class does not declare.
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/expieFontSize is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found settings.pet.
+Scripts/impo/hunger_handler.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/impo/movement_handler.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/impo/behavior.pet	22	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	24	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	28	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	30	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	241	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	278	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	294	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	445	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	586	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	587	other	<path>: behavior has no node at <name>.
+Scripts/impo/behavior.pet	590	other	<path>: behavior has no node at <name>.
+Scripts/impo/movement_handler.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/impo/dialogueManager.pet	5	other	<path>: dialogue has no node at <name>.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/menu is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/pet is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/tempFeed is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/ui/terminal/terminalMain.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/ui/terminal/terminalMain.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.

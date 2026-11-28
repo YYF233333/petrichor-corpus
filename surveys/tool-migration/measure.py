@@ -12,7 +12,9 @@ once with Godot. A later run reuses the imported copy and replaces only the addo
 report of each game goes to WORK/GAME.txt; summarize.py derives the committed results from it.
 """
 import argparse
+import os
 import shutil
+import signal
 import subprocess
 import sys
 import time
@@ -24,6 +26,25 @@ PET = {"win32": "pet.windows.x86_64.exe", "linux": "pet.linux.x86_64", "darwin":
 DEBUG_FILES = (".pdb", ".exp", ".lib")
 
 
+def run(command, cwd=None, timeout=3600):
+    """The exit code, or "timeout", the seconds taken and the output. A timeout kills the whole process
+    tree, since the Godot that pet starts holds the output pipes open."""
+    start = time.monotonic()
+    with subprocess.Popen(command, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                          start_new_session=sys.platform != "win32") as p:
+        try:
+            out, err = p.communicate(timeout=timeout)
+            code = p.returncode
+        except subprocess.TimeoutExpired:
+            if sys.platform == "win32":
+                subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)
+            else:
+                os.killpg(p.pid, signal.SIGKILL)
+            out, err = p.communicate()
+            code = "timeout"
+    return code, time.monotonic() - start, (out + err).decode("utf-8", "replace").replace("\r\n", "\n")
+
+
 def install(build, addon):
     (addon / "bin").mkdir(parents=True, exist_ok=True)
     shutil.copy(build / "petrichor.gdextension", addon)
@@ -32,15 +53,14 @@ def install(build, addon):
             shutil.copy(f, addon / "bin" / f.name)
 
 
-def prepare(godot, build, corpus, work, game):
+def prepare(godot, build, corpus, work, game, timeout=1800):
+    """The copy, and for a fresh copy the run() of its import."""
     copy = work / game
     fresh = not copy.exists()
     if fresh:
         shutil.copytree(corpus / game, copy, ignore=shutil.ignore_patterns(".git"))
     install(build, copy / "addons" / "petrichor")
-    if fresh:
-        subprocess.run([godot, "--headless", "--import", "--path", str(copy)], capture_output=True, timeout=1800)
-    return copy
+    return copy, run([godot, "--headless", "--import", "--path", str(copy)], timeout=timeout) if fresh else None
 
 
 def main():
@@ -54,14 +74,11 @@ def main():
     godot = str(Path(shutil.which(args.godot) or args.godot).resolve())
     args.work.mkdir(parents=True, exist_ok=True)
     for game in args.games:
-        copy = prepare(godot, args.petrichor.resolve(), args.corpus.resolve(), args.work.resolve(), game)
-        start = time.monotonic()
-        ran = subprocess.run([copy / "addons" / "petrichor" / "bin" / PET, "migrate", "--dry-run", "--godot", godot],
-                             capture_output=True, timeout=3600, cwd=copy)
-        out = (ran.stdout + ran.stderr).decode("utf-8", "replace").replace("\r\n", "\n")
+        copy, _ = prepare(godot, args.petrichor.resolve(), args.corpus.resolve(), args.work.resolve(), game)
+        code, seconds, out = run([copy / "addons" / "petrichor" / "bin" / PET, "migrate", "--dry-run", "--godot", godot], copy)
         (args.work / f"{game}.txt").write_text(out, encoding="utf-8", newline="\n")
         lines = out.rstrip().splitlines()
-        print(game, f"{time.monotonic() - start:.0f} s", f"exit {ran.returncode}", lines[-1] if lines else "", flush=True)
+        print(game, f"{seconds:.0f} s", f"exit {code}", lines[-1] if lines else "", flush=True)
 
 
 if __name__ == "__main__":

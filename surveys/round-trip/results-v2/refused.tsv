@@ -1,0 +1,6 @@
+reason	files
+compile errors	5662
+inheritance tree of a file that stays	695
+class-level access to a file that stays	92
+GDScript has no T?? or Variant?, whose two Nones are one null there.	1
+This is not converted back yet: a match that returns on every path without _, which GDScript does not count as returning.	1

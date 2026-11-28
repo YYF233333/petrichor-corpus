@@ -1,0 +1,1815 @@
+file	line	cause	template
+collision/collisions.pet	19	slot-unchecked	Parameter <name> needs a type.
+collision/collisions.pet	31	slot-no-inflow	Parameter <name> needs a type.
+collision/collisions.pet	31	slot-no-inflow	Parameter <name> needs a type.
+collision/collisions.pet	33	missing-member	T has no property <name>.
+collision/collisions.pet	34	missing-member	T has no property <name>.
+collision/collisions.pet	35	missing-member	T has no property <name>.
+collision/collisions.pet	36	missing-member	T has no property <name>.
+collision/collisions.pet	37	missing-member	T has no property <name>.
+collision/collisions.pet	38	missing-member	T has no property <name>.
+collision/collisions.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+collision/collisions.pet	41	cascade	This call returns void and has no value.
+collision/collisions.pet	45	slot-unchecked	Parameter <name> needs a type.
+collision/collisions.pet	68	cascade	This call returns void and has no value.
+collision/collisions.pet	75	cascade	This call returns void and has no value.
+collision/collisions.pet	78	cascade	This call returns void and has no value.
+collision/collisions.pet	79	cascade	This call returns void and has no value.
+collision/collisions.pet	81	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	21	slot-unchecked	An empty dictionary needs a declared type, for example var d: T = {}.
+controls/crafty_camera.pet	41	slot-unchecked	Parameter <name> needs a type.
+controls/crafty_camera.pet	45	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+controls/crafty_camera.pet	46	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+controls/crafty_camera.pet	47	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+controls/crafty_camera.pet	48	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+controls/crafty_camera.pet	64	slot-unchecked	<name> needs a type: None does not say which T it is.
+controls/crafty_camera.pet	65	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	66	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	86	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	87	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	100	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	101	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	102	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	103	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	107	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	108	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	120	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	121	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	121	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	132	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	134	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	141	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	146	unwrap	The value may be None (T); check it before reading <name>.
+controls/crafty_camera.pet	147	unwrap	The value may be None (T); check it before reading <name>.
+controls/crafty_camera.pet	149	slot-unchecked	Parameter <name> needs a type.
+controls/crafty_camera.pet	150	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	183	cascade	This call returns void and has no value.
+controls/crafty_camera.pet	191	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	191	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	191	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	192	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	193	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+controls/crafty_camera.pet	196	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	196	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	197	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	197	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	198	dictionary-member	T has no member <name>.
+controls/crafty_camera.pet	202	cascade	This call returns void and has no value.
+controls/selection.pet	12	cascade	This call returns void and has no value.
+controls/selection.pet	47	slot-no-inflow	Parameter <name> needs a type.
+controls/selection.pet	48	cascade	This call returns void and has no value.
+controls/selection.pet	52	cascade	This call returns void and has no value.
+controls/selection.pet	61	cascade	This call returns void and has no value.
+controls/selection.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	67	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	70	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	72	unwrap	The value may be None (T); check it before calling <name>.
+controls/selection.pet	73	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	75	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	80	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	81	cascade	This call returns void and has no value.
+controls/selection.pet	86	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	87	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	89	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	93	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	97	cascade	This call returns void and has no value.
+controls/selection.pet	100	cascade	This call returns void and has no value.
+controls/selection.pet	101	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+controls/selection.pet	104	slot-no-inflow	Parameter <name> needs a type.
+controls/selection.pet	105	cascade	This call returns void and has no value.
+controls/selection.pet	108	cascade	This call returns void and has no value.
+controls/selection.pet	113	slot-unchecked	Parameter <name> needs a type.
+controls/selection.pet	118	cascade	This call returns void and has no value.
+controls/selection.pet	122	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	124	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	127	cascade	This call returns void and has no value.
+controls/selection.pet	129	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	131	unwrap	The value may be None (T); check it before reading <name>.
+controls/selection.pet	140	slot-unchecked	Parameter <name> needs a type.
+controls/selection.pet	142	cascade	This call returns void and has no value.
+controls/selection.pet	145	slot-unchecked	Parameter <name> needs a type.
+controls/selection.pet	147	cascade	This call returns void and has no value.
+controls/selection.pet	150	slot-unchecked	Parameter <name> needs a type.
+controls/selection.pet	152	cascade	This call returns void and has no value.
+controls/selection.pet	155	slot-unchecked	Parameter <name> needs a type.
+controls/selection.pet	157	cascade	This call returns void and has no value.
+controls/selection.pet	160	slot-unchecked	Parameter <name> needs a type.
+controls/selection.pet	162	cascade	This call returns void and has no value.
+controls/selection.pet	165	slot-unchecked	Parameter <name> needs a type.
+controls/selection.pet	167	cascade	This call returns void and has no value.
+game.pet	93	cascade	This call returns void and has no value.
+game.pet	108	cascade	This call returns void and has no value.
+game.pet	109	cascade	<decl> has errors (<path>).
+game.pet	115	unwrap	The value may be None (T); check it before calling <name>.
+game.pet	118	cascade	<decl> has errors (<path>).
+game.pet	144	cascade	This call returns void and has no value.
+game.pet	147	cascade	This call returns void and has no value.
+game.pet	148	cascade	This call returns void and has no value.
+game.pet	148	cascade	This call returns void and has no value.
+game.pet	148	cascade	This call returns void and has no value.
+game.pet	148	cascade	This call returns void and has no value.
+game.pet	148	cascade	This call returns void and has no value.
+game.pet	154	cascade	This call returns void and has no value.
+game.pet	156	unwrap	The value may be None (T); check it before calling <name>.
+game.pet	159	unwrap	The value may be None (T); check it before calling <name>.
+game.pet	165	cascade	This call returns void and has no value.
+game.pet	171	cascade	This call returns void and has no value.
+game.pet	173	cascade	<decl> has errors (<path>).
+game.pet	173	cascade	This call returns void and has no value.
+game.pet	178	cascade	This call returns void and has no value.
+game.pet	207	cascade	This call returns void and has no value.
+goap/game_logic/action_registry.pet	31	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/action_registry.pet	39	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/game_logic/action_registry.pet	39	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/game_logic/action_registry.pet	41	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/game_logic/action_registry.pet	41	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/game_logic/action_registry.pet	48	slot-no-inflow	Parameter <name> needs a type.
+goap/game_logic/actions/attack_enemy.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/attack_enemy.pet	8	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/attack_enemy.pet	28	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/attack_enemy.pet	31	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	55	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/attack_enemy.pet	68	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	73	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	80	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	81	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	85	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	91	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	97	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	98	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	100	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	104	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	105	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	108	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/attack_enemy.pet	112	cascade	This call returns void and has no value.
+goap/game_logic/actions/attack_enemy.pet	120	cascade	This call returns void and has no value.
+goap/game_logic/actions/choose_target.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/choose_target.pet	10	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/choose_target.pet	28	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/choose_target.pet	35	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/choose_target.pet	43	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/choose_target.pet	46	variant	Cannot pass a value of type Variant as test_attack_priorities.pet.T. Convert it first with v as test_attack_priorities.pet.T, or narrow it with `T`.
+goap/game_logic/actions/choose_target.pet	58	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/choose_target.pet	58	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/choose_target.pet	70	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/choose_target.pet	77	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/choose_target.pet	80	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/choose_target.pet	85	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/choose_target.pet	85	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/choose_target.pet	93	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/conquer_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/conquer_action.pet	11	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/conquer_action.pet	14	cascade	This call returns void and has no value.
+goap/game_logic/actions/conquer_action.pet	15	cascade	This call returns void and has no value.
+goap/game_logic/actions/conquer_action.pet	32	cascade	This call returns void and has no value.
+goap/game_logic/actions/conquer_action.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/conquer_action.pet	41	cascade	This call returns void and has no value.
+goap/game_logic/actions/conquer_action.pet	49	cascade	This call returns void and has no value.
+goap/game_logic/actions/conquer_action.pet	51	cascade	This call returns void and has no value.
+goap/game_logic/actions/conquer_action.pet	52	cascade	This call returns void and has no value.
+goap/game_logic/actions/get_lumber.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/get_lumber.pet	10	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/get_lumber.pet	14	cascade	This call returns void and has no value.
+goap/game_logic/actions/get_lumber.pet	30	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/get_lumber.pet	34	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/get_lumber.pet	37	cascade	This call returns void and has no value.
+goap/game_logic/actions/get_lumber.pet	41	cascade	This call returns void and has no value.
+goap/game_logic/actions/help_friend.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/help_friend.pet	19	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/help_friend.pet	29	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/help_friend.pet	32	cascade	This call returns void and has no value.
+goap/game_logic/actions/help_friend.pet	36	cascade	This call returns void and has no value.
+goap/game_logic/actions/help_friend.pet	38	cascade	This call returns void and has no value.
+goap/game_logic/actions/help_friend.pet	42	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/hide.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/hide.pet	22	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/hide.pet	25	cascade	This call returns void and has no value.
+goap/game_logic/actions/hide.pet	30	cascade	This call returns void and has no value.
+goap/game_logic/actions/hide.pet	36	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/hide.pet	52	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/hide.pet	58	cascade	This call returns void and has no value.
+goap/game_logic/actions/melee_attack.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/melee_attack.pet	8	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/melee_attack.pet	9	cascade	This call returns void and has no value.
+goap/game_logic/actions/melee_attack.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/game_logic/actions/mine_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/mine_action.pet	16	cascade	This call returns void and has no value.
+goap/game_logic/actions/mine_action.pet	17	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/mine_action.pet	18	cascade	This call returns void and has no value.
+goap/game_logic/actions/mine_action.pet	19	cascade	This call returns void and has no value.
+goap/game_logic/actions/mine_action.pet	20	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/mine_action.pet	26	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/mine_action.pet	31	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/mine_action.pet	43	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/mine_action.pet	54	cascade	This call returns void and has no value.
+goap/game_logic/actions/mine_action.pet	55	cascade	This call returns void and has no value.
+goap/game_logic/actions/mine_action.pet	56	cascade	This call returns void and has no value.
+goap/game_logic/actions/mine_action.pet	63	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/mine_action.pet	77	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/mine_action.pet	78	cascade	This call returns void and has no value.
+goap/game_logic/actions/mine_action.pet	79	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/move_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/move_action.pet	13	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/move_action.pet	36	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/move_action.pet	42	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/move_action.pet	47	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/move_action.pet	53	cascade	This call returns void and has no value.
+goap/game_logic/actions/move_action.pet	63	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/move_action.pet	71	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/move_action.pet	104	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+goap/game_logic/actions/move_action.pet	104	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+goap/game_logic/actions/move_action.pet	106	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+goap/game_logic/actions/move_action.pet	106	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+goap/game_logic/actions/move_action.pet	107	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+goap/game_logic/actions/move_action.pet	115	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/move_action.pet	120	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/move_action.pet	130	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/move_action.pet	133	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/move_action.pet	136	cascade	This call returns void and has no value.
+goap/game_logic/actions/move_action.pet	138	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/navigate_action.pet	8	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	29	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	33	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	65	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/navigate_action.pet	67	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	78	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	87	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	98	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	104	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	116	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	117	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	121	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	122	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	123	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	124	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	126	unwrap	The value may be None (jump_point_finder.pet.T); check it before calling <name>.
+goap/game_logic/actions/navigate_action.pet	127	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	137	slot-no-inflow	Parameter <name> needs a type.
+goap/game_logic/actions/navigate_action.pet	138	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/actions/navigate_action.pet	141	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	142	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/navigate_action.pet	146	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/navigate_action.pet	158	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	169	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	173	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/navigate_action.pet	187	cascade	This call returns void and has no value.
+goap/game_logic/actions/navigate_action.pet	190	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/navigate_action.pet	196	slot-no-inflow	Parameter <name> needs a type.
+goap/game_logic/actions/navigate_action.pet	200	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/navigate_action.pet	204	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/order_action.pet	11	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/order_action.pet	20	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/order_action.pet	24	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/order_action.pet	28	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/order_action.pet	33	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	35	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	38	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/order_action.pet	39	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	51	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	63	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/order_action.pet	66	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	74	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	77	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	84	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/actions/order_action.pet	89	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	90	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	92	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	94	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	97	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/order_action.pet	99	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+goap/game_logic/actions/order_action.pet	111	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	112	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	116	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	118	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	120	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	122	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	124	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	129	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/order_action.pet	130	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+goap/game_logic/actions/order_action.pet	160	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/order_action.pet	162	cascade	This call returns void and has no value.
+goap/game_logic/actions/order_action.pet	163	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/actions/prayer_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/prayer_action.pet	7	rule	The elements have types T, which have no common type; declare the type.
+goap/game_logic/actions/prayer_action.pet	8	rule	The elements have types T, which have no common type; declare the type.
+goap/game_logic/actions/prayer_action.pet	9	rule	The elements have types T, which have no common type; declare the type.
+goap/game_logic/actions/prayer_action.pet	17	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/prayer_action.pet	20	cascade	This call returns void and has no value.
+goap/game_logic/actions/prayer_action.pet	21	cascade	This call returns void and has no value.
+goap/game_logic/actions/prayer_action.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/prayer_action.pet	43	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/pursue_enemy.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/pursue_enemy.pet	7	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/pursue_enemy.pet	28	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/pursue_enemy.pet	39	cascade	This call returns void and has no value.
+goap/game_logic/actions/pursue_enemy.pet	60	cascade	This call returns void and has no value.
+goap/game_logic/actions/pursue_enemy.pet	61	cascade	This call returns void and has no value.
+goap/game_logic/actions/pursue_enemy.pet	64	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/pursue_enemy.pet	82	cascade	This call returns void and has no value.
+goap/game_logic/actions/pursue_enemy.pet	83	cascade	This call returns void and has no value.
+goap/game_logic/actions/range_attack.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/range_attack.pet	8	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/range_attack.pet	10	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/range_attack.pet	13	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/range_attack.pet	13	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/range_attack.pet	19	cascade	This call returns void and has no value.
+goap/game_logic/actions/range_attack.pet	23	cascade	This call returns void and has no value.
+goap/game_logic/actions/range_attack.pet	60	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/range_attack.pet	66	cascade	This call returns void and has no value.
+goap/game_logic/actions/range_attack.pet	79	cascade	This call returns void and has no value.
+goap/game_logic/actions/range_attack.pet	81	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/game_logic/actions/range_attack.pet	82	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/game_logic/actions/range_attack.pet	84	cascade	This call returns void and has no value.
+goap/game_logic/actions/range_attack.pet	88	slot-no-inflow	Parameter <name> needs a type.
+goap/game_logic/actions/range_attack.pet	96	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/range_attack.pet	96	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/range_attack.pet	136	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/actions/retreat_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/retreat_action.pet	8	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/retreat_action.pet	16	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/retreat_action.pet	20	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/retreat_action.pet	28	cascade	This call returns void and has no value.
+goap/game_logic/actions/retreat_action.pet	32	cascade	This call returns void and has no value.
+goap/game_logic/actions/return_lumber.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/return_lumber.pet	19	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/return_lumber.pet	23	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/return_lumber.pet	29	cascade	This call returns void and has no value.
+goap/game_logic/actions/return_lumber.pet	33	cascade	This call returns void and has no value.
+goap/game_logic/actions/taxes_action.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/taxes_action.pet	24	slot-no-inflow	Parameter <name> needs a type.
+goap/game_logic/actions/taxes_action.pet	25	cascade	This call returns void and has no value.
+goap/game_logic/actions/taxes_action.pet	33	cascade	This call returns void and has no value.
+goap/game_logic/actions/taxes_action.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/taxes_action.pet	35	cascade	This call returns void and has no value.
+goap/game_logic/actions/taxes_action.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/taxes_action.pet	41	cascade	This call returns void and has no value.
+goap/game_logic/actions/taxes_action.pet	42	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/taxes_action.pet	43	cascade	This call returns void and has no value.
+goap/game_logic/actions/taxes_action.pet	44	cascade	This call returns void and has no value.
+goap/game_logic/actions/taxes_action.pet	45	unwrap	The value may be None (T); check it before reading <name>.
+goap/game_logic/actions/taxes_action.pet	51	cascade	This call returns void and has no value.
+goap/game_logic/actions/wait_for_regeneration.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/actions/wait_for_regeneration.pet	10	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/wait_for_regeneration.pet	29	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/wait_for_regeneration.pet	30	cascade	This call returns void and has no value.
+goap/game_logic/actions/wait_for_regeneration.pet	33	cascade	<decl> has errors (<path>).
+goap/game_logic/actions/wait_for_regeneration.pet	40	cascade	This call returns void and has no value.
+goap/game_logic/goal_registry.pet	20	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/goal_registry.pet	21	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/goals/arrive_at_destination.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/arrive_at_destination.pet	8	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/arrive_at_destination.pet	18	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/arrive_at_destination.pet	33	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/goals/arrive_at_destination.pet	36	cascade	This call returns void and has no value.
+goap/game_logic/goals/arrive_at_destination.pet	40	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/goals/arrive_at_destination.pet	42	cascade	This call returns void and has no value.
+goap/game_logic/goals/arrive_at_destination.pet	47	cascade	This call returns void and has no value.
+goap/game_logic/goals/enemy_defeated.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/enemy_defeated.pet	8	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/enemy_defeated.pet	47	cascade	This call returns void and has no value.
+goap/game_logic/goals/friends_safe.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/friends_safe.pet	8	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/friends_safe.pet	11	cascade	This call returns void and has no value.
+goap/game_logic/goals/friends_safe.pet	23	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/friends_safe.pet	24	cascade	This call returns void and has no value.
+goap/game_logic/goals/friends_safe.pet	37	slot-no-inflow	Parameter <name> needs a type.
+goap/game_logic/goals/friends_safe.pet	40	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/goals/friends_safe.pet	41	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/goals/need_lumber.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/need_lumber.pet	7	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/need_safety.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/need_safety.pet	10	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/obey_player.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/obey_player.pet	9	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/recover.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/recover.pet	12	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/recover.pet	18	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/recover.pet	28	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/goals/recover.pet	41	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	1	cascade	Base script <decl> has errors (line #).
+goap/game_logic/goals/walk_lane.pet	8	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/walk_lane.pet	16	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	26	cascade	<decl> has errors (<path>).
+goap/game_logic/goals/walk_lane.pet	55	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	65	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	77	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	88	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	100	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	101	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	109	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/goals/walk_lane.pet	124	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	128	slot-unchecked	Parameter <name> needs a type.
+goap/game_logic/goals/walk_lane.pet	131	cascade	This call returns void and has no value.
+goap/game_logic/goals/walk_lane.pet	135	cascade	This call returns void and has no value.
+goap/game_logic/world_state.pet	39	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/game_logic/world_state.pet	40	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/action_contract.pet	22	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/action_contract.pet	45	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/action_contract.pet	55	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/agent.pet	18	slot-unchecked	<name> needs a type or an initial value.
+goap/goap_system/agent.pet	31	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	31	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+goap/goap_system/agent.pet	51	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	59	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/goap_system/agent.pet	59	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/goap_system/agent.pet	60	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	61	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	61	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	65	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	70	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	71	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	76	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	92	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	93	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	94	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	107	rule	A value of type T is never None.
+goap/goap_system/agent.pet	111	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	113	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	121	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	122	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	135	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	140	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/agent.pet	152	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	156	signature	Function <name> takes # argument(s), # given.
+goap/goap_system/agent.pet	161	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/agent.pet	170	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	174	cascade	<decl> has errors (<path>).
+goap/goap_system/agent.pet	182	slot-unchecked	<name> needs a type: None does not say which T it is.
+goap/goap_system/agent.pet	184	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/goap_system/agent.pet	184	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/goap_system/agent.pet	187	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/agent.pet	195	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/agent.pet	208	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	215	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	216	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	229	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	230	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	237	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	241	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	245	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	249	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	250	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	256	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	257	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	276	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	277	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	283	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	288	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	289	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	295	cascade	This call returns void and has no value.
+goap/goap_system/agent.pet	296	cascade	This call returns void and has no value.
+goap/goap_system/goal_contract.pet	13	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/goal_contract.pet	31	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/goap.pet	29	cascade	This call returns void and has no value.
+goap/goap_system/goap.pet	29	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/goap.pet	33	cascade	<decl> has errors (<path>).
+goap/goap_system/goap.pet	33	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/goap.pet	36	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/planner.pet	15	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/planner.pet	34	cascade	This call returns void and has no value.
+goap/goap_system/planner.pet	39	cascade	This call returns void and has no value.
+goap/goap_system/planner.pet	45	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/planner.pet	46	slot-unchecked	<name> needs a type: None does not say which T it is.
+goap/goap_system/planner.pet	50	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/planner.pet	64	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/planner.pet	64	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/planner.pet	75	cascade	This call returns void and has no value.
+goap/goap_system/planner.pet	95	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/goap_system/planner.pet	99	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/goap_system/planner.pet	110	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+goap/goap_system/planner.pet	140	slot-unchecked	Parameter <name> needs a type.
+goap/goap_system/planner.pet	145	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/planner.pet	148	cascade	This call returns void and has no value.
+goap/goap_system/planner.pet	154	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+goap/goap_system/planner.pet	158	slot-no-inflow	Parameter <name> needs a type.
+hud/unit_hud.pet	15	slot-unchecked	Parameter <name> needs a type.
+hud/unit_hud.pet	20	cascade	This call returns void and has no value.
+hud/unit_hud.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	21	cascade	This call returns void and has no value.
+hud/unit_hud.pet	22	slot-unchecked	<name> needs a type or an initial value.
+hud/unit_hud.pet	23	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	45	cascade	This call returns void and has no value.
+hud/unit_hud.pet	50	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	52	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	53	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	58	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	58	cascade	This call returns void and has no value.
+hud/unit_hud.pet	59	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+hud/unit_hud.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+item/inventories.pet	42	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	61	dictionary-member	T has no member <name>.
+item/inventories.pet	64	dictionary-member	T has no member <name>.
+item/inventories.pet	67	dictionary-member	T has no member <name>.
+item/inventories.pet	68	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+item/inventories.pet	72	cascade	This call returns void and has no value.
+item/inventories.pet	74	cascade	This call returns void and has no value.
+item/inventories.pet	82	cascade	This call returns void and has no value.
+item/inventories.pet	84	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+item/inventories.pet	87	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	87	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	90	cascade	This call returns void and has no value.
+item/inventories.pet	97	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	100	cascade	This call returns void and has no value.
+item/inventories.pet	102	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+item/inventories.pet	105	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	110	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	113	cascade	This call returns void and has no value.
+item/inventories.pet	119	cascade	This call returns void and has no value.
+item/inventories.pet	120	unwrap	The value may be None (T); check it before reading <name>.
+item/inventories.pet	126	cascade	This call returns void and has no value.
+item/inventories.pet	139	cascade	<decl> has errors (<path>).
+item/inventories.pet	147	cascade	<decl> has errors (<path>).
+item/inventories.pet	151	cascade	This call returns void and has no value.
+item/inventories.pet	152	cascade	This call returns void and has no value.
+item/inventories.pet	161	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	162	cascade	This call returns void and has no value.
+item/inventories.pet	170	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	171	cascade	This call returns void and has no value.
+item/inventories.pet	179	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	179	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	189	cascade	This call returns void and has no value.
+item/inventories.pet	214	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	215	cascade	This call returns void and has no value.
+item/inventories.pet	225	unwrap	The value may be None (T); check it before reading <name>.
+item/inventories.pet	228	cascade	This call returns void and has no value.
+item/inventories.pet	239	cascade	This call returns void and has no value.
+item/inventories.pet	244	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	246	cascade	This call returns void and has no value.
+item/inventories.pet	250	cascade	This call returns void and has no value.
+item/inventories.pet	257	cascade	<decl> has errors (<path>).
+item/inventories.pet	262	unwrap	The value may be None (T); check it before calling <name>.
+item/inventories.pet	276	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	277	cascade	This call returns void and has no value.
+item/inventories.pet	279	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+item/inventories.pet	284	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+item/inventories.pet	289	cascade	<decl> has errors (<path>).
+item/inventories.pet	301	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+item/inventories.pet	304	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	305	unwrap	The value may be None (T); check it before reading <name>.
+item/inventories.pet	308	cascade	This call returns void and has no value.
+item/inventories.pet	321	slot-unchecked	Parameter <name> needs a type.
+item/inventories.pet	322	cascade	This call returns void and has no value.
+item/inventories.pet	338	cascade	This call returns void and has no value.
+item/inventories.pet	339	cascade	This call returns void and has no value.
+item/inventories.pet	340	unwrap	The value may be None (T); check it before reading <name>.
+item/inventories.pet	347	cascade	This call returns void and has no value.
+item/inventories.pet	350	cascade	This call returns void and has no value.
+item/inventories.pet	352	cascade	This call returns void and has no value.
+item/inventories.pet	354	unwrap	The value may be None (T); check it before reading <name>.
+item/inventories.pet	361	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	69	slot-unchecked	Parameter <name> needs a type.
+item/shop.pet	76	cascade	<decl> has errors (<path>).
+item/shop.pet	80	cascade	This call returns void and has no value.
+item/shop.pet	81	cascade	<decl> has errors (<path>).
+item/shop.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	85	cascade	<decl> has errors (<path>).
+item/shop.pet	87	cascade	<decl> has errors (<path>).
+item/shop.pet	95	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	95	cascade	<decl> has errors (<path>).
+item/shop.pet	102	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	103	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	108	missing-member	T has no property <name>.
+item/shop.pet	113	missing-member	T has no property <name>.
+item/shop.pet	116	slot-unchecked	Parameter <name> needs a type.
+item/shop.pet	118	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+item/shop.pet	126	cascade	This call returns void and has no value.
+item/shop.pet	127	slot-unchecked	<name> needs a type: None does not say which T it is.
+item/shop.pet	135	missing-member	T has no property <name>.
+item/shop.pet	136	missing-member	T has no property <name>.
+item/shop.pet	137	missing-member	T has no property <name>.
+item/shop.pet	137	missing-member	T has no property <name>.
+item/shop.pet	138	missing-member	T has no property <name>.
+item/shop.pet	138	missing-member	T has no property <name>.
+item/shop.pet	141	missing-member	T has no property <name>.
+item/shop.pet	141	missing-member	T has no property <name>.
+item/shop.pet	142	missing-member	T has no property <name>.
+item/shop.pet	142	missing-member	T has no property <name>.
+item/shop.pet	146	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	155	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	158	missing-member	T has no property <name>.
+item/shop.pet	159	missing-member	T has no property <name>.
+item/shop.pet	163	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	165	missing-member	T has no property <name>.
+item/shop.pet	166	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	168	missing-member	T has no property <name>.
+item/shop.pet	169	unwrap	The value may be None (T); check it before reading <name>.
+item/shop.pet	171	missing-member	T has no property <name>.
+map/map_manager.pet	19	slot-unchecked	Parameter <name> needs a type.
+map/map_manager.pet	40	cascade	This call returns void and has no value.
+map/map_manager.pet	41	cascade	This call returns void and has no value.
+map/map_manager.pet	47	cascade	This call returns void and has no value.
+map/map_manager.pet	53	cascade	<decl> has errors (<path>).
+map/map_manager.pet	55	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	62	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	72	cascade	This call returns void and has no value.
+map/map_manager.pet	76	cascade	This call returns void and has no value.
+map/map_manager.pet	80	slot-no-inflow	Parameter <name> needs a type.
+map/map_manager.pet	90	cascade	This call returns void and has no value.
+map/map_manager.pet	95	cascade	<decl> has errors (<path>).
+map/map_manager.pet	97	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	100	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	101	cascade	<decl> has errors (<path>).
+map/map_manager.pet	102	cascade	This call returns void and has no value.
+map/map_manager.pet	103	cascade	This call returns void and has no value.
+map/map_manager.pet	104	cascade	This call returns void and has no value.
+map/map_manager.pet	105	cascade	This call returns void and has no value.
+map/map_manager.pet	106	cascade	This call returns void and has no value.
+map/map_manager.pet	107	cascade	This call returns void and has no value.
+map/map_manager.pet	108	cascade	This call returns void and has no value.
+map/map_manager.pet	110	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	110	rule	An empty array needs a declared type, for example var a: T = [].
+map/map_manager.pet	113	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	116	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	118	cascade	This call returns void and has no value.
+map/map_manager.pet	121	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	124	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	126	unwrap	The value may be None (T); check it before reading <name>.
+map/map_manager.pet	131	cascade	This call returns void and has no value.
+map/map_manager.pet	141	cascade	This call returns void and has no value.
+map/spawns.pet	33	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	40	slot-unchecked	Parameter <name> needs a type.
+map/spawns.pet	42	cascade	This call returns void and has no value.
+map/spawns.pet	45	cascade	This call returns void and has no value.
+map/spawns.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	47	cascade	<decl> has errors (<path>).
+map/spawns.pet	49	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	51	cascade	This call returns void and has no value.
+map/spawns.pet	52	cascade	This call returns void and has no value.
+map/spawns.pet	53	cascade	This call returns void and has no value.
+map/spawns.pet	55	cascade	This call returns void and has no value.
+map/spawns.pet	66	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/spawns.pet	68	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/spawns.pet	77	cascade	This call returns void and has no value.
+map/spawns.pet	78	cascade	This call returns void and has no value.
+map/spawns.pet	78	cascade	This call returns void and has no value.
+map/spawns.pet	84	cascade	This call returns void and has no value.
+map/spawns.pet	92	cascade	This call returns void and has no value.
+map/spawns.pet	93	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	101	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	106	cascade	This call returns void and has no value.
+map/spawns.pet	109	cascade	This call returns void and has no value.
+map/spawns.pet	110	cascade	This call returns void and has no value.
+map/spawns.pet	110	cascade	This call returns void and has no value.
+map/spawns.pet	111	cascade	This call returns void and has no value.
+map/spawns.pet	131	cascade	This call returns void and has no value.
+map/spawns.pet	133	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/spawns.pet	134	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/spawns.pet	137	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+map/spawns.pet	144	slot-no-inflow	Parameter <name> needs a type.
+map/spawns.pet	145	cascade	This call returns void and has no value.
+map/spawns.pet	146	cascade	This call returns void and has no value.
+map/spawns.pet	148	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	152	cascade	This call returns void and has no value.
+map/spawns.pet	152	cascade	This call returns void and has no value.
+map/spawns.pet	153	cascade	This call returns void and has no value.
+map/spawns.pet	154	cascade	This call returns void and has no value.
+map/spawns.pet	155	cascade	This call returns void and has no value.
+map/spawns.pet	166	unwrap	The value may be None (T); check it before calling <name>.
+map/spawns.pet	167	unwrap	The value may be None (T); check it before calling <name>.
+map/spawns.pet	169	unwrap	The value may be None (T); check it before calling <name>.
+map/spawns.pet	176	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+map/spawns.pet	182	cascade	This call returns void and has no value.
+map/spawns.pet	192	slot-unchecked	Parameter <name> needs a type.
+map/spawns.pet	197	unwrap	The value may be None (T); check it before reading <name>.
+map/spawns.pet	202	cascade	This call returns void and has no value.
+map/spawns.pet	204	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/spawns.pet	207	slot-unchecked	Parameter <name> needs a type.
+map/spawns.pet	209	cascade	This call returns void and has no value.
+map/spawns.pet	215	cascade	This call returns void and has no value.
+map/spawns.pet	216	cascade	This call returns void and has no value.
+map/spawns.pet	219	dictionary-member	T has no member <name>.
+map/spawns.pet	221	dictionary-member	T has no member <name>.
+map/spawns.pet	229	unwrap	The value may be None (T); check it before calling <name>.
+map/spawns.pet	230	cascade	This call returns void and has no value.
+map/spawns.pet	239	cascade	This call returns void and has no value.
+map/spawns.pet	243	slot-unchecked	Parameter <name> needs a type.
+map/spawns.pet	243	slot-unchecked	Parameter <name> needs a type.
+map/spawns.pet	257	cascade	This call returns void and has no value.
+map/spawns.pet	258	cascade	This call returns void and has no value.
+map/spawns.pet	258	cascade	This call returns void and has no value.
+map/spawns.pet	271	cascade	This call returns void and has no value.
+map/spawns.pet	272	cascade	This call returns void and has no value.
+map/spawns.pet	272	cascade	This call returns void and has no value.
+map/spawns.pet	284	cascade	This call returns void and has no value.
+pathfind/grid.pet	17	slot-unchecked	<name> needs a type or an initial value.
+pathfind/grid.pet	19	slot-unchecked	<name> needs a type or an initial value.
+pathfind/grid.pet	33	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+pathfind/grid.pet	80	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	97	slot-unchecked	Parameter <name> needs a type.
+pathfind/grid.pet	98	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+pathfind/grid.pet	109	slot-unchecked	Parameter <name> needs a type.
+pathfind/grid.pet	109	slot-unchecked	Parameter <name> needs a type.
+pathfind/grid.pet	120	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	140	slot-unchecked	Parameter <name> needs a type.
+pathfind/grid.pet	154	cascade	This call returns void and has no value.
+pathfind/grid.pet	159	cascade	This call returns void and has no value.
+pathfind/grid.pet	164	cascade	This call returns void and has no value.
+pathfind/grid.pet	169	cascade	This call returns void and has no value.
+pathfind/grid.pet	174	dictionary-member	T has no member <name>.
+pathfind/grid.pet	179	dictionary-member	T has no member <name>.
+pathfind/grid.pet	184	dictionary-member	T has no member <name>.
+pathfind/grid.pet	189	dictionary-member	T has no member <name>.
+pathfind/grid.pet	197	cascade	This call returns void and has no value.
+pathfind/grid.pet	201	cascade	This call returns void and has no value.
+pathfind/grid.pet	205	cascade	This call returns void and has no value.
+pathfind/grid.pet	209	cascade	This call returns void and has no value.
+pathfind/grid.pet	227	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	238	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	239	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	240	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	241	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	242	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/grid.pet	243	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/heap.pet	8	slot-unchecked	<name> needs a type or an initial value.
+pathfind/heap.pet	14	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+pathfind/heap.pet	18	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	18	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	23	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	23	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	48	cascade	This call returns void and has no value.
+pathfind/heap.pet	64	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+pathfind/heap.pet	78	slot-unchecked	Parameter <name> needs a type.
+pathfind/heap.pet	78	slot-unchecked	Parameter <name> needs a type.
+pathfind/heap.pet	78	slot-unchecked	Parameter <name> needs a type.
+pathfind/heap.pet	86	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/heap.pet	133	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/heap.pet	162	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	162	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	162	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	174	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	174	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	174	slot-no-inflow	Parameter <name> needs a type.
+pathfind/heap.pet	175	slot-unchecked	<name> needs a type or an initial value.
+pathfind/heap.pet	183	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/heap.pet	190	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+pathfind/heap.pet	202	variant	<name> requires T operands, found Variant and Variant.
+pathfind/heap.pet	203	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+pathfind/heap.pet	220	variant	<name> requires T operands, found T and Variant.
+pathfind/heap.pet	221	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+pathfind/jump_point_finder.pet	19	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	20	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	21	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	22	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	29	slot-no-inflow	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	29	slot-no-inflow	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	38	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	44	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	75	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	79	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	85	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	90	cascade	This call returns void and has no value.
+pathfind/jump_point_finder.pet	125	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	125	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	125	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	125	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	130	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+pathfind/jump_point_finder.pet	134	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+pathfind/jump_point_finder.pet	142	cascade	This call returns void and has no value.
+pathfind/jump_point_finder.pet	142	cascade	This call returns void and has no value.
+pathfind/jump_point_finder.pet	143	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+pathfind/jump_point_finder.pet	150	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+pathfind/jump_point_finder.pet	155	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+pathfind/jump_point_finder.pet	161	cascade	This call returns void and has no value.
+pathfind/jump_point_finder.pet	161	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+pathfind/jump_point_finder.pet	163	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+pathfind/jump_point_finder.pet	172	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	181	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	206	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	260	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	275	slot-unchecked	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	278	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	279	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	310	slot-no-inflow	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	310	slot-no-inflow	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	310	slot-no-inflow	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	310	slot-no-inflow	Parameter <name> needs a type.
+pathfind/jump_point_finder.pet	314	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	315	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	316	slot-unchecked	<name> needs a type or an initial value.
+pathfind/jump_point_finder.pet	317	slot-unchecked	<name> needs a type or an initial value.
+pathfind/navigation.pet	5	slot-unchecked	<name> needs a type or an initial value.
+pathfind/navigation.pet	16	cascade	This call returns void and has no value.
+pathfind/navigation.pet	19	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+pathfind/navigation.pet	24	cascade	<decl> has errors (<path>).
+pathfind/navigation.pet	26	cascade	This call returns void and has no value.
+pathfind/navigation.pet	29	cascade	This call returns void and has no value.
+pathfind/navigation.pet	32	cascade	This call returns void and has no value.
+pathfind/navigation.pet	41	slot-unchecked	Parameter <name> needs a type.
+skills/active/guard_break.pet	8	cascade	This call returns void and has no value.
+skills/active/guard_break.pet	9	missing-member	T has no property <name>.
+skills/active/guard_break.pet	12	missing-member	T has no property <name>.
+skills/active/guard_break.pet	12	dictionary-member	T has no member <name>.
+skills/active/guard_break.pet	12	dictionary-member	T has no member <name>.
+skills/active/guard_break.pet	12	dictionary-member	T has no member <name>.
+skills/active/guard_break.pet	13	missing-member	T has no property <name>.
+skills/active/guard_break.pet	13	dictionary-member	T has no member <name>.
+skills/active/guard_break.pet	14	dictionary-member	T has no member <name>.
+skills/active/poison.pet	9	cascade	This call returns void and has no value.
+skills/active/poison.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+skills/active/poison.pet	12	cascade	This call returns void and has no value.
+skills/active/poison.pet	16	dictionary-member	T has no member <name>.
+skills/active/poison.pet	22	cascade	<decl> has errors (<path>).
+skills/active/poison.pet	22	dictionary-member	T has no member <name>.
+skills/active/poison.pet	23	cascade	<decl> has errors (<path>).
+skills/active/poison.pet	25	dictionary-member	T has no member <name>.
+skills/active/poison.pet	30	dictionary-member	T has no member <name>.
+skills/active/poison.pet	31	dictionary-member	T has no member <name>.
+skills/active/poison.pet	37	cascade	<decl> has errors (<path>).
+skills/active/poison.pet	38	cascade	<decl> has errors (<path>).
+skills/active_skills.pet	33	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	42	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	43	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	44	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	45	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	46	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	47	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	85	slot-unchecked	Parameter <name> needs a type.
+skills/active_skills.pet	85	slot-unchecked	Parameter <name> needs a type.
+skills/active_skills.pet	86	slot-unchecked	<name> needs a type or an initial value.
+skills/active_skills.pet	124	rule	Cannot return a value of type T as T.
+skills/active_skills.pet	128	slot-no-inflow	Parameter <name> needs a type.
+skills/active_skills.pet	128	slot-no-inflow	Parameter <name> needs a type.
+skills/active_skills.pet	151	slot-no-inflow	Parameter <name> needs a type.
+skills/active_skills.pet	174	slot-unchecked	Parameter <name> needs a type.
+skills/active_skills.pet	184	cascade	This call returns void and has no value.
+skills/active_skills.pet	199	cascade	This call returns void and has no value.
+skills/active_skills.pet	201	dictionary-member	T has no member <name>.
+skills/active_skills.pet	202	dictionary-member	T has no member <name>.
+skills/active_skills.pet	208	dictionary-member	T has no member <name>.
+skills/active_skills.pet	210	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/active_skills.pet	215	slot-no-inflow	Parameter <name> needs a type.
+skills/active_skills.pet	216	cascade	This call returns void and has no value.
+skills/active_skills.pet	230	dictionary-member	T has no member <name>.
+skills/active_skills.pet	231	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/active_skills.pet	236	cascade	This call returns void and has no value.
+skills/active_skills.pet	244	slot-no-inflow	Parameter <name> needs a type.
+skills/active_skills.pet	245	cascade	This call returns void and has no value.
+skills/active_skills.pet	252	dictionary-member	T has no member <name>.
+skills/active_skills.pet	256	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/active_skills.pet	257	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/active_skills.pet	262	cascade	This call returns void and has no value.
+skills/active_skills.pet	264	dictionary-member	T has no member <name>.
+skills/active_skills.pet	265	dictionary-member	T has no member <name>.
+skills/active_skills.pet	266	dictionary-member	T has no member <name>.
+skills/active_skills.pet	280	cascade	<decl> has errors (<path>).
+skills/active_skills.pet	290	cascade	<decl> has errors (<path>).
+skills/active_skills.pet	292	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/active_skills.pet	295	slot-no-inflow	Parameter <name> needs a type.
+skills/active_skills.pet	296	cascade	This call returns void and has no value.
+skills/active_skills.pet	299	variant	A condition must be T, found Variant.
+skills/active_skills.pet	304	missing-member	T has no method <name>.
+skills/active_skills.pet	304	dictionary-member	T has no member <name>.
+skills/active_skills.pet	306	missing-member	T has no method <name>.
+skills/active_skills.pet	308	missing-member	T has no method <name>.
+skills/active_skills.pet	312	cascade	This call returns void and has no value.
+skills/active_skills.pet	314	dictionary-member	T has no member <name>.
+skills/active_skills.pet	315	dictionary-member	T has no member <name>.
+skills/active_skills.pet	316	dictionary-member	T has no member <name>.
+skills/active_skills.pet	330	rule	The values have types T, which have no common type; declare the type.
+skills/active_skills.pet	338	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/active_skills.pet	339	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/active_skills.pet	341	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/active_skills.pet	352	missing-member	T has no method <name>.
+skills/active_skills.pet	358	cascade	This call returns void and has no value.
+skills/active_skills.pet	362	missing-member	T has no method <name>.
+skills/active_skills.pet	365	slot-no-inflow	Parameter <name> needs a type.
+skills/active_skills.pet	370	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+skills/active_skills.pet	383	cascade	This call returns void and has no value.
+skills/active_skills.pet	385	cascade	This call returns void and has no value.
+skills/active_skills.pet	412	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/modifiers.pet	47	cascade	This call returns void and has no value.
+skills/modifiers.pet	49	cascade	This call returns void and has no value.
+skills/modifiers.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/modifiers.pet	66	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/modifiers.pet	75	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/modifiers.pet	76	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/modifiers.pet	78	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+skills/modifiers.pet	80	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+skills/modifiers.pet	83	slot-unchecked	Parameter <name> needs a type.
+skills/modifiers.pet	84	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+skills/modifiers.pet	107	cascade	<decl> has errors (<path>).
+skills/modifiers.pet	118	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+skills/modifiers.pet	129	variant	A condition must be T, found Variant.
+skills/modifiers.pet	130	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+skills/modifiers.pet	136	slot-unchecked	Parameter <name> needs a type.
+skills/modifiers.pet	137	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+skills/modifiers.pet	140	slot-unchecked	Parameter <name> needs a type.
+skills/modifiers.pet	140	slot-unchecked	Parameter <name> needs a type.
+skills/modifiers.pet	147	slot-unchecked	Parameter <name> needs a type.
+skills/passive/aura_of_courage.pet	12	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/aura_of_courage.pet	12	dictionary-member	T has no member <name>.
+skills/passive/aura_of_courage.pet	13	cascade	<decl> has errors (<path>).
+skills/passive/aura_of_courage.pet	15	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/aura_of_courage.pet	19	cascade	<decl> has errors (<path>).
+skills/passive/aura_of_courage.pet	20	cascade	<decl> has errors (<path>).
+skills/passive/aura_of_courage.pet	20	dictionary-member	T has no member <name>.
+skills/passive/aura_of_courage.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/aura_of_courage.pet	24	dictionary-member	T has no member <name>.
+skills/passive/holy_shield.pet	11	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/holy_shield.pet	11	dictionary-member	T has no member <name>.
+skills/passive/holy_shield.pet	12	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/holy_shield.pet	14	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/holy_shield.pet	18	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/holy_shield.pet	19	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/holy_shield.pet	19	dictionary-member	T has no member <name>.
+skills/passive/holy_shield.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/holy_shield.pet	23	dictionary-member	T has no member <name>.
+skills/passive/plume.pet	11	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/plume.pet	11	dictionary-member	T has no member <name>.
+skills/passive/plume.pet	12	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/plume.pet	14	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/plume.pet	18	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/plume.pet	19	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/plume.pet	19	dictionary-member	T has no member <name>.
+skills/passive/plume.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive/plume.pet	23	dictionary-member	T has no member <name>.
+skills/passive/trader.pet	9	dictionary-member	T has no member <name>.
+skills/passive_skills.pet	13	slot-unchecked	Parameter <name> needs a type.
+skills/passive_skills.pet	16	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	17	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	17	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+skills/passive_skills.pet	18	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+skills/passive_skills.pet	21	slot-unchecked	Parameter <name> needs a type.
+skills/passive_skills.pet	30	cascade	This call returns void and has no value.
+skills/passive_skills.pet	34	slot-unchecked	Parameter <name> needs a type.
+skills/passive_skills.pet	34	slot-no-inflow	Parameter <name> needs a type.
+skills/passive_skills.pet	37	cascade	This call returns void and has no value.
+skills/passive_skills.pet	41	slot-unchecked	Parameter <name> needs a type.
+skills/passive_skills.pet	42	slot-unchecked	<name> needs a type or an initial value.
+skills/passive_skills.pet	61	variant	<name> requires T, found Variant.
+skills/passive_skills.pet	63	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	64	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	67	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	68	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	73	variant	<name> requires T, found Variant.
+skills/passive_skills.pet	75	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	76	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	79	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	80	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	83	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	85	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	87	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	88	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	91	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	92	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	94	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+skills/passive_skills.pet	95	cascade	<decl> has errors (<path>).
+skills/passive_skills.pet	96	cascade	<decl> has errors (<path>).
+skills/passive_skills.pet	96	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/debug_map.pet	47	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+tests/debug_map.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+tests/debug_map.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	67	unwrap	The value may be None (T); check it before calling <name>.
+tests/debug_map.pet	77	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	78	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	82	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	82	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	84	rule	An empty array needs a declared type, for example var a: T = [].
+tests/debug_map.pet	96	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	96	rule	An empty array needs a declared type, for example var a: T = [].
+tests/debug_map.pet	99	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	99	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	106	cascade	This call returns void and has no value.
+tests/debug_map.pet	109	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	109	cascade	This call returns void and has no value.
+tests/debug_map.pet	114	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	119	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	119	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	122	slot-unchecked	Parameter <name> needs a type.
+tests/debug_map.pet	124	cascade	This call returns void and has no value.
+tests/debug_map.pet	133	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	154	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	154	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	155	unwrap	The value may be None (T); check it before reading <name>.
+tests/debug_map.pet	155	unwrap	The value may be None (T); check it before reading <name>.
+tests/helpers/mock_goal.pet	1	cascade	Base script <decl> has errors (line #).
+tests/helpers/mock_goal.pet	23	cascade	<decl> has errors (<path>).
+tests/helpers/world_state_snapshot.pet	32	cascade	This call returns void and has no value.
+tests/helpers/world_state_snapshot.pet	32	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/helpers/world_state_snapshot.pet	44	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/helpers/world_state_snapshot.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/helpers/world_state_snapshot.pet	45	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/perf_monitor.pet	26	cascade	This call returns void and has no value.
+tests/perf_monitor.pet	43	cascade	This call returns void and has no value.
+tests/perf_monitor.pet	50	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/perf_monitor.pet	52	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/run_tests.pet	85	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/smoke/smoke_runner.pet	75	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	78	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	85	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	98	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	99	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	100	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	117	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/smoke/smoke_runner.pet	118	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	120	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/smoke/smoke_runner.pet	149	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	159	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	159	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	160	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	160	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	161	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	161	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	166	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	168	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	168	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	168	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	169	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	169	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	169	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	172	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	178	slot-unchecked	Parameter <name> needs a type.
+tests/smoke/smoke_runner.pet	237	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	253	cascade	This call returns void and has no value.
+tests/smoke/smoke_runner.pet	257	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/smoke/smoke_runner.pet	258	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	283	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/smoke/smoke_runner.pet	283	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/unit/mirror_math.pet	29	other	T constructor of T takes (T).
+tests/unit/test_action_lifecycles.pet	23	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_action_lifecycles.pet	32	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_action_lifecycles.pet	84	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	85	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	164	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/unit/test_action_lifecycles.pet	231	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	234	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	256	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	262	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	291	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	296	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	321	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	328	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	350	cascade	<decl> has errors (<path>).
+tests/unit/test_action_lifecycles.pet	353	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_signals.pet	69	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_signals.pet	74	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_signals.pet	83	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_signals.pet	91	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_tactic.pet	13	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_agent_tactic.pet	16	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_agent_tactic.pet	45	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_tactic.pet	49	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_tactic.pet	53	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_target.pet	24	cascade	<decl> has errors (<path>).
+tests/unit/test_agent_target.pet	29	cascade	This call returns void and has no value.
+tests/unit/test_agent_target.pet	31	cascade	This call returns void and has no value.
+tests/unit/test_agent_target.pet	34	dictionary-member	T has no member <name>.
+tests/unit/test_agent_target.pet	42	cascade	This call returns void and has no value.
+tests/unit/test_agent_target.pet	44	cascade	This call returns void and has no value.
+tests/unit/test_arrive_at_destination.pet	74	other	new() needs unit = ..., a member of test_arrive_at_destination.pet.T that must be assigned.
+tests/unit/test_arrive_at_destination.pet	81	cascade	<decl> has errors (<path>).
+tests/unit/test_arrive_at_destination.pet	84	cascade	<decl> has errors (<path>).
+tests/unit/test_arrive_at_destination.pet	89	cascade	<decl> has errors (<path>).
+tests/unit/test_arrive_at_destination.pet	99	cascade	<decl> has errors (<path>).
+tests/unit/test_arrive_at_destination.pet	105	cascade	This call returns void and has no value.
+tests/unit/test_arrive_at_destination.pet	111	cascade	<decl> has errors (<path>).
+tests/unit/test_arrive_at_destination.pet	119	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	88	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_attack_lifecycle.pet	89	variant	T has no member <name>.
+tests/unit/test_attack_lifecycle.pet	89	variant	T has no member <name>.
+tests/unit/test_attack_lifecycle.pet	97	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	106	rule	An empty array needs a declared type, for example var a: T = [].
+tests/unit/test_attack_lifecycle.pet	109	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/unit/test_attack_lifecycle.pet	110	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+tests/unit/test_attack_lifecycle.pet	113	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+tests/unit/test_attack_lifecycle.pet	113	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+tests/unit/test_attack_lifecycle.pet	128	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	130	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	135	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	149	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	150	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	152	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	154	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	156	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	166	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	167	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	168	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	169	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	170	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	180	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	190	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	193	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	195	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	197	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	203	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	211	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	212	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	213	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	216	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	218	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	219	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	237	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	244	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	249	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	265	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	272	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	286	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	313	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	314	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	315	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	318	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	332	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	350	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	351	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	352	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	356	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	370	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	371	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	375	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	394	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	399	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	400	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	403	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	406	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	408	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	409	missing-member	T has no method <name>.
+tests/unit/test_attack_lifecycle.pet	410	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	426	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	433	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	437	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	447	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	462	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	465	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	465	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	466	missing-member	T has no property <name>.
+tests/unit/test_attack_lifecycle.pet	479	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	481	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	486	cascade	This call returns void and has no value.
+tests/unit/test_attack_lifecycle.pet	493	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_lifecycle.pet	519	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	36	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_attack_priorities.pet	37	variant	T has no member <name>.
+tests/unit/test_attack_priorities.pet	37	variant	T has no member <name>.
+tests/unit/test_attack_priorities.pet	52	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	53	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	56	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	60	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	64	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	68	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	72	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	72	rule	An empty array needs a declared type, for example var a: T = [].
+tests/unit/test_attack_priorities.pet	76	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	84	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	91	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	96	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	98	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	100	cascade	<decl> has errors (<path>).
+tests/unit/test_attack_priorities.pet	102	cascade	<decl> has errors (<path>).
+tests/unit/test_collisions.pet	31	cascade	This call returns void and has no value.
+tests/unit/test_collisions.pet	35	cascade	This call returns void and has no value.
+tests/unit/test_collisions.pet	39	cascade	<decl> has errors (<path>).
+tests/unit/test_collisions.pet	43	cascade	<decl> has errors (<path>).
+tests/unit/test_goal_interactions.pet	16	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goal_interactions.pet	19	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goal_interactions.pet	19	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+tests/unit/test_goal_interactions.pet	19	dictionary-member	T has no member <name>.
+tests/unit/test_goal_interactions.pet	32	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	36	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	43	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	45	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	51	dictionary-member	T has no member <name>.
+tests/unit/test_goal_interactions.pet	60	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	62	dictionary-member	T has no member <name>.
+tests/unit/test_goal_interactions.pet	68	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	77	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	82	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	87	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goal_interactions.pet	89	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	9	cascade	Base script <decl> has errors (line #).
+tests/unit/test_goap_integration.pet	61	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	62	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	62	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+tests/unit/test_goap_integration.pet	63	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	63	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	76	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	76	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+tests/unit/test_goap_integration.pet	77	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	77	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	80	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	81	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	82	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	85	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	85	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	90	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	90	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	94	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	97	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	97	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	100	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	107	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	108	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	109	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	110	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	113	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	113	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	115	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	121	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	122	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	122	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+tests/unit/test_goap_integration.pet	123	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	123	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	124	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	125	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	126	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	126	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	129	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	129	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_goap_integration.pet	139	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	140	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_goap_integration.pet	141	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_helpers.pet	21	cascade	This call returns void and has no value.
+tests/unit/test_helpers.pet	30	cascade	This call returns void and has no value.
+tests/unit/test_helpers.pet	36	cascade	This call returns void and has no value.
+tests/unit/test_helpers.pet	42	cascade	This call returns void and has no value.
+tests/unit/test_helpers.pet	53	cascade	This call returns void and has no value.
+tests/unit/test_helpers.pet	61	cascade	<decl> has errors (<path>).
+tests/unit/test_helpers.pet	70	dictionary-member	T has no member <name>.
+tests/unit/test_helpers.pet	71	cascade	<decl> has errors (<path>).
+tests/unit/test_helpers.pet	72	dictionary-member	T has no member <name>.
+tests/unit/test_mirror_tiles.pet	69	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	70	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	85	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	86	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	96	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	99	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	107	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	108	missing-member	T has no method <name>.
+tests/unit/test_mirror_tiles.pet	137	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_mirror_tiles.pet	159	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_modifiers.pet	28	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_modifiers.pet	72	cascade	<decl> has errors (<path>).
+tests/unit/test_modifiers.pet	78	cascade	<decl> has errors (<path>).
+tests/unit/test_movement.pet	21	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_movement.pet	24	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_movement.pet	58	cascade	This call returns void and has no value.
+tests/unit/test_movement.pet	137	cascade	This call returns void and has no value.
+tests/unit/test_navigation.pet	24	cascade	This call returns void and has no value.
+tests/unit/test_navigation.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_navigation.pet	27	cascade	<decl> has errors (<path>).
+tests/unit/test_navigation.pet	36	cascade	<decl> has errors (<path>).
+tests/unit/test_navigation.pet	42	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+tests/unit/test_navigation.pet	47	cascade	<decl> has errors (<path>).
+tests/unit/test_navigation.pet	54	cascade	<decl> has errors (<path>).
+tests/unit/test_navigation.pet	56	cascade	<decl> has errors (<path>).
+tests/unit/test_navigation.pet	56	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_navigation.pet	78	cascade	<decl> has errors (<path>).
+tests/unit/test_navigation.pet	86	cascade	<decl> has errors (<path>).
+tests/unit/test_order_action.pet	27	slot-unchecked	<name> needs a type or an initial value.
+tests/unit/test_order_action.pet	30	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_order_action.pet	55	cascade	<decl> has errors (<path>).
+tests/unit/test_order_action.pet	57	cascade	<decl> has errors (<path>).
+tests/unit/test_order_action.pet	62	cascade	<decl> has errors (<path>).
+tests/unit/test_order_action.pet	70	cascade	<decl> has errors (<path>).
+tests/unit/test_order_action.pet	83	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+tests/unit/test_order_action.pet	84	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+tests/unit/test_order_action.pet	86	cascade	<decl> has errors (<path>).
+tests/unit/test_order_action.pet	91	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+tests/unit/test_order_action.pet	92	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+tests/unit/test_order_action.pet	92	rule	An empty array needs a declared type, for example var a: T = [].
+tests/unit/test_order_action.pet	93	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+tests/unit/test_order_action.pet	94	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+tests/unit/test_order_action.pet	96	cascade	<decl> has errors (<path>).
+tests/unit/test_order_action.pet	106	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+tests/unit/test_order_action.pet	108	cascade	<decl> has errors (<path>).
+tests/unit/test_passive_skills.pet	53	cascade	<decl> has errors (<path>).
+tests/unit/test_passive_skills.pet	62	cascade	<decl> has errors (<path>).
+tests/unit/test_passive_skills.pet	71	cascade	<decl> has errors (<path>).
+tests/unit/test_passive_skills.pet	105	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_passive_skills.pet	112	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_passive_skills.pet	131	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	135	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	143	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	148	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	148	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+tests/unit/test_passive_skills.pet	156	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	160	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	160	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	165	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	165	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	172	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	174	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	182	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	184	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	192	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	195	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	195	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	203	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	207	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	207	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	215	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	217	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	217	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	221	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	221	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	229	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	232	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	232	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	236	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	236	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	244	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	246	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	246	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	249	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	249	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	256	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	260	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	260	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	265	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	265	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	273	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	277	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	277	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	280	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_passive_skills.pet	282	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_passive_skills.pet	283	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_passive_skills.pet	285	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_passive_skills.pet	292	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	300	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	300	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	308	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_passive_skills.pet	310	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_passive_skills.pet	317	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	323	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	323	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_passive_skills.pet	339	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	340	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	340	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+tests/unit/test_passive_skills.pet	345	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	353	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	354	missing-member	T has no property <name>.
+tests/unit/test_passive_skills.pet	354	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+tests/unit/test_passive_skills.pet	359	missing-member	T has no method <name>.
+tests/unit/test_passive_skills.pet	359	rule	The values have types T, which have no common type; declare the type.
+tests/unit/test_planner.pet	66	cascade	<decl> has errors (<path>).
+tests/unit/test_planner.pet	77	cascade	<decl> has errors (<path>).
+tests/unit/test_planner.pet	91	cascade	<decl> has errors (<path>).
+tests/unit/test_planner_real_actions.pet	40	slot-unchecked	Parameter <name> needs a type.
+tests/unit/test_planner_real_actions.pet	45	cascade	Base script <decl> has errors (line #).
+tests/unit/test_planner_real_actions.pet	95	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_planner_real_actions.pet	96	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+tests/unit/test_planner_real_actions.pet	102	cascade	This call returns void and has no value.
+tests/unit/test_planner_real_actions.pet	104	other	new() needs unit = ..., a member of test_planner_real_actions.pet.T that must be assigned.
+tests/unit/test_planner_real_actions.pet	105	cascade	<decl> has errors (<path>).
+tests/unit/test_planner_real_actions.pet	120	other	new() needs unit = ..., a member of test_planner_real_actions.pet.T that must be assigned.
+tests/unit/test_planner_real_actions.pet	121	cascade	<decl> has errors (<path>).
+tests/unit/test_planner_real_actions.pet	126	cascade	This call returns void and has no value.
+tests/unit/test_planner_real_actions.pet	128	cascade	<decl> has errors (<path>).
+tests/unit/test_planner_real_actions.pet	146	cascade	This call returns void and has no value.
+tests/unit/test_planner_real_actions.pet	147	cascade	<decl> has errors (<path>).
+tests/unit/test_planner_real_actions.pet	155	cascade	<decl> has errors (<path>).
+tests/unit/test_scene_instantiate.pet	23	missing-member	T has no method <name>.
+tests/unit/test_sight_radius.pet	36	cascade	<decl> has errors (<path>).
+tests/unit/test_sight_radius.pet	63	cascade	This call returns void and has no value.
+tests/unit/test_sight_radius.pet	66	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+tests/unit/test_spawns.pet	65	undeclared	T base class <name>.
+tests/unit/test_spawns.pet	114	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	120	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	121	cascade	This call returns void and has no value.
+tests/unit/test_spawns.pet	142	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	159	other	test_spawns.pet.T cannot be instantiated: the engine cannot instantiate , which it extends.
+tests/unit/test_spawns.pet	167	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	175	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	179	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	186	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	207	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	253	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	255	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	257	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	257	cascade	This call returns void and has no value.
+tests/unit/test_spawns.pet	289	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	291	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	291	cascade	This call returns void and has no value.
+tests/unit/test_spawns.pet	318	other	new() needs hired_unit = ..., a member of test_spawns.pet.T that must be assigned.
+tests/unit/test_spawns.pet	324	cascade	<decl> has errors (<path>).
+tests/unit/test_spawns.pet	326	missing-member	T has no method <name>.
+tests/unit/test_spawns.pet	328	missing-member	T has no method <name>.
+ui/buttons/item_button.pet	4	slot-unchecked	<name> needs a type: None does not say which T it is.
+ui/buttons/item_button.pet	20	slot-unchecked	Parameter <name> needs a type.
+ui/buttons/item_button.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/item_button.pet	52	cascade	This call returns void and has no value.
+ui/buttons/item_button.pet	54	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/item_button.pet	67	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/item_button.pet	79	cascade	This call returns void and has no value.
+ui/buttons/item_button.pet	80	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/leader_button.pet	14	missing-resource	There is no resource at <path>.
+ui/buttons/leader_button.pet	15	missing-resource	There is no resource at <path>.
+ui/buttons/skill_button.pet	4	slot-unchecked	<name> needs a type: None does not say which T it is.
+ui/buttons/skill_button.pet	11	slot-no-inflow	Parameter <name> needs a type.
+ui/buttons/skill_button.pet	27	cascade	This call returns void and has no value.
+ui/buttons/skill_button.pet	30	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	10	slot-unchecked	<name> needs a type or an initial value.
+ui/buttons/tactics_button.pet	11	slot-unchecked	<name> needs a type or an initial value.
+ui/buttons/tactics_button.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/tactics_button.pet	48	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	54	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	60	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	74	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/tactics_button.pet	81	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	85	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	91	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/tactics_button.pet	97	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/tactics_button.pet	97	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	100	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	101	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	110	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	111	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	118	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	119	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	126	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	131	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	132	cascade	This call returns void and has no value.
+ui/buttons/tactics_button.pet	147	missing-member	T has no property <name>.
+ui/buttons/tactics_button.pet	148	missing-member	T has no property <name>.
+ui/buttons/tactics_button.pet	154	missing-member	T has no property <name>.
+ui/buttons/tactics_button.pet	157	slot-no-inflow	Parameter <name> needs a type.
+ui/buttons/tactics_button.pet	161	slot-no-inflow	Parameter <name> needs a type.
+ui/buttons/ui_button.pet	21	unwrap	The value may be None (T); check it before calling <name>.
+ui/buttons/ui_button.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	28	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	31	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	37	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	45	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	47	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	48	unwrap	The value may be None (T); check it before reading <name>.
+ui/buttons/ui_button.pet	50	unwrap	The value may be None (T); check it before reading <name>.
+ui/cheat_console.pet	7	unwrap	The value may be None (T); check it before calling <name>.
+ui/leaders_quick_icons.pet	16	missing-member	T has no method <name>.
+ui/leaders_quick_icons.pet	22	cascade	This call returns void and has no value.
+ui/leaders_quick_icons.pet	25	missing-member	T has no property <name>.
+ui/leaders_quick_icons.pet	28	missing-member	T has no property <name>.
+ui/leaders_quick_icons.pet	29	cascade	This call returns void and has no value.
+ui/leaders_quick_icons.pet	30	missing-member	T has no property <name>.
+ui/leaders_quick_icons.pet	31	missing-member	T has no method <name>.
+ui/leaders_quick_icons.pet	32	missing-member	T has no method <name>.
+ui/leaders_quick_icons.pet	40	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/leaders_quick_icons.pet	45	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/leaders_quick_icons.pet	49	cascade	This call returns void and has no value.
+ui/leaders_quick_icons.pet	52	unwrap	The value may be None (T); check it before reading <name>.
+ui/leaders_quick_icons.pet	53	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/leader_preview/ability_preview.pet	3	slot-no-inflow	Parameter <name> needs a type.
+ui/menus/leader_preview/ability_preview.pet	3	slot-no-inflow	Parameter <name> needs a type.
+ui/menus/leader_preview/ability_preview.pet	3	slot-no-inflow	Parameter <name> needs a type.
+ui/menus/leader_preview/leader_preview.pet	19	unwrap	The value may be None (T); check it before calling <name>.
+ui/menus/leader_preview/leader_preview.pet	25	cascade	<decl> has errors (<path>).
+ui/menus/leader_select_menu.pet	46	missing-member	T has no method <name>.
+ui/menus/main_menu.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/main_menu.pet	27	unwrap	The value may be None (T); check it before calling <name>.
+ui/menus/main_menu.pet	31	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/main_menu.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/main_menu.pet	37	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/main_menu.pet	42	unwrap	The value may be None (T); check it before calling <name>.
+ui/menus/main_menu.pet	46	unwrap	The value may be None (T); check it before calling <name>.
+ui/menus/main_menu.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/main_menu.pet	52	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/main_menu.pet	52	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/new_game_menu.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/new_game_menu.pet	46	missing-member	T has no property <name>.
+ui/menus/new_game_menu.pet	49	missing-member	T has no property <name>.
+ui/menus/new_game_menu.pet	70	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/new_game_menu.pet	87	unwrap	The value may be None (T); check it before calling <name>.
+ui/menus/new_game_menu.pet	92	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/pause_menu.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/pause_menu.pet	11	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/pause_menu.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/pause_menu.pet	15	unwrap	The value may be None (T); check it before reading <name>.
+ui/menus/pause_menu.pet	15	unwrap	The value may be None (T); check it before reading <name>.
+ui/minimap.pet	56	slot-unchecked	Parameter <name> needs a type.
+ui/minimap.pet	59	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+ui/minimap.pet	81	cascade	This call returns void and has no value.
+ui/minimap.pet	90	unwrap	The value may be None (T); check it before calling <name>.
+ui/minimap.pet	94	missing-member	T has no property <name>.
+ui/minimap.pet	95	missing-member	T has no property <name>.
+ui/minimap.pet	98	cascade	This call returns void and has no value.
+ui/minimap.pet	99	missing-member	T has no property <name>.
+ui/minimap.pet	108	missing-member	T has no property <name>.
+ui/minimap.pet	138	missing-member	T has no property <name>.
+ui/minimap.pet	141	missing-member	T has no property <name>.
+ui/minimap.pet	143	missing-member	T has no property <name>.
+ui/minimap.pet	147	unwrap	The value may be None (T); check it before reading <name>.
+ui/minimap.pet	148	cascade	This call returns void and has no value.
+ui/minimap.pet	148	cascade	This call returns void and has no value.
+ui/minimap.pet	156	missing-member	T has no method <name>.
+ui/minimap.pet	157	missing-member	T has no property <name>.
+ui/minimap.pet	160	missing-member	T has no property <name>.
+ui/minimap.pet	166	missing-member	T has no method <name>.
+ui/minimap.pet	168	missing-member	T has no property <name>.
+ui/minimap.pet	171	missing-member	T has no property <name>.
+ui/minimap.pet	182	slot-unchecked	Parameter <name> needs a type.
+ui/minimap.pet	194	slot-unchecked	Parameter <name> needs a type.
+ui/minimap.pet	211	missing-member	T has no method <name>.
+ui/minimap.pet	212	missing-member	T has no property <name>.
+ui/minimap.pet	213	cascade	This call returns void and has no value.
+ui/minimap.pet	215	missing-member	T has no method <name>.
+ui/minimap.pet	216	cascade	This call returns void and has no value.
+ui/minimap.pet	216	cascade	This call returns void and has no value.
+ui/minimap.pet	217	missing-member	T has no property <name>.
+ui/minimap.pet	224	cascade	This call returns void and has no value.
+ui/minimap.pet	226	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+ui/minimap.pet	230	cascade	This call returns void and has no value.
+ui/minimap.pet	231	unwrap	The value may be None (T); check it before reading <name>.
+ui/minimap.pet	232	cascade	This call returns void and has no value.
+ui/minimap.pet	233	cascade	This call returns void and has no value.
+ui/minimap.pet	243	cascade	This call returns void and has no value.
+ui/minimap.pet	244	cascade	This call returns void and has no value.
+ui/minimap.pet	253	missing-member	T has no property <name>.
+ui/minimap.pet	253	cascade	This call returns void and has no value.
+ui/minimap.pet	253	cascade	This call returns void and has no value.
+ui/panels/dialog_panel.pet	19	cascade	This call returns void and has no value.
+ui/panels/dialog_panel.pet	20	cascade	This call returns void and has no value.
+ui/panels/dialog_panel.pet	24	slot-no-inflow	Parameter <name> needs a type.
+ui/panels/dialog_panel.pet	26	unwrap	The value may be None (T); check it before calling <name>.
+ui/panels/dialog_panel.pet	30	cascade	<decl> has errors (<path>).
+ui/panels/tactics_panel.pet	107	cascade	This call returns void and has no value.
+ui/panels/tactics_panel.pet	117	cascade	This call returns void and has no value.
+ui/panels/tactics_panel.pet	129	slot-no-inflow	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	132	other	T has no member <name>.
+ui/panels/tactics_panel.pet	139	cascade	This call returns void and has no value.
+ui/panels/tactics_panel.pet	150	dictionary-member	T has no member <name>.
+ui/panels/tactics_panel.pet	155	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	158	other	T has no member <name>.
+ui/panels/tactics_panel.pet	165	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/tactics_panel.pet	166	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	167	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/panels/tactics_panel.pet	167	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	173	variant	T has no member <name>.
+ui/panels/tactics_panel.pet	174	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/panels/tactics_panel.pet	175	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	179	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	188	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	192	other	T has no member <name>.
+ui/panels/tactics_panel.pet	195	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	196	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	214	variant	T has no member <name>.
+ui/panels/tactics_panel.pet	215	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/panels/tactics_panel.pet	216	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	220	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	229	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	233	other	T has no member <name>.
+ui/panels/tactics_panel.pet	236	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	237	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	256	variant	T has no member <name>.
+ui/panels/tactics_panel.pet	257	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/panels/tactics_panel.pet	258	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	262	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	271	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	275	other	T has no member <name>.
+ui/panels/tactics_panel.pet	278	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	279	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	297	variant	T has no member <name>.
+ui/panels/tactics_panel.pet	298	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/panels/tactics_panel.pet	299	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	303	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	312	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	316	other	T has no member <name>.
+ui/panels/tactics_panel.pet	319	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	320	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	329	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	330	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	341	variant	T has no member <name>.
+ui/panels/tactics_panel.pet	342	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/panels/tactics_panel.pet	343	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	347	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	356	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	360	other	T has no member <name>.
+ui/panels/tactics_panel.pet	363	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	364	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	376	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	380	other	T has no member <name>.
+ui/panels/tactics_panel.pet	384	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	385	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	394	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	395	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	400	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	400	slot-no-inflow	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	406	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	407	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	415	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	416	missing-member	T has no property <name>.
+ui/panels/tactics_panel.pet	421	slot-unchecked	Parameter <name> needs a type.
+ui/panels/tactics_panel.pet	428	cascade	This call returns void and has no value.
+ui/panels/tactics_panel.pet	429	unwrap	The value may be None (T); check it before calling <name>.
+ui/panels/tactics_panel.pet	458	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/tactics_panel.pet	462	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/tactics_panel.pet	467	missing-member	T has no method <name>.
+ui/panels/tactics_panel.pet	469	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/tactics_panel.pet	471	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ui/panels/unit_control_panel.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/unit_control_panel.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/unit_control_panel.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/unit_control_panel.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/unit_control_panel.pet	33	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/unit_control_panel.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/unit_control_panel.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+ui/panels/unit_control_panel.pet	54	missing-member	T has no property <name>.
+ui/panels/unit_control_panel.pet	55	missing-member	T has no property <name>.
+ui/scoreboard/leader_portrait.pet	4	missing-resource	There is no resource at <path>.
+ui/scoreboard/leader_portrait.pet	5	missing-resource	There is no resource at <path>.
+ui/scoreboard/scoreboard.pet	22	cascade	<decl> has errors (<path>).
+ui/scoreboard/scoreboard.pet	26	cascade	<decl> has errors (<path>).
+ui/scoreboard/scoreboard.pet	34	missing-member	T has no method <name>.
+ui/scoreboard/scoreboard_entry.pet	11	slot-unchecked	Parameter <name> needs a type.
+ui/scoreboard/scoreboard_entry.pet	16	slot-unchecked	Parameter <name> needs a type.
+ui/stats.pet	31	cascade	This call returns void and has no value.
+ui/stats.pet	39	missing-member	T has no property <name>.
+ui/stats.pet	40	missing-member	T has no property <name>.
+ui/stats.pet	41	missing-member	T has no property <name>.
+ui/stats.pet	42	missing-member	T has no property <name>.
+ui/stats.pet	43	missing-member	T has no property <name>.
+ui/stats.pet	44	missing-member	T has no property <name>.
+ui/stats.pet	45	missing-member	T has no property <name>.
+ui/stats.pet	46	missing-member	T has no property <name>.
+ui/stats.pet	47	missing-member	T has no property <name>.
+ui/stats.pet	49	unwrap	The value may be None (T); check it before calling <name>.
+ui/stats.pet	51	missing-member	T has no property <name>.
+ui/stats.pet	52	missing-member	T has no method <name>.
+ui/stats.pet	53	missing-member	T has no method <name>.
+ui/stats.pet	58	missing-member	T has no method <name>.
+ui/stats.pet	59	missing-member	T has no method <name>.
+ui/stats.pet	60	missing-member	T has no property <name>.
+ui/stats.pet	67	missing-member	T has no method <name>.
+ui/stats.pet	68	missing-member	T has no method <name>.
+ui/stats.pet	70	missing-member	T has no method <name>.
+ui/stats.pet	73	cascade	<decl> has errors (<path>).
+ui/stats.pet	76	slot-unchecked	Parameter <name> needs a type.
+ui/stats.pet	76	slot-unchecked	Parameter <name> needs a type.
+ui/stats.pet	101	slot-unchecked	Parameter <name> needs a type.
+ui/stats.pet	115	unwrap	The value may be None (T); check it before reading <name>.
+ui/status_effects/status_effects_display.pet	20	slot-no-inflow	Parameter <name> needs a type.
+ui/status_effects/status_effects_display.pet	28	slot-no-inflow	Parameter <name> needs a type.
+ui/status_effects/status_effects_display.pet	28	slot-no-inflow	Parameter <name> needs a type.
+ui/transitions/campaign_intro.pet	11	unwrap	The value may be None (T); check it before reading <name>.
+ui/transitions/transitions.pet	16	unwrap	The value may be None (T); check it before reading <name>.
+ui/transitions/transitions.pet	25	missing-member	T has no property <name>.
+ui/transitions/transitions.pet	32	missing-member	T has no property <name>.
+ui/transitions/transitions.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+ui/ui.pet	67	missing-member	T has no method <name>.
+ui/ui.pet	68	unwrap	The value may be None (T); check it before calling <name>.
+ui/ui.pet	93	missing-member	T has no method <name>.
+ui/ui.pet	99	missing-member	T has no method <name>.
+ui/ui.pet	120	cascade	This call returns void and has no value.
+ui/ui.pet	120	cascade	This call returns void and has no value.
+ui/ui.pet	122	cascade	This call returns void and has no value.
+ui/ui.pet	133	unwrap	The value may be None (T); check it before calling <name>.
+ui/ui.pet	137	cascade	<decl> has errors (<path>).
+ui/ui.pet	137	cascade	This call returns void and has no value.
+ui/ui.pet	141	cascade	This call returns void and has no value.
+ui/ui.pet	142	cascade	This call returns void and has no value.
+ui/ui.pet	150	cascade	This call returns void and has no value.
+ui/ui.pet	155	cascade	This call returns void and has no value.
+ui/ui.pet	156	unwrap	The value may be None (T); check it before reading <name>.
+ui/ui.pet	163	unwrap	The value may be None (T); check it before reading <name>.
+ui/ui.pet	165	unwrap	The value may be None (T); check it before reading <name>.
+ui/ui.pet	166	unwrap	The value may be None (T); check it before calling <name>.
+ui/ui.pet	172	unwrap	The value may be None (T); check it before calling <name>.
+ui/ui.pet	173	unwrap	The value may be None (T); check it before calling <name>.
+ui/ui.pet	174	unwrap	The value may be None (T); check it before calling <name>.
+ui/waterfall/waterfall_background.pet	13	unwrap	The value may be None (T); check it before calling <name>.
+ui/waterfall/waterfall_background.pet	18	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	135	other	get_node_or_null(<name>) is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+unit/Unit.pet	140	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	140	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	166	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	168	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	169	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	171	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	175	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	176	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	183	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	197	cascade	This call returns void and has no value.
+unit/Unit.pet	202	cascade	This call returns void and has no value.
+unit/Unit.pet	233	slot-unchecked	Parameter <name> needs a type.
+unit/Unit.pet	243	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+unit/Unit.pet	244	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+unit/Unit.pet	245	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+unit/Unit.pet	266	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+unit/Unit.pet	269	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+unit/Unit.pet	273	cascade	This call returns void and has no value.
+unit/Unit.pet	277	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	277	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+unit/Unit.pet	289	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+unit/Unit.pet	295	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+unit/Unit.pet	296	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+unit/Unit.pet	310	slot-no-inflow	Parameter <name> needs a type.
+unit/Unit.pet	312	cascade	This call returns void and has no value.
+unit/Unit.pet	319	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+unit/Unit.pet	323	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+unit/Unit.pet	339	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+unit/Unit.pet	351	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	355	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	382	slot-unchecked	Parameter <name> needs a type.
+unit/Unit.pet	382	slot-unchecked	Parameter <name> needs a type.
+unit/Unit.pet	383	cascade	<decl> has errors (<path>).
+unit/Unit.pet	387	cascade	This call returns void and has no value.
+unit/Unit.pet	406	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	411	cascade	This call returns void and has no value.
+unit/Unit.pet	415	cascade	This call returns void and has no value.
+unit/Unit.pet	421	cascade	This call returns void and has no value.
+unit/Unit.pet	423	cascade	This call returns void and has no value.
+unit/Unit.pet	425	cascade	This call returns void and has no value.
+unit/Unit.pet	427	cascade	This call returns void and has no value.
+unit/Unit.pet	429	cascade	This call returns void and has no value.
+unit/Unit.pet	433	slot-unchecked	Parameter <name> needs a type.
+unit/Unit.pet	439	cascade	This call returns void and has no value.
+unit/Unit.pet	450	slot-unchecked	Parameter <name> needs a type.
+unit/Unit.pet	452	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+unit/Unit.pet	453	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	475	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	485	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	486	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	487	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	489	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	489	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+unit/Unit.pet	490	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	490	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	498	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	499	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	508	cascade	This call returns void and has no value.
+unit/Unit.pet	510	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+unit/Unit.pet	517	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+unit/Unit.pet	519	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+unit/Unit.pet	537	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	537	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	537	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	540	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	541	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	542	unwrap	The value may be None (T); check it before reading <name>.
+unit/Unit.pet	545	unwrap	The value may be None (T); check it before calling <name>.
+unit/Unit.pet	545	cascade	This call returns void and has no value.
+utils/util.pet	11	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+utils/util.pet	14	slot-unchecked	Parameter <name> needs a type.
+utils/util.pet	15	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+utils/util.pet	18	slot-no-inflow	Parameter <name> needs a type.
+utils/util.pet	30	dictionary-member	T has no member <name>.
+utils/util.pet	30	dictionary-member	T has no member <name>.
+utils/util.pet	34	dictionary-member	T has no member <name>.
+utils/util.pet	34	dictionary-member	T has no member <name>.
+utils/util.pet	38	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+utils/util.pet	39	cascade	This call returns void and has no value.
+utils/util.pet	40	cascade	This call returns void and has no value.
+utils/util.pet	40	cascade	This call returns void and has no value.
+utils/util.pet	47	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+utils/util.pet	58	cascade	This call returns void and has no value.
+utils/util.pet	58	cascade	This call returns void and has no value.
+utils/util.pet	79	cascade	This call returns void and has no value.
+utils/util.pet	80	cascade	This call returns void and has no value.
+utils/util.pet	80	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+utils/util.pet	81	cascade	This call returns void and has no value.
+utils/util.pet	82	cascade	This call returns void and has no value.
+utils/util.pet	82	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+utils/util.pet	83	cascade	This call returns void and has no value.
+utils/util.pet	84	cascade	This call returns void and has no value.
+utils/util.pet	84	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+utils/util.pet	85	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+utils/util.pet	88	slot-no-inflow	Parameter <name> needs a type.
+utils/util.pet	89	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+unit/Unit.pet	256	rule	<path>: the root has no node at <name>.
+skills/skill_resource.pet	11	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	11	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	12	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	12	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	11	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	12	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	11	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	12	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	12	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	12	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	11	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+skills/skill_resource.pet	12	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

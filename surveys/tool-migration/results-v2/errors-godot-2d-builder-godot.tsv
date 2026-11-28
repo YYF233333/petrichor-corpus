@@ -1,0 +1,287 @@
+file	line	cause	template
+Autoload/Library.pet	8	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Autoload/Library.pet	9	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Autoload/Library.pet	19	missing-member	T has no method <name>.
+Autoload/Log.pet	86	unwrap	The value may be None (T); check it before calling <name>.
+Autoload/Log.pet	91	dictionary-member	T has no member <name>.
+Autoload/Log.pet	92	dictionary-member	T has no member <name>.
+Autoload/Log.pet	93	dictionary-member	T has no member <name>.
+Entities/Blueprints/BlueprintEntity.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Entities/Blueprints/BlueprintEntity.pet	29	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Blueprints/BlueprintEntity.pet	36	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Blueprints/BlueprintEntity.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Blueprints/BlueprintEntity.pet	59	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Blueprints/PowerIndicator.pet	22	dictionary-member	T has no member <name>.
+Entities/Blueprints/PowerIndicator.pet	25	dictionary-member	T has no member <name>.
+Entities/Blueprints/PowerIndicator.pet	29	dictionary-member	T has no member <name>.
+Entities/Blueprints/PowerIndicator.pet	31	dictionary-member	T has no member <name>.
+Entities/Blueprints/PowerIndicator.pet	34	dictionary-member	T has no member <name>.
+Entities/Blueprints/PowerIndicator.pet	36	dictionary-member	T has no member <name>.
+Entities/Blueprints/PowerIndicator.pet	39	dictionary-member	T has no member <name>.
+Entities/Blueprints/PowerIndicator.pet	41	dictionary-member	T has no member <name>.
+Entities/Entities/Chest/ChestGUI.pet	6	missing-member	T has no method <name>.
+Entities/Entities/Entity.pet	20	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	1	cascade	Base script <decl> has errors (line #).
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	29	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	46	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	46	dictionary-member	T has no member <name>.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	47	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	48	dictionary-member	T has no member <name>.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceGUI.pet	1	cascade	Base script <decl> has errors (line #).
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceGUI.pet	15	cascade	<decl> has errors (<path>).
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	38	cascade	<decl> has errors (<path>).
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	46	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	46	dictionary-member	T has no member <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	49	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	52	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	59	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	68	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	70	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	74	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	75	dictionary-member	T has no member <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	78	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	79	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	80	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	81	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	82	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	84	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	87	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	102	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	110	slot-unchecked	Parameter <name> needs a type.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	119	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	121	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	121	dictionary-member	T has no member <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	122	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	122	dictionary-member	T has no member <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	36	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	40	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	49	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	56	cascade	<decl> has errors (<path>).
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	78	slot-unchecked	Parameter <name> needs a type.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	83	slot-unchecked	Parameter <name> needs a type.
+Entities/Entities/Power/Battery/BatteryEntity.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/Battery/BatteryEntity.pet	44	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	67	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	69	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	72	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineEntity.pet	79	slot-unchecked	Parameter <name> needs a type.
+Entities/Entities/Power/StirlingEngine/StirlingEngineGUI.pet	12	unwrap	The value may be None (T); check it before calling <name>.
+Entities/Entities/Power/StirlingEngine/StirlingEngineGUI.pet	19	slot-unchecked	Parameter <name> needs a type.
+Entities/GroundItem.pet	15	missing-member	T has no property <name>.
+Entities/GroundItem.pet	16	missing-member	T has no property <name>.
+Entities/GroundItem.pet	17	missing-member	T has no property <name>.
+Entities/GroundItem.pet	18	missing-member	T has no property <name>.
+GUI/Crafting/CraftingGUI.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	23	cascade	<decl> has errors (<path>).
+GUI/Crafting/CraftingGUI.pet	24	cascade	<decl> has errors (<path>).
+GUI/Crafting/CraftingGUI.pet	27	dictionary-member	T has no member <name>.
+GUI/Crafting/CraftingGUI.pet	28	unwrap	The value may be None (T); check it before calling <name>.
+GUI/Crafting/CraftingGUI.pet	28	dictionary-member	T has no member <name>.
+GUI/Crafting/CraftingGUI.pet	35	cascade	<decl> has errors (<path>).
+GUI/Crafting/CraftingGUI.pet	46	variant	T(Variant, Variant) passes Variant as argument #, which func(T) does not take.
+GUI/Crafting/CraftingGUI.pet	51	dictionary-member	T has no member <name>.
+GUI/Crafting/CraftingGUI.pet	52	unwrap	The value may be None (T); check it before calling <name>.
+GUI/Crafting/CraftingGUI.pet	54	dictionary-member	T has no member <name>.
+GUI/Crafting/CraftingGUI.pet	56	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	57	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	60	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	61	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	63	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	64	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	65	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/Crafting/CraftingGUI.pet	67	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+GUI/Crafting/CraftingGUI.pet	72	cascade	<decl> has errors (<path>).
+GUI/Crafting/CraftingGUI.pet	73	dictionary-member	T has no member <name>.
+GUI/Crafting/CraftingGUI.pet	75	unwrap	The value may be None (T); check it before calling <name>.
+GUI/Crafting/CraftingRecipeItem.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GUI/Crafting/CraftingRecipeItem.pet	29	cascade	<decl> has errors (<path>).
+GUI/Crafting/CraftingRecipeItem.pet	49	cascade	<decl> has errors (<path>).
+GUI/GUI.pet	37	variant	T(Variant, Variant) passes Variant as argument #, which func(T) does not take.
+GUI/GUI.pet	42	cascade	<decl> has errors (<path>).
+GUI/GUI.pet	45	cascade	<decl> has errors (<path>).
+GUI/GUI.pet	46	missing-member	T has no property <name>.
+GUI/GUI.pet	46	missing-member	T has no property <name>.
+GUI/GUI.pet	63	cascade	<decl> has errors (<path>).
+GUI/GUI.pet	96	other	Cannot assign a value of type T? as T.
+GUI/GUI.pet	101	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+GUI/GUI.pet	114	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/GUI.pet	140	unwrap	The value may be None (T); check it before calling <name>.
+GUI/GUI.pet	202	missing-member	T has no method <name>.
+GUI/GUI.pet	203	missing-member	T has no method <name>.
+GUI/GUIEntities/GUIComponent.pet	19	unwrap	The value may be None (T); check it before reading <name>.
+GUI/GUIEntities/GUIComponent.pet	20	unwrap	The value may be None (T); check it before reading <name>.
+GUI/GUIEntities/GUIComponent.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+GUI/GUIEntities/GUIComponent.pet	29	other	Cannot assign a value of type T? as T.
+GUI/GUIEntities/GUIComponent.pet	34	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+GUI/InfoGUI/InfoGUI.pet	12	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+GUI/InfoGUI/InfoGUI.pet	13	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+GUI/InfoGUI/InfoGUI.pet	14	variant	T(Variant, Variant) passes Variant as argument #, which func(T) does not take.
+GUI/InfoGUI/InfoGUI.pet	30	missing-member	T has no method <name>.
+GUI/InfoGUI/InfoGUI.pet	58	cascade	<decl> has errors (<path>).
+GUI/InfoGUI/InfoGUI.pet	62	dictionary-member	T has no member <name>.
+GUI/InfoGUI/InfoGUI.pet	64	dictionary-member	T has no member <name>.
+GUI/InfoGUI/InfoGUI.pet	66	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+GUI/Inventory/InventoryBar.pet	12	rule	An empty array needs a declared type, for example var a: T = [].
+GUI/Inventory/InventoryBar.pet	53	other	Cannot pass a value of type T as T.
+GUI/Inventory/InventoryWindow.pet	15	missing-member	T has no method <name>.
+GUI/Inventory/InventoryWindow.pet	25	unwrap	The value may be None (T); check it before calling <name>.
+GUI/Inventory/InventoryWindow.pet	30	unwrap	The value may be None (T); check it before calling <name>.
+GUI/Inventory/InventoryWindow.pet	37	missing-member	T has no method <name>.
+GUI/Inventory/InventoryWindow.pet	44	missing-member	T has no method <name>.
+GUI/Inventory/InventoryWindow.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/InventoryWindow.pet	56	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GUI/Inventory/Panel.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	56	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	73	rule	An empty array needs a declared type, for example var a: T = [].
+GUI/Inventory/Panel.pet	109	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	115	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	116	unwrap	The value may be None (T); check it before calling <name>.
+GUI/Inventory/Panel.pet	118	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	119	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	121	unwrap	The value may be None (T); check it before calling <name>.
+GUI/Inventory/Panel.pet	128	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	129	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	133	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	137	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	138	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	146	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	153	missing-member	T has no property <name>.
+GUI/Inventory/Panel.pet	156	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	161	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	163	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Panel.pet	165	unwrap	The value may be None (T); check it before reading <name>.
+GUI/Inventory/Quickbar.pet	2	cascade	Base script <decl> has errors (line #).
+GUI/Inventory/Quickbar.pet	9	cascade	<decl> has errors (<path>).
+GUI/Inventory/Quickbar.pet	12	missing-member	T has no property <name>.
+GUI/Inventory/QuickbarInventoryPanel.pet	5	cascade	<decl> has errors (<path>).
+Systems/EntityPlacer.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	59	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	78	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	81	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	88	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	88	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	90	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	115	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	115	missing-member	T has no property <name>.
+Systems/EntityPlacer.pet	123	missing-member	T has no method <name>.
+Systems/EntityPlacer.pet	127	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	129	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	129	other	Cannot pass a value of type T as T.
+Systems/EntityPlacer.pet	136	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	141	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	143	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	145	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	146	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	179	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	182	cascade	<decl> has errors (<path>).
+Systems/EntityPlacer.pet	187	missing-member	T has no property <name>.
+Systems/EntityPlacer.pet	191	other	Cannot pass a value of type T as T.
+Systems/EntityPlacer.pet	193	missing-member	T has no method <name>.
+Systems/EntityPlacer.pet	198	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	201	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	217	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	227	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	228	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	232	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	251	rule	Cannot assign a value of type T as T.
+Systems/EntityPlacer.pet	257	other	Cannot pass a value of type T as T.
+Systems/EntityPlacer.pet	259	cascade	<decl> has errors (<path>).
+Systems/EntityPlacer.pet	260	cascade	<decl> has errors (<path>).
+Systems/EntityPlacer.pet	262	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	266	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	266	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	270	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Systems/EntityPlacer.pet	273	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Systems/EntityPlacer.pet	277	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	282	signature	T() passes # argument(s), but func(T) takes #.
+Systems/EntityPlacer.pet	283	signature	T() passes # argument(s), but func(T) takes #.
+Systems/EntityPlacer.pet	285	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	321	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	328	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Systems/EntityTracker.pet	6	slot-unchecked	An empty dictionary needs a declared type, for example var d: T = {}.
+Systems/Power/PowerSystem.pet	19	variant	T(Variant, Variant) passes Variant as argument #, which func(<error>, T) does not take.
+Systems/Power/PowerSystem.pet	20	variant	T(Variant, Variant) passes Variant as argument #, which func(Variant, T) does not take.
+Systems/Power/PowerSystem.pet	21	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Systems/Power/PowerSystem.pet	48	variant	<name> looks for a value of type T in T, not Variant.
+Systems/Power/PowerSystem.pet	49	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	51	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	75	variant	<name> looks for a value of type T in T, not Variant.
+Systems/Power/PowerSystem.pet	76	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	109	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	119	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	122	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	129	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	143	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	169	slot-unchecked	Parameter <name> needs a type.
+Systems/Recipes.pet	7	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	8	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	13	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	14	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	15	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	16	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	17	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	18	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	19	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	20	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	21	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	22	rule	The values have types T, which have no common type; declare the type.
+Systems/Recipes.pet	23	rule	The values have types T, which have no common type; declare the type.
+Systems/Simulation.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Work/WorkComponent.pet	17	cascade	<decl> has errors (<path>).
+Systems/Work/WorkComponent.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Systems/Work/WorkComponent.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Systems/Work/WorkComponent.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Work/WorkComponent.pet	30	cascade	<decl> has errors (<path>).
+Systems/Work/WorkComponent.pet	31	dictionary-member	T has no member <name>.
+Systems/Work/WorkComponent.pet	32	dictionary-member	T has no member <name>.
+Systems/Work/WorkSystem.pet	8	variant	T(Variant, Variant) passes Variant as argument #, which func(<error>, T) does not take.
+Systems/Work/WorkSystem.pet	9	variant	T(Variant, Variant) passes Variant as argument #, which func(Variant, T) does not take.
+Systems/Work/WorkSystem.pet	10	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Systems/Work/WorkSystem.pet	18	slot-unchecked	Parameter <name> needs a type.
+Systems/Work/WorkSystem.pet	27	slot-unchecked	Parameter <name> needs a type.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	1	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	1	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	22	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Machines/ElectricFurnace/ElectricFurnaceEntity.pet	22	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	73	rule	<path>: the root has no node at <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	74	rule	<path>: the root has no node at <name>.
+Entities/Entities/Machines/Furnace/FurnaceGUI.pet	75	rule	<path>: the root has no node at <name>.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	95	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Machines/Furnace/FurnaceEntity.pet	100	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Power/Battery/BatteryEntity.pet	47	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Power/Battery/BatteryEntity.pet	47	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Power/Battery/BatteryEntity.pet	52	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/Power/Battery/BatteryEntity.pet	52	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+GUI/GUI.pet	206	variant	<path>: the signal <name> of T/T is connected to <f>(), which passes Variant here.
+GUI/GUI.pet	206	variant	<path>: the signal <name> of T/T/T is connected to <f>(), which passes Variant here.
+GUI/GUI.pet	206	variant	<path>: the signal <name> of T/T is connected to <f>(), which passes Variant here.
+GUI/GUI.pet	206	variant	<path>: the signal <name> of T/T/T is connected to <f>(), which passes Variant here.

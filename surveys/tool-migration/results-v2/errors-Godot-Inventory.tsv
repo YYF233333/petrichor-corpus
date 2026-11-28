@@ -1,0 +1,86 @@
+file	line	cause	template
+example/scripts/ExamplePlayer.pet	26	missing-member	T has no property <name>.
+example/scripts/ExamplePlayer.pet	28	missing-member	T has no property <name>.
+example/scripts/ExamplePlayer.pet	32	missing-member	T has no property <name>.
+example/scripts/ExamplePlayer.pet	34	missing-member	T has no property <name>.
+example/scripts/ExamplePlayer.pet	51	dictionary-member	T has no member <name>.
+example/scripts/ExamplePlayer.pet	61	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+example/scripts/ExamplePlayer.pet	70	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+example/scripts/ExamplePlayer.pet	99	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+example/scripts/ExamplePlayer.pet	103	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+example/scripts/ExamplePlayer.pet	105	variant	floor() takes numbers or vectors, not Variant.
+scripts/equipment/EquipmentModel.pet	10	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentModel.pet	10	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/equipment/EquipmentModel.pet	12	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentModel.pet	12	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/equipment/EquipmentModel.pet	29	cascade	<decl> has errors (<path>).
+scripts/equipment/EquipmentModel.pet	61	rule	Cannot return a value of type T as T.
+scripts/equipment/EquipmentModel.pet	64	rule	Cannot return a value of type T as T.
+scripts/equipment/EquipmentModel.pet	69	rule	Cannot return a value of type T as T.
+scripts/equipment/EquipmentModel.pet	84	rule	Cannot return a value of type T as T.
+scripts/equipment/EquipmentModel.pet	86	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentModel.pet	100	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentModel.pet	113	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentModel.pet	123	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentModel.pet	126	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentModel.pet	153	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/equipment/EquipmentModel.pet	155	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/equipment/EquipmentModel.pet	156	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/equipment/EquipmentModel.pet	158	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/equipment/EquipmentSlot.pet	10	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/equipment/EquipmentSlot.pet	10	dictionary-member	T has no member <name>.
+scripts/inventory/InventoryModel.pet	313	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/inventory/InventoryModel.pet	314	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/inventory/InventoryModel.pet	487	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/InventoryModel.pet	489	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/InventoryModel.pet	490	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/InventoryModel.pet	492	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/InventoryView.pet	26	missing-member	T has no method <name>.
+scripts/itemization/Item.pet	116	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/inc_life.pet	5	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/inc_life.pet	6	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/inc_life.pet	7	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/inc_life.pet	8	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/inc_life.pet	9	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/inc_life.pet	10	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/inc_life.pet	11	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/inc_life.pet	22	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/itemization/affixes/inc_life.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/inc_life.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/inc_life.pet	29	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/inc_life.pet	29	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/max_life.pet	5	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/max_life.pet	6	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/max_life.pet	7	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/max_life.pet	8	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/max_life.pet	9	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/max_life.pet	10	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/max_life.pet	11	dictionary-member	T has no member <name>.
+scripts/itemization/affixes/max_life.pet	22	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/itemization/affixes/max_life.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/max_life.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/max_life.pet	29	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/itemization/affixes/max_life.pet	29	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/tooltip/ItemTooltip.pet	41	missing-member	T has no property <name>.
+scripts/tooltip/ItemTooltip.pet	42	missing-member	T has no property <name>.
+scripts/tooltip/ItemTooltip.pet	69	cascade	<decl> has errors (<path>).
+scripts/tooltip/ItemTooltip.pet	100	unwrap	The value may be None (T); check it before calling <name>.
+scripts/tooltip/sections/BaseStatsSection.pet	5	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	7	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	12	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	14	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	16	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	18	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	20	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	22	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	24	dictionary-member	T has no member <name>.
+scripts/tooltip/sections/SlotSection.pet	26	dictionary-member	T has no member <name>.
+scripts/vendor/VendorComponent.pet	25	null-literal	Cannot assign a value of type None as T.
+scripts/vendor/VendorItem.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/vendor/VendorItem.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/vendor/VendorItem.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/vendor/VendorItem.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/vendor/VendorItem.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/vendor/VendorItem.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/vendor/VendorItem.pet	10	other	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/inventory/InventorySystem.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

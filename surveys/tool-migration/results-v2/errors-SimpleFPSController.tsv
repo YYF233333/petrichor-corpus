@@ -1,0 +1,88 @@
+file	line	cause	template
+FPSController/FPSController.pet	78	other	Cannot assign a value of type T as T.
+FPSController/FPSController.pet	177	missing-member	T has no property <name>.
+FPSController/FPSController.pet	178	missing-member	T has no property <name>.
+FPSController/FPSController.pet	179	missing-member	T has no property <name>.
+FPSController/FPSController.pet	213	missing-member	Object has no method <name>.
+FPSController/FPSController.pet	214	object-none	The value may be None (T); check it before calling <name>.
+FPSController/FPSController.pet	238	object-none	The value may be None (T); check it before reading <name>.
+FPSController/FPSController.pet	243	object-none	The value may be None (T); check it before reading <name>.
+FPSController/FPSController.pet	251	object-none	The value may be None (T); check it before calling <name>.
+FPSController/FPSController.pet	251	object-none	The value may be None (T); check it before reading <name>.
+FPSController/FPSController.pet	306	missing-member	T has no method <name>.
+FPSController/FPSController.pet	335	missing-member	T has no property <name>.
+FPSController/FPSController.pet	371	missing-member	T has no method <name>.
+FPSController/FPSController.pet	375	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+FPSController/FPSController.pet	387	unwrap	The value may be None (T); check it before reading <name>.
+FPSController/FPSController.pet	408	unwrap	The value may be None (T); check it before reading <name>.
+FPSController/FPSController.pet	409	unwrap	The value may be None (T); check it before reading <name>.
+FPSController/FPSController.pet	458	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+FPSController/weapon_manager/bullet_decal_pool.pet	26	missing-member	T has no property <name>.
+FPSController/weapon_manager/bullet_decal_pool.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+FPSController/weapon_manager/melee_weapon_resource.pet	2	cascade	Base script <decl> has errors (line #).
+FPSController/weapon_manager/melee_weapon_resource.pet	10	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/melee_weapon_resource.pet	25	missing-resource	There is no resource at <path>.
+FPSController/weapon_manager/melee_weapon_resource.pet	29	object-none	The value may be None (T); check it before reading <name>.
+FPSController/weapon_manager/melee_weapon_resource.pet	29	object-none	The value may be None (T); check it before reading <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	68	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	69	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	70	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	71	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	72	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	73	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	74	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	75	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	76	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	77	missing-member	T has no property <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	78	missing-member	T has no method <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	128	unwrap	The value may be None (T); check it before calling <name>.
+FPSController/weapon_manager/player_hud/player_hud.pet	132	unwrap	The value may be None (T); check it before calling <name>.
+FPSController/weapon_manager/projectile_weapon_resource.pet	2	cascade	Base script <decl> has errors (line #).
+FPSController/weapon_manager/projectile_weapon_resource.pet	11	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/projectile_weapon_resource.pet	16	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+FPSController/weapon_manager/projectile_weapon_resource.pet	17	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+FPSController/weapon_manager/weapon_manager.pet	41	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/weapon_manager.pet	42	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/weapon_manager.pet	49	unwrap	The value may be None (T); check it before calling <name>.
+FPSController/weapon_manager/weapon_manager.pet	50	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/weapon_manager.pet	51	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/weapon_manager.pet	58	missing-member	T has no method <name>.
+FPSController/weapon_manager/weapon_manager.pet	76	missing-resource	There is no resource at <path>.
+FPSController/weapon_manager/weapon_manager.pet	101	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+FPSController/weapon_manager/weapon_manager.pet	115	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+FPSController/weapon_manager/weapon_manager.pet	117	missing-member	T has no property <name>.
+FPSController/weapon_manager/weapon_manager.pet	118	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+FPSController/weapon_manager/weapon_manager.pet	123	slot-unchecked	<name> needs a type or an initial value.
+FPSController/weapon_manager/weapon_manager.pet	124	slot-unchecked	<name> needs a type or an initial value.
+FPSController/weapon_manager/weapon_manager.pet	125	slot-unchecked	Parameter <name> needs a type.
+FPSController/weapon_manager/weapon_manager.pet	178	missing-member	T has no property <name>.
+FPSController/weapon_manager/weapon_manager.pet	188	missing-member	T has no method <name>.
+FPSController/weapon_manager/weapon_manager.pet	192	missing-member	T has no method <name>.
+FPSController/weapon_manager/weapon_resource.pet	11	exported-scene	An exported scene is written T, with the type of its root.
+FPSController/weapon_manager/weapon_resource.pet	13	exported-scene	An exported scene is written T, with the type of its root.
+FPSController/weapon_manager/weapon_resource.pet	95	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/weapon_resource.pet	113	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/weapon_resource.pet	130	cascade	<decl> has errors (<path>).
+FPSController/weapon_manager/weapon_resource.pet	135	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+FPSController/weapon_manager/weapon_resource.pet	136	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+utils/WaterMaker3D/FogVolumeFadeScript.pet	13	unwrap	The value may be None (T); check it before calling <name>.
+FPSController/weapon_manager/weapon_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	13	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	35	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	36	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	37	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/melee_weapon_resource.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	13	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	35	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	37	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	35	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	37	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+FPSController/weapon_manager/weapon_resource.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

@@ -1,0 +1,744 @@
+file	line	cause	template
+global/autoload/audio/audio.pet	58	variant	A condition must be T, found Variant.
+global/autoload/audio/audio.pet	83	cascade	<decl> has errors (<path>).
+global/autoload/audio/audio_player/audio_player.pet	15	other	<name> is not initialized yet: initializers run in declaration order.
+global/autoload/audio/audio_player/audio_player.pet	127	other	Cannot pass a value of type T as T.
+global/autoload/audio/audio_player/track_state.pet	24	variant	A condition must be T, found Variant.
+global/autoload/audio/audio_player/track_state.pet	28	cascade	<decl> has errors (<path>).
+global/autoload/audio/audio_player/track_state.pet	33	variant	A condition must be T, found Variant.
+global/autoload/audio/audio_player/track_state.pet	36	cascade	<decl> has errors (<path>).
+global/autoload/audio/audio_queue/audio_queue.pet	48	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+global/autoload/audio/sfx_map/sfx_map.pet	3	other	This is not a constant expression.
+global/autoload/audio/sfx_map/sfx_map.pet	33	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	38	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	41	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	44	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	47	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	50	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	55	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	60	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	63	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	66	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	69	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	74	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	77	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	80	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	83	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	86	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	89	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	92	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	97	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	100	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	103	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	106	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	109	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	112	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	115	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	119	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	122	missing-resource	There is no resource at <path>.
+global/autoload/audio/sfx_map/sfx_map.pet	127	missing-resource	There is no resource at <path> T.wav.
+global/autoload/locale/locale.pet	42	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/resources.pet	26	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	60	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	72	variant	The elements are Variant, which the loop variable of type T cannot hold.
+global/autoload/save_file/save_file.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	75	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	76	rule	A value of type T is never None.
+global/autoload/save_file/save_file.pet	82	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	92	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	96	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	98	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	106	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	108	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	116	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	118	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	127	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	128	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	129	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	137	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+global/autoload/save_file/save_file.pet	166	variant	The elements are Variant, which the loop variable of type T cannot hold.
+global/autoload/save_file/save_file.pet	167	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+global/autoload/save_file/save_file.pet	169	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	182	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	182	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+global/autoload/save_file/save_file.pet	183	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	183	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+global/autoload/save_file/save_file.pet	204	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	206	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	207	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	213	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	215	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+global/autoload/save_file/save_file.pet	219	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	221	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+global/autoload/save_file/save_file.pet	223	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	224	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	225	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	226	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+global/autoload/save_file/save_file.pet	230	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	235	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	236	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	246	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	249	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	252	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	254	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	261	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	264	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	267	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	271	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	272	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	273	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	274	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	281	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	282	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	292	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	293	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	303	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	304	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	312	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	313	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	337	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	338	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	339	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	345	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	383	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	390	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	393	rule	A value of type T is never None.
+global/autoload/save_file/save_file.pet	397	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	400	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	402	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	408	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	422	variant	<name> requires T, found Variant.
+global/autoload/save_file/save_file.pet	429	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+global/autoload/save_file/save_file.pet	430	rule	A value of type T is never None.
+global/autoload/save_file/save_file.pet	451	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	490	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	504	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	513	variant	<name> requires T, found Variant.
+global/autoload/save_file/save_file.pet	518	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	523	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	526	rule	A value of type T is never None.
+global/autoload/save_file/save_file.pet	578	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	582	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	586	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	590	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	594	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	598	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	602	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	606	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	610	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	614	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	618	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	622	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	626	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	630	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	634	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	638	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	644	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	647	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	654	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	665	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	669	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	686	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	692	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	693	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	696	variant	The elements are Variant, which the loop variable of type T cannot hold.
+global/autoload/save_file/save_file.pet	699	variant	The elements are Variant, which the loop variable of type T cannot hold.
+global/autoload/save_file/save_file.pet	705	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	706	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	707	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	708	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	713	rule	A value of type T is never None.
+global/autoload/save_file/save_file.pet	717	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	719	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	720	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	723	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	724	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	727	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	728	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	729	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	732	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	746	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	747	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	750	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	751	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	757	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	758	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	764	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	768	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	776	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	780	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+global/autoload/save_file/save_file.pet	780	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+global/autoload/save_file/save_file.pet	784	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	794	signature	T(T) passes # argument(s), but func(T) takes #.
+global/autoload/save_file/save_file.pet	801	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	823	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	843	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	849	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	850	other	Function <name> takes at least # argument(s), # given.
+global/autoload/save_file/save_file.pet	855	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	868	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	871	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/autoload/save_file/save_file.pet	873	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	883	variant	A condition must be T, found Variant.
+global/autoload/save_file/save_file.pet	887	variant	A condition must be T, found Variant.
+global/autoload/scene/scene.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+global/autoload/signal_bus/signal_bus.pet	117	variant	A condition must be T, found Variant.
+global/utils/array_utils.pet	13	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/array_utils.pet	17	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	5	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+global/utils/date_time_utils.pet	6	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+global/utils/date_time_utils.pet	12	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	23	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	24	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	26	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	60	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	61	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	62	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	63	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/date_time_utils.pet	64	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/dictionary_utils.pet	5	variant	The elements are Variant, which the loop variable of type T cannot hold.
+global/utils/dictionary_utils.pet	6	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/dictionary_utils.pet	11	variant	The elements are Variant, which the loop variable of type T cannot hold.
+global/utils/dictionary_utils.pet	12	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/file_system_utils.pet	19	variant	A condition must be T, found Variant.
+global/utils/file_system_utils.pet	79	variant	A condition must be T, found Variant.
+global/utils/node_utils.pet	12	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+global/utils/node_utils.pet	44	missing-member	T has no property <name>.
+global/utils/random_utils.pet	6	variant	The elements are Variant, which the loop variable of type T cannot hold.
+global/utils/random_utils.pet	7	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/random_utils.pet	9	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+global/utils/random_utils.pet	10	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+global/utils/string_utils.pet	22	rule	A value of type T is never None.
+resources/game_data/enemy_data/enemy_data.pet	18	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+resources/game_data/enemy_data/enemy_data.pet	22	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+resources/game_data/event_data/event_data.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/npc_event/npc_event.pet	26	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	70	rule	A value of type T is never None.
+resources/game_data/resource_generator/resource_generator.pet	74	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	81	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	96	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	98	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	113	variant	The elements are Variant, which the loop variable of type T cannot hold.
+resources/game_data/resource_generator/resource_generator.pet	120	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	123	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	175	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/resource_generator/resource_generator.pet	187	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+resources/game_data/substance_data/substance_data.pet	35	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+resources/game_data/substance_data/substance_data.pet	43	rule	A value of type T is never None.
+resources/game_data/substance_data/substance_data.pet	91	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+resources/game_data/tab_data/tab_data.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/tab_data/tab_data.pet	19	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/worker_role/worker_role.pet	19	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+resources/game_data/worker_role/worker_role.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/autostart/end/player/player_character_body_3d.pet	42	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/autostart/end/player/player_character_body_3d.pet	43	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/autostart/end/player/player_character_body_3d.pet	56	unwrap	The value may be None (T); check it before reading <name>.
+scenes/autostart/end/player/player_character_body_3d.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+scenes/autostart/main/main.pet	94	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/autostart/main/main.pet	95	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/autostart/main/main.pet	112	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/main/main.pet	115	variant	A condition must be T, found Variant.
+scenes/autostart/main/main.pet	132	variant	A condition must be T, found Variant.
+scenes/autostart/main/main.pet	148	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/main/main.pet	194	variant	A condition must be T, found Variant.
+scenes/autostart/main/main.pet	233	variant	A condition must be T, found Variant.
+scenes/autostart/main/main.pet	247	variant	A condition must be T, found Variant.
+scenes/autostart/main/prestige_ui/texture_heart/texture_heart.pet	4	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/autostart/main/prestige_ui/texture_heart/texture_heart.pet	40	unwrap	The value may be None (T); check it before calling <name>.
+scenes/autostart/main/prestige_ui/texture_heart/texture_heart.pet	41	unwrap	The value may be None (T); check it before calling <name>.
+scenes/autostart/main/prestige_ui/texture_heart/texture_heart.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+scenes/autostart/main/prestige_ui/texture_heart/texture_heart.pet	49	unwrap	The value may be None (T); check it before calling <name>.
+scenes/autostart/main/reborn_ui/reborn_ui.pet	34	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_picker.pet	22	variant	A condition must be T, found Variant.
+scenes/autostart/save_file_picker/save_file_picker.pet	56	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_picker.pet	69	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_item/save_file_item.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_item/save_file_item.pet	67	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_item/save_file_item.pet	82	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_item/save_file_item.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_item/save_file_item.pet	151	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_item/save_file_item.pet	160	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_item/save_file_item_section/save_file_item_section.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_tracker.pet	48	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_tracker.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_tracker.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_tracker.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/save_file_picker/save_file_tracker/save_file_tracker.pet	56	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/soul_screen/soul_button/soul_button.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/soul_screen/soul_button/soul_button.pet	73	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/soul_screen/soul_screen.pet	170	variant	A condition must be T, found Variant.
+scenes/autostart/soul_screen/soul_sprite/soul_sprite.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autostart/soul_screen/soul_sprite/soul_sprite.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/bullet_up_hell/pattern_master/pattern_master.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/bullet_up_hell/pattern_master/pattern_master.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/bullet_up_hell/pattern_master/pattern_master.pet	24	variant	A condition must be T, found Variant.
+scenes/bullet_up_hell/pattern_master/pattern_master.pet	40	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/bullet_up_hell/pattern_master/pattern_master.pet	45	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/bullet_up_hell/pattern_master/pattern_master.pet	50	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/component/control/label/label_typing/label_typing.pet	33	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/component/control/label/label_typing/label_typing.pet	34	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/component/control/label/label_typing/label_typing.pet	35	other	Cannot pass a value of type T as T.
+scenes/component/control/texture/texture_pixel_explosion/texture_pixel_explosion.pet	27	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/component/control/texture/texture_pixel_explosion/texture_pixel_explosion.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/component/control/texture/texture_pixel_explosion/texture_pixel_explosion.pet	63	unwrap	The value may be None (T); check it before calling <name>.
+scenes/component/control/texture/texture_rgb_offset/texture_rgb_offset.pet	56	unwrap	The value may be None (T); check it before calling <name>.
+scenes/component/control/texture/texture_rgb_offset/texture_rgb_offset.pet	57	unwrap	The value may be None (T); check it before calling <name>.
+scenes/component/control/texture/texture_rgb_offset/texture_rgb_offset.pet	58	unwrap	The value may be None (T); check it before calling <name>.
+scenes/component/effect/label_effect_queue/label_effect/label_effect.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/component/effect/label_effect_queue/label_effect/label_effect.pet	65	rule	A value of type T is never None.
+scenes/component/shake_shader_component/shake_shader_component.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/component/shake_shader_component/shake_shader_component.pet	33	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/component/shake_shader_component/shake_shader_component.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+scenes/component/shake_shader_component/shake_shader_component.pet	38	other	Cannot pass a value of type T as T.
+scenes/component/shake_shader_component/shake_shader_component.pet	52	unwrap	The value may be None (T); unwrap it first.
+scenes/component/shake_shader_component/shake_shader_component.pet	53	unwrap	The value may be None (T); check it before reading <name>.
+scenes/component/shake_shader_component/shake_shader_component.pet	59	unwrap	The value may be None (T); unwrap it first.
+scenes/component/shake_shader_component/shake_shader_component.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+scenes/component/state_machine/state_machine.pet	16	missing-member	T has no method <name>.
+scenes/component/state_machine/state_machine.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/component/tween/new_unlock_tween/new_unlock_tween.pet	33	missing-member	T has no property <name>.
+scenes/component/tween/new_unlock_tween/new_unlock_tween.pet	36	missing-member	T has no property <name>.
+scenes/component/tween/new_unlock_tween/new_unlock_tween.pet	39	missing-member	T has no property <name>.
+scenes/component/tween/new_unlock_tween/new_unlock_tween.pet	42	missing-member	T has no property <name>.
+scenes/component/tween/typing_text_tween/typing_text_tween.pet	21	missing-member	T has no property <name>.
+scenes/component/tween/typing_text_tween/typing_text_tween.pet	27	missing-member	T has no property <name>.
+scenes/component/tween/typing_text_tween/typing_text_tween.pet	36	missing-member	T has no property <name>.
+scenes/component/tween/typing_text_tween/typing_text_tween.pet	43	missing-member	T has no property <name>.
+scenes/controller/enemy_controller/enemy_controller.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/enemy_controller/enemy_controller.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/event_controller/event_controller.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/event_controller/event_controller.pet	46	variant	A condition must be T, found Variant.
+scenes/controller/manager_button_controller/manager_button_controller.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	34	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/manager_button_controller/manager_button_controller.pet	35	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	38	variant	A condition must be T, found Variant.
+scenes/controller/manager_button_controller/manager_button_controller.pet	44	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/manager_button_controller/manager_button_controller.pet	45	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	49	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	50	variant	Cannot assign a value of type T as T.
+scenes/controller/manager_button_controller/manager_button_controller.pet	57	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	62	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/manager_button_controller/manager_button_controller.pet	63	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	108	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	118	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	123	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/controller/manager_button_controller/manager_button_controller.pet	131	variant	<name> requires T operands, found Variant and T.
+scenes/controller/manager_button_controller/manager_button_controller.pet	132	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	133	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	153	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	165	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	182	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/manager_button_controller/manager_button_controller.pet	183	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	196	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	206	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/controller/manager_button_controller/manager_button_controller.pet	215	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	222	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/manager_button_controller/manager_button_controller.pet	223	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	224	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	241	signature	T(T) passes # argument(s), but func(T) takes #.
+scenes/controller/manager_button_controller/manager_button_controller.pet	261	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	262	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	264	variant	Cannot assign a value of type T as T.
+scenes/controller/manager_button_controller/manager_button_controller.pet	265	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	266	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/manager_button_controller/manager_button_controller.pet	268	variant	Cannot assign a value of type T as T.
+scenes/controller/npc_controller/npc_controller.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/npc_controller/npc_controller.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	32	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	40	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	47	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/offline_controller/offline_controller.pet	48	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	52	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	54	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	57	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	60	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/offline_controller/offline_controller.pet	65	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	69	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	72	variant	The arguments of max() must have the same type, found Variant and T.
+scenes/controller/offline_controller/offline_controller.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	81	variant	max() takes numbers or vectors, not Variant.
+scenes/controller/offline_controller/offline_controller.pet	84	variant	max() takes numbers or vectors, not Variant.
+scenes/controller/offline_controller/offline_controller.pet	89	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	91	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	92	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	97	variant	The arguments of max() must have the same type, found T and Variant.
+scenes/controller/offline_controller/offline_controller.pet	107	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/offline_controller/offline_controller.pet	108	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	114	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	116	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/offline_controller/offline_controller.pet	117	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	151	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	153	variant	The arguments of max() must have the same type, found T and Variant.
+scenes/controller/offline_controller/offline_controller.pet	154	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	163	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	187	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	188	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	198	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	203	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	204	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	205	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/controller/offline_controller/offline_controller.pet	206	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/controller/offline_controller/offline_controller.pet	213	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	215	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/offline_controller/offline_controller.pet	221	signature	Function <name> takes # argument(s), # given.
+scenes/controller/offline_controller/offline_controller.pet	225	variant	A condition must be T, found Variant.
+scenes/controller/prestige_controller/prestige_controller.pet	21	variant	A condition must be T, found Variant.
+scenes/controller/prestige_controller/prestige_controller.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/prestige_controller/prestige_controller.pet	54	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/prestige_controller/prestige_controller.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/prestige_controller/prestige_controller.pet	61	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	20	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/progress_button_controller/progress_button_controller.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	22	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	28	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/progress_button_controller/progress_button_controller.pet	29	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	34	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	40	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/progress_button_controller/progress_button_controller.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	42	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	48	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/progress_button_controller/progress_button_controller.pet	49	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	55	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/progress_button_controller/progress_button_controller.pet	56	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	57	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	71	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/progress_button_controller/progress_button_controller.pet	72	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	88	variant	<name> requires T operands, found T and Variant.
+scenes/controller/progress_button_controller/progress_button_controller.pet	96	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	102	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	103	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	106	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	113	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/controller/progress_button_controller/progress_button_controller.pet	125	variant	<name> requires T, found Variant.
+scenes/controller/progress_button_controller/progress_button_controller.pet	134	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/progress_button_controller/progress_button_controller.pet	135	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	138	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/progress_button_controller/progress_button_controller.pet	139	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/setting_controller/setting_controller.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/setting_controller/setting_controller.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/setting_controller/setting_controller.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/setting_controller/setting_controller.pet	92	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/setting_controller/setting_controller.pet	93	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/substance_controller/substance_controller.pet	28	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/substance_controller/substance_controller.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/substance_controller/substance_controller.pet	30	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/substance_controller/substance_controller.pet	36	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/substance_controller/substance_controller.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/substance_controller/substance_controller.pet	50	variant	<name> requires T, found Variant.
+scenes/controller/substance_controller/substance_controller.pet	76	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/substance_controller/substance_controller.pet	77	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/substance_controller/substance_controller.pet	94	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	29	variant	Cannot assign a value of type T as T.
+scenes/controller/unlock_controller/unlock_controller.pet	99	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	265	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	272	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	274	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	280	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	288	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	295	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	297	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	307	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	313	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	319	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	334	variant	A condition must be T, found Variant.
+scenes/controller/unlock_controller/unlock_controller.pet	351	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	352	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	353	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	354	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	355	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	356	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	357	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	358	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	359	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	360	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	361	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	362	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	363	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	364	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/unlock_controller/unlock_controller.pet	443	variant	A condition must be T, found Variant.
+scenes/controller/worker_controller/worker_controller.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	45	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/worker_controller/worker_controller.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	50	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/worker_controller/worker_controller.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	61	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	64	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	83	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	87	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/worker_controller/worker_controller.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	112	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	114	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	132	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/worker_controller/worker_controller.pet	133	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	135	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	136	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	138	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	179	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/controller/worker_controller/worker_controller.pet	180	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/controller/worker_controller/worker_controller.pet	181	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/enemy_manager/enemy_manager.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/enemy_manager/enemy_manager.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/manager/event_manager/event_manager.pet	20	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/npc_manager/npc_manager.pet	23	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/npc_manager/npc_manager.pet	30	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	28	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	32	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	33	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	40	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	41	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	75	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	77	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/resource_manager/resource_manager.pet	81	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/setting_manager/setting_manager.pet	45	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/setting_manager/setting_manager.pet	46	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/setting_manager/setting_manager.pet	50	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/setting_manager/setting_manager.pet	51	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/substance_manager/substance_manager.pet	19	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/substance_manager/substance_manager.pet	20	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/substance_manager/substance_manager.pet	24	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/substance_manager/substance_manager.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/tab_manager/tab_manager.pet	26	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/worker_manager/worker_manager.pet	31	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/manager/worker_manager/worker_manager.pet	32	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/manager/worker_manager/worker_manager.pet	33	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/developer_console/developer_console.pet	127	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/developer_console/developer_console.pet	128	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/ui/developer_console/developer_console.pet	145	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/developer_console/developer_console.pet	147	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/developer_console/developer_console.pet	148	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/developer_console/developer_console.pet	196	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/event_tracker/event_tracker.pet	22	variant	A condition must be T, found Variant.
+scenes/ui/event_tracker/event_tracker.pet	40	variant	A condition must be T, found Variant.
+scenes/ui/event_tracker/event_tracker.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/event_tracker/event_tracker.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/event_tracker/event_tracker.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/event_tracker/event_tracker.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/event_tracker/event_tracker.pet	55	variant	A condition must be T, found Variant.
+scenes/ui/info_container/info_container.pet	85	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/info_container/info_container.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker.pet	32	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/resource_tracker/resource_tracker.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker.pet	39	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/resource_tracker/resource_tracker.pet	40	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker.pet	93	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/resource_tracker/resource_tracker.pet	94	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker.pet	95	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	60	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	86	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	109	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	109	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	110	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	111	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	148	variant	A condition must be T, found Variant.
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	201	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/resource_tracker/resource_tracker_item/resource_tracker_item.pet	202	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/save_file_modal/save_file_modal.pet	35	variant	A condition must be T, found Variant.
+scenes/ui/save_file_modal/save_file_modal.pet	137	rule	A value of type T is never None.
+scenes/ui/save_file_modal/save_file_modal.pet	163	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/ui/save_file_modal/save_file_modal.pet	164	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/save_file_modal/save_file_modal.pet	196	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_mode_container/darkness_mode_container.pet	31	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_mode_container/darkness_mode_container.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	83	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	90	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	126	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/ui/screen/darkness_screen/darkness_screen.pet	126	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/ui/screen/darkness_screen/darkness_screen.pet	160	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	162	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	208	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	245	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	247	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	248	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	249	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	250	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	252	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	254	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	287	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	290	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	293	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	299	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	301	variant	The arguments of max() must have the same type, found T and Variant.
+scenes/ui/screen/darkness_screen/darkness_screen.pet	394	variant	<name> requires T, found Variant.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	37	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	37	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	37	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	37	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	40	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	40	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	40	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	40	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	44	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	44	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	44	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	44	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	66	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	66	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	66	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	66	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	71	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	71	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	71	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	71	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	76	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	76	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	76	other	Cannot pass a value of type T as T.
+scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.pet	76	other	Cannot pass a value of type T as T.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	54	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	82	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	98	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	123	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	184	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	185	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	187	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	188	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	235	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	248	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	331	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_button/manager_button.pet	332	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_mode_container/manager_mode_container.pet	31	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_mode_container/manager_mode_container.pet	34	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_mode_container/manager_mode_container.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/managment_screen/manager_settings_container/manager_settings_container.pet	31	variant	The arguments of max() must have the same type, found T and Variant.
+scenes/ui/screen/managment_screen/managment_screen.pet	41	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/managment_screen/managment_screen.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/managment_screen/managment_screen.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	45	signature	T(T) passes # argument(s), but func(T) takes #.
+scenes/ui/screen/offline_screen/offline_screen.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	80	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/offline_screen/offline_screen.pet	81	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	103	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/offline_screen/offline_screen.pet	104	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	106	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	125	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/offline_screen/offline_screen.pet	127	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	94	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	124	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	124	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	127	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	127	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	130	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	130	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	134	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	134	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	137	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	137	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	140	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	141	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	142	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	177	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/settings_screen/settings_screen.pet	181	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/settings_screen/settings_screen.pet	182	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+scenes/ui/screen/settings_screen/settings_screen.pet	183	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+scenes/ui/screen/settings_screen/settings_screen.pet	186	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/settings_screen/settings_screen.pet	187	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+scenes/ui/screen/settings_screen/settings_screen.pet	188	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+scenes/ui/screen/settings_screen/settings_screen.pet	254	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/soul_screen/soul_screen.pet	35	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/soul_screen/soul_screen.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/soul_screen/substance_button/substance_button.pet	98	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/soul_screen/substance_button/substance_button.pet	99	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	78	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	88	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	90	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	91	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	166	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/starway_screen/starway_screen.pet	180	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_category/substance_category.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_category/substance_item/substance_item.pet	63	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_category/substance_item/substance_item.pet	243	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_category/substance_item/substance_item.pet	244	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_screen.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_screen.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_screen.pet	62	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/substance_screen/substance_screen.pet	77	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_screen.pet	93	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_screen.pet	105	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/substance_screen/substance_screen.pet	106	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_screen.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/substance_screen/substance_screen.pet	132	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/world_screen/experience_tracker/experience_tracker.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/world_screen/npc_dialog/npc_dialog.pet	85	rule	A value of type T is never None.
+scenes/ui/screen/world_screen/npc_dialog/npc_dialog.pet	99	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/world_screen/npc_dialog/npc_dialog.pet	107	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/world_screen/npc_dialog/npc_dialog.pet	108	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/screen/world_screen/npc_dialog/npc_dialog.pet	110	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/world_screen/npc_dialog/npc_dialog.pet	224	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/world_screen/npc_dialog/npc_dialog.pet	231	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/world_screen/progress_button/progress_button.pet	164	variant	A condition must be T, found Variant.
+scenes/ui/screen/world_screen/progress_button/progress_button.pet	206	signature	T(T) passes # argument(s), but func(T) takes #.
+scenes/ui/screen/world_screen/progress_button/progress_button.pet	316	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/world_screen/progress_button/progress_button.pet	333	variant	<name> requires T operands, found T and Variant.
+scenes/ui/screen/world_screen/progress_button/progress_button.pet	360	variant	Cannot assign a value of type T as T.
+scenes/ui/screen/world_screen/progress_button/progress_button.pet	387	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/world_screen/progress_button/progress_button.pet	388	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/world_screen/world_screen.pet	50	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/screen/world_screen/world_screen.pet	53	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/screen/world_screen/world_screen.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/screen/world_screen/world_screen.pet	137	variant	A condition must be T, found Variant.
+scenes/ui/tab_tracker/tab_tracker.pet	29	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/ui/tab_tracker/tab_tracker.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/tab_tracker/tab_tracker.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/tab_tracker/tab_tracker.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/tab_tracker/tab_tracker_item/tab_tracker_item.pet	173	variant	A condition must be T, found Variant.
+scenes/ui/tab_tracker/tab_tracker_item/tab_tracker_item.pet	191	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/tab_tracker/tab_tracker_item/tab_tracker_item.pet	192	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/version_container/version_container.pet	32	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/ui/version_container/version_container.pet	33	rule	A value of type T is never None.
+template/configuration/config_storage.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+template/configuration/default_locale.pet	9	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+template/scenes/component/tween/particle_tween/particle_tween.pet	29	missing-member	T has no property <name>.
+template/scenes/component/tween/particle_tween/particle_tween.pet	37	missing-member	T has no property <name>.
+template/scenes/component/tween/particle_tween/particle_tween.pet	49	missing-member	T has no property <name>.
+resources/songs/song.pet	3	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+resources/songs/song.pet	3	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+resources/songs/song.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+resources/songs/song.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	20	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	20	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	20	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	20	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	20	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/game_data/resource_generator/resource_generator.pet	21	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/songs/song.pet	3	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/songs/song.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/songs/song.pet	3	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+resources/songs/song.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scenes/controller/unlock_controller/unlock_controller.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/ui/version_container/version_container.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

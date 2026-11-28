@@ -1,0 +1,90 @@
+file	line	cause	template
+Scripts/State.pet	29	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/playerMovementScripts/Air.pet	2	cascade	Base script <decl> has errors (line #).
+Scripts/playerMovementScripts/Air.pet	6	cascade	<decl> has errors (<path>).
+Scripts/playerMovementScripts/Air.pet	6	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/playerMovementScripts/Air.pet	8	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	19	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	23	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	23	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	42	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	45	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	59	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	68	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	70	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	86	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	93	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	95	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	107	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	107	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	109	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	111	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	111	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Air.pet	112	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Crouched.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/playerMovementScripts/Crouched.pet	5	cascade	<decl> has errors (<path>).
+Scripts/playerMovementScripts/Crouched.pet	5	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/playerMovementScripts/Crouched.pet	7	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Crouched.pet	8	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Crouched.pet	8	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Crouching.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/playerMovementScripts/Crouching.pet	5	cascade	<decl> has errors (<path>).
+Scripts/playerMovementScripts/Crouching.pet	5	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/playerMovementScripts/Crouching.pet	7	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Crouching.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Crouching.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Crouching.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	2	cascade	Base script <decl> has errors (line #).
+Scripts/playerMovementScripts/Run.pet	4	cascade	<decl> has errors (<path>).
+Scripts/playerMovementScripts/Run.pet	4	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/playerMovementScripts/Run.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	20	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	45	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	62	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	67	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	72	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	84	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	84	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	88	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	99	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	110	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	114	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	114	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	127	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	134	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	136	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	146	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	147	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	147	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	147	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	149	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	155	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	155	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	158	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	160	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	160	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Run.pet	161	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Standing.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/playerMovementScripts/Standing.pet	5	cascade	<decl> has errors (<path>).
+Scripts/playerMovementScripts/Standing.pet	5	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/playerMovementScripts/Standing.pet	7	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Standing.pet	8	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Standing.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/Standing.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+Scripts/playerMovementScripts/playerState.pet	4	cascade	Base script <decl> has errors (line #).
+Scripts/stateMachine.pet	22	missing-member	T has no property <name>.
+Scripts/stateMachine.pet	23	cascade	<decl> has errors (<path>).
+Scripts/stateMachine.pet	51	cascade	<decl> has errors (<path>).
+hud_elements/windowController.pet	4	variant	T constructor of T takes (Variant, Variant).

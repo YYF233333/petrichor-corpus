@@ -1,0 +1,78 @@
+file	line	cause	template
+scenes/audio/music_player.pet	5	other	This is not a constant expression.
+scenes/audio/music_player.pet	6	missing-resource	There is no resource at <path>.
+scenes/audio/music_player.pet	7	missing-resource	There is no resource at <path>.
+scenes/audio/music_player.pet	8	missing-resource	There is no resource at <path>.
+scenes/audio/music_player.pet	9	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	6	other	This is not a constant expression.
+scenes/audio/sound_player.pet	7	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	8	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	9	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	10	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	11	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	12	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	13	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	14	missing-resource	There is no resource at <path>.
+scenes/audio/sound_player.pet	15	missing-resource	There is no resource at <path>.
+scenes/ball/ball.pet	44	cascade	<decl> has errors (<path>).
+scenes/ball/ball.pet	46	downcast	T(T) passes T as argument #, which func(T = ...) does not take.
+scenes/ball/ball_state_factory.pet	14	unwrap	The value may be None (T); check it before calling <name>.
+scenes/ball/ball_states/ball_state.pet	26	signature	Function <name> takes # argument(s), # given.
+scenes/ball/ball_states/ball_state.pet	26	other	Cannot pass a value of type T as T.
+scenes/ball/ball_states/ball_state_freeform.pet	9	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/characters/ai_behavior_factory.pet	15	unwrap	The value may be None (T); check it before calling <name>.
+scenes/characters/character_states/player_state_bicycle_kick.pet	10	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/characters/character_states/player_state_header.pet	14	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/characters/character_states/player_state_moving.pet	39	signature	Function <name> takes # argument(s), # given.
+scenes/characters/character_states/player_state_volley_kick.pet	10	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/characters/player.pet	7	other	This is not a constant expression.
+scenes/characters/player.pet	8	missing-resource	There is no resource at <path>.
+scenes/characters/player.pet	9	missing-resource	There is no resource at <path>.
+scenes/characters/player.pet	10	missing-resource	There is no resource at <path>.
+scenes/characters/player.pet	60	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/characters/player.pet	61	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/characters/player.pet	75	unwrap	The value may be None (T); check it before calling <name>.
+scenes/characters/player.pet	79	unwrap	The value may be None (T); check it before calling <name>.
+scenes/characters/player.pet	96	cascade	<decl> has errors (<path>).
+scenes/characters/player.pet	104	cascade	<decl> has errors (<path>).
+scenes/characters/player.pet	167	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/characters/player_state_factory.pet	26	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_manager/game_manager.pet	32	cascade	<decl> has errors (<path>).
+scenes/game_manager/game_states/game_state_factory.pet	17	unwrap	The value may be None (T); check it before calling <name>.
+scenes/goal/goal.pet	11	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/goal/goal.pet	12	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/goal/goal.pet	25	missing-member	T has no property <name>.
+scenes/goal/goal.pet	28	missing-member	T has no property <name>.
+scenes/goal/goal.pet	31	missing-member	T has no property <name>.
+scenes/goal/goal.pet	34	missing-member	T has no property <name>.
+scenes/screens/main_menu/main_menu_screen.pet	5	missing-resource	There is no resource at <path>.
+scenes/screens/main_menu/main_menu_screen.pet	5	missing-resource	There is no resource at <path>.
+scenes/screens/main_menu/main_menu_screen.pet	6	missing-resource	There is no resource at <path>.
+scenes/screens/main_menu/main_menu_screen.pet	6	missing-resource	There is no resource at <path>.
+scenes/screens/screen_factory.pet	15	unwrap	The value may be None (T); check it before calling <name>.
+scenes/screens/team_selection/team_selection_screen.pet	41	missing-member	T has no property <name>.
+scenes/screens/team_selection/team_selection_screen.pet	63	missing-member	T has no property <name>.
+scenes/screens/tournament/tournament.pet	20	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/screens/tournament/tournament.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/screens/tournament/tournament.pet	26	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/screens/tournament/tournament.pet	29	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/screens/tournament/tournament_screen.pet	5	missing-resource	There is no resource at <path>.
+scenes/screens/tournament/tournament_screen.pet	6	missing-resource	There is no resource at <path>.
+scenes/screens/tournament/tournament_screen.pet	7	missing-resource	There is no resource at <path>.
+scenes/screens/tournament/tournament_screen.pet	8	missing-resource	There is no resource at <path>.
+scenes/screens/tournament/tournament_screen.pet	38	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scenes/screens/tournament/tournament_screen.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/screens/tournament/tournament_screen.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/screens/tournament/tournament_screen.pet	66	unwrap	The value may be None (T); check it before iterating over it.
+scenes/screens/world/actors_container.pet	45	missing-member	T has no property <name>.
+scenes/screens/world/actors_container.pet	49	missing-member	T has no property <name>.
+scenes/soccer_game.pet	15	cascade	<decl> has errors (<path>).
+utils/data_loader.pet	14	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+utils/key_utils.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+utils/key_utils.pet	26	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+utils/key_utils.pet	26	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+utils/key_utils.pet	26	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+utils/key_utils.pet	26	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+utils/key_utils.pet	29	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+utils/key_utils.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+utils/key_utils.pet	35	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.

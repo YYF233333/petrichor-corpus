@@ -1,0 +1,12 @@
+file	line	cause	template
+scenes/gameplay/buy_item_button.pet	16	unwrap	The value may be None (T); check it before calling <name>.
+scenes/gameplay/world_items/world_item.pet	53	missing-member	T has no property <name>.
+scenes/slides/slides.pet	55	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/slides/slides.pet	56	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/slides/slides.pet	60	missing-member	T has no property <name>.
+scenes/slides/slides.pet	61	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/slides/slides.pet	66	missing-member	T has no method <name>.
+scenes/gameplay/world_items/world_item.pet	40	rule	<path>: the root has no node at <name>.
+scenes/gameplay/world_items/world_item.pet	42	rule	<path>: the root has no node at <name>.
+scenes/gameplay/world_items/world_item.pet	40	rule	<path>: the root has no node at <name>.
+scenes/gameplay/world_items/world_item.pet	42	rule	<path>: the root has no node at <name>.

@@ -1,0 +1,110 @@
+file	line	cause	template
+scenes/autoload/display_manager.pet	12	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/display_manager.pet	13	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/global.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/global.pet	47	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/global.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/global.pet	56	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/global.pet	60	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/global.pet	74	dictionary-member	T has no member <name>.
+scenes/autoload/high_score_manager.pet	11	dictionary-member	T has no member <name>.
+scenes/autoload/high_score_manager.pet	11	dictionary-member	T has no member <name>.
+scenes/autoload/high_score_manager.pet	11	dictionary-member	T has no member <name>.
+scenes/autoload/high_score_manager.pet	13	dictionary-member	T has no member <name>.
+scenes/autoload/high_score_manager.pet	24	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/autoload/overlay_ui_label.pet	5	variant	A condition must be T, found Variant.
+scenes/game_world/bullet_hole.pet	6	other	bullet_hole.pet has no property <name>.
+scenes/game_world/crosshair.pet	28	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	30	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	31	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	33	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	48	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/crosshair.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/destroyed_sound.pet	14	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/end_game_ui.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/end_game_ui.pet	7	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/end_game_ui.pet	17	missing-member	T has no property <name>.
+scenes/game_world/end_game_ui/end_game_ui.pet	19	missing-member	T has no property <name>.
+scenes/game_world/end_game_ui/end_game_ui.pet	20	missing-member	T has no property <name>.
+scenes/game_world/end_game_ui/progress_chart.pet	10	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/progress_chart.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/progress_chart.pet	12	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/progress_chart.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/progress_chart.pet	22	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/game_world/end_game_ui/progress_chart.pet	34	dictionary-member	T has no member <name>.
+scenes/game_world/game_world.pet	17	dictionary-member	T has no member <name>.
+scenes/game_world/game_world.pet	34	dictionary-member	T has no member <name>.
+scenes/game_world/game_world.pet	35	dictionary-member	T has no member <name>.
+scenes/game_world/game_world.pet	39	missing-member	T has no property <name>.
+scenes/game_world/game_world.pet	40	other	end_game_ui.pet has no property <name>.
+scenes/game_world/game_world.pet	62	dictionary-member	T has no member <name>.
+scenes/game_world/game_world.pet	63	dictionary-member	T has no member <name>.
+scenes/game_world/game_world.pet	77	dictionary-member	T has no member <name>.
+scenes/game_world/game_world.pet	78	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_world/game_world.pet	80	missing-member	T has no method <name>.
+scenes/game_world/player/player_manager.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/player/player_manager.pet	32	dictionary-member	T has no member <name>.
+scenes/game_world/player/player_manager.pet	36	dictionary-member	T has no member <name>.
+scenes/game_world/player/player_manager.pet	41	dictionary-member	T has no member <name>.
+scenes/game_world/player/player_manager.pet	51	dictionary-member	T has no member <name>.
+scenes/game_world/player/player_manager.pet	64	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/player/player_manager.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game_world/player/player_manager.pet	101	missing-member	Object has no method <name>.
+scenes/game_world/player/player_manager.pet	102	missing-member	Object has no property <name>.
+scenes/game_world/target_spawner.pet	32	cascade	<decl> has errors (<path>).
+scenes/game_world/target_spawner.pet	41	missing-member	T has no property <name>.
+scenes/game_world/target_spawner.pet	45	missing-member	T has no property <name>.
+scenes/game_world/target_spawner.pet	48	missing-member	T has no property <name>.
+scenes/main_menu/main_menu.pet	12	missing-member	T has no property <name>.
+scenes/main_menu/main_menu.pet	19	missing-member	T has no property <name>.
+scenes/main_menu/main_menu.pet	30	missing-member	T has no property <name>.
+scenes/main_menu/select_scenario.pet	16	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	17	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	31	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	36	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	42	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	43	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/main_menu/select_scenario.pet	44	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/main_menu/settings/settings.pet	8	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings.pet	12	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings.pet	16	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings.pet	20	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings.pet	25	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings_audio.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_controls.pet	12	other	Cannot assign a value of type slider_setting.gd as T.
+scenes/main_menu/settings/settings_controls.pet	16	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_controls.pet	17	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings_controls.pet	22	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings_crosshair.pet	85	missing-member	T has no property <name>.
+scenes/main_menu/settings/settings_fps_limit.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_fps_overlay.pet	10	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_video.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_video.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_video.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+scenes/main_menu/settings/settings_world_appareance.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_world_appareance.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_world_appareance.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/settings/settings_world_appareance.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/main_menu/show_version.pet	11	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/target/health_slider/health_slider.pet	8	unwrap	The value may be None (T); check it before calling <name>.
+scenes/target/health_slider/health_slider.pet	9	unwrap	The value may be None (T); check it before calling <name>.
+scenes/target/health_slider/health_slider.pet	12	missing-member	T has no property <name>.
+scenes/target/health_slider/health_slider.pet	13	missing-member	T has no property <name>.
+scenes/target/target.pet	26	slot-unchecked	Parameter <name> needs a type.
+scenes/target/target.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+scenes/target/target.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+scenes/target/target.pet	31	unwrap	The value may be None (T); check it before reading <name>.
+scenes/target/target.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+scenes/target/target.pet	33	missing-member	T has no method <name>.
+scenes/target/target.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+scenes/target/target.pet	55	unwrap	The value may be None (T); check it before calling <name>.

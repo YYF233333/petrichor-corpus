@@ -1,0 +1,279 @@
+file	line	cause	template
+scripts/animations/character_animations.pet	11	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	11	rule	<path>: the root has no node at <name>.
+scripts/animations/character_animations.pet	11	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	11	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	11	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	11	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	12	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	12	rule	<path>: the root has no node at <name>.
+scripts/animations/character_animations.pet	12	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	12	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	12	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	12	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	13	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	13	rule	<path>: the root has no node at <name>.
+scripts/animations/character_animations.pet	13	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	13	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	13	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	13	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	14	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	14	rule	<path>: the root has no node at <name>.
+scripts/animations/character_animations.pet	14	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	14	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	14	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	14	other	<path>: T has no node at <name>.
+scripts/animations/character_animations.pet	45	slot-unchecked	Parameter <name> needs a type.
+scripts/animations/character_animations.pet	52	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/animations/character_animations.pet	59	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/animations/player_animations.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/animations/subclasses/jump_animations.pet	137	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/camera_controller/camera_controller_locked_on_state.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+scripts/camera_controller/camera_controller_locked_on_state.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+scripts/camera_controller/camera_controller_void_state.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+scripts/camera_controller/camera_controller_void_state.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+scripts/components/abilities/enemy_melee_component.pet	19	variant	<name> requires T operands, found Variant and Variant.
+scripts/components/abilities/enemy_melee_component.pet	23	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/abilities/enemy_non_melee_component.pet	15	variant	<name> requires T operands, found Variant and Variant.
+scripts/components/abilities/enemy_non_melee_component.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/abilities/melee_component.pet	65	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/abilities/melee_component.pet	82	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/abilities/melee_component.pet	119	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/abilities/melee_component.pet	135	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/abilities/parry_component.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/components/abilities/parry_component.pet	62	missing-member	T has no property <name>.
+scripts/components/abilities/parry_component.pet	62	unwrap	The value may be None (T); check it before reading <name>.
+scripts/components/abilities/parry_component.pet	66	missing-member	T has no property <name>.
+scripts/components/abilities/parry_component.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+scripts/components/abilities/parry_component.pet	71	missing-member	T has no property <name>.
+scripts/components/combat/interaction/handlers/outcomes_handler.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/combat/interaction/handlers/outcomes_handler.pet	24	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/components/combat/interaction/handlers/outcomes_handler.pet	24	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/components/combat/interaction/handlers/outcomes_handler.pet	42	variant	<name> requires T operands, found T and Variant.
+scripts/components/movement/jump_component.pet	29	missing-member	T has no property <name>.
+scripts/components/movement/jump_component.pet	30	missing-member	T has no property <name>.
+scripts/components/movement/jump_component.pet	49	missing-member	T has no property <name>.
+scripts/components/movement/jump_component.pet	51	missing-member	T has no property <name>.
+scripts/components/movement/jump_component.pet	58	missing-member	T has no property <name>.
+scripts/components/movement/jump_component.pet	62	missing-member	T has no property <name>.
+scripts/components/movement/jump_component.pet	68	missing-member	T has no property <name>.
+scripts/components/movement/jump_component.pet	76	missing-member	T has no property <name>.
+scripts/components/movement/locomotion/locomotion_component.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/movement/locomotion/locomotion_component.pet	47	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/movement/locomotion/locomotion_component.pet	85	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/notice_component/notice_component_suspicious_state.pet	75	variant	<name> requires T operands, found T and Variant.
+scripts/components/notice_component/notice_component_suspicious_state.pet	80	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/rotation/enemy_rotation_component.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/components/rotation/enemy_rotation_component.pet	55	variant	<name> requires T operands, found T and Variant.
+scripts/components/rotation/enemy_rotation_component.pet	88	unwrap	The value may be None (T); check it before reading <name>.
+scripts/components/rotation/enemy_rotation_component.pet	92	unwrap	The value may be None (T); check it before reading <name>.
+scripts/components/utility/hitbox_component.pet	80	other	<name> looks for a value of type T in T, not T.
+scripts/entities/enemy.pet	11	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	11	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	11	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	11	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	16	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	16	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	16	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	16	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	17	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	17	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	17	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	17	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	29	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	29	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	29	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	29	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	30	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	30	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	30	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	30	rule	<path>: the root has no node at <name>.
+scripts/entities/enemy.pet	68	unwrap	The value may be None (T); check it before reading <name>.
+scripts/entities/enemy.pet	94	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/entities/enemy.pet	99	missing-member	T has no property <name>.
+scripts/entities/enemy.pet	139	variant	A condition must be T, found Variant.
+scripts/entities/enemy.pet	175	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	179	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	184	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	188	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	194	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	198	variant	<name> requires T operands, found T and Variant.
+scripts/entities/enemy.pet	209	variant	<name> requires T, found Variant.
+scripts/entities/enemy.pet	216	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	221	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	225	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	229	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemy.pet	265	variant	A condition must be T, found Variant.
+scripts/entities/enemy.pet	275	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/miscellaneous/dizzy_stars.pet	32	missing-member	T has no property <name>.
+scripts/miscellaneous/dizzy_stars.pet	39	missing-member	T has no property <name>.
+scripts/miscellaneous/trail.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+scripts/miscellaneous/trail.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+scripts/miscellaneous/trail.pet	57	unwrap	The value may be None (T); check it before calling <name>.
+scripts/miscellaneous/trail.pet	66	unwrap	The value may be None (T); check it before calling <name>.
+scripts/miscellaneous/trail.pet	67	unwrap	The value may be None (T); check it before calling <name>.
+scripts/miscellaneous/trail.pet	68	unwrap	The value may be None (T); check it before calling <name>.
+scripts/miscellaneous/trail.pet	69	unwrap	The value may be None (T); check it before calling <name>.
+scripts/miscellaneous/trail.pet	71	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player_attack_state.pet	37	other	Cannot pass a value of type T as T.
+scripts/player/player_drink_state.pet	21	other	T are never the same object, since neither class extends the other.
+scripts/projectiles/energy_beam.pet	49	unwrap	The value may be None (T); check it before reading <name>.
+scripts/projectiles/energy_beam.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+scripts/projectiles/small_projectile.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+scripts/projectiles/small_projectile.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+scripts/projectiles/sweep_projectile.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+scripts/systems/enemy_section.pet	8	other	An @onready member needs an initializer.
+scripts/systems/lock_on_system.pet	77	missing-member	T has no property <name>.
+scripts/systems/lock_on_system.pet	187	unwrap	The value may be None (T); check it before reading <name>.
+scripts/user_interface/off_camera_notice_triangle.pet	21	missing-member	T has no property <name>.
+scripts/user_interface/off_camera_notice_triangle.pet	52	missing-member	T has no property <name>.
+scripts/components/combat/backstab_component.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/backstab_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	18	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/character_animations.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/subclasses/movement_animations.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/backstab_component.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/backstab_component.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/backstab_component.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	21	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	22	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	23	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	24	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	27	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	28	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	29	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/dizzy_component.pet	30	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/hit_interaction_handler.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/hit_interaction_handler.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/hit_interaction_handler.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/outcomes_handler.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/outcomes_handler.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/interface/wellbeing_component.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/movement/locomotion/root_motion.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/notice_component/notice_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/notice_component/notice_component.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/notice_component/notice_component.pet	14	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/rotation/enemy_rotation_component.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/rotation/head_rotation_component.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/utility/fade_component.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	14	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/player_animations.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/subclasses/block_animations.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/subclasses/movement_animations.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/abilities/melee_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/abilities/parry_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/movement/dodge_component.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/movement/jump_component.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/movement/jump_component.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/movement/jump_component.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/movement/locomotion/root_motion.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/rotation/head_rotation_component.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/utility/fade_component.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/utility/health_charge_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/entities/player.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/entities/player.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/entities/player.pet	23	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/entities/player.pet	24	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/entities/player.pet	27	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_block_state.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_block_state.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_block_state.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_death_state.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_dizzy_state.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_dizzy_state.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_dizzy_state.pet	14	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_dizzy_state.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_drink_state.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_hit_by_enemy_state.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/player/player_parried_enemy_hit_state.pet	13	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/player/player_parried_enemy_hit_state.pet	14	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/subclasses/block_animations.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/abilities/enemy_melee_component.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/abilities/enemy_non_melee_component.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/abilities/melee_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/abilities/non_melee_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/block_interaction_handler.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/block_interaction_handler.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/block_interaction_handler.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/abilities/enemy_non_melee_component.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/abilities/non_melee_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/subclasses/block_animations.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/abilities/enemy_melee_component.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/abilities/melee_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/abilities/parry_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/block_interaction_handler.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/block_interaction_handler.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/block_interaction_handler.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/combat/interaction/handlers/parry_interaction_handler.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/base_animations.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/animations/subclasses/melee/melee_attack.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/animations/subclasses/melee/melee_attack.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/animations/subclasses/melee/melee_attack.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/abilities/enemy_melee_component.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/components/abilities/melee_component.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/resources/damage_attributes.pet	18	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/resources/damage_attributes.pet	18	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scripts/systems/lock_on_system.pet	94	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+scripts/systems/lock_on_system.pet	100	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+scripts/systems/checkpoint_system.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/systems/lock_on_system.pet	94	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scripts/systems/lock_on_system.pet	100	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.

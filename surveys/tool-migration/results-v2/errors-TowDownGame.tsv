@@ -1,0 +1,200 @@
+file	line	cause	template
+autoload/ConfigUtils.pet	27	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+autoload/ConfigUtils.pet	28	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+autoload/PlayerData.pet	60	rule	Cannot assign a value of type T as T.
+autoload/PlayerData.pet	75	slot-unchecked	Parameter <name> needs a type.
+autoload/PlayerData.pet	107	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/server/LevelServer.pet	130	rule	Cannot assign a value of type T as T.
+autoload/server/LevelServer.pet	131	dictionary-member	T has no member <name>.
+autoload/server/LevelServer.pet	138	signature	Function <name> takes # argument(s), # given.
+autoload/server/RewardServer.pet	37	missing-member	T has no property <name>.
+autoload/server/RewardServer.pet	37	missing-member	T has no property <name>.
+autoload/server/RewardServer.pet	38	missing-member	T has no property <name>.
+game/bullets/Bullet.pet	37	rule	Cannot assign a value of type T as T.
+game/equip/BaseEquip.pet	33	rule	Cannot assign a value of type T as T.
+game/equip/BaseEquip.pet	43	cascade	<decl> has errors (<path>).
+game/equip/BaseEquip.pet	52	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+game/guns/AlienMachine.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/AlienRifle.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/BabyZapZap.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/BaseGun.pet	76	slot-unchecked	Parameter <name> needs a type.
+game/guns/BaseGun.pet	108	other	<name> takes # argument(s); # follow.
+game/guns/BaseGun.pet	157	rule	Cannot assign a value of type T as T.
+game/guns/BoomBoi.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/BoomBoi.pet	45	unwrap	The value may be None (T); check it before reading <name>.
+game/guns/EmpireShotgun.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/GunSprite.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/RebalShotgun.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/ShotgunBlaster.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/Sniper.pet	1	cascade	Base script <decl> has errors (line #).
+game/guns/Uzi.pet	1	cascade	Base script <decl> has errors (line #).
+game/hero/Camera2D.pet	33	slot-unchecked	Parameter <name> needs a type.
+game/hero/Hero.pet	59	missing-member	T has no method <name>.
+game/hero/Hero.pet	106	other	await expects a T, a signal or a call to T.
+game/hero/Hero.pet	109	slot-unchecked	Parameter <name> needs a type.
+game/hero/Hero.pet	152	missing-member	T has no property <name>.
+game/hero/Hero.pet	153	missing-member	T has no method <name>.
+game/hero/Hero.pet	154	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/hero/Hero.pet	164	missing-member	T has no property <name>.
+game/hero/Hero.pet	165	missing-member	T has no method <name>.
+game/hero/Hero.pet	167	slot-unchecked	Parameter <name> needs a type.
+game/map/SnowWorld/MonsterBuilder.pet	48	cascade	<decl> has errors (<path>).
+game/map/SnowWorld/MonsterBuilder.pet	49	cascade	This call returns void and has no value.
+game/map/SnowWorld/MonsterBuilder.pet	61	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+game/map/SnowWorld/SnowWorld.pet	12	missing-member	T has no property <name>.
+game/map/SnowWorld/SnowWorld.pet	36	slot-no-inflow	Parameter <name> needs a type.
+game/map/SnowWorld/SnowWorld.pet	39	slot-no-inflow	Parameter <name> needs a type.
+game/map/mapTown/Town.pet	30	signature	T() passes # argument(s), but func(Variant) takes #.
+game/map/mapTown/Town.pet	49	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+game/map/mapTown/Town.pet	52	cascade	<decl> has errors (<path>).
+game/map/mapTown/Town.pet	54	cascade	<decl> has errors (<path>).
+game/map/mapTown/Town.pet	81	missing-member	T has no method <name>.
+game/map/mapTown/Town.pet	93	missing-member	T has no property <name>.
+game/map/mapTown/Town.pet	98	missing-member	T has no property <name>.
+game/map/mapTown/Town.pet	101	missing-member	T has no property <name>.
+game/map/mapTown/Town.pet	104	missing-member	T has no property <name>.
+game/map/mapTown/Town.pet	107	missing-member	T has no property <name>.
+game/map/mapTown/Town.pet	119	slot-unchecked	Parameter <name> needs a type.
+game/map/mapTown/Town.pet	144	cascade	<decl> has errors (<path>).
+game/map/mapTown/Town.pet	149	slot-no-inflow	Parameter <name> needs a type.
+game/map/mapTown/Town.pet	150	dictionary-member	T has no member <name>.
+game/map/mapTown/Town.pet	155	dictionary-member	T has no member <name>.
+game/monster/BaseMonster.pet	32	slot-unchecked	Parameter <name> needs a type.
+game/monster/BaseMonster.pet	90	other	await expects a T, a signal or a call to T.
+game/monster/BaseMonster.pet	91	missing-member	T has no property <name>.
+game/monster/BaseMonster.pet	94	slot-unchecked	Parameter <name> needs a type.
+game/monster/BaseMonster.pet	100	missing-member	T has no property <name>.
+game/monster/BaseMonster.pet	101	missing-member	T has no method <name>.
+game/monster/BaseMonster.pet	102	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+game/monster/BaseMonster.pet	112	missing-member	T has no property <name>.
+game/monster/BaseMonster.pet	113	missing-member	T has no method <name>.
+game/monster/BaseMonster.pet	124	missing-member	T has no property <name>.
+game/monster/BaseMonster.pet	125	missing-member	T has no method <name>.
+game/monster/BaseMonster.pet	138	slot-no-inflow	Parameter <name> needs a type.
+game/monster/Ghoul/Ghoul.pet	1	cascade	Base script <decl> has errors (line #).
+game/monster/Monster 1/Monster1.pet	1	cascade	Base script <decl> has errors (line #).
+game/monster/Monster 2/Monster2.pet	1	cascade	Base script <decl> has errors (line #).
+game/other/Grenade.pet	23	cascade	<decl> has errors (<path>).
+game/other/Portal.pet	17	missing-member	T has no property <name>.
+game/other/Portal.pet	18	missing-member	T has no property <name>.
+game/other/Portal.pet	27	missing-member	T has no property <name>.
+game/other/Portal.pet	33	missing-member	T has no property <name>.
+game/reward/AlienHelmentReward.pet	1	cascade	Base script <decl> has errors (line #).
+game/reward/AmberStar.pet	1	cascade	Base script <decl> has errors (line #).
+game/reward/AmberStar.pet	21	cascade	<decl> has errors (<path>).
+game/reward/BaseReward.pet	38	slot-no-inflow	Parameter <name> needs a type.
+game/reward/BlueAxe.pet	1	cascade	Base script <decl> has errors (line #).
+game/reward/BlueAxe.pet	3	cascade	<decl> has errors (<path>).
+game/reward/BlueBoots.pet	1	cascade	Base script <decl> has errors (line #).
+game/reward/GoldReward.pet	1	cascade	Base script <decl> has errors (line #).
+game/reward/HeathPack.pet	1	cascade	Base script <decl> has errors (line #).
+game/reward/HpReward.pet	1	cascade	Base script <decl> has errors (line #).
+game/reward/HpReward.pet	4	cascade	<decl> has errors (<path>).
+game/reward/WarningShield.pet	1	cascade	Base script <decl> has errors (line #).
+joystick/virtual_joystick.pet	1	other	<name> is the name of an engine class.
+joystick/virtual_joystick.pet	132	other	This expression has no effect.
+ui/ControlUI.pet	14	cascade	<decl> has errors (<path>).
+ui/GameUI.pet	33	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+ui/GameUI.pet	34	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+ui/GameUI.pet	35	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+ui/GameUI.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+ui/GameUI.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+ui/GameUI.pet	62	slot-unchecked	Parameter <name> needs a type.
+ui/GameUI.pet	62	no-class-name	Parameter <name> needs a type.
+ui/GameUI.pet	74	slot-no-inflow	Parameter <name> needs a type.
+ui/GameUI.pet	87	slot-unchecked	Parameter <name> needs a type.
+ui/GameUI.pet	87	slot-unchecked	Parameter <name> needs a type.
+ui/GameUI.pet	91	missing-member	T has no method <name>.
+ui/GameUI.pet	106	missing-member	T has no method <name>.
+ui/GameUI.pet	124	slot-unchecked	Parameter <name> needs a type.
+ui/GameUI.pet	124	slot-unchecked	Parameter <name> needs a type.
+ui/Inventory.pet	32	signature	T(Variant) passes # argument(s), but func(<error>, <error>) takes #.
+ui/Inventory.pet	33	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+ui/Inventory.pet	62	slot-unchecked	Parameter <name> needs a type.
+ui/Inventory.pet	62	slot-unchecked	Parameter <name> needs a type.
+ui/Inventory.pet	71	null-literal	Cannot pass a value of type None as T.
+ui/Inventory.pet	73	slot-unchecked	Parameter <name> needs a type.
+ui/Inventory.pet	82	slot-unchecked	Parameter <name> needs a type.
+ui/Inventory.pet	101	slot-unchecked	Parameter <name> needs a type.
+ui/Inventory.pet	106	slot-unchecked	Parameter <name> needs a type.
+ui/ModUI.pet	10	rule	<path>: the root has no node at <name>.
+ui/SettingUI.pet	8	cascade	This call returns void and has no value.
+ui/SettingUI.pet	9	cascade	This call returns void and has no value.
+ui/SettingUI.pet	10	cascade	This call returns void and has no value.
+ui/WeaponAmItem.pet	37	signature	Function <name> takes # argument(s), # given.
+ui/WeaponAmItem.pet	41	signature	Function <name> takes # argument(s), # given.
+ui/snow/ChooseUI.pet	16	slot-unchecked	Parameter <name> needs a type.
+ui/snow/EquipTexture.pet	17	slot-no-inflow	Parameter <name> needs a type.
+ui/widgets/AttachmentUIItem.pet	14	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/RewardChoose.pet	9	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+ui/widgets/RewardChoose.pet	22	cascade	<decl> has errors (<path>).
+ui/widgets/RewardChoose.pet	31	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/RewardChoose.pet	40	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/RewardShopItem.pet	14	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/Scoreboard.pet	9	slot-unchecked	<name> needs a type or an initial value.
+ui/widgets/ShopPanel.pet	11	slot-unchecked	<name> needs a type: None does not say which T it is.
+ui/widgets/ShopPanel.pet	26	cascade	<decl> has errors (<path>).
+ui/widgets/ShopPanel.pet	27	signature	T(Variant) passes # argument(s), but func(Variant, T) takes #.
+ui/widgets/ShopPanel.pet	37	signature	T(Variant) passes # argument(s), but func(<error>, <error>) takes #.
+ui/widgets/ShopPanel.pet	38	signature	T(Variant) passes # argument(s), but func(Variant, T) takes #.
+ui/widgets/ShopPanel.pet	74	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/ShopPanel.pet	74	slot-no-inflow	Parameter <name> needs a type.
+ui/widgets/ShopWeaponItem.pet	12	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/ShopWeaponItem.pet	43	signature	Function <name> takes # argument(s), # given.
+ui/widgets/ShopWeaponItem.pet	45	signature	Function <name> takes # argument(s), # given.
+ui/widgets/ShopWeaponItem.pet	49	signature	Function <name> takes # argument(s), # given.
+ui/widgets/ShopWeaponItem.pet	53	signature	Function <name> takes # argument(s), # given.
+ui/widgets/WeaponChoose.pet	23	cascade	<decl> has errors (<path>).
+ui/widgets/WeaponChoose.pet	26	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/WeaponChooseItem.pet	10	slot-unchecked	Parameter <name> needs a type.
+ui/widgets/WeaponListItem.pet	28	other	T.pet has no signal <name>.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/attachments/BaseAttachment.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/bullets/Bullet.pet	14	rule	<path>: the root has no node at <name>.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	25	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	25	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/guns/BaseGun.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/monster/BaseMonster.pet	12	rule	<path>: the root has no node at <name>.
+game/monster/BaseMonster.pet	13	rule	<path>: the root has no node at <name>.
+game/monster/BaseMonster.pet	127	rule	<path>: the root has no node at <name>.
+game/monster/BaseMonster.pet	129	rule	<path>: the root has no node at <name>.
+game/monster/BaseMonster.pet	131	rule	<path>: the root has no node at <name>.
+game/monster/BaseMonster.pet	139	rule	<path>: the root has no node at <name>.
+game/monster/BaseMonster.pet	127	rule	<path> #/T.tscn: the root has no node at <name>.
+game/monster/BaseMonster.pet	139	rule	<path> #/T.tscn: the root has no node at <name>.
+game/monster/BaseMonster.pet	127	rule	<path> #/T.tscn: the root has no node at <name>.
+game/monster/BaseMonster.pet	139	rule	<path> #/T.tscn: the root has no node at <name>.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/reward/BaseReward.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	19	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	21	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/reward/BaseReward.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	18	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	19	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	21	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+game/reward/BaseReward.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

@@ -1,0 +1,391 @@
+file	line	cause	template
+scenes/environment/tower.pet	5	rule	<path>: the root has no node at <name>.
+scenes/environment/tower.pet	6	rule	<path>: the root has no node at <name>.
+scenes/environment/tower.pet	7	rule	<path>: the root has no node at <name>.
+scenes/environment/tower.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/environment/tower.pet	23	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/environment/tower.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/environment/tower.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/player/_player.pet	57	rule	<path>: the root has no node at <name>.
+scenes/player/_player.pet	103	unwrap	The value may be None (T); check it before reading <name>.
+scenes/player/_player.pet	118	dictionary-member	T has no member <name>.
+scenes/player/_player.pet	119	dictionary-member	T has no member <name>.
+scenes/player/_player.pet	148	missing-member	T has no property <name>.
+scenes/player/_player.pet	188	cascade	<decl> has errors (<path>).
+scenes/player/_player.pet	198	cascade	<decl> has errors (<path>).
+scenes/player/_player.pet	208	unwrap	The value may be None (T); check it before calling <name>.
+scenes/player/_player.pet	217	slot-no-inflow	Parameter <name> needs a type.
+scenes/player/_player.pet	344	unwrap	The value may be None (T); check it before calling <name>.
+scenes/player/_player.pet	387	unwrap	The value may be None (T); check it before calling <name>.
+scenes/player/_player.pet	462	other	<path>: <name> leads out of the scene, and no scene instances it.
+scenes/player/_player.pet	488	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/player/_player.pet	493	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/player/_player.pet	498	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/player/_player.pet	518	unwrap	The value may be None (T); check it before calling <name>.
+scenes/projectiles/projectile.pet	4	missing-resource	There is no resource at <path>.
+scenes/projectiles/projectile.pet	5	missing-resource	There is no resource at <path>.
+scenes/projectiles/projectile.pet	8	other	There is no script at <path>, or it cannot be loaded.
+scenes/projectiles/projectile.pet	14	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/projectiles/projectile.pet	36	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/projectiles/projectile.pet	39	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/projectiles/projectile.pet	42	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/projectiles/projectile.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/projectiles/projectile.pet	48	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/projectiles/projectile.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/projectiles/projectile.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/projectiles/projectile.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/projectiles/projectile.pet	57	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/projectiles/projectile.pet	59	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/projectiles/projectile.pet	64	cascade	<decl> has errors (<path>).
+scenes/projectiles/projectile.pet	82	missing-member	T has no method <name>.
+scenes/projectiles/projectile.pet	124	stays-gdscript	T (<path>) cannot be read.
+scenes/startup.pet	31	undeclared	T type <name>.
+scenes/startup.pet	134	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/startup.pet	136	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/startup.pet	210	rule	<path>: the root has no node at <name>.
+scenes/startup.pet	243	rule	<path>: the root has no node at <name>.
+scenes/startup.pet	257	variant	<name> requires T operands, found Variant and T.
+scenes/startup.pet	292	dictionary-member	T has no member <name>.
+scenes/startup.pet	311	missing-member	T has no property <name>.
+scenes/startup.pet	318	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/startup.pet	319	undeclared	T <name> is not declared in the current scope.
+scenes/startup.pet	320	undeclared	T <name> is not declared in the current scope.
+scenes/startup.pet	339	variant	<name> requires T, found Variant.
+scenes/startup.pet	339	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/startup.pet	343	undeclared	T <name> is not declared in the current scope.
+scenes/startup.pet	343	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/startup.pet	346	undeclared	T <name> is not declared in the current scope.
+scenes/startup.pet	351	missing-member	T has no method <name>.
+scenes/startup.pet	357	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/startup.pet	357	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/startup.pet	407	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/startup.pet	433	variant	<name> takes T as argument #; found Variant.
+scenes/startup.pet	479	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/startup.pet	485	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/startup.pet	493	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/ability.pet	4	other	T set or get.
+scripts/actions/ability.pet	5	other	T set or get.
+scripts/actions/action_effect.pet	87	other	T set or get.
+scripts/actions/effect_types/active_action_effect.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/actions/effect_types/active_action_effect.pet	30	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	57	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	58	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	60	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	61	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	62	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	69	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	73	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/active_action_effect.pet	152	slot-unchecked	Parameter <name> needs a type.
+scripts/actions/effect_types/on_hit_damage_effect.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/actions/effect_types/on_hit_damage_effect.pet	45	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/on_hit_damage_effect.pet	55	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/on_hit_damage_effect.pet	59	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/on_hit_damage_effect.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/on_hit_damage_effect.pet	62	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/on_hit_damage_effect.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/on_hit_damage_effect.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/on_hit_damage_effect.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/on_hit_damage_effect.pet	67	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/on_hit_damage_effect.pet	67	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/actions/effect_types/on_hit_damage_effect.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/on_hit_damage_effect.pet	77	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/effect_types/point_and_click_projectile.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/actions/effect_types/point_and_click_projectile.pet	26	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/actions/effect_types/point_and_click_projectile.pet	32	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/point_and_click_projectile.pet	43	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/point_and_click_projectile.pet	55	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/point_and_click_projectile.pet	59	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/point_and_click_projectile.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	62	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	67	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	77	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/effect_types/point_and_click_projectile.pet	91	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/effect_types/point_and_click_projectile.pet	110	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/point_and_click_projectile.pet	136	cascade	<decl> has errors (<path>).
+scripts/actions/effect_types/point_and_click_projectile.pet	198	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+scripts/actions/scalings_builder.pet	12	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	12	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	13	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	39	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	42	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	59	slot-unchecked	Parameter <name> needs a type.
+scripts/actions/scalings_builder.pet	129	slot-no-inflow	Parameter <name> needs a type.
+scripts/actions/scalings_builder.pet	151	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	158	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	160	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	164	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	169	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	171	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	171	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	174	slot-no-inflow	Parameter <name> needs a type.
+scripts/actions/scalings_builder.pet	178	slot-no-inflow	Parameter <name> needs a type.
+scripts/actions/scalings_builder.pet	237	slot-no-inflow	Parameter <name> needs a type.
+scripts/actions/scalings_builder.pet	260	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	260	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	260	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	264	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	264	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	264	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	268	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	268	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	268	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/scalings_builder.pet	272	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	272	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/actions/scalings_builder.pet	272	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/status_effect.pet	5	undeclared	T type <name>.
+scripts/actions/status_effect.pet	6	undeclared	T type <name>.
+scripts/actions/status_effect.pet	9	undeclared	T type <name>.
+scripts/actions/status_effect.pet	9	undeclared	T type <name>.
+scripts/actions/status_effect.pet	18	unwrap	The value may be None (T); check it before taking its method.
+scripts/config_groups/camera_settings.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/config_groups/camera_settings.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/config_groups/camera_settings.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/config_groups/camera_settings.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/config_groups/camera_settings.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/config_groups/camera_settings.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/config_groups/graphics_settings.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/custom_spawners/character_multiplayer_spawner.pet	9	slot-no-inflow	Parameter <name> needs a type.
+scripts/custom_spawners/character_multiplayer_spawner.pet	27	cascade	This call returns void and has no value.
+scripts/custom_spawners/damage_popup_multiplayer_spawner.pet	7	slot-no-inflow	Parameter <name> needs a type.
+scripts/generic/json_helper.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/generic/json_helper.pet	18	rule	is tests classes, not T.
+scripts/generic/json_helper.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/generic/json_helper.pet	72	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/generic/json_helper.pet	85	slot-unchecked	Parameter <name> needs a type.
+scripts/generic/json_helper.pet	89	variant	Cannot return a value of type Variant as Object. Convert it first with v as Object, or narrow it with `T`.
+scripts/generic/json_helper.pet	92	slot-unchecked	Parameter <name> needs a type.
+scripts/generic/json_helper.pet	131	slot-unchecked	Parameter <name> needs a type.
+scripts/generic/json_helper.pet	159	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/generic/stat_collection.pet	368	other	clamp() takes numbers or vectors, not T. A direct call of clamp() calls the utility function; call the method as self.clamp().
+scripts/map/features/player_spawner_feature.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/map/features/player_spawner_feature.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/map/features/player_spawner_feature.pet	47	rule	A value of type T is never None.
+scripts/map/features/player_spawner_feature.pet	51	missing-member	T has no property <name>.
+scripts/map/features/unit_spawner_feature.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/map/features/unit_spawner_feature.pet	49	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/map/features/unit_spawner_feature.pet	56	undeclared	T <name> is not declared in the current scope.
+scripts/map/features/unit_spawner_feature.pet	66	cascade	<decl> has errors (<path>).
+scripts/map/features/unit_spawner_feature.pet	69	cascade	<decl> has errors (<path>).
+scripts/map/features/unit_spawner_feature.pet	72	cascade	<decl> has errors (<path>).
+scripts/map/features/unit_spawner_feature.pet	80	rule	A value of type T is never None.
+scripts/map/features/unit_spawner_feature.pet	176	rule	A value of type T is never None.
+scripts/map/features/unit_spawner_feature.pet	184	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/map/features/unit_spawner_feature.pet	189	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/map/features/unit_spawner_feature.pet	190	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/map/map.pet	53	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	54	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	55	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	56	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	58	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	59	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	59	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	64	other	$T is typed from the scenes that use this script, and no scene does.
+scripts/map/map.pet	66	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	95	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+scripts/map/map.pet	103	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	136	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	166	unwrap	The value may be None (T); check it before reading <name>.
+scripts/map/map.pet	180	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	183	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	186	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	198	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/map/map.pet	198	unwrap	The value may be None (T); check it before reading <name>.
+scripts/map/map.pet	199	variant	Cannot pass a value of type T as T.
+scripts/map/map.pet	215	slot-no-inflow	Parameter <name> needs a type.
+scripts/map/map.pet	219	cascade	This call returns void and has no value.
+scripts/map/map.pet	237	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/map/map.pet	268	cascade	This call returns void and has no value.
+scripts/map/map.pet	274	cascade	This call returns void and has no value.
+scripts/map/map.pet	301	slot-no-inflow	Parameter <name> needs a type.
+scripts/map/map.pet	302	cascade	This call returns void and has no value.
+scripts/map/map.pet	334	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/map/map.pet	338	missing-member	T has no property <name>.
+scripts/map/map.pet	340	missing-member	T has no property <name>.
+scripts/map/map.pet	340	missing-member	T has no method <name>.
+scripts/map/map.pet	345	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map.pet	350	variant	<name> requires T, found T.
+scripts/map/map.pet	352	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/map/map.pet	354	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/map/map_feature.pet	21	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/map/map_feature.pet	58	rule	A value of type T is never None.
+scripts/registries/classes/cc_type.pet	4	undeclared	T type <name>.
+scripts/registries/classes/cc_type.pet	6	undeclared	T type <name>.
+scripts/registries/classes/cc_type.pet	9	undeclared	T type <name>.
+scripts/registries/classes/cc_type.pet	9	undeclared	T type <name>.
+scripts/registries/classes/cc_type.pet	16	cascade	<decl> has errors (<path>).
+scripts/registries/classes/item.pet	15	undeclared	T type <name>.
+scripts/registries/classes/item.pet	16	undeclared	T type <name>.
+scripts/registries/classes/item.pet	27	cascade	<decl> has errors (<path>).
+scripts/registries/classes/item.pet	36	undeclared	T type <name>.
+scripts/registries/classes/item.pet	92	undeclared	T type <name>.
+scripts/registries/classes/item.pet	94	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/item.pet	98	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/item.pet	147	rule	A value of type T is never None.
+scripts/registries/classes/item.pet	169	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/classes/item.pet	170	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/registries/classes/item.pet	171	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/registries/classes/item.pet	212	undeclared	T type <name>.
+scripts/registries/classes/item.pet	213	undeclared	T type <name>.
+scripts/registries/classes/structure_color_theme.pet	6	other	T set or get.
+scripts/registries/classes/unit_data.pet	24	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	25	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	26	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	51	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	55	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	59	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	61	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/registries/classes/unit_data.pet	64	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	68	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	71	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	75	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	84	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	86	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	89	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	93	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	100	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	102	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	105	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	115	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	130	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	137	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	145	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	158	cascade	<decl> has errors (<path>).
+scripts/registries/classes/unit_data.pet	159	cascade	<decl> has errors (<path>).
+scripts/registries/classes/unit_data.pet	163	cascade	<decl> has errors (<path>).
+scripts/registries/classes/unit_data.pet	166	cascade	<decl> has errors (<path>).
+scripts/registries/classes/unit_data.pet	167	cascade	<decl> has errors (<path>).
+scripts/registries/classes/unit_data.pet	175	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	182	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	187	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	191	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	194	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	198	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	199	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	201	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	206	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	207	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	209	undeclared	T <name> is not declared in the current scope.
+scripts/registries/classes/unit_data.pet	238	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	240	missing-member	T has no method <name>.
+scripts/registries/classes/unit_data.pet	243	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	282	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/classes/unit_data.pet	308	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/classes/unit_data.pet	312	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	313	undeclared	T type <name>.
+scripts/registries/classes/unit_data.pet	314	undeclared	T type <name>.
+scripts/registries/registry_manager.pet	40	slot-no-inflow	An empty array needs a declared type, for example var a: T = [].
+scripts/registries/registry_manager.pet	41	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_manager.pet	43	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_manager.pet	59	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_manager.pet	60	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_manager.pet	63	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_manager.pet	76	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/registries/registry_manager.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/registries/registry_manager.pet	81	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_manager.pet	94	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/registries/registry_manager.pet	95	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/registries/registry_types/cc_types_registry.pet	24	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_types/cc_types_registry.pet	25	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_types/cc_types_registry.pet	31	cascade	<decl> has errors (<path>).
+scripts/registries/registry_types/cc_types_registry.pet	67	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/registries/registry_types/cc_types_registry.pet	91	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_types/cc_types_registry.pet	99	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_types/cc_types_registry.pet	119	cascade	<decl> has errors (<path>).
+scripts/registries/registry_types/item_registry.pet	29	variant	A condition must be T, found Variant.
+scripts/registries/registry_types/item_registry.pet	30	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/registries/registry_types/item_registry.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/registries/registry_types/item_registry.pet	63	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/registries/registry_types/item_registry.pet	73	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_types/item_registry.pet	83	undeclared	T <name> is not declared in the current scope.
+scripts/registries/registry_types/item_registry.pet	132	cascade	<decl> has errors (<path>).
+scripts/registries/registry_types/structure_theme_registry.pet	37	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_types/structure_theme_registry.pet	38	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_types/structure_theme_registry.pet	39	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_types/structure_theme_registry.pet	41	other	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/registry_types/structure_theme_registry.pet	49	cascade	<decl> has errors (<path>).
+scripts/registries/registry_types/unit_registry.pet	21	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_types/unit_registry.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_types/unit_registry.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/registries/registry_types/unit_registry.pet	25	other	<name> returns void. Declare its return type, for example -> T.
+scripts/registries/registry_types/unit_registry.pet	29	cascade	This call returns void and has no value.
+scripts/states/_state_machine.pet	18	signature	T() passes # argument(s), but func(T, Variant = ...) takes # to #.
+scripts/states/_state_machine.pet	21	unwrap	The value may be None (T); check it before calling <name>.
+scripts/states/_state_machine.pet	37	cascade	<decl> has errors (<path>).
+scripts/states/_state_machine.pet	47	unwrap	The value may be None (T); check it before indexing it.
+scripts/states/_state_machine.pet	47	unwrap	The value may be None (T); check it before indexing it.
+scripts/states/_state_machine.pet	61	cascade	<decl> has errors (<path>).
+scripts/states/_state_machine.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/states/_state_machine.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/states/state.pet	7	slot-unchecked	Parameter <name> needs a type.
+scripts/states/state.pet	15	slot-unchecked	Parameter <name> needs a type.
+scripts/states/state.pet	25	slot-unchecked	Parameter <name> needs a type.
+scripts/states/state_types/unit_ability_cast.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/states/state_types/unit_ability_cast.pet	8	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_ability_cast.pet	23	variant	as only converts objects, not T.
+scripts/states/state_types/unit_ability_cast.pet	32	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_ability_cast.pet	86	other	The override narrows its base parameter type.
+scripts/states/state_types/unit_ability_cast.pet	90	other	The override narrows its base parameter type.
+scripts/states/state_types/unit_auto_attack.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/states/state_types/unit_auto_attack.pet	9	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_auto_attack.pet	15	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_auto_attack.pet	38	other	The override narrows its base parameter type.
+scripts/states/state_types/unit_auto_attack.pet	42	other	The override narrows its base parameter type.
+scripts/states/state_types/unit_auto_attack.pet	62	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_idle.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/states/state_types/unit_idle.pet	5	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_idle.pet	6	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_move.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/states/state_types/unit_move.pet	5	cascade	<decl> has errors (<path>).
+scripts/states/state_types/unit_move.pet	9	other	The override narrows its base parameter type.
+scripts/states/state_types/unit_move.pet	17	cascade	<decl> has errors (<path>).
+scripts/unit_types/npc_controller.pet	33	downcast	T(T) passes T as argument #, which func(T) does not take.
+scripts/unit_types/npc_controller.pet	48	downcast	T(T) passes T as argument #, which func(T) does not take.
+scripts/unit_types/unit.pet	262	missing-member	T has no property <name>.
+scripts/unit_types/unit.pet	264	missing-member	T has no property <name>.
+scripts/unit_types/unit.pet	286	missing-member	T has no property <name>.
+scripts/unit_types/unit.pet	295	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/unit_types/unit.pet	296	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/unit_types/unit.pet	308	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+scripts/unit_types/unit.pet	314	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+scripts/unit_types/unit.pet	341	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+scripts/unit_types/unit.pet	381	slot-unchecked	Parameter <name> needs a type.
+scripts/unit_types/unit.pet	532	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/unit_types/unit.pet	569	unwrap	The value may be None (T); check it before calling <name>.
+scripts/unit_types/unit.pet	587	unwrap	The value may be None (T); check it before reading <name>.
+scripts/unit_types/unit.pet	750	other	$T is typed from the scenes that use this script, and no scene does.
+scripts/unit_types/unit.pet	763	other	$T is typed from the scenes that use this script, and no scene does.
+scripts/unit_types/unit.pet	768	other	$T is typed from the scenes that use this script, and no scene does.
+scripts/unit_types/unit.pet	773	other	$T is typed from the scenes that use this script, and no scene does.
+ui/game_ui.pet	47	undeclared	T <name> is not declared in the current scope.
+ui/game_ui.pet	111	cascade	<decl> has errors (<path>).
+ui/game_ui.pet	111	undeclared	T type <name>.
+ui/game_ui.pet	129	cascade	<decl> has errors (<path>).
+ui/game_ui.pet	129	undeclared	T type <name>.
+ui/game_ui.pet	157	cascade	<decl> has errors (<path>).
+ui/game_ui.pet	157	undeclared	T type <name>.
+ui/game_ui.pet	167	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+ui/game_ui.pet	169	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/game_ui.pet	177	cascade	<decl> has errors (<path>).
+ui/game_ui.pet	177	undeclared	T type <name>.
+ui/game_ui.pet	212	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+ui/game_ui.pet	219	undeclared	T type <name>.
+ui/game_ui.pet	220	undeclared	T <name> is not declared in the current scope.
+ui/game_ui.pet	284	missing-member	T has no property <name>.
+ui/game_ui.pet	288	missing-member	T has no property <name>.
+ui/game_ui.pet	316	unwrap	The value may be None (T); check it before calling <name>.
+ui/game_ui.pet	325	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ui/match_timer.pet	9	other	<path>: get_node(<name>) leads out of the scene, and no scene instances it.
+ui/match_timer.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+ui/shops/item_shop.pet	75	cascade	<decl> has errors (<path>).
+ui/shops/item_shop.pet	76	undeclared	T <name> is not declared in the current scope.
+ui/shops/item_shop.pet	82	cascade	<decl> has errors (<path>).
+ui/shops/item_shop.pet	93	cascade	<decl> has errors (<path>).
+ui/player_stats/player_stat_interface.pet	3	other	<path>: <name> leads out of the scene, and no scene instances it.
+ui/player_stats/player_stat_interface.pet	4	other	<path>: <name> leads out of the scene, and no scene instances it.

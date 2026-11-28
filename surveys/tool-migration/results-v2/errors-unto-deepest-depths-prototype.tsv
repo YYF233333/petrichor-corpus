@@ -1,0 +1,49 @@
+file	line	cause	template
+src/battle/nodes/units/components/abilities_db.pet	9	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	13	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	19	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	20	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	26	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	27	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	29	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	29	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/components/abilities_db.pet	29	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/units.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/battle/nodes/units/units.pet	27	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/battle/nodes/units/units.pet	38	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/units.pet	48	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/units.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/battle/nodes/units/units.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+src/battle/nodes/units/units.pet	53	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/units.pet	53	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/units.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/battle/nodes/units/units.pet	67	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/units.pet	69	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/battle/nodes/units/units.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/battle/nodes/units/units.pet	94	missing-member	T has no property <name>.
+src/global/navigation.pet	17	variant	A condition must be T, found Variant.
+src/global/navigation.pet	35	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+src/global/navigation.pet	47	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/global/navigation.pet	48	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/global/navigation.pet	50	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/global/navigation.pet	51	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/maps/highlights/cell_highlights.pet	3	missing-resource	There is no resource at <path>.
+src/maps/highlights/cell_highlights.pet	4	missing-resource	There is no resource at <path>.
+src/maps/highlights/cell_highlights.pet	5	missing-resource	There is no resource at <path>.
+src/maps/highlights/cell_highlights.pet	15	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+src/maps/highlights/cell_highlights.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/maps/highlights/cell_highlights.pet	27	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/maps/highlights/cell_highlights.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/maps/highlights/cell_highlights.pet	36	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/maps/highlights/cell_highlights.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/unit/type_components/mage/mage_attack_flame_generator.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/unit/unit.pet	64	other	This expression has no effect.
+src/unit/unit.pet	69	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/unit/unit.pet	72	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/unit/unit.pet	74	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.

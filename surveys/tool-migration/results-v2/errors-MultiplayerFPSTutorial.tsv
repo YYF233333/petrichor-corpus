@@ -1,0 +1,5 @@
+file	line	cause	template
+Player.pet	7	rule	<path>: the root has no node at <name>.
+Player.pet	40	object-none	The value may be None (T); check it before reading <name>.
+Player.pet	40	object-none	The value may be None (T); check it before calling <name>.
+world.pet	52	slot-unchecked	Parameter <name> needs a type.

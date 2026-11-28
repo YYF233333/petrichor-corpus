@@ -1,0 +1,43 @@
+file	line	cause	template
+autoloads/camera_mode.pet	56	missing-member	T has no method <name>.
+autoloads/camera_mode.pet	69	missing-member	T has no method <name>.
+enemies/bee_bot/bee_root.pet	3	other	T of type T cannot be indexed.
+enemies/bee_bot/bee_root.pet	19	rule	<path>: the root has no node at <name>.
+enemies/bee_bot/bee_root.pet	20	rule	<path>: the root has no node at <name>.
+enemies/bee_bot/bee_root.pet	21	rule	<path>: the root has no node at <name>.
+enemies/beetle_bot/beetlebot_skin.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+enemies/beetle_bot/beetlebot_skin.pet	12	rule	<path>: the root has no node at <name>.
+enemies/smoke_puff/smoke_puff.pet	10	missing-member	T has no method <name>.
+level/mushroom/jumping_pad.pet	4	other	<path>: no node has the unique name %mushroom.
+level/mushroom/jumping_pad.pet	4	other	<path>: no node has the unique name %mushroom.
+level/mushroom/jumping_pad.pet	4	other	<path>: no node has the unique name %mushroom.
+level/mushroom/jumping_pad.pet	4	other	<path>: no node has the unique name %mushroom.
+menu/menu.pet	13	other	An @onready member needs an initializer.
+menu/menu.pet	71	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+player/bullet.pet	41	missing-member	T has no method <name>.
+player/camera_controller.pet	32	missing-member	T has no property <name>.
+player/camera_controller.pet	33	missing-member	T has no property <name>.
+player/camera_controller.pet	55	unwrap	The value may be None (T); check it before reading <name>.
+player/coin/coin.pet	59	unwrap	The value may be None (T); check it before calling <name>.
+player/gdbot/gdbot_face.pet	12	missing-resource	There is no resource at <path>.
+player/gdbot/gdbot_face.pet	13	missing-resource	There is no resource at <path>.
+player/gdbot/gdbot_face.pet	26	setter-parameter	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+player/gdbot/gdbot_face.pet	58	setter-parameter	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+player/gdbot/gdbot_skin.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+player/gdbot/gdbot_skin.pet	68	cascade	<decl> has errors (<path>).
+player/grenade.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+player/grenade.pet	44	missing-member	T has no method <name>.
+player/grenade_launcher.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+player/grenade_launcher.pet	42	unwrap	The value may be None (T); check it before calling <name>.
+player/grenade_launcher.pet	64	missing-member	Object has no method <name>.
+player/grenade_launcher.pet	67	object-none	The value may be None (T); check it before reading <name>.
+player/grenade_visuals/grenade/grenade.pet	6	rule	<path>: the root has no node at <name>.
+player/melee_attack_area.pet	25	missing-member	T has no method <name>.
+player/player.pet	87	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+player/player.pet	133	other	<name> of T is not pub.
+player/player.pet	133	missing-member	T has no property <name>.
+player/player.pet	138	other	<name> of T is not pub.
+player/player.pet	138	missing-member	T has no property <name>.
+player/player.pet	232	rule	The values have types T, which have no common type; declare the type.
+player/weapons_ui/weapons_ui.pet	4	other	<path>: no node has the unique name %T.
+player/weapons_ui/weapons_ui.pet	5	other	<path>: no node has the unique name %T.

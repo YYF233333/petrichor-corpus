@@ -1,0 +1,255 @@
+file	line	cause	template
+autoload/object_registry.pet	7	other	An @onready member needs an initializer.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_2d_agent.pet	24	setter-await	await requires an async function and cannot appear in an initializer.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_2d_agent.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_2d_agent.pet	67	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_2d_agent.pet	86	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_2d_agent.pet	99	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_2d_agent.pet	117	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_2d_agent.pet	127	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_3d_agent.pet	24	setter-await	await requires an async function and cannot appear in an initializer.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_3d_agent.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_3d_agent.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_3d_agent.pet	84	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_3d_agent.pet	100	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_3d_agent.pet	118	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_character_body_3d_agent.pet	128	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_2d_agent.pet	16	setter-await	await requires an async function and cannot appear in an initializer.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_2d_agent.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_2d_agent.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_2d_agent.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_3d_agent.pet	15	setter-await	await requires an async function and cannot appear in an initializer.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_3d_agent.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_3d_agent.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/agents/gsai_rigid_body_3d_agent.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/behaviors/gsai_blend.pet	41	dictionary-member	T has no member <name>.
+libraries/godot-steering-ai-framework/behaviors/gsai_blend.pet	43	dictionary-member	T has no member <name>.
+libraries/godot-steering-ai-framework/behaviors/gsai_follow_path.pet	19	null-literal	Cannot pass a value of type None as T.
+libraries/godot-steering-ai-framework/behaviors/gsai_look_where_you_go.pet	9	null-literal	Cannot pass a value of type None as T.
+libraries/godot-steering-ai-framework/gsai_path.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	57	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	93	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	105	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	110	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+libraries/godot-steering-ai-framework/gsai_path.pet	119	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+libraries/godot-steering-ai-framework/proximities/gsai_infinite_proximity.pet	24	variant	A condition must be T, found Variant.
+libraries/godot-steering-ai-framework/proximities/gsai_radius_proximity.pet	44	variant	A condition must be T, found Variant.
+libraries/godot-steering-ai-framework/proximities/gsai_radius_proximity.pet	55	variant	A condition must be T, found Variant.
+ships/enemies/pirate/pirate_ship.pet	38	setter-await	await requires an async function and cannot appear in an initializer.
+ships/enemies/pirate/pirate_ship.pet	70	other	T(T) passes T as argument #, which func(T) does not take.
+ships/enemies/pirate/pirate_ship.pet	71	downcast	T(T) passes T as argument #, which func(T) does not take.
+ships/enemies/pirate/pirate_ship.pet	73	downcast	T(T) passes T as argument #, which func(T) does not take.
+ships/enemies/pirate/pirate_ship.pet	79	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ships/enemies/pirate/pirate_ship.pet	82	missing-member	T has no property <name>.
+ships/enemies/pirate/pirate_ship.pet	97	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ships/enemies/pirate/pirate_ship.pet	106	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ships/enemies/pirate/pirate_ship.pet	116	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ships/enemies/pirate/pirate_ship.pet	123	missing-member	T has no property <name>.
+ships/enemies/pirate/pirate_ship.pet	149	missing-member	T has no property <name>.
+ships/enemies/pirate/states/attack.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	23	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	40	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+ships/enemies/pirate/states/attack.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	62	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/attack.pet	71	missing-member	T has no method <name>.
+ships/enemies/pirate/states/attack.pet	76	missing-member	T has no method <name>.
+ships/enemies/pirate/states/patrol.pet	20	other	An @onready member needs an initializer.
+ships/enemies/pirate/states/patrol.pet	21	other	An @onready member needs an initializer.
+ships/enemies/pirate/states/patrol.pet	30	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+ships/enemies/pirate/states/patrol.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	80	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	81	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	84	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	87	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	92	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	94	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	103	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	106	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	108	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	108	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	110	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/patrol.pet	121	missing-member	T has no method <name>.
+ships/enemies/pirate/states/patrol.pet	126	missing-member	T has no method <name>.
+ships/enemies/pirate/states/patrol.pet	131	missing-member	T has no property <name>.
+ships/enemies/pirate/states/patrol.pet	132	missing-member	T has no method <name>.
+ships/enemies/pirate/states/rest.pet	17	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/rest.pet	20	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+ships/enemies/pirate/states/rest.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/rest.pet	45	missing-member	T has no method <name>.
+ships/enemies/pirate/states/rest.pet	50	missing-member	T has no method <name>.
+ships/enemies/pirate/states/rest.pet	54	missing-member	T has no property <name>.
+ships/enemies/pirate/states/rest.pet	55	missing-member	T has no method <name>.
+ships/enemies/pirate/states/spawn.pet	12	cascade	<decl> has errors (<path>).
+ships/enemies/pirate/states/spawn.pet	20	signature	T(T) passes # argument(s), but func(T) takes #.
+ships/enemies/pirate/states/spawn.pet	43	missing-member	T has no method <name>.
+ships/enemies/pirate/states/spawn.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	50	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	53	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	56	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	66	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	73	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	76	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	78	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	78	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	80	unwrap	The value may be None (T); check it before reading <name>.
+ships/enemies/pirate/states/spawn.pet	93	missing-member	T has no method <name>.
+ships/enemies/pirate/states/spawn.pet	98	missing-member	T has no method <name>.
+ships/enemies/pirate/states/spawn.pet	105	missing-member	T has no method <name>.
+ships/guns/gun.pet	14	missing-member	T has no method <name>.
+ships/guns/gun.pet	15	missing-member	T has no method <name>.
+ships/guns/gun.pet	19	rule	An empty array needs a declared type, for example var a: T = [].
+ships/guns/gun.pet	26	missing-member	T has no method <name>.
+ships/guns/gun.pet	34	missing-member	T has no method <name>.
+ships/guns/gun.pet	37	missing-member	T has no method <name>.
+ships/guns/projectiles/projectile.pet	10	missing-resource	There is no resource at <path>.
+ships/guns/projectiles/projectile.pet	11	missing-resource	There is no resource at <path>.
+ships/guns/projectiles/projectile.pet	12	missing-resource	There is no resource at <path>.
+ships/guns/projectiles/projectile.pet	13	missing-resource	There is no resource at <path>.
+ships/guns/projectiles/projectile.pet	14	missing-resource	There is no resource at <path>.
+ships/guns/projectiles/projectile.pet	15	missing-resource	There is no resource at <path>.
+ships/guns/projectiles/projectile.pet	26	other	An @onready member needs an initializer.
+ships/guns/projectiles/projectile.pet	86	unwrap	The value may be None (T); check it before calling <name>.
+ships/player/animated_bar.pet	6	other	An @onready member needs an initializer.
+ships/player/cargo.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+ships/player/cargo.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+ships/player/cargo.pet	59	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+ships/player/player_camera.pet	23	other	An @onready member needs an initializer.
+ships/player/player_camera.pet	58	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+ships/player/player_camera.pet	58	slot-no-inflow	Parameter <name> needs a type.
+ships/player/player_gun.pet	12	rule	An empty array needs a declared type, for example var a: T = [].
+ships/player/player_ship.pet	20	cascade	<decl> has errors (<path>).
+ships/player/player_ship.pet	31	missing-member	T has no method <name>.
+ships/player/player_ship.pet	32	other	T(T) passes T as argument #, which func(T) does not take.
+ships/player/player_ship.pet	34	missing-member	T has no property <name>.
+ships/player/player_ship.pet	65	missing-member	T has no property <name>.
+ships/player/player_ship.pet	71	missing-member	T has no method <name>.
+ships/player/player_ship.pet	73	missing-member	T has no method <name>.
+ships/player/player_ship.pet	80	missing-member	T has no method <name>.
+ships/player/player_ship.pet	83	missing-member	T has no method <name>.
+ships/player/player_ship.pet	84	missing-member	T has no method <name>.
+ships/player/player_ship_ui.pet	3	other	$T is typed from the scenes that use this script, and no scene does.
+ships/player/player_ship_ui.pet	4	other	$T is typed from the scenes that use this script, and no scene does.
+ships/player/player_ship_ui.pet	7	slot-no-inflow	Parameter <name> needs a type.
+ships/player/player_ship_ui.pet	7	slot-no-inflow	Parameter <name> needs a type.
+ships/player/states/dock.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/dock.pet	54	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+ships/player/states/dock.pet	87	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/dock.pet	90	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/dock.pet	99	object-none	The value may be None (T); check it before reading <name>.
+ships/player/states/dock.pet	101	object-none	The value may be None (T); check it before reading <name>.
+ships/player/states/dock.pet	103	unwrap	The value may be None (T); check it before calling <name>.
+ships/player/states/dock.pet	119	unwrap	The value may be None (T); check it before calling <name>.
+ships/player/states/dock.pet	120	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/dock.pet	122	missing-member	T has no method <name>.
+ships/player/states/dock.pet	127	missing-member	T has no method <name>.
+ships/player/states/move.pet	22	setter-await	await requires an async function and cannot appear in an initializer.
+ships/player/states/move.pet	29	missing-member	T has no method <name>.
+ships/player/states/move.pet	30	missing-member	T has no method <name>.
+ships/player/states/move.pet	31	missing-member	T has no method <name>.
+ships/player/states/move.pet	32	missing-member	T has no method <name>.
+ships/player/states/move.pet	59	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ships/player/states/move.pet	63	missing-member	T has no method <name>.
+ships/player/states/move.pet	67	missing-member	T has no property <name>.
+ships/player/states/move.pet	74	missing-member	T has no method <name>.
+ships/player/states/precision.pet	20	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	25	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+ships/player/states/precision.pet	28	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	56	missing-member	T has no method <name>.
+ships/player/states/precision.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/precision.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/travel.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/travel.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/travel.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/travel.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/travel.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/states/travel.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+ships/player/vfx.pet	20	missing-member	T has no property <name>.
+ships/player/vfx.pet	21	missing-member	T has no property <name>.
+ships/player/vfx.pet	22	missing-member	T has no method <name>.
+ships/player/vfx.pet	28	missing-member	T has no property <name>.
+ships/player/vfx.pet	29	missing-member	T has no property <name>.
+ships/player/vfx.pet	30	missing-member	T has no method <name>.
+ships/stats.pet	28	variant	The keys of T are T, not Variant.
+ships/stats.pet	46	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ships/stats.pet	54	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ships/stats.pet	61	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ships/stats.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+ships/stats.pet	73	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+ships/stats.pet	75	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ships/stats.pet	84	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+ships/stats.pet	101	dictionary-member	T has no member <name>.
+ships/stats.pet	101	dictionary-member	T has no member <name>.
+ships/stats.pet	103	dictionary-member	T has no member <name>.
+ships/stats.pet	105	dictionary-member	T has no member <name>.
+ships/stats.pet	107	dictionary-member	T has no member <name>.
+ships/stats.pet	107	dictionary-member	T has no member <name>.
+ui/cargo_progress.pet	10	other	An @onready member needs an initializer.
+ui/cargo_progress.pet	20	downcast	T(T) passes T as argument #, which func(T) does not take.
+ui/hud/shield_bar.pet	8	other	An @onready member needs an initializer.
+ui/hud/shield_bar.pet	13	missing-member	T has no property <name>.
+ui/hud/shield_bar.pet	14	missing-member	T has no method <name>.
+ui/hud/shield_bar.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+ui/hud/shield_bar.pet	15	missing-member	T has no property <name>.
+ui/menus/upgrades/upgrade_menu.pet	24	missing-member	T has no property <name>.
+ui/menus/upgrades/upgrade_menu.pet	33	missing-member	T has no method <name>.
+ui/menus/upgrades/upgrade_menu.pet	44	missing-member	T has no method <name>.
+ui/menus/upgrades/upgrade_menu.pet	45	missing-member	T has no property <name>.
+ui/minimap/map_display.pet	6	missing-resource	There is no resource at <path>.
+ui/minimap/map_display.pet	7	missing-resource	There is no resource at <path>.
+ui/minimap/map_view.pet	30	missing-member	T has no property <name>.
+ui/minimap/map_view.pet	31	missing-member	T has no property <name>.
+vfx/explosion/explosion.pet	4	missing-resource	There is no resource at <path>.
+vfx/explosion/explosion.pet	5	missing-resource	There is no resource at <path>.
+vfx/explosion/explosion.pet	6	missing-resource	There is no resource at <path>.
+vfx/explosion/explosion.pet	7	missing-resource	There is no resource at <path>.
+vfx/explosion/explosion.pet	24	missing-member	T has no property <name>.
+vfx/laser_beam/laser_beam.pet	11	other	An @onready member needs an initializer.
+vfx/laser_beam/laser_beam.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+vfx/laser_beam/laser_beam.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+world/docking_point/asteroid.pet	4	cascade	Base script <decl> has errors (line #).
+world/docking_point/docking_point.pet	24	other	An @onready member needs an initializer.
+world/docking_point/docking_point.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+world/docking_point/docking_point.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+world/docking_point/docking_point.pet	65	missing-member	T has no property <name>.
+world/docking_point/docking_point.pet	85	missing-member	T has no property <name>.
+world/docking_point/docking_point.pet	87	missing-member	T has no property <name>.
+world/docking_point/station.pet	4	cascade	Base script <decl> has errors (line #).
+world/game_world.pet	54	missing-member	T has no property <name>.
+world/game_world.pet	56	missing-member	T has no property <name>.
+world/game_world.pet	58	missing-member	T has no property <name>.
+world/spawners/asteroid_cluster.pet	36	missing-member	T has no property <name>.
+world/spawners/asteroid_spawner.pet	38	missing-member	T has no property <name>.
+world/spawners/asteroid_spawner.pet	52	missing-member	T has no property <name>.
+ui/minimap/map_icon.pet	5	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+common/looping_audio_stream_player_2d.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+common/looping_audio_stream_player_2d.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+common/looping_audio_stream_player_2d.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/minimap/map_icon.pet	5	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+common/looping_audio_stream_player_2d.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+common/looping_audio_stream_player_2d.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+common/looping_audio_stream_player_2d.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/menus/sounds/menu_sound_player.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/menus/sounds/menu_sound_player.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/menus/sounds/menu_sound_player.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/menus/sounds/menu_sound_player.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/menus/sounds/menu_sound_player.pet	8	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/minimap/map_icon.pet	5	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+ui/minimap/map_icon.pet	5	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

@@ -1,0 +1,4 @@
+file	line	cause	template
+Player/Head.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+Player/MovementController.pet	14	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Sprint.pet	8	missing-member	T has no property <name>.

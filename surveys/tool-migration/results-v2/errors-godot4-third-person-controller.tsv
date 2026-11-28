@@ -1,0 +1,61 @@
+file	line	cause	template
+player/Controls.pet	53	cascade	This call returns void and has no value.
+player/MobileControls.pet	22	slot-unchecked	An empty dictionary needs a declared type, for example var d: T = {}.
+player/MobileControls.pet	28	other	T has no signal <name>.
+player/MobileControls.pet	60	cascade	This call returns void and has no value.
+player/MobileControls.pet	74	missing-member	T has no property <name>.
+player/MobileControls.pet	79	missing-member	T has no property <name>.
+player/MobileControls.pet	79	missing-member	T has no property <name>.
+player/MobileControls.pet	86	missing-member	T has no property <name>.
+player/MobileControls.pet	86	unwrap	The value may be None (T); check it before reading <name>.
+player/MobileControls.pet	87	missing-member	T has no property <name>.
+player/MobileControls.pet	87	unwrap	The value may be None (T); check it before reading <name>.
+player/MobileControls.pet	88	unwrap	The value may be None (T); check it before reading <name>.
+player/MobileControls.pet	88	unwrap	The value may be None (T); check it before reading <name>.
+player/MobileControls.pet	112	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+player/MobileControls.pet	112	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+player/states/Crouching.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Crouching.pet	10	cascade	<decl> has errors (<path>).
+player/states/Crouching.pet	13	cascade	<decl> has errors (<path>).
+player/states/Crouching.pet	16	cascade	<decl> has errors (<path>).
+player/states/Dashing.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Dashing.pet	31	cascade	<decl> has errors (<path>).
+player/states/Diving.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Diving.pet	16	cascade	<decl> has errors (<path>).
+player/states/Falling.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/InAir.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/InAir.pet	27	variant	<name> requires T operands, found T and Variant.
+player/states/InAir.pet	28	cascade	<decl> has errors (<path>).
+player/states/InAir.pet	32	cascade	<decl> has errors (<path>).
+player/states/InAir.pet	41	cascade	<decl> has errors (<path>).
+player/states/InAir.pet	45	cascade	<decl> has errors (<path>).
+player/states/Jumping.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Jumping.pet	13	unwrap	The value may be None (T); check it before calling <name>.
+player/states/Jumping.pet	22	cascade	<decl> has errors (<path>).
+player/states/Jumping.pet	30	cascade	<decl> has errors (<path>).
+player/states/OnGround.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/OnGround.pet	10	cascade	<decl> has errors (<path>).
+player/states/OnGround.pet	14	cascade	<decl> has errors (<path>).
+player/states/OnGround.pet	17	cascade	<decl> has errors (<path>).
+player/states/OnGround.pet	20	cascade	<decl> has errors (<path>).
+player/states/OnGround.pet	23	cascade	<decl> has errors (<path>).
+player/states/OnSurface.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/OnSurface.pet	24	cascade	<decl> has errors (<path>).
+player/states/PlayerState.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Running.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Running.pet	24	cascade	<decl> has errors (<path>).
+player/states/Stopped.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Surging.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Surging.pet	46	cascade	<decl> has errors (<path>).
+player/states/Swimming.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Underwater.pet	1	cascade	Base script <decl> has errors (line #).
+player/states/Underwater.pet	27	cascade	<decl> has errors (<path>).
+player/states/Underwater.pet	43	cascade	<decl> has errors (<path>).
+player/states/Underwater.pet	48	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/State.pet	5	other	An @onready member needs an initializer.
+scripts/State.pet	18	unwrap	The value may be None (T); check it before calling <name>.
+scripts/State.pet	23	unwrap	The value may be None (T); check it before calling <name>.
+scripts/State.pet	30	unwrap	The value may be None (T); check it before calling <name>.
+scripts/State.pet	37	unwrap	The value may be None (T); check it before calling <name>.
+scripts/State.pet	44	unwrap	The value may be None (T); check it before calling <name>.
+scripts/State.pet	51	unwrap	The value may be None (T); check it before calling <name>.

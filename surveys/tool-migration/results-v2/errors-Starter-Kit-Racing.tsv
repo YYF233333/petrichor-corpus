@@ -1,0 +1,20 @@
+file	line	cause	template
+scripts/vehicle-motorcycle.pet	3	rule	<path>: the root has no node at <name>.
+scripts/vehicle-motorcycle.pet	4	rule	<path>: the root has no node at <name>.
+scripts/vehicle-motorcycle.pet	6	rule	<path>: the root has no node at <name>.
+scripts/vehicle-motorcycle.pet	7	rule	<path>: the root has no node at <name>.
+scripts/vehicle-motorcycle.pet	11	rule	<path>: the root has no node at <name>.
+scripts/vehicle-motorcycle.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle-motorcycle.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	129	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	129	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	130	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	132	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	132	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	140	missing-member	T has no property <name>.
+scripts/vehicle.pet	144	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	144	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	145	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	145	unwrap	The value may be None (T); check it before reading <name>.
+scripts/vehicle.pet	194	unwrap	The value may be None (T); check it before reading <name>.

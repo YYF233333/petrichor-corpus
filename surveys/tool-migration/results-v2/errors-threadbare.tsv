@@ -1,0 +1,817 @@
+file	line	cause	template
+scenes/dev/components/dev_archipelago.pet	7	stays-gdscript	T (<path>) cannot be read.
+scenes/dev/components/dev_archipelago.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/dev/components/sheep_tug_of_war.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+scenes/dev/components/sheep_tug_of_war.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+scenes/dev/components/sheep_tug_of_war.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+scenes/dev/components/sheep_tug_of_war.pet	33	unwrap	The value may be None (T); check it before reading <name>.
+scenes/dev/components/sheep_tug_of_war.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+scenes/dev/components/sheep_tug_of_war.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+scenes/dev/grapple/grapple_gym_1/grapple_string_changer.pet	9	missing-resource	There is no resource at <path>.
+scenes/dev/grapple/grapple_gym_2/grapple_gym_2.pet	18	unwrap	The value may be None (T); check it before calling <name>.
+scenes/dev/grapple/grapple_gym_2/grapple_gym_2.pet	19	dictionary-member	T has no member <name>.
+scenes/dev/level_design/doors_and_levers/doors_and_levers.pet	33	other	<name> is a virtual engine method.
+scenes/dev/repel/ink_combat/ink_combat_fragile_section.pet	19	stays-gdscript	T (<path>) cannot be read.
+scenes/dev/repel/ink_combat/ink_combat_fragile_section.pet	32	missing-member	T has no property <name>.
+scenes/dev/repel/ink_combat/ink_combat_fragile_section.pet	37	stays-gdscript	T (<path>) cannot be read.
+scenes/dev/repel/ink_combat/ink_combat_test.pet	33	missing-member	T has no method <name>.
+scenes/dev/repel/ink_combat/ink_combat_test.pet	68	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/eternal_loom_sokoban/components/goals/goal_all_on.pet	12	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/goals/goal_all_on.pet	13	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	30	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	31	dictionary-member	T has no member <name>.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	32	dictionary-member	T has no member <name>.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	33	dictionary-member	T has no member <name>.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	34	dictionary-member	T has no member <name>.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	37	unwrap	The value may be None (T); check it before calling <name>.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	40	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	47	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	50	dictionary-member	T has no member <name>.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	54	unwrap	The value may be None (T); check it before calling <name>.
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	57	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/rules/rule_push.pet	64	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/system/input/directional_input.pet	75	variant	<name> requires T, found Variant.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	124	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	124	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	138	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	138	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	138	dictionary-member	T has no member <name>.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	187	dictionary-member	T has no member <name>.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	193	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	193	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scenes/game_elements/characters/enemies/mothsache/mothsache.pet	112	variant	A condition must be T, found Variant.
+scenes/game_elements/characters/enemies/mothsache/mothsache.pet	345	missing-member	T has no method <name>.
+scenes/game_elements/characters/enemies/mothsache/mothsache.pet	386	variant	A condition must be T, found Variant.
+scenes/game_elements/characters/npcs/components/helper_character.pet	14	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/game_elements/characters/npcs/components/helper_character.pet	14	dictionary-member	T has no member <name>.
+scenes/game_elements/characters/player/components/animation_player.pet	7	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/animation_player.pet	44	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/game_elements/characters/player/components/animation_player.pet	46	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/player_harm.pet	16	missing-member	T has no method <name>.
+scenes/game_elements/characters/player/components/player_hook.pet	63	other	There is no resource with the uid uid://q3c2qavtccvu.
+scenes/game_elements/characters/player/components/player_hook.pet	123	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/player_hook.pet	124	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/player_hook.pet	128	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/game_elements/characters/player/components/player_hook.pet	129	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/player_hook.pet	201	null-literal	Cannot pass a value of type None as T.
+scenes/game_elements/characters/player/components/player_hook.pet	213	null-literal	Cannot pass a value of type None as T.
+scenes/game_elements/characters/player/components/player_hook.pet	279	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/characters/player/components/player_hook.pet	280	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/characters/player/components/player_hook.pet	280	dictionary-member	T has no member <name>.
+scenes/game_elements/characters/player/components/player_hook.pet	289	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/characters/player/components/player_hook.pet	303	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/characters/player/components/player_hook.pet	303	dictionary-member	T has no member <name>.
+scenes/game_elements/characters/player/components/player_hook.pet	307	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/characters/player/components/player_interaction.pet	19	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/player_interaction.pet	19	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/player_interaction.pet	62	missing-member	T has no method <name>.
+scenes/game_elements/characters/player/components/player_interaction.pet	75	missing-member	T has no method <name>.
+scenes/game_elements/characters/player/components/player_repel.pet	51	missing-member	T has no method <name>.
+scenes/game_elements/characters/player/components/player_sprite.pet	5	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/characters/player/components/player_sprite.pet	17	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/game_elements/props/character_sight/character_sight.pet	42	dictionary-member	T has no member <name>.
+scenes/game_elements/props/decoration/sheep/components/face_away_behavior.pet	12	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	8	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	17	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	20	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	24	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	45	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	46	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	53	dictionary-member	T has no member <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	57	dictionary-member	T has no member <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	61	dictionary-member	T has no member <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	64	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	73	dictionary-member	T has no member <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	77	dictionary-member	T has no member <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	81	dictionary-member	T has no member <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	88	dictionary-member	T has no member <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	102	cascade	<decl> has errors (<path>).
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	105	missing-member	T has no property <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	106	missing-member	T has no property <name>.
+scenes/game_elements/props/eternal_loom/components/eternal_loom.pet	111	stays-gdscript	T (<path>) cannot be read.
+scenes/game_elements/props/hint/input_key/directional_input_hint.pet	52	missing-member	T has no property <name>.
+scenes/game_elements/props/hint/input_key/directional_input_hint.pet	64	unwrap	The value may be None (T); check it before reading <name>.
+scenes/game_elements/props/hint/input_key/interact_input.pet	31	missing-member	T has no property <name>.
+scenes/game_elements/props/hook_control/components/hook_control.pet	167	missing-member	T has no property <name>.
+scenes/game_elements/props/hook_control/components/hook_control.pet	170	missing-member	T has no property <name>.
+scenes/game_elements/props/hook_control/components/hook_control.pet	171	missing-member	T has no property <name>.
+scenes/game_elements/props/hook_control/components/hook_control.pet	172	missing-member	T has no property <name>.
+scenes/game_elements/props/hook_control/components/hook_control.pet	174	missing-member	T has no property <name>.
+scenes/game_elements/props/hook_control/components/hook_control.pet	196	missing-member	T has no property <name>.
+scenes/game_elements/props/hookable_box/components/hookable_box.pet	6	other	The keys of a dictionary in a constant must be known at compile time.
+scenes/game_elements/props/hookable_box/components/hookable_box.pet	37	other	T constructor of T takes (T).
+scenes/game_elements/props/hookable_box/components/hookable_box.pet	40	other	T constructor of T takes (T).
+scenes/game_elements/props/hookable_box/components/hookable_box.pet	47	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/props/hookable_box/components/hookable_box.pet	59	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/props/hookable_lever/components/hookable_lever.pet	45	other	<name> is a virtual engine method.
+scenes/game_elements/props/player_follower/player_follower.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+scenes/game_elements/props/player_follower/player_follower.pet	9	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/props/projectile/components/projectile.pet	111	dictionary-member	T has no member <name>.
+scenes/game_elements/props/projectile/components/projectile.pet	116	dictionary-member	T has no member <name>.
+scenes/game_elements/props/projectile/components/projectile.pet	172	unwrap	The value may be None (T); check it before calling <name>.
+scenes/game_elements/props/repellable_box/components/repellable_box.pet	6	other	The keys of a dictionary in a constant must be known at compile time.
+scenes/game_elements/props/repellable_box/components/repellable_box.pet	36	other	T constructor of T takes (T).
+scenes/game_elements/props/repellable_box/components/repellable_box.pet	39	other	T constructor of T takes (T).
+scenes/game_elements/props/repellable_lever/components/repellable_lever.pet	44	other	<name> is a virtual engine method.
+scenes/game_logic/fact_counter/fact_counter.pet	17	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/game_logic/fill_game_logic.pet	47	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/game_logic/player_mode.pet	32	dictionary-member	T has no member <name>.
+scenes/game_logic/player_mode.pet	34	dictionary-member	T has no member <name>.
+scenes/game_logic/sequence_puzzle.pet	166	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/globals/aspect_ratio_debugger/aspect_ratio_debugger.pet	7	variant	<name> requires T, found Variant.
+scenes/globals/game_state/game_state.pet	21	dictionary-member	T has no member <name>.
+scenes/globals/game_state/game_state.pet	21	dictionary-member	T has no member <name>.
+scenes/globals/game_state/game_state.pet	82	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/game_state/game_state.pet	90	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/game_state/game_state.pet	111	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/globals/game_state/game_state.pet	112	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/globals/game_state/game_state.pet	119	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/game_state/game_state.pet	136	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/game_state/quest_state.pet	55	dictionary-member	T has no member <name>.
+scenes/globals/game_state/quest_state.pet	57	dictionary-member	T has no member <name>.
+scenes/globals/lore_info/lore_info.pet	7	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/lore_info/lore_info.pet	8	dictionary-member	T has no member <name>.
+scenes/globals/lore_info/lore_info.pet	9	dictionary-member	T has no member <name>.
+scenes/globals/lore_info/lore_info.pet	10	dictionary-member	T has no member <name>.
+scenes/globals/mouse_manager/mouse_manager.pet	11	other	There is no resource with the uid uid://cee2juvnxco6c.
+scenes/globals/mouse_manager/mouse_manager.pet	12	other	There is no resource with the uid uid://bx11wyx7unc4q.
+scenes/globals/pause/pause_overlay.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/pause/pause_overlay.pet	56	unwrap	The value may be None (T); check it before reading <name>.
+scenes/globals/pause/pause_overlay.pet	87	cascade	<decl> has errors (<path>).
+scenes/globals/pause/pause_overlay.pet	90	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/pause/pause_overlay.pet	91	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/pause/pause_overlay.pet	93	missing-member	T has no property <name>.
+scenes/globals/pause/pause_overlay.pet	104	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/pause/pause_overlay.pet	107	cascade	<decl> has errors (<path>).
+scenes/globals/pause/pause_overlay.pet	110	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/pause/pause_overlay.pet	111	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/pause/pause_overlay.pet	126	cascade	<decl> has errors (<path>).
+scenes/globals/pause/pause_overlay.pet	129	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/pause/pause_overlay.pet	130	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/scene_switcher.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	65	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/scene_switcher/scene_switcher.pet	65	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/globals/scene_switcher/scene_switcher.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/globals/scene_switcher/scene_switcher.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	84	missing-member	T has no property <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	88	missing-member	T has no property <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	89	unwrap	The value may be None (T); check it before reading <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	89	missing-member	T has no property <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	94	unwrap	The value may be None (T); check it before reading <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	105	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/scene_switcher/scene_switcher.pet	105	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/scene_switcher.pet	106	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/scene_switcher/scene_switcher.pet	106	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/scene_switcher.pet	115	missing-member	T has no method <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	128	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/scene_switcher/scene_switcher.pet	128	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/scene_switcher.pet	129	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/scene_switcher/scene_switcher.pet	129	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/scene_switcher.pet	133	missing-member	T has no method <name>.
+scenes/globals/scene_switcher/scene_switcher.pet	142	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/scene_switcher/scene_switcher.pet	142	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/scene_switcher.pet	143	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/globals/scene_switcher/scene_switcher.pet	143	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/scene_switcher.pet	145	missing-member	T has no method <name>.
+scenes/globals/scene_switcher/transitions/transition_test.pet	12	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/transitions/transition_test.pet	13	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/transitions/transition_test.pet	14	stays-gdscript	T (<path>) cannot be read.
+scenes/globals/scene_switcher/transitions/transition_test.pet	22	missing-member	T has no method <name>.
+scenes/globals/settings/settings.pet	55	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	64	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	75	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	85	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	100	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	114	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	126	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	138	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	150	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	192	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	198	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/settings/settings.pet	213	variant	T constructor of T takes (Variant, Variant).
+scenes/globals/settings/settings.pet	329	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/globals/uisfx_player/menu_ui_player.pet	25	missing-member	T has no property <name>.
+scenes/globals/uisfx_player/menu_ui_player.pet	26	missing-member	T has no property <name>.
+scenes/menus/debug/debug_player_abilities_list.pet	21	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/menus/debug/debug_player_abilities_list.pet	21	cascade	<decl> has errors (<path>).
+scenes/menus/debug/debug_player_abilities_list.pet	26	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/menus/debug/debug_player_abilities_list.pet	27	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/menus/debug/debug_player_abilities_list.pet	37	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/menus/quest_separator/components/quest_separator.pet	72	cascade	<decl> has errors (<path>).
+scenes/menus/quest_separator/components/quest_separator.pet	75	stays-gdscript	T (<path>) cannot be read.
+scenes/menus/quest_separator/components/quest_separator.pet	76	stays-gdscript	T (<path>) cannot be read.
+scenes/menus/quest_separator/components/quest_separator.pet	88	cascade	<decl> has errors (<path>).
+scenes/menus/quest_separator/components/quest_separator.pet	91	stays-gdscript	T (<path>) cannot be read.
+scenes/menus/quest_separator/components/quest_separator.pet	92	stays-gdscript	T (<path>) cannot be read.
+scenes/menus/splash/components/splash.pet	11	variant	A condition must be T, found Variant.
+scenes/menus/storybook/components/storybook.pet	294	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/menus/storybook/components/storybook_page.pet	37	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/storybook/components/storybook_page.pet	39	variant	Cannot put a value of type Variant in T.
+scenes/menus/title/components/main_menu.pet	27	missing-member	T has no method <name>.
+scenes/menus/title/components/main_menu.pet	28	missing-member	T has no property <name>.
+scenes/menus/title/components/main_menu.pet	50	missing-member	T has no method <name>.
+scenes/menus/title/components/title_screen.pet	24	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/title/components/title_screen.pet	27	variant	A condition must be T, found Variant.
+scenes/menus/title/components/title_screen.pet	40	cascade	<decl> has errors (<path>).
+scenes/menus/title/components/title_screen.pet	44	stays-gdscript	T (<path>) cannot be read.
+scenes/menus/title/components/title_screen.pet	45	stays-gdscript	T (<path>) cannot be read.
+scenes/menus/title/components/title_screen.pet	54	cascade	<decl> has errors (<path>).
+scenes/menus/title/components/title_screen.pet	57	stays-gdscript	T (<path>) cannot be read.
+scenes/menus/title/components/title_screen.pet	58	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/lore_quests/quest_000/1_ruined_village/components/tutorial_ruined_village.pet	14	missing-member	T has no method <name>.
+scenes/quests/lore_quests/quest_001/1_music_puzzle/components/music_puzzle.pet	13	variant	T has no member <name>.
+scenes/quests/lore_quests/quest_001/1_music_puzzle/components/music_puzzle.pet	24	variant	T has no member <name>.
+scenes/quests/lore_quests/quest_001/2_ink_combat/components/fill_barrel.pet	34	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/lore_quests/quest_002/1_void_runner/components/void_slower.pet	18	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/lore_quests/quest_002/1_void_runner/components/void_slower.pet	19	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/lore_quests/quest_002/2_grappling_hook/components/grappling_hook_needles.pet	10	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/lore_quests/quest_002/2_grappling_hook/components/grappling_hook_needles.pet	17	missing-member	T has no property <name>.
+scenes/quests/lore_quests/quest_002/2_grappling_hook/components/grappling_hook_needles.pet	24	missing-member	T has no property <name>.
+scenes/quests/lore_quests/quest_002/2_grappling_hook/components/grappling_hook_powerup.pet	14	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/lore_quests/quest_002/2_grappling_hook/components/grappling_hook_powerup.pet	15	dictionary-member	T has no member <name>.
+scenes/quests/lore_quests/quest_002/2_grappling_hook/components/grappling_hook_powerup.pet	22	missing-member	T has no method <name>.
+scenes/quests/lore_quests/quest_002/2_grappling_hook/components/grappling_hook_start.pet	7	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/lore_quests/quest_002/3_void_grappling/components/void_grapping_round_2.pet	9	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/lore_quests/quest_002/3_void_grappling/components/void_grapping_round_2.pet	18	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/lore_quests/quest_002/3_void_grappling/components/void_grapping_round_2.pet	18	dictionary-member	T has no member <name>.
+scenes/quests/lore_quests/quest_002/3_void_grappling/components/void_grapping_round_2.pet	22	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/lore_quests/quest_002/3_void_grappling/components/void_grapping_round_2.pet	23	dictionary-member	T has no member <name>.
+scenes/quests/lore_quests/quest_002/3_void_grappling/components/void_grapping_round_2.pet	30	missing-member	T has no method <name>.
+scenes/quests/lore_quests/song_sanctuary_2/1_stealth_sequence_combo/stealth_sequence_combo.pet	14	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/lore_quests/song_sanctuary_3/1_ink_drinker_levels/components/vase_destruction_tracker.pet	19	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/lore_quests/song_sanctuary_3/1_ink_drinker_levels/components/vase_destruction_tracker.pet	38	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/lore_quests/song_sanctuary_3/1_ink_drinker_levels/components/vase_destruction_tracker.pet	55	missing-member	T has no property <name>.
+scenes/quests/lore_quests/song_sanctuary_3/1_ink_drinker_levels/components/vase_destruction_tracker.pet	67	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/puzzlemanager.pet	84	variant	<name> requires T, found Variant.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/puzzlemanager.pet	103	missing-member	T has no method <name>.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/puzzlemanager.pet	126	missing-member	T has no property <name>.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/puzzlemanager.pet	134	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/puzzlemanager.pet	181	missing-member	T has no method <name>.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/puzzlemanager.pet	188	missing-member	T has no method <name>.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/zone_focus_1.pet	19	missing-member	T has no method <name>.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/zone_focus_1.pet	25	missing-member	T has no method <name>.
+scenes/quests/story_quests/after_the_tremor/2_sequence_puzzle/2_tallerjuego/reveal_tilemap.pet	14	missing-member	T has no property <name>.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	31	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	44	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	69	missing-member	T has no method <name>.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	69	missing-member	T has no method <name>.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	72	missing-member	T has no property <name>.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	73	missing-member	T has no property <name>.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	78	missing-member	T has no property <name>.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	80	missing-member	T has no property <name>.
+scenes/quests/story_quests/after_the_tremor/3_combat/scripts/combat.pet	81	missing-member	T has no property <name>.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	23	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	32	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	40	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	46	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	47	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	55	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	56	missing-member	T has no method <name>.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	60	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	61	missing-member	T has no method <name>.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	65	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	66	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	76	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	80	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	81	missing-member	T has no method <name>.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	93	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	98	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	102	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	103	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	107	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	108	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	111	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	112	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	112	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	113	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	119	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	120	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	123	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	124	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	125	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	126	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	129	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	130	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	130	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	131	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	133	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	150	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	151	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	152	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	153	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	154	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	155	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	160	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	160	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	161	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/2_sequence_puzzle/champ_sequence_puzzle.pet	161	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/champ/3_stealth/champ_incomplete_character.pet	135	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/el_abrigo/3_el_abrigo_runner/area_2d.pet	14	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_abrigo/3_el_abrigo_runner/el_abrigo_runner_components/rock.pet	23	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_abrigo/3_el_abrigo_runner/path_follow_2d.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+scenes/quests/story_quests/el_abrigo/3_el_abrigo_runner/path_follow_2d.pet	36	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/IntroDirector.pet	9	other	There is no resource with the uid uid://q0snt5ljuqha.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/IntroDirector.pet	10	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/IntroDirector.pet	61	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/IntroDirector.pet	289	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	9	other	There is no resource with the uid uid://b6ar0l4qv6p7k.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	10	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	11	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	12	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	13	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	418	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	434	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	438	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	439	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	440	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/0_intro/intro_components/final_deshilado.pet	449	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	6	other	There is no resource with the uid uid://cut4yag2eux0s.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	72	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	72	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	125	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	142	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	143	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	241	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	369	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	370	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	383	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	491	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	494	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	495	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/1_stealth/stealth_components/el_hilo_que_no_teji_stealth.pet	505	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_isla_devorada.pet	475	other	T <name>, found <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	58	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	61	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	62	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	63	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	74	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	75	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	110	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	110	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	111	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	149	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	150	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	155	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_llegada_del_vacio.pet	196	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	35	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	43	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	50	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	51	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	65	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	90	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	90	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	102	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	102	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	103	variant	<name> requires T operands, found T and Variant. T it explicitly, for example is_instance_valid(x).
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	103	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	104	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/cinematica_persecucion.pet	111	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	10	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	71	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	71	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	133	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	141	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	223	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	282	other	T(T) passes T as argument #, which func(T) does not take.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	368	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/2_sequence_puzzle/sequence_puzzle_components/logica_nivel_2.pet	407	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_0/combat_0_components/el_hilo_que_no_teji_combat_round_0.pet	28	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_0/combat_0_components/el_hilo_que_no_teji_combat_round_0.pet	93	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_0/combat_0_components/el_hilo_que_no_teji_combat_round_0.pet	113	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	14	other	There is no resource with the uid uid://5m257w00i35m.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	16	other	There is no resource with the uid uid://buwv0q8u3r1i5.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	140	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	177	other	new() needs jugador = ..., a member of T that must be assigned.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	227	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	228	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	229	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	230	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	231	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	242	other	T has no signal <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	277	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	293	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	294	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	320	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	359	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	378	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	396	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	397	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	398	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	445	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	472	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	476	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	478	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	557	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_1/combat_1_components/logica_antesala.pet	561	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/animacion_de_elian.pet	88	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/animacion_de_elian.pet	112	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/animacion_de_elian.pet	115	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/animacion_de_elian.pet	116	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/animacion_de_elian.pet	116	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/animacion_de_elian.pet	119	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	12	other	There is no resource with the uid uid://y0pa0a2b8n6n.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	14	other	There is no resource with the uid uid://bfjawnnd00a8k.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	48	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	222	downcast	The elements are T, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	228	downcast	The elements are T, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	262	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	263	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/cinematica_final.pet	263	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	8	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	103	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	136	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	269	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	270	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	271	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	273	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	274	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	282	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	292	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	292	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	294	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	313	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	357	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	364	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	372	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	383	unwrap	The value may be None (T); check it before reading <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	383	unwrap	The value may be None (T); check it before reading <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	389	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	390	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	400	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	401	variant	<name> requires T operands, found T and Variant.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	401	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	403	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	403	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	404	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	405	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	406	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	414	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	422	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	423	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	440	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/efectos_final.pet	447	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	42	other	There is no resource with the uid uid://b6ar0l4qv6p7k.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	43	other	This is not a constant expression.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	44	other	There is no resource with the uid uid://thc756f2g4sw.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	44	other	There is no resource with the uid uid://dl5qpyo38pjaa.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	44	other	There is no resource with the uid uid://lsgarkg6mjsn.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	107	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	115	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	116	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	117	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	148	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	184	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	185	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	275	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	285	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	407	other	new() needs jugador = ..., a member of cinematica_final.pet that must be assigned.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	512	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	526	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	10	other	There is no resource with the uid uid://b17brl3sdy2r6.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	12	other	There is no resource with the uid uid://q0snt5ljuqha.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	14	other	There is no resource with the uid uid://c5jwtwaipm002.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	17	other	There is no resource with the uid uid://1ut8qln3dkf8.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	36	other	There is no resource with the uid uid://dyei2x6j4v41c.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	292	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	292	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	293	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	294	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	294	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	295	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	296	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	296	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/OutroDirector.pet	297	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_bordado.pet	7	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	160	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	162	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	181	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	202	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	215	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	230	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	231	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	233	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	235	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	238	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	333	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	334	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	334	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	335	variant	Cannot return a value of type Variant as final_hilo.pet.T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	353	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	354	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	355	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	356	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	356	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	357	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	358	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	359	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	359	variant	Cannot pass a value of type Variant as final_hilo.pet.T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	381	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	382	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	384	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/4_outro/outro_components/final_hilo.pet	384	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	14	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	61	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	81	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	82	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	84	unwrap	The value may be None (T); check it before reading <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	84	unwrap	The value may be None (T); check it before reading <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	93	unwrap	The value may be None (T); check it before reading <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	93	unwrap	The value may be None (T); check it before reading <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_lazaro.pet	106	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	16	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	80	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	87	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	107	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	119	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	119	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	121	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	122	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	153	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	154	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	171	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	175	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	194	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	253	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	264	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	288	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bendicion_de_luto.pet	312	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bloque_deslizante.pet	9	other	There is no resource with the uid uid://dvyec12fgsuta.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/bloque_deslizante.pet	77	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/brillo_del_collar.pet	60	variant	<name> requires T operands, found T and Variant.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/brillo_del_collar.pet	60	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/brillo_del_collar.pet	82	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/contador_hilos_label.pet	17	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/contador_hilos_label.pet	21	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/descenso_por_la_cuerda.pet	12	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/descenso_por_la_cuerda.pet	45	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/descenso_por_la_cuerda.pet	55	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/descenso_por_la_cuerda.pet	57	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/descenso_por_la_cuerda.pet	63	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/el_hilo_que_no_teji_idiomas.pet	8	other	This is not a constant expression.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/el_hilo_que_no_teji_idiomas.pet	9	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/el_hilo_que_no_teji_idiomas.pet	10	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/el_hilo_que_no_teji_idiomas.pet	11	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/el_hilo_que_no_teji_idiomas.pet	13	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	144	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	147	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	153	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	154	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	155	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	179	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	184	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	185	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	193	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	194	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	218	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	218	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	219	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	219	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	244	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	256	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	258	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	260	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	261	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	269	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/flecha_de_empuje.pet	270	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/golpes_a_lino.pet	12	other	There is no resource with the uid uid://gg8y00eu162d.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/golpes_a_lino.pet	37	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/golpes_a_lino.pet	47	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/golpes_a_lino.pet	109	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	7	other	This is not a constant expression.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	8	other	There is no resource with the uid uid://48bp1av30u6w.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	9	other	There is no resource with the uid uid://dkioepw7f5ejj.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	10	other	There is no resource with the uid uid://bf1ptifdmuyoc.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	11	other	There is no resource with the uid uid://cdgv2b0mq1not.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	12	other	There is no resource with the uid uid://c7mgvsoj3pid6.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	13	other	There is no resource with the uid uid://bex8i3c57ruar.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/ladrido.pet	14	other	There is no resource with the uid uid://6vfe7ntcmxjf.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/luto_fantasma.pet	139	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/pesadilla.pet	9	missing-resource	There is no resource at <path>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/pesadilla.pet	11	other	This is not a constant expression.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/pesadilla.pet	11	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/pesadilla.pet	11	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	39	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	39	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	48	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	48	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	74	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	75	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	76	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	95	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	97	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	100	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	104	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	104	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	125	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puente_caedizo.pet	127	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puerta_cinematica.pet	12	missing-member	T has no property <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puerta_cinematica.pet	15	other	<path>: T/T/T T has no node at <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puerta_cinematica.pet	15	other	<path>: T/T/T T has no node at <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/reaparicion_en_hilo.pet	18	other	There is no resource with the uid uid://c3bb7lmvdqc5e.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/reaparicion_en_hilo.pet	35	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/reaparicion_en_hilo.pet	42	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/reaparicion_en_hilo.pet	45	variant	<name> requires T, found Variant.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/reaparicion_en_hilo.pet	96	missing-member	T has no method <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/regla_hilos_hud.pet	11	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/regla_hilos_hud.pet	12	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/regla_hilos_hud.pet	13	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/regla_hilos_hud.pet	14	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	8	other	There is no resource with the uid uid://dui35fhf12sp5.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	10	other	There is no resource with the uid uid://drlsbgxh5e6vv.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	15	other	There is no resource with the uid uid://dlqcif7isw0kv.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	17	other	There is no resource with the uid uid://btid3mejxbt67.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	88	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	99	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	143	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	145	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	162	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	186	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	187	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	187	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	187	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	187	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	198	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/retejido.pet	279	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/saturacion_manager.pet	14	rule	The values have types T, which have no common type; declare the type.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/saturacion_manager.pet	43	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/saturacion_manager.pet	48	stays-gdscript	T has no constant <name>.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/saturacion_manager.pet	92	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/saturacion_manager.pet	100	missing-member	T has no property <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	62	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	63	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	64	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	64	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	70	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	123	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	126	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	127	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	130	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	131	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	132	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	133	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	134	dictionary-member	T has no member <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	192	variant	<name> requires T, found Variant.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	192	missing-member	T has no property <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	193	missing-member	T has no method <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	201	unwrap	The value may be None (T); check it before calling <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	208	variant	<name> requires T operands, found T and Variant.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	208	missing-member	T has no property <name>.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	209	missing-member	T has no method <name>.
+scenes/quests/story_quests/legends_without_name/2_combat/area_2d.pet	9	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/legends_without_name/2_combat/barrera.pet	9	missing-member	T has no property <name>.
+scenes/quests/story_quests/legends_without_name/2_combat/barrera.pet	21	missing-member	T has no property <name>.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	22	other	T constructor of T takes (T).
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	26	other	T constructor of T takes (T).
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	69	missing-member	T has no method <name>.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	76	variant	<name> requires T operands, found Variant and T.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	82	variant	<name> requires T, found Variant.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	110	variant	<name> requires T operands, found T and Variant.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	190	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	192	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	193	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	199	variant	A condition must be T, found Variant.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	210	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	210	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	210	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	221	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	222	variant	Cannot pass a value of type Variant as Object. Convert it first with v as Object, or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	224	variant	<name> requires T, found Variant.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	225	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	227	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	231	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	231	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	232	variant	<name> requires T, found Variant.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	233	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/legends_without_name/3_sokoban_ritual/legends_without_name_stealth.pet	235	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/quests/story_quests/shjourney/1_IntroAnimacion/cinematicSprite.pet	9	other	There is no resource with the uid uid://b7ad8nar1hmfs.
+scenes/quests/story_quests/shjourney/1_IntroAnimacion/cinematicSprite.pet	28	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/shjourney/1_IntroAnimacion/cinematicSprite.pet	33	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/1_IntroAnimacion/cinematicSprite.pet	34	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/3_shjourney_intro/cinematic_siguiente.pet	17	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/shjourney/3_shjourney_intro/cinematic_siguiente.pet	22	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/3_shjourney_intro/cinematic_siguiente.pet	23	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/4_Laberinto/ScripBase.pet	13	variant	T(Variant, Variant) passes Variant as argument #, which func(T) does not take.
+scenes/quests/story_quests/shjourney/4_Laberinto/kaenamanto.pet	68	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/shjourney/6_Espada/cinematic_espada.pet	9	other	There is no resource with the uid uid://b7ad8nar1hmfs.
+scenes/quests/story_quests/shjourney/6_Espada/cinematic_espada.pet	28	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/shjourney/6_Espada/cinematic_espada.pet	33	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/6_Espada/cinematic_espada.pet	34	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/cinematicOutro2.pet	9	other	There is no resource with the uid uid://b7ad8nar1hmfs.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/cinematicOutro2.pet	28	cascade	<decl> has errors (<path>).
+scenes/quests/story_quests/shjourney/8_shjourney_outro/cinematicOutro2.pet	33	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/cinematicOutro2.pet	34	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/pensamiento_tim.pet	10	slot-no-inflow	Parameter <name> needs a type.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/pensamiento_tim.pet	22	missing-member	T has no property <name>.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/pensamiento_tim.pet	23	missing-member	T has no method <name>.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/pensamiento_tim.pet	24	missing-member	T has no method <name>.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/quest_arbol.pet	12	missing-member	T has no property <name>.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/quest_arbol_2.pet	12	missing-member	T has no property <name>.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/quest_arbol_3.pet	12	missing-member	T has no property <name>.
+scenes/quests/story_quests/stella/2_stella_combat/stella_combat_components/stella_combat.pet	6	stays-gdscript	T (<path>) cannot be read.
+scenes/quests/story_quests/verso/1_verso_combat_anger/defeat_enemy.pet	16	stays-gdscript	T (<path>) cannot be read.
+scenes/ui_elements/dialogue/components/response_button.pet	16	stays-gdscript	T is a class of another language, which has no interfaces.
+scenes/ui_elements/input_hud/components/input_hud.pet	27	missing-member	T has no property <name>.
+scenes/ui_elements/input_hud/components/input_hud.pet	28	missing-member	T has no property <name>.
+scenes/ui_elements/input_hud/components/input_hud.pet	41	missing-member	T has no method <name>.
+scenes/ui_elements/input_hud/components/input_hud.pet	49	missing-member	T has no property <name>.
+scenes/ui_elements/input_hud/components/input_hud.pet	56	missing-member	T has no property <name>.
+scenes/ui_elements/input_hud/components/input_hud.pet	60	missing-member	T has no property <name>.
+scenes/ui_elements/input_hud/components/input_hud.pet	93	missing-member	T has no property <name>.
+scenes/ui_elements/story_quest_progress/components/story_quest_progress.pet	51	unwrap	The value may be None (T); check it before calling <name>.
+scenes/ui_elements/story_quest_progress/components/story_quest_progress.pet	53	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui_elements/story_quest_progress/components/story_quest_progress.pet	66	implicit-null	instantiate() needs <member> = ..., an export of T that must be assigned and <path> does not assign.
+scenes/ui_elements/story_quest_progress/components/story_quest_progress.pet	66	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/world_map/components/frays_end_exit_blocker.pet	15	stays-gdscript	T (<path>) cannot be read.
+scenes/world_map/components/frays_end_exit_blocker.pet	18	stays-gdscript	T (<path>) cannot be read.
+scenes/world_map/components/frays_end_exit_blocker.pet	27	missing-member	T has no method <name>.
+scenes/world_map/components/quest_progress_unlocker.pet	63	other	<name> is a virtual engine method.
+scenes/world_map/components/quest_progress_unlocker.pet	81	variant	<name> requires T, found T.
+scenes/game_elements/characters/player/components/player_hook.pet	63	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/ui_elements/zone_activation/zone_activation.pet	16	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/game_elements/props/hookable_lever/components/hookable_lever.pet	18	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/dev/level_design/doors_and_levers/doors_and_levers.pet	5	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/quests/lore_quests/quest_002/1_void_runner/components/void_runner.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/repellable_lever/components/repellable_lever.pet	18	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/dev/repel/ink_combat/ink_combat_fragile_section.pet	19	other	<path>: T/T/T/T has no value for <name>, which must be assigned and is not exported. T it @late if later code assigns it.
+scenes/quests/lore_quests/song_sanctuary_3/1_ink_drinker_levels/components/barrel_unlock_sequence.pet	6	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/eternal_loom_sokoban/components/system/rules/rule_engine.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/characters/enemies/mothsache/mothsache.pet	38	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/hookable_button_item/components/hookable_button_item.pet	3	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+scenes/game_elements/props/hook_control/components/hook_control.pet	65	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/teleporter/teleporter_logic.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/globals/pause/pause_overlay.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/menus/storybook/components/storybook.pet	23	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/quests/lore_quests/quest_000/4_ink_combat/components/tutorial_ink_combat.pet	3	other	<path>: the signal <name> of T/T is connected to <f>(), which this class does not declare.
+scenes/quests/lore_quests/quest_002/1_void_runner/components/void_runner.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/quests/lore_quests/quest_002/1_void_runner/components/void_runner.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/quests/lore_quests/quest_002/1_void_runner/components/void_runner.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/quests/lore_quests/song_sanctuary_3/1_ink_drinker_levels/components/barrel_unlock_sequence.pet	6	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/quests/story_quests/after_the_tremor/2_colegiojuego/puzzlemanager.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/hook_control/components/hook_control.pet	65	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/teleporter/teleporter_logic.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_logic/sequence_puzzle.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/game_logic/sequence_puzzle.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/game_logic/sequence_puzzle.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/game_elements/props/teleporter/teleporter_logic.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/quests/story_quests/el_hilo_que_no_teji/shared/scripts/puerta_cinematica.pet	3	other	<path>: the animation <name> of T/T calls open() on T/T/T T, which this class does not declare.
+scenes/game_elements/props/teleporter/teleporter_logic.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/quests/story_quests/el_hilo_que_no_teji/3_combat/3_combat_2/combat_2_components/logica_sala_1.pet	87	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/quests/story_quests/eldrune/2_combat/combat_components/eldrune_projectile.pet	176	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_logic/sequence_puzzle.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/quests/story_quests/shjourney/6_Espada/cinematic_espada.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/quests/story_quests/shjourney/8_shjourney_outro/cinematicOutro2.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/quests/story_quests/shjourney/9_shjourney_outro_2/character_2.pet	3	other	<path>: the animation <name> of T/T animates <name> of T/T/T, which this class does not declare.
+scenes/quests/story_quests/shjourney/9_shjourney_outro_2/character_2.pet	3	other	<path>: the animation <name> of T/T animates <name> of T/T/T, which this class does not declare.
+scenes/quests/story_quests/shjourney/9_shjourney_outro_2/character_2.pet	3	other	<path>: the animation <name> of T/T animates <name> of T/T/T, which this class does not declare.
+scenes/quests/story_quests/shjourney/9_shjourney_outro_2/character_2.pet	3	other	<path>: the animation <name> of T/T animates <name> of T/T/T, which this class does not declare.
+scenes/quests/story_quests/shjourney/9_shjourney_outro_2/character_2.pet	3	other	<path>: the animation <name> of T/T animates <name> of T/T/T, which this class does not declare.
+scenes/quests/story_quests/shjourney/9_shjourney_outro_2/character_2.pet	3	other	<path>: the animation <name> of T/T animates <name> of T/T/T, which this class does not declare.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/quests/story_quests/verso/1_verso_combat_anger/defeat_enemy.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/game_logic/sequence_puzzle.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/game_elements/props/projectile/components/projectile.pet	166	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/ui_elements/zone_activation/zone_activation.pet	16	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/frays_end_exit_blocker.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/world_map/components/frays_end_exit_blocker.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	22	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	22	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/ui_elements/zone_activation/zone_activation.pet	16	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/ui_elements/zone_activation/zone_activation.pet	16	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	22	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/ui_elements/zone_activation/zone_activation.pet	16	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	22	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.
+scenes/world_map/components/quest_progress_unlocker.pet	25	rule	<path>: the value stored for <name> of <node> does not fit its type: T[#]: expected T, found T.

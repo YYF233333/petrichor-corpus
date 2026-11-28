@@ -1,0 +1,1187 @@
+file	line	cause	template
+classes/base_modifier.pet	7	slot-unchecked	Parameter <name> needs a type.
+classes/base_modifier.pet	7	slot-unchecked	Parameter <name> needs a type.
+classes/base_modifier.pet	27	slot-no-inflow	Parameter <name> needs a type.
+classes/base_modifier.pet	27	slot-no-inflow	Parameter <name> needs a type.
+classes/base_modifier.pet	34	slot-no-inflow	Parameter <name> needs a type.
+classes/base_modifier.pet	34	slot-no-inflow	Parameter <name> needs a type.
+classes/base_modifier.pet	41	slot-no-inflow	Parameter <name> needs a type.
+classes/base_modifier.pet	41	slot-no-inflow	Parameter <name> needs a type.
+classes/console/console.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	44	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	46	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	49	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+classes/console/console.pet	53	cascade	This call returns void and has no value.
+classes/console/console.pet	71	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	79	variant	len() takes a T, a T, an T, a T or a packed array, not Variant.
+classes/console/console.pet	102	cascade	This call returns void and has no value.
+classes/console/console.pet	103	rule	A value of type T is never None.
+classes/console/console.pet	113	cascade	This call returns void and has no value.
+classes/console/console.pet	125	missing-member	T has no property <name>.
+classes/console/console.pet	128	missing-member	T has no property <name>.
+classes/console/console.pet	132	missing-member	T has no property <name>.
+classes/console/console.pet	132	missing-member	T has no property <name>.
+classes/console/console.pet	141	missing-member	T has no method <name>.
+classes/console/console.pet	147	missing-member	T has no method <name>.
+classes/console/console.pet	153	missing-member	T has no property <name>.
+classes/console/console.pet	159	missing-member	T has no method <name>.
+classes/console/console.pet	169	missing-member	T has no property <name>.
+classes/console/console.pet	197	missing-member	T has no property <name>.
+classes/console/console.pet	197	missing-member	T has no property <name>.
+classes/console/console.pet	200	missing-member	T has no property <name>.
+classes/console/console.pet	200	missing-member	T has no property <name>.
+classes/console/console.pet	203	missing-member	T has no property <name>.
+classes/console/console.pet	203	missing-member	T has no property <name>.
+classes/console/console.pet	206	missing-member	T has no property <name>.
+classes/console/console.pet	209	missing-member	T has no property <name>.
+classes/console/console.pet	214	missing-member	T has no property <name>.
+classes/console/console.pet	256	dictionary-member	T has no member <name>.
+classes/console/console.pet	256	dictionary-member	T has no member <name>.
+classes/console/console.pet	256	dictionary-member	T has no member <name>.
+classes/console/console.pet	258	dictionary-member	T has no member <name>.
+classes/console/console.pet	258	dictionary-member	T has no member <name>.
+classes/console/console.pet	259	dictionary-member	T has no member <name>.
+classes/console/console.pet	259	dictionary-member	T has no member <name>.
+classes/console/console.pet	278	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/console/console.pet	282	dictionary-member	T has no member <name>.
+classes/console/console.pet	283	dictionary-member	T has no member <name>.
+classes/console/console.pet	284	dictionary-member	T has no member <name>.
+classes/console/console.pet	285	dictionary-member	T has no member <name>.
+classes/console/console.pet	289	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/console/console.pet	293	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/console/console.pet	297	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/console/console.pet	299	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	314	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	315	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	317	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/console/console.pet	324	cascade	This call returns void and has no value.
+classes/decorative/fossil/fossil.pet	4	other	T mixes tabs and spaces.
+classes/decorative/fossil/fossil.pet	5	other	T mixes tabs and spaces.
+classes/decorative/fossil/fossil.pet	6	other	T mixes tabs and spaces.
+classes/decorative/fossil/fossil.pet	7	other	T mixes tabs and spaces.
+classes/decorative/fossil/fossil.pet	8	other	T mixes tabs and spaces.
+classes/dejitter_group/dejitter_group.pet	28	missing-member	T has no property <name>.
+classes/dejitter_group/dejitter_group.pet	33	missing-member	T has no property <name>.
+classes/dejitter_group/dejitter_group.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+classes/dejitter_group/dejitter_group.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+classes/dejitter_group/dejitter_group.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+classes/dejitter_group/dejitter_group.pet	41	unwrap	The value may be None (T); check it before reading <name>.
+classes/dejitter_group/dejitter_group.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/bobomb/bobomb.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/enemy/bobomb/bobomb.pet	87	cascade	<decl> has errors (<path>).
+classes/entity/enemy/bobomb/bobomb.pet	98	cascade	<decl> has errors (<path>).
+classes/entity/enemy/bobomb/bobomb.pet	99	cascade	<decl> has errors (<path>).
+classes/entity/enemy/bobomb/bobomb.pet	108	cascade	<decl> has errors (<path>).
+classes/entity/enemy/bobomb/bobomb.pet	109	cascade	<decl> has errors (<path>).
+classes/entity/enemy/bobomb/bobomb.pet	134	missing-member	T has no property <name>.
+classes/entity/enemy/bobomb/explosion.pet	13	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/bobomb/explosion.pet	20	slot-unchecked	Parameter <name> needs a type.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	23	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	39	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	41	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	63	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	97	cascade	<decl> has errors (<path>).
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	98	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	108	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	110	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/cheep_cheep/cheep_cheep.pet	112	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/enemy/entity_enemy.pet	77	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/entity/enemy/entity_enemy.pet	79	cascade	This call returns void and has no value.
+classes/entity/enemy/entity_enemy.pet	116	slot-unchecked	<name> needs a type or an initial value.
+classes/entity/enemy/entity_enemy.pet	126	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy.pet	143	cascade	<decl> has errors (<path>).
+classes/entity/enemy/entity_enemy.pet	144	cascade	<decl> has errors (<path>).
+classes/entity/enemy/entity_enemy.pet	168	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy.pet	168	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy.pet	168	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy.pet	169	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy.pet	171	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy.pet	206	slot-unchecked	Parameter <name> needs a type.
+classes/entity/enemy/entity_enemy.pet	210	slot-unchecked	Parameter <name> needs a type.
+classes/entity/enemy/entity_enemy.pet	215	slot-unchecked	Parameter <name> needs a type.
+classes/entity/enemy/entity_enemy.pet	218	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/entity/enemy/entity_enemy_walk.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/enemy/entity_enemy_walk.pet	6	slot-unchecked	<name> needs a type: None does not say which T it is.
+classes/entity/enemy/entity_enemy_walk.pet	36	cascade	<decl> has errors (<path>).
+classes/entity/enemy/entity_enemy_walk.pet	37	cascade	<decl> has errors (<path>).
+classes/entity/enemy/entity_enemy_walk.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	52	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	71	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	72	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy_walk.pet	97	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	99	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	99	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy_walk.pet	106	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	110	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy_walk.pet	112	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	116	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy_walk.pet	118	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	121	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	122	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy_walk.pet	127	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	128	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/entity_enemy_walk.pet	134	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/entity_enemy_walk.pet	143	slot-no-inflow	Parameter <name> needs a type.
+classes/entity/enemy/goomba/goomba.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/enemy/goomba/goomba.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	36	rule	Cannot assign a value of type T as T.
+classes/entity/enemy/goomba/goomba.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	42	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	49	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	56	cascade	<decl> has errors (<path>).
+classes/entity/enemy/goomba/goomba.pet	70	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	73	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	74	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/goomba/goomba.pet	77	cascade	<decl> has errors (<path>).
+classes/entity/enemy/goomba/goomba.pet	78	cascade	<decl> has errors (<path>).
+classes/entity/enemy/goomba/goomba.pet	79	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/goomba/goomba.pet	84	cascade	<decl> has errors (<path>).
+classes/entity/enemy/koopa/koopa.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/enemy/koopa/koopa.pet	32	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/koopa/koopa.pet	38	rule	Cannot assign a value of type T as T.
+classes/entity/enemy/koopa/koopa.pet	48	other	T has no member <name>.
+classes/entity/enemy/koopa/koopa.pet	48	other	T has no member <name>.
+classes/entity/enemy/koopa/koopa.pet	52	cascade	<decl> has errors (<path>).
+classes/entity/enemy/koopa/koopa.pet	58	cascade	<decl> has errors (<path>).
+classes/entity/enemy/koopa/koopa.pet	79	conversion	Cannot assign a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+classes/entity/enemy/koopa/koopa_shell.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/enemy/koopa/koopa_shell.pet	29	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/koopa/koopa_shell.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/koopa/koopa_shell.pet	42	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/koopa/koopa_shell.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/enemy/koopa/koopa_shell.pet	49	cascade	<decl> has errors (<path>).
+classes/entity/enemy/koopa/koopa_shell.pet	53	cascade	<decl> has errors (<path>).
+classes/entity/enemy/koopa/koopa_shell.pet	63	cascade	<decl> has errors (<path>).
+classes/entity/enemy/koopa/parakoopa.pet	29	unwrap	The value may be None (T); check it before calling <name>.
+classes/entity/enemy/koopa/parakoopa.pet	31	conversion	Cannot assign a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+classes/entity/enemy/koopa/parakoopa.pet	56	slot-unchecked	Parameter <name> needs a type.
+classes/entity/enemy/koopa/parakoopa.pet	69	slot-unchecked	Parameter <name> needs a type.
+classes/entity/enemy/koopa/parakoopa.pet	84	slot-unchecked	Parameter <name> needs a type.
+classes/entity/enemy/koopa/parakoopa.pet	103	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/entity/enemy/koopa/parakoopa.pet	103	slot-no-inflow	Parameter <name> needs a type.
+classes/entity/enemy/thwomp/thwomp.pet	46	other	T <name>.
+classes/entity/entity.pet	101	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/entity/entity.pet	101	slot-no-inflow	Parameter <name> needs a type.
+classes/entity/entity.pet	104	other	Cannot pass a value of type T as T.
+classes/entity/entity_mirrorable.pet	2	cascade	Base script <decl> has errors (line #).
+classes/entity/entity_mirrorable.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+classes/entity/passive/goonie/goonie.pet	18	rule	Cannot assign a value of type T as T.
+classes/entity/passive/goonie/goonie.pet	36	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/entity/passive/goonie/goonie.pet	63	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/entity/passive/goonie/goonie.pet	64	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/entity/passive/goonie/goonie.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/entity/passive/goonie/goonie.pet	99	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/entity/passive/goonie/goonie.pet	99	slot-no-inflow	Parameter <name> needs a type.
+classes/entity/passive/goonie/goonie.pet	102	other	Cannot pass a value of type T as T.
+classes/entity/passive/goonie/goonie.pet	114	slot-unchecked	Parameter <name> needs a type.
+classes/global/flag_server/flag_server.pet	47	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/global/flag_server/flag_server.pet	53	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/global/flag_server/flag_server.pet	60	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/global/performance/performance_monitor.pet	17	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/global/singleton/death_manager.pet	22	null-literal	Cannot pass a value of type None as T.
+classes/global/singleton/inter_scene_data.pet	20	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+classes/global/singleton/singleton.pet	74	rule	An empty array needs a declared type, for example var a: T = [].
+classes/global/singleton/singleton.pet	175	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/global/singleton/singleton.pet	176	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/global/singleton/singleton.pet	236	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/global/singleton/singleton.pet	242	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/global/singleton/singleton.pet	245	slot-unchecked	<name> needs a type or an initial value.
+classes/global/singleton/singleton.pet	271	missing-member	T has no property <name>.
+classes/global/singleton/singleton.pet	273	missing-member	T has no property <name>.
+classes/global/singleton/singleton.pet	275	missing-member	T has no property <name>.
+classes/global/singleton/singleton.pet	275	missing-member	T has no property <name>.
+classes/global/singleton/singleton.pet	289	slot-unchecked	Parameter <name> needs a type.
+classes/global/singleton/warp.pet	35	missing-member	T has no property <name>.
+classes/global/singleton/warp.pet	37	rule	Cannot assign a value of type T as T.
+classes/global/singleton/warp.pet	41	slot-unchecked	<name> needs a type or an initial value.
+classes/global/singleton/warp.pet	42	other	T has no member <name>.
+classes/global/singleton/warp.pet	43	other	T has no member <name>.
+classes/global/singleton/warp.pet	48	other	T has no member <name>.
+classes/global/singleton/warp.pet	65	slot-unchecked	<name> needs a type or an initial value.
+classes/global/singleton/warp.pet	66	other	T has no member <name>.
+classes/global/singleton/warp.pet	68	other	T has no member <name>.
+classes/global/singleton/warp.pet	74	other	T has no member <name>.
+classes/global/singleton/warp.pet	89	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/global/singleton/warp.pet	96	other	T has no member <name>.
+classes/global/singleton/warp.pet	106	other	T has no member <name>.
+classes/global/singleton/warp.pet	107	other	T has no member <name>.
+classes/global/singleton/warp.pet	112	other	T has no member <name>.
+classes/global/singleton/window_warp.pet	55	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/global/singleton/window_warp.pet	67	other	<name> takes T as argument #; found T.
+classes/global/touch_control/touch_button.pet	18	rule	An empty array needs a declared type, for example var a: T = [].
+classes/global/touch_control/touch_button.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+classes/global/touch_control/touch_button.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+classes/global/touch_control/touch_button.pet	47	unwrap	The value may be None (T); check it before calling <name>.
+classes/global/touch_control/touch_button.pet	52	unwrap	The value may be None (T); check it before calling <name>.
+classes/global/touch_control/touch_controls.pet	56	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/global/touch_control/touch_controls.pet	119	cascade	<decl> has errors (<path>).
+classes/interactable/door/door.pet	2	cascade	Base script <decl> has errors (line #).
+classes/interactable/door/door.pet	20	cascade	<decl> has errors (<path>).
+classes/interactable/door/door.pet	44	slot-unchecked	Parameter <name> needs a type.
+classes/interactable/door/double_doors.pet	1	cascade	Base script <decl> has errors (line #).
+classes/interactable/door/double_doors.pet	35	cascade	<decl> has errors (<path>).
+classes/interactable/door/double_doors.pet	37	cascade	<decl> has errors (<path>).
+classes/interactable/door/double_doors.pet	43	cascade	<decl> has errors (<path>).
+classes/interactable/interactable.pet	23	slot-unchecked	Parameter <name> needs a type.
+classes/interactable/interactable.pet	31	slot-unchecked	Parameter <name> needs a type.
+classes/interactable/interactable.pet	35	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/interactable/interactable.pet	35	slot-no-inflow	Parameter <name> needs a type.
+classes/interactable/interactable_dialog.pet	2	cascade	Base script <decl> has errors (line #).
+classes/interactable/interactable_dialog.pet	13	cascade	<decl> has errors (<path>).
+classes/interactable/interactable_dialog.pet	22	missing-member	T has no property <name>.
+classes/interactable/interactable_dialog.pet	34	missing-member	T has no method <name>.
+classes/interactable/interactable_dialog.pet	37	cascade	<decl> has errors (<path>).
+classes/interactable/interactable_warp.pet	2	cascade	Base script <decl> has errors (line #).
+classes/interactable/interactable_warp.pet	46	slot-unchecked	<name> needs a type: None does not say which T it is.
+classes/interactable/interactable_warp.pet	62	cascade	<decl> has errors (<path>).
+classes/interactable/interactable_warp.pet	115	cascade	<decl> has errors (<path>).
+classes/interactable/interactable_warp.pet	116	cascade	<decl> has errors (<path>).
+classes/interactable/interactable_warp.pet	129	slot-unchecked	Parameter <name> needs a type.
+classes/interactable/interactable_warp.pet	133	slot-unchecked	Parameter <name> needs a type.
+classes/interactable/interactable_warp.pet	137	slot-unchecked	Parameter <name> needs a type.
+classes/interactable/interactable_warp.pet	145	missing-member	T has no method <name>.
+classes/interactable/npc/toad/toad.pet	2	cascade	Base script <decl> has errors (line #).
+classes/interactable/npc/toad/toad.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+classes/interactable/npc/toad/toad.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+classes/interactable/npc/toad/toad.pet	63	missing-member	T has no property <name>.
+classes/interactable/npc/toad/toad.pet	64	missing-member	T has no method <name>.
+classes/interactable/pipe/pipe.pet	1	cascade	Base script <decl> has errors (line #).
+classes/interactable/pipe/pipe.pet	34	cascade	<decl> has errors (<path>).
+classes/interactable/pipe/pipe.pet	40	cascade	<decl> has errors (<path>).
+classes/interactable/pipe/pipe.pet	50	cascade	<decl> has errors (<path>).
+classes/interactable/pipe/pipe.pet	74	cascade	<decl> has errors (<path>).
+classes/interactable/pipe/pipe.pet	87	cascade	<decl> has errors (<path>).
+classes/interactable/pipe/pipe.pet	101	cascade	<decl> has errors (<path>).
+classes/interactable/pipe/pipe.pet	102	cascade	<decl> has errors (<path>).
+classes/interactable/pipe/pipe.pet	103	other	Cannot pass a value of type T as T.
+classes/interactable/sign/sign.pet	2	cascade	Base script <decl> has errors (line #).
+classes/interactable/sign/sign.pet	19	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/interactable/sign/sign.pet	22	unwrap	The value may be None (T); check it before calling <name>.
+classes/interactable/sign/sign.pet	25	cascade	<decl> has errors (<path>).
+classes/interactable/sign/sign.pet	26	cascade	<decl> has errors (<path>).
+classes/misc/residual_sfx/residual_sfx.pet	61	other	T has no signal <name>.
+classes/misc/residual_sfx/residual_sfx.pet	66	other	T has no signal <name>.
+classes/misc/residual_sfx/residual_sfx.pet	68	missing-member	T has no method <name>.
+classes/misc/twirl_heart/twirl_heart.pet	6	slot-unchecked	<name> needs a type: None does not say which T it is.
+classes/pickup/bottle/bottle.pet	2	cascade	Base script <decl> has errors (line #).
+classes/pickup/bottle/bottle.pet	8	cascade	<decl> has errors (<path>).
+classes/pickup/coin/blue/coin_blue.pet	2	cascade	Base script <decl> has errors (line #).
+classes/pickup/coin/blue/coin_blue.pet	5	cascade	<decl> has errors (<path>).
+classes/pickup/coin/coin_entity.pet	2	cascade	Base script <decl> has errors (line #).
+classes/pickup/coin/coin_entity.pet	9	other	$T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+classes/pickup/coin/coin_entity.pet	9	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+classes/pickup/coin/coin_pickup.pet	2	cascade	Base script <decl> has errors (line #).
+classes/pickup/coin/coin_pickup.pet	31	missing-member	T has no method <name>.
+classes/pickup/coin/coin_pickup.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+classes/pickup/coin/red/coin_red.pet	2	cascade	Base script <decl> has errors (line #).
+classes/pickup/coin/red/coin_red.pet	5	cascade	<decl> has errors (<path>).
+classes/pickup/coin/yellow/coin_yellow.pet	2	cascade	Base script <decl> has errors (line #).
+classes/pickup/coin/yellow/coin_yellow.pet	5	cascade	<decl> has errors (<path>).
+classes/pickup/fludd_box/fludd_box.pet	17	cascade	This call returns void and has no value.
+classes/pickup/fludd_box/fludd_box.pet	22	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+classes/pickup/fludd_box/fludd_box.pet	23	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+classes/pickup/fludd_box/fludd_box.pet	24	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+classes/pickup/fludd_box/fludd_box.pet	25	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+classes/pickup/fludd_box/fludd_box.pet	26	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+classes/pickup/fludd_box/fludd_box.pet	27	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+classes/pickup/fludd_box/fludd_box.pet	30	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+classes/pickup/fludd_box/fludd_box.pet	35	cascade	This call returns void and has no value.
+classes/pickup/fludd_box/fludd_box.pet	42	unwrap	The value may be None (T); check it before reading <name>.
+classes/pickup/fludd_box/fludd_box.pet	43	cascade	This call returns void and has no value.
+classes/pickup/fludd_box/fludd_box.pet	49	unwrap	The value may be None (T); check it before reading <name>.
+classes/pickup/fludd_box/fludd_box.pet	50	unwrap	The value may be None (T); check it before reading <name>.
+classes/pickup/fludd_box/fludd_pickup.pet	2	cascade	Base script <decl> has errors (line #).
+classes/pickup/fludd_box/fludd_pickup.pet	13	cascade	<decl> has errors (<path>).
+classes/pickup/pickup.pet	30	unwrap	The value may be None (T); check it before calling <name>.
+classes/pickup/pickup.pet	32	unwrap	The value may be None (T); check it before calling <name>.
+classes/pickup/pickup.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+classes/pickup/pickup.pet	54	slot-unchecked	Parameter <name> needs a type.
+classes/pickup/pickup.pet	79	unwrap	The value may be None (T); check it before calling <name>.
+classes/pickup/pickup.pet	81	unwrap	The value may be None (T); check it before calling <name>.
+classes/pickup/pickup.pet	108	unwrap	The value may be None (T); check it before calling <name>.
+classes/pickup/pickup.pet	122	unwrap	The value may be None (T); check it before reading <name>.
+classes/pickup/pickup.pet	131	slot-unchecked	Parameter <name> needs a type.
+classes/pickup/shine/shine.pet	16	slot-unchecked	Parameter <name> needs a type.
+classes/player/camera.pet	101	other	lerp() interpolates T, vectors, T, not T.
+classes/player/camera.pet	102	other	lerp() interpolates T, vectors, T, not T.
+classes/player/camera.pet	103	other	lerp() interpolates T, vectors, T, not T.
+classes/player/camera.pet	104	other	lerp() interpolates T, vectors, T, not T.
+classes/player/character_sprite.pet	61	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	67	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	69	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	75	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	121	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	131	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	157	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/character_sprite.pet	160	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	164	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	168	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	172	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	174	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	182	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	184	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	199	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	210	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	234	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/character_sprite.pet	255	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	259	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	261	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	263	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	277	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	280	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	282	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	284	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	286	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	288	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	290	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	294	missing-member	T has no property <name>.
+classes/player/character_sprite.pet	297	missing-member	T has no property <name>.
+classes/player/fludd_spray_renderer.pet	45	missing-member	T has no method <name>.
+classes/player/fludd_spray_renderer.pet	46	missing-member	T has no method <name>.
+classes/player/fludd_spray_renderer.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+classes/player/fludd_spray_renderer.pet	48	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	46	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	47	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	48	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	49	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	50	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	51	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	52	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	53	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	54	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	55	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	58	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	63	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	64	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	100	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	101	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	102	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	103	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	104	rule	The elements have types T, which have no common type; declare the type.
+classes/player/fludd_sprite.pet	125	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	162	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	162	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	163	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	171	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	174	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	174	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	174	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	179	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	193	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	198	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	204	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	209	missing-member	T has no method <name>.
+classes/player/fludd_sprite.pet	212	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	213	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	214	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	216	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/fludd_sprite.pet	223	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	223	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	231	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	232	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	235	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	235	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	236	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	238	missing-member	T has no property <name>.
+classes/player/fludd_sprite.pet	254	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/player/fludd_sprite.pet	258	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/player/fludd_sprite.pet	262	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/player/fludd_sprite.pet	266	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/player/fludd_sprite.pet	270	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/player/player.pet	9	missing-resource	There is no resource at <path>.
+classes/player/player.pet	10	missing-resource	There is no resource at <path>.
+classes/player/player.pet	11	missing-resource	There is no resource at <path>.
+classes/player/player.pet	12	missing-resource	There is no resource at <path>.
+classes/player/player.pet	15	missing-resource	There is no resource at <path>.
+classes/player/player.pet	16	missing-resource	There is no resource at <path>.
+classes/player/player.pet	17	missing-resource	There is no resource at <path>.
+classes/player/player.pet	18	missing-resource	There is no resource at <path>.
+classes/player/player.pet	19	missing-resource	There is no resource at <path>.
+classes/player/player.pet	20	missing-resource	There is no resource at <path>.
+classes/player/player.pet	21	missing-resource	There is no resource at <path>.
+classes/player/player.pet	22	missing-resource	There is no resource at <path>.
+classes/player/player.pet	23	missing-resource	There is no resource at <path>.
+classes/player/player.pet	24	missing-resource	There is no resource at <path>.
+classes/player/player.pet	25	missing-resource	There is no resource at <path>.
+classes/player/player.pet	26	missing-resource	There is no resource at <path>.
+classes/player/player.pet	27	missing-resource	There is no resource at <path>.
+classes/player/player.pet	28	missing-resource	There is no resource at <path>.
+classes/player/player.pet	31	missing-resource	There is no resource at <path>.
+classes/player/player.pet	32	missing-resource	There is no resource at <path>.
+classes/player/player.pet	33	missing-resource	There is no resource at <path>.
+classes/player/player.pet	34	missing-resource	There is no resource at <path>.
+classes/player/player.pet	35	missing-resource	There is no resource at <path>.
+classes/player/player.pet	36	missing-resource	There is no resource at <path>.
+classes/player/player.pet	37	missing-resource	There is no resource at <path>.
+classes/player/player.pet	38	missing-resource	There is no resource at <path>.
+classes/player/player.pet	39	missing-resource	There is no resource at <path>.
+classes/player/player.pet	40	missing-resource	There is no resource at <path>.
+classes/player/player.pet	43	missing-resource	There is no resource at <path>.
+classes/player/player.pet	44	missing-resource	There is no resource at <path>.
+classes/player/player.pet	45	missing-resource	There is no resource at <path>.
+classes/player/player.pet	46	missing-resource	There is no resource at <path>.
+classes/player/player.pet	47	missing-resource	There is no resource at <path>.
+classes/player/player.pet	50	missing-resource	There is no resource at <path>.
+classes/player/player.pet	51	missing-resource	There is no resource at <path>.
+classes/player/player.pet	54	missing-resource	There is no resource at <path>.
+classes/player/player.pet	55	missing-resource	There is no resource at <path>.
+classes/player/player.pet	58	missing-resource	There is no resource at <path>.
+classes/player/player.pet	61	missing-resource	There is no resource at <path>.
+classes/player/player.pet	66	missing-resource	There is no resource at <path>.
+classes/player/player.pet	67	missing-resource	There is no resource at <path>.
+classes/player/player.pet	70	missing-resource	There is no resource at <path>.
+classes/player/player.pet	71	missing-resource	There is no resource at <path>.
+classes/player/player.pet	72	missing-resource	There is no resource at <path>.
+classes/player/player.pet	75	missing-resource	There is no resource at <path>.
+classes/player/player.pet	76	missing-resource	There is no resource at <path>.
+classes/player/player.pet	77	missing-resource	There is no resource at <path>.
+classes/player/player.pet	78	missing-resource	There is no resource at <path>.
+classes/player/player.pet	79	missing-resource	There is no resource at <path>.
+classes/player/player.pet	80	missing-resource	There is no resource at <path>.
+classes/player/player.pet	81	missing-resource	There is no resource at <path>.
+classes/player/player.pet	82	missing-resource	There is no resource at <path>.
+classes/player/player.pet	85	missing-resource	There is no resource at <path>.
+classes/player/player.pet	86	missing-resource	There is no resource at <path>.
+classes/player/player.pet	87	missing-resource	There is no resource at <path>.
+classes/player/player.pet	88	missing-resource	There is no resource at <path>.
+classes/player/player.pet	93	missing-resource	There is no resource at <path>.
+classes/player/player.pet	96	missing-resource	There is no resource at <path>.
+classes/player/player.pet	99	missing-resource	There is no resource at <path>.
+classes/player/player.pet	102	missing-resource	There is no resource at <path>.
+classes/player/player.pet	105	missing-resource	There is no resource at <path>.
+classes/player/player.pet	108	missing-resource	There is no resource at <path>.
+classes/player/player.pet	111	missing-resource	There is no resource at <path>.
+classes/player/player.pet	114	missing-resource	There is no resource at <path>.
+classes/player/player.pet	119	missing-resource	There is no resource at <path>.
+classes/player/player.pet	120	missing-resource	There is no resource at <path>.
+classes/player/player.pet	121	missing-resource	There is no resource at <path>.
+classes/player/player.pet	124	missing-resource	There is no resource at <path>.
+classes/player/player.pet	129	missing-resource	There is no resource at <path>.
+classes/player/player.pet	196	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/player/player.pet	235	cascade	<decl> has errors (<path>).
+classes/player/player.pet	289	rule	Cannot assign a value of type T as T.
+classes/player/player.pet	416	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/player.pet	445	missing-member	T has no method <name>.
+classes/player/player.pet	600	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/player.pet	647	rule	Cannot assign a value of type T as T.
+classes/player/player.pet	663	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/player.pet	702	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/player.pet	1027	unwrap	The value may be None (T); check it before calling <name>.
+classes/player/player.pet	1043	missing-member	T has no property <name>.
+classes/player/player.pet	1048	missing-member	T has no property <name>.
+classes/player/player.pet	1060	missing-member	T has no property <name>.
+classes/player/player.pet	1219	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/player.pet	1222	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/player.pet	1279	variant	<name> requires T, found Variant.
+classes/player/player.pet	1335	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/player/player.pet	1339	missing-member	T has no method <name>.
+classes/player/player.pet	1371	unwrap	The value may be None (T); check it before reading <name>.
+classes/player/player.pet	1374	unwrap	The value may be None (T); check it before reading <name>.
+classes/player/player.pet	1375	missing-member	T has no property <name>.
+classes/player/player.pet	1378	unwrap	The value may be None (T); check it before reading <name>.
+classes/player/player.pet	1379	missing-member	T has no property <name>.
+classes/player/player.pet	1393	slot-unchecked	Parameter <name> needs a type.
+classes/player/player.pet	1399	missing-member	T has no property <name>.
+classes/player/player.pet	1474	slot-unchecked	Parameter <name> needs a type.
+classes/ride_area.pet	10	missing-member	T has no method <name>.
+classes/ride_area.pet	24	missing-member	T has no property <name>.
+classes/ride_area.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+classes/solid/breakable_box/breakable_box.pet	5	missing-resource	There is no resource at <path>.
+classes/solid/breakable_box/breakable_box.pet	6	missing-resource	There is no resource at <path>.
+classes/solid/breakable_box/breakable_box.pet	25	missing-member	T has no property <name>.
+classes/solid/breakable_box/breakable_box.pet	25	missing-member	T has no property <name>.
+classes/solid/breakable_box/breakable_box.pet	25	missing-member	T has no property <name>.
+classes/solid/breakable_box/breakable_box.pet	25	missing-member	T has no property <name>.
+classes/solid/breakable_box/breakable_box.pet	28	missing-member	T has no method <name>.
+classes/solid/breakable_box/breakable_box.pet	32	slot-unchecked	Parameter <name> needs a type.
+classes/solid/breakable_box/breakable_box.pet	37	slot-unchecked	Parameter <name> needs a type.
+classes/solid/breakable_box/breakable_box.pet	47	missing-member	T has no property <name>.
+classes/solid/breakable_box/breakable_box.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+classes/solid/breakable_box/breakable_box.pet	56	cascade	This call returns void and has no value.
+classes/solid/breakable_box/breakable_box.pet	59	slot-unchecked	<name> needs a type or an initial value.
+classes/solid/log/log_fall.pet	10	rule	Cannot assign a value of type T as T.
+classes/solid/log/log_fall.pet	64	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/log/log_fall.pet	64	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/log/log_fall.pet	68	other	Cannot pass a value of type T as T.
+classes/solid/moving_platform/moving_platform.pet	11	missing-member	T has no method <name>.
+classes/solid/moving_platform/pivot.pet	3	missing-resource	There is no resource at <path>.
+classes/solid/moving_platform/pivot.pet	21	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/moving_platform/pivot.pet	21	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/moving_platform/pivot.pet	26	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/moving_platform/pivot.pet	26	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/moving_platform/pivot.pet	58	missing-member	T has no property <name>.
+classes/solid/rotating_block/rotating_block.pet	8	missing-resource	There is no resource at <path>.
+classes/solid/rotating_block/rotating_block.pet	9	missing-resource	There is no resource at <path>.
+classes/solid/rotating_block/rotating_block.pet	12	missing-resource	There is no resource at <path>.
+classes/solid/rotating_block/rotating_block.pet	13	missing-resource	There is no resource at <path>.
+classes/solid/rotating_block/rotating_block.pet	32	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/rotating_block/rotating_block.pet	32	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/rotating_block/rotating_block.pet	48	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/rotating_block/rotating_block.pet	49	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/rotating_block/rotating_block.pet	55	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/rotating_block/rotating_block.pet	56	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/rotating_block/rotating_block.pet	57	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/rotating_block/rotating_block.pet	58	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/rotating_block/rotating_block.pet	61	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/rotating_block/rotating_block.pet	61	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/rotating_block/rotating_block.pet	89	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/solid/rotating_block/rotating_block.pet	90	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/solid/rotating_block/rotating_block.pet	93	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/solid/solid_object.pet	13	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/solid_object.pet	13	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/solid_object_mirrorable.pet	2	cascade	Base script <decl> has errors (line #).
+classes/solid/solid_object_mirrorable.pet	35	missing-member	T has no method <name>.
+classes/solid/solid_object_mirrorable.pet	39	missing-member	T has no property <name>.
+classes/solid/solid_object_mirrorable.pet	39	missing-member	T has no property <name>.
+classes/solid/solid_object_mirrorable.pet	39	missing-member	T has no property <name>.
+classes/solid/solid_object_mirrorable.pet	44	missing-member	T has no property <name>.
+classes/solid/solid_object_mirrorable.pet	44	missing-member	T has no property <name>.
+classes/solid/telescoping/telescoping.pet	27	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/telescoping/telescoping.pet	27	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/telescoping/telescoping.pet	31	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/telescoping.pet	33	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/telescoping.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/telescoping.pet	36	missing-member	T has no property <name>.
+classes/solid/telescoping/telescoping.pet	37	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/telescoping.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/telescoping.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/telescoping.pet	41	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/telescoping.pet	52	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/telescoping/telescoping.pet	52	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/telescoping/telescoping.pet	57	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/tipping_log/tipping_log.pet	2	cascade	Base script <decl> has errors (line #).
+classes/solid/telescoping/tipping_log/tipping_log.pet	12	cascade	<decl> has errors (<path>).
+classes/solid/telescoping/tipping_log/tipping_log.pet	13	cascade	<decl> has errors (<path>).
+classes/solid/telescoping/tipping_log/tipping_log.pet	15	unwrap	The value may be None (T); check it before reading <name>.
+classes/solid/telescoping/tipping_log/tipping_log.pet	31	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/solid/telescoping/tipping_log/tipping_log.pet	32	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/solid/telescoping/tipping_log/tipping_log.pet	44	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/solid/telescoping/tipping_log/tipping_log.pet	45	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/solid/telescoping/tipping_log/tipping_log.pet	46	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/solid/telescoping/tipping_log/tipping_log.pet	47	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/solid/telescoping/tipping_log/tipping_log.pet	48	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/solid/telescoping/tipping_log/tipping_log.pet	49	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/solid/telescoping/tipping_log/tipping_log.pet	50	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+classes/solid/telescoping/tipping_log/tipping_log.pet	53	cascade	<decl> has errors (<path>).
+classes/solid/telescoping/tipping_log/tipping_log.pet	60	other	Cannot pass a value of type T as T.
+classes/solid/telescoping/tipping_log/tipping_log.pet	64	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/telescoping/tipping_log/tipping_log.pet	64	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/wooden_platform/wooden_platform.pet	7	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/solid/wooden_platform/wooden_platform.pet	7	slot-no-inflow	Parameter <name> needs a type.
+classes/solid/wooden_platform/wooden_platform.pet	9	other	Cannot pass a value of type T as T.
+classes/water/water.pet	5	missing-resource	There is no resource at <path>.
+classes/water/water.pet	6	missing-resource	There is no resource at <path>.
+classes/water/water.pet	9	missing-resource	There is no resource at <path>.
+classes/water/water.pet	10	missing-resource	There is no resource at <path>.
+classes/water/water.pet	13	missing-resource	There is no resource at <path>.
+classes/water/water.pet	14	missing-resource	There is no resource at <path>.
+classes/water/water.pet	27	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+classes/water/water.pet	41	rule	Cannot assign a value of type T as T.
+classes/water/water.pet	121	missing-member	T has no property <name>.
+classes/water/water.pet	128	dictionary-member	T has no member <name>.
+classes/water/water.pet	129	dictionary-member	T has no member <name>.
+classes/water/water.pet	130	dictionary-member	T has no member <name>.
+classes/water/water.pet	135	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+classes/water/water.pet	149	missing-member	T has no method <name>.
+classes/water/water.pet	149	missing-member	T has no property <name>.
+classes/water/water.pet	215	dictionary-member	T has no member <name>.
+classes/water/water.pet	215	dictionary-member	T has no member <name>.
+classes/water/water.pet	216	dictionary-member	T has no member <name>.
+classes/water/water.pet	217	dictionary-member	T has no member <name>.
+classes/water/water.pet	218	dictionary-member	T has no member <name>.
+classes/water/water.pet	219	dictionary-member	T has no member <name>.
+classes/water/water.pet	221	dictionary-member	T has no member <name>.
+classes/water/water.pet	238	slot-no-inflow	Parameter <name> needs a type.
+classes/water/water.pet	238	slot-no-inflow	Parameter <name> needs a type.
+classes/water/water.pet	262	dictionary-member	T has no member <name>.
+classes/water/water.pet	267	slot-unchecked	Parameter <name> needs a type.
+classes/water/water.pet	273	slot-unchecked	<name> needs a type or an initial value.
+classes/water/water.pet	279	object-none	The value may be None (T); check it before reading <name>.
+classes/water/water.pet	319	dictionary-member	T has no member <name>.
+classes/water/water.pet	320	dictionary-member	T has no member <name>.
+classes/water/water.pet	323	dictionary-member	T has no member <name>.
+classes/water/water.pet	324	dictionary-member	T has no member <name>.
+classes/water/water.pet	325	dictionary-member	T has no member <name>.
+classes/water/water.pet	331	dictionary-member	T has no member <name>.
+classes/water/water.pet	332	dictionary-member	T has no member <name>.
+classes/water/water.pet	334	dictionary-member	T has no member <name>.
+classes/water/water.pet	335	dictionary-member	T has no member <name>.
+classes/water/water.pet	337	dictionary-member	T has no member <name>.
+classes/water/water.pet	338	dictionary-member	T has no member <name>.
+classes/water/water.pet	339	dictionary-member	T has no member <name>.
+classes/water/water.pet	342	dictionary-member	T has no member <name>.
+classes/water/water.pet	343	dictionary-member	T has no member <name>.
+classes/water/water.pet	344	dictionary-member	T has no member <name>.
+classes/water/water.pet	345	dictionary-member	T has no member <name>.
+classes/zone/camera_area/camera_area.pet	29	missing-member	T has no property <name>.
+classes/zone/camera_area/camera_area.pet	35	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+classes/zone/camera_area/camera_area.pet	36	missing-member	T has no property <name>.
+classes/zone/camera_area/camera_area.pet	64	missing-member	T has no property <name>.
+classes/zone/camera_area/camera_area.pet	68	other	This expression has no effect.
+classes/zone/camera_area/camera_area.pet	71	missing-member	T has no property <name>.
+classes/zone/camera_area/camera_area.pet	91	slot-unchecked	Parameter <name> needs a type.
+classes/zone/camera_area/camera_area.pet	102	slot-unchecked	Parameter <name> needs a type.
+classes/zone/camera_area/camera_area.pet	137	slot-unchecked	<name> needs a type or an initial value.
+classes/zone/camera_area/camera_area.pet	151	variant	A condition must be T, found Variant.
+classes/zone/safety_net/safety_net.pet	4	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+classes/zone/safety_net/safety_net.pet	11	unwrap	The value may be None (T); check it before reading <name>.
+classes/zone/safety_net/safety_net.pet	13	unwrap	The value may be None (T); check it before reading <name>.
+classes/zone/safety_net/safety_net.pet	25	slot-unchecked	Parameter <name> needs a type.
+classes/zone/trigger/death_plane/death_plane.pet	9	missing-member	T has no method <name>.
+classes/zone/trigger/timer_end/timer_end.pet	8	missing-member	T has no method <name>.
+classes/zone/trigger/timer_end/timer_end.pet	9	missing-member	T has no property <name>.
+classes/zone/trigger/warpzone/warp_zone.pet	9	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+classes/zone/trigger/warpzone/warp_zone.pet	9	slot-no-inflow	Parameter <name> needs a type.
+classes/zone/trigger/warpzone/warp_zone.pet	10	unwrap	The value may be None (T); check it before reading <name>.
+gui/custom_nodes/polygon_container.pet	12	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+gui/custom_nodes/polygon_container.pet	12	slot-no-inflow	Parameter <name> needs a type.
+gui/custom_nodes/polygon_container.pet	18	slot-unchecked	Parameter <name> needs a type.
+gui/custom_nodes/polygon_container.pet	24	missing-resource	There is no resource at <path>.
+gui/custom_nodes/polygon_container.pet	25	missing-resource	There is no resource at <path>.
+gui/custom_nodes/polygon_container.pet	26	missing-resource	There is no resource at <path>.
+gui/custom_nodes/polygon_container.pet	32	slot-no-inflow	Parameter <name> needs a type.
+gui/custom_nodes/polygon_container.pet	55	missing-member	T has no property <name>.
+gui/custom_nodes/polygon_container.pet	57	missing-member	T has no property <name>.
+gui/custom_nodes/polygon_container.pet	59	missing-member	T has no property <name>.
+gui/custom_nodes/polygon_container.pet	60	missing-member	T has no method <name>.
+gui/custom_nodes/polygon_container.pet	60	missing-member	T has no property <name>.
+gui/dialog/dialog_box.pet	15	missing-resource	There is no resource at <path>.
+gui/dialog/dialog_box.pet	25	missing-resource	There is no resource at <path>.
+gui/dialog/dialog_box.pet	26	missing-resource	There is no resource at <path>.
+gui/dialog/dialog_box.pet	64	other	Cannot pass a value of type T as T.
+gui/dialog/dialog_box.pet	67	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+gui/dialog/dialog_box.pet	135	rule	Cannot assign a value of type T as T.
+gui/dialog/dialog_box.pet	180	rule	Cannot assign a value of type T as T.
+gui/dialog/dialog_box.pet	189	missing-member	T has no property <name>.
+gui/dialog/dialog_box.pet	190	missing-member	T has no property <name>.
+gui/dialog/dialog_box.pet	191	missing-member	T has no property <name>.
+gui/dialog/dialog_box.pet	216	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+gui/hud/hud.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+gui/hud/hud.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+gui/hud/hud.pet	55	unwrap	The value may be None (T); check it before calling <name>.
+gui/hud/level_info.pet	3	missing-resource	There is no resource at <path>.
+gui/hud/level_info.pet	4	missing-resource	There is no resource at <path>.
+gui/hud/shine_map.pet	16	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+gui/hud/shine_map.pet	18	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+gui/life_meter/life_meter.pet	20	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	24	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	25	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	28	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	36	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	41	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+gui/life_meter/life_meter.pet	47	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	48	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	55	rule	Cannot assign a value of type T as T.
+gui/life_meter/life_meter.pet	56	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	60	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	69	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	72	rule	Cannot assign a value of type T as T.
+gui/life_meter/life_meter.pet	75	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	80	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	81	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	81	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	82	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	83	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	88	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	89	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	90	missing-member	T has no property <name>.
+gui/life_meter/life_meter.pet	91	missing-member	T has no property <name>.
+gui/pause/buttons/pause_button.pet	64	missing-member	T has no property <name>.
+gui/pause/exit/exit_menu.pet	56	missing-member	T has no method <name>.
+gui/pause/options/rebind_option.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+gui/pause/options/rebind_option.pet	20	missing-member	T has no method <name>.
+gui/pause/options/rebind_option.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+gui/pause/options/rebind_option.pet	56	missing-member	T has no method <name>.
+gui/pause/options/rebind_option.pet	61	missing-member	T has no method <name>.
+gui/pause/options/rebind_option.pet	114	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+gui/pause/options/rebind_option.pet	114	slot-no-inflow	Parameter <name> needs a type.
+gui/pause/options/reset_binds.pet	8	missing-member	T has no method <name>.
+gui/pause/unpause.pet	14	missing-member	T has no property <name>.
+gui/pause/unpause.pet	19	missing-member	T has no property <name>.
+gui/timer/timer.pet	48	missing-member	T has no property <name>.
+gui/timer/timer.pet	49	missing-member	T has no property <name>.
+gui/timer/timer.pet	50	missing-member	T has no property <name>.
+gui/timer/timer.pet	53	null-literal	Cannot pass a value of type None as T.
+scenes/menus/feedback/feedback.pet	34	missing-member	T has no method <name>.
+scenes/menus/feedback/feedback.pet	67	missing-member	T has no method <name>.
+scenes/menus/feedback/feedback.pet	87	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/feedback/feedback.pet	88	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/feedback/feedback.pet	96	missing-member	T has no property <name>.
+scenes/menus/feedback/feedback.pet	128	missing-member	T has no property <name>.
+scenes/menus/feedback/feedback.pet	129	missing-member	T has no property <name>.
+scenes/menus/feedback/feedback.pet	130	missing-member	T has no property <name>.
+scenes/menus/feedback/feedback.pet	138	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/feedback/feedback.pet	140	missing-member	T has no property <name>.
+scenes/menus/feedback/tickbox.pet	13	missing-member	T has no method <name>.
+scenes/menus/feedback/tickbox.pet	15	missing-member	T has no method <name>.
+scenes/menus/feedback/traffic_button.pet	12	missing-member	T has no property <name>.
+scenes/menus/feedback/traffic_button.pet	15	missing-member	T has no method <name>.
+scenes/menus/level_designer/bg_grid.pet	7	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/level_designer/fields/boolean/tickbox_ld.pet	20	missing-member	T has no method <name>.
+scenes/menus/level_designer/fields/boolean/tickbox_ld.pet	23	missing-member	T has no method <name>.
+scenes/menus/level_designer/fields/number/input_number.pet	8	other	<path>: <name> leads out of the scene, and no scene instances it.
+scenes/menus/level_designer/fields/vector2/input_vector2.pet	9	other	<path>: <name> leads out of the scene, and no scene instances it.
+scenes/menus/level_designer/item_pane.pet	22	rule	A value of type T is never None.
+scenes/menus/level_designer/item_pane.pet	33	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/item_pane.pet	35	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/item_pane.pet	35	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/item_pane.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/level_designer/item_pane.pet	38	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/item_pane.pet	42	missing-member	T has no property <name>.
+scenes/menus/level_designer/item_pane.pet	53	missing-member	T has no property <name>.
+scenes/menus/level_designer/item_pane.pet	57	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/item_pane.pet	59	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/level_designer/item_pane.pet	66	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	58	missing-member	T has no method <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	73	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	74	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	75	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	78	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	79	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	88	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	88	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	92	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	92	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	98	missing-member	T has no method <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	105	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/level_designer/ld_item/ld_item.pet	113	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/ld_item/ld_item.pet	147	variant	Cannot assign a value of type T as T.
+scenes/menus/level_designer/ld_item/ld_item.pet	161	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/menus/level_designer/ld_item/ld_item.pet	168	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/ld_main.pet	12	other	<name> is already a signal of T, which this class extends.
+scenes/menus/level_designer/ld_main.pet	61	cascade	<decl> has errors (<path>).
+scenes/menus/level_designer/ld_main.pet	61	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/ld_main.pet	62	cascade	<decl> has errors (<path>).
+scenes/menus/level_designer/ld_main.pet	63	cascade	<decl> has errors (<path>).
+scenes/menus/level_designer/ld_main.pet	63	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/ld_main.pet	77	signature	Function <name> takes # argument(s), # given.
+scenes/menus/level_designer/ld_main.pet	114	implicit-null	instantiate() needs <member> = ..., an export of T that must be assigned and <path> does not assign.
+scenes/menus/level_designer/ld_main.pet	114	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/menus/level_designer/ld_main.pet	114	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/menus/level_designer/ld_main.pet	114	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/menus/level_designer/ld_main.pet	114	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/menus/level_designer/ld_main.pet	114	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/menus/level_designer/ld_main.pet	114	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/menus/level_designer/ld_main.pet	114	other	instantiate() cannot give <name>, a member of T that must be assigned and is not pub. T it, make it pub or give it an initial value.
+scenes/menus/level_designer/ld_main.pet	116	rule	<path>: the root has no node at <name>.
+scenes/menus/level_designer/ld_main.pet	130	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/level_designer/ld_main.pet	134	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/ld_main.pet	137	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/ld_main.pet	138	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/ld_main.pet	140	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/ld_main.pet	144	rule	<path>: the root has no node at <name>.
+scenes/menus/level_designer/ld_main.pet	162	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/ld_main.pet	164	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	165	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	167	rule	<path>: the root has no node at <name>.
+scenes/menus/level_designer/ld_main.pet	174	cascade	This call returns void and has no value.
+scenes/menus/level_designer/ld_main.pet	213	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	215	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	217	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	219	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	221	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	225	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	264	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/ld_main.pet	314	missing-member	T has no property <name>.
+scenes/menus/level_designer/ld_main.pet	324	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/ld_main.pet	325	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/level_designer/ld_main.pet	337	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/ld_main.pet	338	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/level_designer/ld_main.pet	361	rule	The branches have types T, which have no common type; declare the type.
+scenes/menus/level_designer/ld_main.pet	370	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/ld_main.pet	371	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/level_designer/ldui/hermes.pet	22	rule	Cannot assign a value of type T as T.
+scenes/menus/level_designer/ldui/hermes.pet	24	rule	Cannot assign a value of type T as T.
+scenes/menus/level_designer/ldui/ld_camera.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/level_designer/ldui/ld_camera.pet	45	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/level_designer/ldui/list_item.pet	7	missing-member	T has no property <name>.
+scenes/menus/level_designer/ldui/list_item.pet	11	missing-member	T has no method <name>.
+scenes/menus/level_designer/load.pet	7	missing-member	T has no method <name>.
+scenes/menus/level_designer/music.pet	4	missing-resource	There is no resource at <path>.
+scenes/menus/level_designer/music.pet	5	missing-resource	There is no resource at <path>.
+scenes/menus/level_designer/music.pet	6	missing-resource	There is no resource at <path>.
+scenes/menus/level_designer/music.pet	7	missing-resource	There is no resource at <path>.
+scenes/menus/level_designer/polygon_draw.pet	16	missing-resource	There is no resource at <path>.
+scenes/menus/level_designer/polygon_draw.pet	17	missing-resource	There is no resource at <path>.
+scenes/menus/level_designer/polygon_draw.pet	18	missing-resource	There is no resource at <path>.
+scenes/menus/level_designer/polygon_draw.pet	44	missing-member	T has no method <name>.
+scenes/menus/level_designer/polygon_draw.pet	51	missing-member	T has no method <name>.
+scenes/menus/level_designer/polygon_draw.pet	68	other	<path>: T/T/T has no node at <name>.
+scenes/menus/level_designer/polygon_draw.pet	76	missing-member	T has no method <name>.
+scenes/menus/level_designer/polygon_draw.pet	84	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+scenes/menus/level_designer/polygon_draw.pet	84	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/polygon_draw.pet	90	signature	Function <name> takes # argument(s), # given.
+scenes/menus/level_designer/polygon_draw.pet	126	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/polygon_draw.pet	127	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/polygon_draw.pet	128	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/polygon_draw.pet	129	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/polygon_draw.pet	132	missing-member	T has no method <name>.
+scenes/menus/level_designer/polygon_draw.pet	142	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/polygon_draw.pet	145	other	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+scenes/menus/level_designer/polygon_draw.pet	145	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/polygon_editor.pet	11	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	11	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	12	missing-member	T has no method <name>.
+scenes/menus/level_designer/polygon_editor.pet	18	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	18	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	31	missing-member	T has no method <name>.
+scenes/menus/level_designer/polygon_editor.pet	36	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	36	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	38	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	38	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	46	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/polygon_editor.pet	47	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	47	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	49	missing-member	T has no property <name>.
+scenes/menus/level_designer/polygon_editor.pet	49	missing-member	T has no property <name>.
+scenes/menus/level_designer/property_menu/property_menu.pet	39	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/menus/level_designer/property_menu/property_menu.pet	45	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/save.pet	7	missing-member	T has no method <name>.
+scenes/menus/level_designer/scroller.pet	11	missing-member	T has no property <name>.
+scenes/menus/level_designer/scroller.pet	12	missing-member	T has no property <name>.
+scenes/menus/level_designer/scroller.pet	13	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/level_designer/scroller.pet	16	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	19	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_action_handler.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/selection_action_handler.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/selection_action_handler.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/selection_action_handler.pet	29	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	29	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	30	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	30	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	32	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_action_handler.pet	40	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	43	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/selection_action_handler.pet	51	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	51	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	54	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_action_handler.pet	56	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	58	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	58	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	64	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	64	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	67	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_action_handler.pet	71	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	77	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	77	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	83	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_action_handler.pet	84	cascade	<decl> has errors (<path>).
+scenes/menus/level_designer/selection_action_handler.pet	84	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	13	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/selection_handler.pet	39	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_handler.pet	56	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	57	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_handler.pet	60	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_handler.pet	61	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_handler.pet	71	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/selection_handler.pet	72	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	72	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	73	signature	Function <name> takes # argument(s), # given.
+scenes/menus/level_designer/selection_handler.pet	76	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	76	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	77	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_handler.pet	80	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	80	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	82	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	82	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	86	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	86	missing-member	T has no property <name>.
+scenes/menus/level_designer/selection_handler.pet	90	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/selection_handler.pet	104	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/selection_handler.pet	152	missing-member	T has no method <name>.
+scenes/menus/level_designer/selection_handler.pet	159	signature	Function <name> takes # argument(s), # given.
+scenes/menus/level_designer/serializers/serializer.pet	8	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/serializer.pet	26	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	28	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	30	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	32	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	45	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	47	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	49	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	77	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	79	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	82	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	86	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	95	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	109	missing-member	T has no property <name>.
+scenes/menus/level_designer/serializers/serializer.pet	114	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/serializer.pet	138	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	139	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	184	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/serializer.pet	200	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/serializer.pet	253	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/serializer.pet	284	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	339	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/serializer.pet	436	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	440	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	441	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	446	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	447	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/serializer.pet	492	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	10	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	45	other	Cannot pass a value of type T as T.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	51	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	63	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	65	rule	The values have types T, which have no common type; declare the type.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	66	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	68	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	69	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	79	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	79	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	98	rule	Cannot assign a value of type T as T.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	99	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	104	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	116	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	122	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	131	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	134	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	151	rule	An index must be T, found T.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	158	cascade	This call returns void and has no value.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	185	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	191	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	192	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	192	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	195	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	203	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	246	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	247	dictionary-member	T has no member <name>.
+scenes/menus/level_designer/serializers/sm63_to_redux.pet	248	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	10	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/tile_to_poly.pet	34	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/tile_to_poly.pet	89	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	93	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	104	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	145	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	145	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	145	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	154	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	157	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	182	cascade	This call returns void and has no value.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	191	slot-no-inflow	An empty array needs a declared type, for example var a: T = [].
+scenes/menus/level_designer/serializers/tile_to_poly.pet	193	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/serializers/tile_to_poly.pet	219	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/serializers/tile_to_poly.pet	235	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/serializers/tile_to_poly.pet	236	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/serializers/tile_to_poly.pet	243	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	243	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	258	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	258	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	258	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	261	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	280	variant	A condition must be T, found Variant.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	282	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/serializers/tile_to_poly.pet	302	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	302	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	330	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	336	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menus/level_designer/serializers/tile_to_poly.pet	338	variant	A condition must be T, found Variant.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	341	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	355	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	397	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	403	cascade	This call returns void and has no value.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	422	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	438	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	445	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/menus/level_designer/serializers/tile_to_poly.pet	451	cascade	This call returns void and has no value.
+scenes/menus/level_designer/start.pet	13	cascade	<decl> has errors (<path>).
+scenes/menus/level_designer/start.pet	17	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/level_designer/start.pet	17	missing-member	T has no property <name>.
+scenes/menus/level_designer/start.pet	17	missing-member	T has no property <name>.
+scenes/menus/level_designer/start.pet	29	missing-member	T has no property <name>.
+scenes/menus/level_designer/start.pet	32	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/level_designer/start.pet	32	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/level_designer/start.pet	36	missing-member	T has no property <name>.
+scenes/menus/title/logo/logo.pet	6	rule	<path>: the root has no node at <name>.
+scenes/menus/title/logo/logo.pet	12	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/logo/logo.pet	14	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/menus/title/main_menu/main_menu.pet	46	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menus/title/main_menu/main_menu.pet	50	variant	lerp() interpolates T, vectors, T, not Variant.
+scenes/menus/title/main_menu/main_menu.pet	71	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	71	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	75	missing-member	T has no method <name>.
+scenes/menus/title/main_menu/main_menu.pet	78	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	78	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	129	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	130	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	131	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	132	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	136	missing-member	T has no property <name>.
+scenes/menus/title/main_menu/main_menu.pet	150	missing-member	T has no method <name>.
+scenes/menus/title/main_menu/main_menu.pet	162	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/main_menu/main_menu.pet	169	missing-member	T has no method <name>.
+scenes/menus/title/main_menu/main_menu.pet	174	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/main_menu/main_menu.pet	175	missing-member	T has no method <name>.
+scenes/menus/title/main_menu/main_menu.pet	176	missing-member	T has no method <name>.
+scenes/menus/title/main_menu/main_menu.pet	180	missing-member	T has no method <name>.
+scenes/menus/title/main_menu/main_menu.pet	244	missing-member	T has no method <name>.
+scenes/menus/title/space.pet	11	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/start_text.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/title.pet	14	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/title/title.pet	20	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/menus/title/title.pet	27	missing-member	T has no method <name>.
+scenes/menus/title/title.pet	32	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/menus/title/title.pet	38	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/menus/title/title.pet	51	missing-member	T has no method <name>.
+scenes/menus/title/title_bg/magmoon.pet	8	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/title_bg/mushmoon.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/title_bg/planet.pet	12	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/title/title_bg/planet.pet	14	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/menus/visual_pipescript/camera_mover.pet	11	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	7	missing-resource	There is no resource at <path>.
+scenes/menus/visual_pipescript/node.pet	8	missing-resource	There is no resource at <path>.
+scenes/menus/visual_pipescript/node.pet	32	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/visual_pipescript/node.pet	33	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/visual_pipescript/node.pet	34	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/visual_pipescript/node.pet	39	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/visual_pipescript/node.pet	47	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	48	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	60	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	61	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	76	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	77	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	86	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	87	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	97	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node.pet	134	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/menus/visual_pipescript/node.pet	138	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node.pet	140	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	141	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	144	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node.pet	148	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	149	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	152	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node.pet	152	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node.pet	162	other	T has no signal <name>.
+scenes/menus/visual_pipescript/node.pet	170	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node.pet	199	other	T has no signal <name>.
+scenes/menus/visual_pipescript/node.pet	210	rule	Cannot assign a value of type T as T.
+scenes/menus/visual_pipescript/node.pet	226	unwrap	The value may be None (node.pet?); check it before reading <name>.
+scenes/menus/visual_pipescript/node.pet	227	unwrap	The value may be None (node.pet?); check it before reading <name>.
+scenes/menus/visual_pipescript/node.pet	228	unwrap	The value may be None (node.pet?); check it before reading <name>.
+scenes/menus/visual_pipescript/node.pet	229	unwrap	The value may be None (node.pet?); check it before reading <name>.
+scenes/menus/visual_pipescript/node.pet	236	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/node.pet	237	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/node.pet	240	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	242	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/menus/visual_pipescript/node.pet	242	rule	The elements have types T, which have no common type; declare the type.
+scenes/menus/visual_pipescript/node.pet	245	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	247	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/menus/visual_pipescript/node.pet	247	rule	The elements have types T, which have no common type; declare the type.
+scenes/menus/visual_pipescript/node.pet	255	cascade	This call returns void and has no value.
+scenes/menus/visual_pipescript/node.pet	291	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/node.pet	317	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	318	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	320	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	321	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node.pet	345	signature	T() passes # argument(s), but func(Variant, Variant) takes #.
+scenes/menus/visual_pipescript/node.pet	352	rule	Cannot assign a value of type T as T.
+scenes/menus/visual_pipescript/node.pet	364	cascade	This call returns void and has no value.
+scenes/menus/visual_pipescript/node.pet	370	other	T operands T for <name>.
+scenes/menus/visual_pipescript/node_placer.pet	4	missing-resource	There is no resource at <path>.
+scenes/menus/visual_pipescript/node_placer.pet	17	slot-unchecked	<name> needs a type or an initial value.
+scenes/menus/visual_pipescript/node_placer.pet	20	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/menus/visual_pipescript/node_placer.pet	49	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scenes/menus/visual_pipescript/node_placer.pet	58	variant	<name> requires T, found Variant.
+scenes/menus/visual_pipescript/node_placer.pet	61	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menus/visual_pipescript/node_placer.pet	62	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/node_placer.pet	68	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/node_placer.pet	71	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/node_placer.pet	73	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node_placer.pet	76	slot-no-inflow	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node_placer.pet	110	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node_placer.pet	130	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node_placer.pet	132	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node_placer.pet	134	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node_placer.pet	136	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/node_placer.pet	157	slot-unchecked	Parameter <name> needs a type.
+scenes/menus/visual_pipescript/node_placer.pet	159	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/node_placer.pet	160	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	10	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/menus/visual_pipescript/visual_compiler.pet	39	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	41	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	50	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	56	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	58	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	62	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	67	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	71	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	71	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	73	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	74	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	74	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	78	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	82	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	86	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	87	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	88	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	95	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	96	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	98	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	113	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	114	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	121	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	128	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	130	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	132	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	134	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	135	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	138	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	140	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	140	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	143	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	144	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	152	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	156	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	159	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	160	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	162	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	165	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	175	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	176	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	177	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	179	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	182	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	191	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	191	unwrap	The value may be None (T); check it before calling <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	193	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	195	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	196	unwrap	The value may be None (T); check it before reading <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	206	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	212	missing-member	T has no property <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	227	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	228	missing-member	T has no method <name>.
+scenes/menus/visual_pipescript/visual_compiler.pet	229	missing-member	T has no method <name>.
+classes/interactable/interactable.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+classes/interactable/door/door.pet	56	rule	<path>: the root has no node at <name>.
+classes/interactable/door/door.pet	60	rule	<path>: the root has no node at <name>.
+classes/interactable/door/door.pet	64	rule	<path>: the root has no node at <name>.
+classes/interactable/interactable.pet	6	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+classes/misc/residual_sfx/residual_sfx.pet	23	other	<path>: the root has T, whose _init() has required parameters, which the engine does not pass.
+classes/pickup/coin/coin_pickup.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+classes/pickup/coin/coin_pickup.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+classes/pickup/coin/coin_pickup.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+classes/pickup/fludd_box/fludd_pickup.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found #, which is none of its values.
+classes/solid/telescoping/telescoping.pet	56	rule	<path>: the root has no node at <name>.
+gui/pause/buttons/pause_button.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+gui/pause/buttons/pause_button.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+gui/pause/buttons/pause_button.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+gui/pause/buttons/pause_button.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+gui/pause/buttons/pause_button.pet	12	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+gui/pause/buttons/pause_button.pet	12	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+gui/pause/buttons/pause_button.pet	12	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+gui/pause/buttons/pause_button.pet	12	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/menus/level_designer/music.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.

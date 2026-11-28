@@ -1,0 +1,27 @@
+file	line	cause	template
+DebugOverlay.pet	3	other	$T is typed from the scenes that use this script, and no scene does.
+objects/coin.pet	8	slot-unchecked	Parameter <name> needs a type.
+scripts/DebugDraw3D.pet	20	slot-unchecked	Parameter <name> needs a type.
+scripts/DebugDraw3D.pet	22	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/DebugDraw3D.pet	38	slot-unchecked	Parameter <name> needs a type.
+scripts/DebugDraw3D.pet	38	slot-unchecked	Parameter <name> needs a type.
+scripts/DebugDraw3D.pet	38	slot-unchecked	Parameter <name> needs a type.
+scripts/DebugDraw3D.pet	38	slot-unchecked	Parameter <name> needs a type.
+scripts/DebugDraw3D.pet	38	slot-unchecked	Parameter <name> needs a type.
+scripts/DebugDraw3D.pet	39	other	new() needs object = ..., a member of T.pet.T that must be assigned.
+scripts/audio.pet	8	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/moon.pet	14	missing-member	T has no property <name>.
+scripts/player.pet	47	other	$T is a , which is not supported yet.
+scripts/player.pet	48	rule	<path>: the root has no node at <name>.
+scripts/player.pet	53	cascade	<decl> has errors (<path>).
+scripts/player.pet	54	cascade	<decl> has errors (<path>).
+scripts/player.pet	55	cascade	<decl> has errors (<path>).
+scripts/player.pet	104	missing-member	T has no property <name>.
+scripts/player.pet	166	signature	Function <name> takes # argument(s), # given.
+scripts/player.pet	208	missing-member	T has no property <name>.
+scripts/player.pet	209	missing-member	T has no property <name>.
+scripts/view.pet	26	missing-member	T has no property <name>.
+scripts/view.pet	26	missing-member	T has no property <name>.
+scripts/view.pet	33	missing-member	T has no property <name>.
+scripts/view.pet	37	missing-member	T has no property <name>.
+scripts/hud.pet	3	signature	<path>: the signal <name> of player is connected to <f>(), which passes # argument(s); <f>() takes #.

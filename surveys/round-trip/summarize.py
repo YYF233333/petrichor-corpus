@@ -22,10 +22,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "cross-branch-duplication"))
 import gdcorpus as G  # noqa: E402
 
-FORWARD = re.compile(r"^(?P<gd>\S+\.gd) → (?P<pet>\S+\.pet)")
-BACK = re.compile(r"^(?P<pet>\S+\.pet) → (?P<gd>\S+\.gd)")
-LEFT = re.compile(r"^(?P<pet>\S+\.pet): left out: (?P<why>.*)$")
-DIAGNOSTIC = re.compile(r"^(?P<path>[^:]+\.pet):(?:\d+:){0,2} error: (?P<msg>.*)$")
+FORWARD = re.compile(r"^(?P<gd>.+?\.gd) → (?P<pet>.+?\.pet)")
+BACK = re.compile(r"^(?P<pet>.+?\.pet) → (?P<gd>.+?\.gd)")
+LEFT = re.compile(r"^(?P<pet>.+?\.pet): left out: (?P<why>.*)$")
+# Petrichor 0.3.0 lists why a file is left out as a hint, an earlier build as an error.
+DIAGNOSTIC = re.compile(r"^(?P<path>[^:]+\.pet):(?:\d+:){0,2} (?:error|hint): (?P<msg>.*)$")
 
 
 def autoloads(settings):
@@ -62,17 +63,19 @@ def words(tokens):
 # its changes meet, parentheses aside; a change that meets none makes it "other".
 TYPE = r"[A-Za-z_]\w*( \. \w+)*( \[ [\w. ,\[\]]* \])?"
 RULES = [
-    ("type-written", rf"^ => ((: |- > )?{TYPE}|\[ {TYPE} \])$"),
+    ("type-written", rf"^ => ((: |- > )?{TYPE}|\[ {TYPE} \]|{TYPE} :)$"),
     ("type-changed", rf"^{TYPE} => {TYPE}$"),
     ("truth-test", r"^ => (\) )?(! =|= =) (null|0|0\.0|''|\w+ \( \))$|^not => $|^ => not$|^ => (not )?is_instance_valid \($"
-                   r"|^ => \. (is_empty|is_null) \( \)$|^(= =|! =) null => \)$"),
+                   r"|^ => \. (is_empty|is_null) \( \)$|^(= =|! =) null => \)$|^! => (not is_instance_valid \()?$"),
     ("cast", rf"^ => (\) )?as {TYPE}( \))?$"),
     ("typed-array-as", r"^\(? ?\S+ as Array \[ [\w.]+ \] \)? => \S+$|^as Array \[ [\w.]+ \] \)? => $"),
     ("cast-dropped", rf"^as {TYPE}( \))? => $"),
     ("conversion", r"^ => (\( )?(int|float|Packed\w+Array)( \()?$|^(\d+) => \4\.0$"),
-    ("method-or-signal-itself", r"^'\w+'( ,)? => $|^ => \w+ \.$|^emit_signal => \w+ \. emit$|^call_deferred \( '\w+' => \w+ \. call_deferred \($"),
+    ("method-or-signal-itself", r"^'\w+'( ,)? => $|^ => \w+ \.$|^emit_signal => \w+ \. emit$|^call_deferred \( '\w+' => \w+ \. call_deferred \($"
+                                r"|^Callable \( => $|^, '(?P<m>\w+)' => \. (?P=m)$"),
     ("by-name", r"=> \S+ \. (call|set) \( '\w+'"),
     ("preload-constant", r"^ => (const \w+ = preload \( '[^']*' \) ?)+$"),
+    ("path-to-pet", r"^'([^']*)\.gd' => '\1\.pet'$"),
 ]
 PARENTHESES = re.compile(r"^ => [()]$|^[()] => $")
 # The rules among the known rewrites of architecture §6.6, beside those known() applies:

@@ -1,0 +1,241 @@
+file	line	cause	template
+blocky_fluid/blocky_fluid_demo.pet	3	undeclared	T type <name>.
+blocky_fluid/blocky_fluid_demo.pet	3	other	$T is a T, which is not supported yet.
+blocky_fluid/blocky_fluid_demo.pet	4	undeclared	T type <name>.
+blocky_fluid/blocky_fluid_demo.pet	5	undeclared	T type <name>.
+blocky_fluid/blocky_fluid_demo.pet	20	undeclared	T <name> is not declared in the current scope.
+blocky_fluid/blocky_fluid_demo.pet	49	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_fluid/blocky_fluid_demo.pet	80	undeclared	T type <name>.
+blocky_fluid/blocky_fluid_demo.pet	98	undeclared	T type <name>.
+blocky_fluid/blocky_fluid_demo.pet	120	undeclared	T type <name>.
+blocky_game/blocks/block.pet	24	undeclared	T type <name>.
+blocky_game/blocks/blocks.pet	43	other	The file at <path> is not a resource the engine knows: T.
+blocky_game/blocks/blocks.pet	45	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+blocky_game/blocks/blocks.pet	153	undeclared	T type <name>.
+blocky_game/blocks/blocks.pet	182	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	187	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	189	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	189	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	191	unwrap	The value may be None (T); check it before calling <name>.
+blocky_game/blocks/blocks.pet	200	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	201	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	206	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	214	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	215	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	216	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	217	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	218	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	219	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	221	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	221	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	222	dictionary-member	T has no member <name>.
+blocky_game/blocks/blocks.pet	222	dictionary-member	T has no member <name>.
+blocky_game/blocks/rail/rail.pet	1	cascade	Base script <decl> has errors (line #).
+blocky_game/blocks/rail/rail.pet	71	cascade	<decl> has errors (<path>).
+blocky_game/blocks/rail/rail.pet	71	undeclared	T type <name>.
+blocky_game/blocks/rail/rail.pet	80	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	81	dictionary-member	T has no member <name>.
+blocky_game/blocks/rail/rail.pet	81	dictionary-member	T has no member <name>.
+blocky_game/blocks/rail/rail.pet	83	dictionary-member	T has no member <name>.
+blocky_game/blocks/rail/rail.pet	96	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	101	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	104	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	105	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	106	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	114	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	126	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	133	undeclared	T type <name>.
+blocky_game/blocks/rail/rail.pet	145	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	148	other	<name> of blocks.pet is not pub.
+blocky_game/blocks/rail/rail.pet	165	undeclared	T type <name>.
+blocky_game/blocks/rail/rail.pet	173	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocks/rail/rail.pet	173	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/blocky_game.pet	17	undeclared	T type <name>.
+blocky_game/blocky_game.pet	17	other	$T is a T, which is not supported yet.
+blocky_game/blocky_game.pet	40	undeclared	T type <name>.
+blocky_game/blocky_game.pet	76	undeclared	T <name> is not declared in the current scope.
+blocky_game/blocky_game.pet	97	undeclared	T <name> is not declared in the current scope.
+blocky_game/blocky_game.pet	136	missing-member	T has no property <name>.
+blocky_game/blocky_game.pet	212	undeclared	T <name> is not declared in the current scope.
+blocky_game/debug_info.pet	13	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_game/debug_info.pet	28	undeclared	T <name> is not declared in the current scope.
+blocky_game/debug_info.pet	32	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_game/debug_info.pet	52	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_game/debug_info.pet	58	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/debug_info.pet	59	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/debug_info.pet	60	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+blocky_game/debug_info.pet	66	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_game/generator/generator.pet	2	undeclared	T base class <name>.
+blocky_game/generator/structure.pet	3	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/test_generator.pet	6	other	The file at <path> is not a resource the engine knows: T.
+blocky_game/generator/test_generator.pet	18	other	generator.pet cannot be instantiated: the engine cannot instantiate , which it extends.
+blocky_game/generator/test_generator.pet	60	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/test_generator.pet	64	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/test_generator.pet	70	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/test_generator.pet	72	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/test_tree_generator.pet	5	other	The file at <path> is not a resource the engine knows: T.
+blocky_game/generator/test_tree_generator.pet	35	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/test_tree_generator.pet	37	cascade	<decl> has errors (<path>).
+blocky_game/generator/test_tree_generator.pet	37	cascade	<decl> has errors (<path>).
+blocky_game/generator/test_tree_generator.pet	37	cascade	<decl> has errors (<path>).
+blocky_game/generator/test_tree_generator.pet	39	cascade	<decl> has errors (<path>).
+blocky_game/generator/test_tree_generator.pet	39	cascade	<decl> has errors (<path>).
+blocky_game/generator/test_tree_generator.pet	39	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/test_tree_generator.pet	41	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/tree_generator.pet	8	undeclared	T <name> is not declared in the current scope.
+blocky_game/generator/tree_generator.pet	63	rule	Cannot assign a value of type T as T.
+blocky_game/generator/tree_generator.pet	65	cascade	<decl> has errors (<path>).
+blocky_game/gui/block_sprite_generator.pet	49	cascade	<decl> has errors (<path>).
+blocky_game/gui/hotbar/hotbar.pet	21	missing-member	T has no method <name>.
+blocky_game/gui/hotbar/hotbar.pet	33	missing-member	T has no method <name>.
+blocky_game/gui/inventory/dragged_item_view.pet	25	unwrap	The value may be None (T); check it before calling <name>.
+blocky_game/gui/inventory/inventory.pet	17	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+blocky_game/gui/inventory/inventory.pet	46	missing-member	T has no method <name>.
+blocky_game/gui/inventory/inventory.pet	47	missing-member	T has no property <name>.
+blocky_game/gui/inventory/inventory.pet	64	missing-member	T has no method <name>.
+blocky_game/gui/inventory_item_display.pet	7	downcast	Cannot assign a value of type T as blocks.pet.
+blocky_game/gui/inventory_item_display.pet	8	downcast	Cannot assign a value of type T as item_db.pet.
+blocky_game/gui/inventory_item_display.pet	21	other	<name> of item.pet is not pub.
+blocky_game/items/item_db.pet	24	dictionary-member	T has no member <name>.
+blocky_game/items/item_db.pet	28	dictionary-member	T has no member <name>.
+blocky_game/items/item_db.pet	29	unwrap	The value may be None (T); check it before calling <name>.
+blocky_game/items/item_db.pet	34	dictionary-member	T has no member <name>.
+blocky_game/items/item_db.pet	36	unwrap	The value may be None (item.pet?); check it before reading <name>.
+blocky_game/items/item_db.pet	38	dictionary-member	T has no member <name>.
+blocky_game/items/item_db.pet	39	dictionary-member	T has no member <name>.
+blocky_game/items/rocket_launcher/debris.pet	7	undeclared	T type <name>.
+blocky_game/items/rocket_launcher/rocket.pet	8	undeclared	T type <name>.
+blocky_game/items/rocket_launcher/rocket.pet	8	other	<path>: get_node(<name>) leads out of the scene, and no scene instances it.
+blocky_game/items/rocket_launcher/rocket_explosion.pet	3	other	$T is a T, which is not supported yet.
+blocky_game/player/avatar_interaction.pet	32	downcast	Cannot assign a value of type T as blocks.pet.
+blocky_game/player/avatar_interaction.pet	33	downcast	Cannot assign a value of type T as item_db.pet.
+blocky_game/player/avatar_interaction.pet	34	other	An @onready member needs an initializer.
+blocky_game/player/avatar_interaction.pet	35	undeclared	T type <name>.
+blocky_game/player/avatar_interaction.pet	37	undeclared	T type <name>.
+blocky_game/player/avatar_interaction.pet	55	undeclared	T <name> is not declared in the current scope.
+blocky_game/player/avatar_interaction.pet	59	downcast	Cannot assign a value of type T as water.pet?.
+blocky_game/player/avatar_interaction.pet	62	undeclared	T type <name>.
+blocky_game/player/avatar_interaction.pet	78	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_game/player/avatar_interaction.pet	81	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_game/player/avatar_interaction.pet	113	other	<name> of blocks.pet is not pub.
+blocky_game/player/avatar_interaction.pet	163	cascade	<decl> has errors (<path>).
+blocky_game/player/character_controller.pet	13	undeclared	T <name> is not declared in the current scope.
+blocky_game/player/character_controller.pet	53	undeclared	T type <name>.
+blocky_game/player/interaction_common.pet	7	undeclared	T type <name>.
+blocky_game/player/interaction_common.pet	26	cascade	<decl> has errors (<path>).
+blocky_game/player/inventory_item.pet	11	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+blocky_game/player/remote_interaction.pet	10	downcast	Cannot assign a value of type T as blocks.pet.
+blocky_game/player/remote_interaction.pet	11	other	An @onready member needs an initializer.
+blocky_game/player/remote_interaction.pet	12	undeclared	T type <name>.
+blocky_game/player/remote_interaction.pet	14	undeclared	T type <name>.
+blocky_game/player/remote_interaction.pet	19	undeclared	T <name> is not declared in the current scope.
+blocky_game/player/remote_interaction.pet	23	downcast	Cannot assign a value of type T as water.pet?.
+blocky_game/player/remote_interaction.pet	30	cascade	<decl> has errors (<path>).
+blocky_game/random_ticks.pet	6	other	The file at <path> is not a resource the engine knows: T.
+blocky_game/random_ticks.pet	13	undeclared	T type <name>.
+blocky_game/random_ticks.pet	13	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+blocky_game/random_ticks.pet	14	undeclared	T type <name>.
+blocky_game/random_ticks.pet	15	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+blocky_game/random_ticks.pet	18	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	19	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	20	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	21	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	22	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	23	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	24	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	25	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	27	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	28	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	29	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	30	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	31	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	32	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	33	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	34	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	36	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	37	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	38	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	39	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	40	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	41	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	42	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	43	other	Cannot put a value of type T in T.
+blocky_game/random_ticks.pet	51	undeclared	T <name> is not declared in the current scope.
+blocky_game/water.pet	16	undeclared	T type <name>.
+blocky_game/water.pet	16	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+blocky_game/water.pet	18	other	get_node(<name>) is typed from the scenes that use this script, and no scene does.
+blocky_game/water.pet	32	undeclared	T <name> is not declared in the current scope.
+blocky_game/water.pet	87	other	<name> of blocks.pet is not pub.
+blocky_game/water.pet	110	other	<name> of blocks.pet is not pub.
+blocky_terrain/avatar_interaction.pet	12	undeclared	T type <name>.
+blocky_terrain/avatar_interaction.pet	13	undeclared	T type <name>.
+blocky_terrain/avatar_interaction.pet	24	unwrap	The value may be None (T); check it before calling <name>.
+blocky_terrain/avatar_interaction.pet	24	unwrap	The value may be None (T); check it before reading <name>.
+blocky_terrain/avatar_interaction.pet	41	undeclared	T type <name>.
+blocky_terrain/avatar_interaction.pet	56	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_terrain/avatar_interaction.pet	59	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_terrain/avatar_interaction.pet	104	undeclared	T type <name>.
+blocky_terrain/avatar_interaction.pet	105	undeclared	T type <name>.
+blocky_terrain/avatar_interaction.pet	123	undeclared	T <name> is not declared in the current scope.
+blocky_terrain/avatar_interaction.pet	133	undeclared	T <name> is not declared in the current scope.
+blocky_terrain/character_controller.pet	14	slot-unchecked	<name> needs a type: None does not say which T it is.
+blocky_terrain/character_controller.pet	15	undeclared	T <name> is not declared in the current scope.
+blocky_terrain/character_controller.pet	52	undeclared	T type <name>.
+blocky_terrain/character_controller.pet	53	undeclared	T type <name>.
+blocky_terrain/debug_info.pet	9	stays-gdscript	The autoload T (<path>) cannot be read.
+blocky_terrain/debug_info.pet	11	undeclared	T <name> is not declared in the current scope.
+blocky_terrain/debug_info.pet	15	stays-gdscript	The autoload T (<path>) cannot be read.
+common/grid.pet	14	missing-member	T has no method <name>.
+common/spectator_avatar.pet	38	stays-gdscript	The autoload T (<path>) cannot be read.
+common/spectator_avatar.pet	43	stays-gdscript	The autoload T (<path>) cannot be read.
+common/util.pet	43	slot-no-inflow	Parameter <name> needs a type.
+common/util.pet	43	slot-no-inflow	Parameter <name> needs a type.
+common/wireframe_builder.pet	6	slot-no-inflow	Parameter <name> needs a type.
+common/wireframe_builder.pet	35	slot-no-inflow	Parameter <name> needs a type.
+common/wireframe_builder.pet	35	slot-no-inflow	Parameter <name> needs a type.
+grid_pathfinding/test_grid_pathfinding.pet	5	undeclared	T type <name>.
+grid_pathfinding/test_grid_pathfinding.pet	5	other	$T is a T, which is not supported yet.
+grid_pathfinding/test_grid_pathfinding.pet	9	undeclared	T type <name>.
+grid_pathfinding/test_grid_pathfinding.pet	10	undeclared	T type <name>.
+grid_pathfinding/test_grid_pathfinding.pet	24	undeclared	T <name> is not declared in the current scope.
+grid_pathfinding/test_grid_pathfinding.pet	146	stays-gdscript	The autoload T (<path>) cannot be read.
+multipass_generator/multipass_demo_single_column.pet	8	other	The file at <path> is not a resource the engine knows: T.
+multipass_generator/multipass_demo_single_column.pet	9	other	The file at <path> is not a resource the engine knows: T.
+multipass_generator/multipass_demo_single_column.pet	27	undeclared	T type <name>.
+multipass_generator/multipass_demo_single_column.pet	29	undeclared	T <name> is not declared in the current scope.
+multipass_generator/multipass_demo_single_column.pet	35	undeclared	T type <name>.
+multipass_generator/multipass_demo_single_column.pet	40	undeclared	T type <name>.
+multipass_generator/multipass_generator.pet	1	undeclared	T base class <name>.
+smooth_materials/smooth_materials_demo.pet	6	undeclared	T type <name>.
+smooth_materials/smooth_materials_demo.pet	6	other	$T is a T, which is not supported yet.
+smooth_materials/smooth_materials_demo.pet	9	undeclared	T type <name>.
+smooth_materials/smooth_materials_demo.pet	39	dictionary-member	T has no member <name>.
+smooth_materials/smooth_materials_demo.pet	42	undeclared	T <name> is not declared in the current scope.
+smooth_materials/smooth_materials_demo.pet	43	undeclared	T <name> is not declared in the current scope.
+smooth_materials/smooth_materials_demo.pet	47	undeclared	T <name> is not declared in the current scope.
+smooth_materials/smooth_materials_demo.pet	49	undeclared	T <name> is not declared in the current scope.
+smooth_materials/smooth_materials_demo.pet	52	undeclared	T <name> is not declared in the current scope.
+smooth_materials/smooth_materials_demo.pet	53	undeclared	T <name> is not declared in the current scope.
+smooth_terrain/interaction.pet	4	other	There is no script at <path>, or it cannot be loaded.
+smooth_terrain/interaction.pet	7	undeclared	T type <name>.
+smooth_terrain/interaction.pet	8	downcast	Cannot assign a value of type T as sdf_stamper.pet.
+smooth_terrain/interaction.pet	20	cascade	<decl> has errors (<path>).
+smooth_terrain/interaction.pet	76	undeclared	T <name> is not declared in the current scope.
+smooth_terrain/interaction.pet	78	undeclared	T <name> is not declared in the current scope.
+smooth_terrain/main.pet	3	other	$T is a T, which is not supported yet.
+smooth_terrain/main.pet	22	stays-gdscript	The autoload T (<path>) cannot be read.
+smooth_terrain/main.pet	23	stays-gdscript	The autoload T (<path>) cannot be read.
+smooth_terrain/main.pet	24	stays-gdscript	The autoload T (<path>) cannot be read.
+smooth_terrain/main.pet	25	stays-gdscript	The autoload T (<path>) cannot be read.
+smooth_terrain/main.pet	27	undeclared	T <name> is not declared in the current scope.
+smooth_terrain/main.pet	31	stays-gdscript	The autoload T (<path>) cannot be read.
+smooth_terrain/main.pet	47	stays-gdscript	The autoload T (<path>) cannot be read.
+smooth_terrain/main.pet	50	undeclared	T <name> is not declared in the current scope.
+smooth_terrain/rigidbody_spawner.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+smooth_terrain/sdf_stamper.pet	4	undeclared	T type <name>.
+smooth_terrain/sdf_stamper.pet	5	undeclared	T type <name>.
+smooth_terrain/sdf_stamper.pet	8	undeclared	T <name> is not declared in the current scope.
+smooth_terrain/sdf_stamper.pet	23	undeclared	T type <name>.
+smooth_terrain/sdf_stamper.pet	72	unwrap	The value may be None (T); check it before reading <name>.
+smooth_terrain/sdf_stamper.pet	79	dictionary-member	T has no member <name>.
+smooth_terrain/sdf_stamper.pet	80	dictionary-member	T has no member <name>.

@@ -1,0 +1,41 @@
+file	line	cause	template
+prefabs/actors/player/interface/player/player_hud.pet	16	stays-gdscript	T is a class of another language, which has no interfaces.
+prefabs/actors/player/interface/player/player_hud.pet	18	missing-member	T has no property <name>.
+prefabs/actors/player/interface/player/player_hud.pet	20	missing-member	T has no property <name>.
+prefabs/actors/player/interface/txd.pet	7	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+prefabs/actors/player/interface/txd.pet	20	rule	A value of type T is never None.
+prefabs/actors/player/interface/txd.pet	21	other	Function <name> takes # argument(s), # given.
+prefabs/actors/player/interface/txd.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+prefabs/vehicles/VehicleEngine.pet	83	missing-member	T has no property <name>.
+prefabs/vehicles/VehicleEngine.pet	83	missing-member	T has no property <name>.
+prefabs/vehicles/VehicleHead.pet	53	other	T.pet has no property <name>.
+prefabs/vehicles/VehicleHead.pet	55	other	T.pet has no property <name>.
+prefabs/vehicles/VehicleHead.pet	57	other	T.pet has no property <name>.
+prefabs/vehicles/VehicleSteering.pet	54	slot-no-inflow	Parameter <name> needs a type.
+prefabs/vehicles/VehicleTemplate.pet	14	other	$T is typed from the scenes that use this script, and no scene does.
+prefabs/vehicles/VehicleTemplate.pet	41	other	$T is typed from the scenes that use this script, and no scene does.
+prefabs/vehicles/VehicleTemplate.pet	61	other	$T is typed from the scenes that use this script, and no scene does.
+prefabs/vehicles/VehicleTemplate.pet	61	other	$T is typed from the scenes that use this script, and no scene does.
+prefabs/vehicles/VehicleTemplate.pet	64	other	$T is typed from the scenes that use this script, and no scene does.
+prefabs/vehicles/VehicleTemplate.pet	64	other	$T is typed from the scenes that use this script, and no scene does.
+prefabs/vehicles/VehicleTemplate.pet	67	other	$T is typed from the scenes that use this script, and no scene does.
+prefabs/vehicles/VehicleTemplate.pet	67	other	$T is typed from the scenes that use this script, and no scene does.
+scenes/map_test.pet	8	undeclared	T <name> is not declared in the current scope.
+scenes/map_test.pet	12	undeclared	T <name> is not declared in the current scope.
+scenes/map_test.pet	13	undeclared	T <name> is not declared in the current scope.
+scenes/multiplayer.pet	6	exported-scene	An exported scene is written T, with the type of its root.
+scripts/core/nodes/model_test.pet	11	other	Function <name> takes # argument(s), # given.
+scripts/core/nodes/model_test.pet	11	other	game_manager.pet has no method <name>.
+scripts/core/nodes/model_test.pet	24	other	Function <name> takes # argument(s), # given.
+scripts/core/nodes/model_test.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+scripts/core/nodes/model_test.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+scripts/core/nodes/model_test.pet	32	stays-gdscript	T (<path>) cannot be read.
+scripts/core/nodes/model_test.pet	37	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/nodes/model_test.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+scripts/core/nodes/model_test.pet	38	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/resources/map_data.pet	71	null-literal	Cannot pass a value of type None as T.
+scripts/core/resources/map_data.pet	95	null-literal	Cannot pass a value of type None as T.
+scripts/core/resources/map_data.pet	102	null-literal	Cannot pass a value of type None as T.
+scripts/core/resources/map_data.pet	149	stays-gdscript	T (<path>) cannot be read.
+scripts/core/resources/map_data.pet	153	stays-gdscript	T (<path>) cannot be read.
+scenes/multiplayer.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

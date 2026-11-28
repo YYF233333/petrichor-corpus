@@ -1,0 +1,30 @@
+file	line	cause	template
+scenes/Logo.pet	17	missing-member	T has no property <name>.
+scenes/Logo.pet	18	missing-member	T has no method <name>.
+scenes/container/crate.pet	8	missing-member	T has no property <name>.
+scenes/enemies/bug.pet	15	unwrap	The value may be None (T); check it before calling <name>.
+scenes/enemies/bug.pet	58	unwrap	The value may be None (T); check it before calling <name>.
+scenes/enemies/drone.pet	30	missing-member	T has no property <name>.
+scenes/enemies/drone.pet	32	missing-member	T has no method <name>.
+scenes/enemies/drone.pet	39	unwrap	The value may be None (T); check it before calling <name>.
+scenes/enemies/drone.pet	58	unwrap	The value may be None (T); check it before calling <name>.
+scenes/enemies/scout.pet	17	unwrap	The value may be None (T); check it before calling <name>.
+scenes/enemies/scout.pet	27	other	Cannot pass a value of type T as T.
+scenes/enemies/scout.pet	29	missing-member	T has no property <name>.
+scenes/enemies/scout.pet	50	unwrap	The value may be None (T); check it before calling <name>.
+scenes/levels/inside.pet	1	cascade	Base script <decl> has errors (line #).
+scenes/levels/level.pet	10	other	T has no signal <name>.
+scenes/levels/level.pet	12	other	T has no signal <name>.
+scenes/levels/level.pet	16	missing-member	T has no property <name>.
+scenes/levels/level.pet	17	missing-member	T has no property <name>.
+scenes/levels/level.pet	23	slot-no-inflow	Parameter <name> needs a type.
+scenes/levels/level.pet	26	slot-unchecked	Parameter <name> needs a type.
+scenes/levels/level.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+scenes/levels/level.pet	33	slot-unchecked	Parameter <name> needs a type.
+scenes/levels/level.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+scenes/levels/outside.pet	1	cascade	Base script <decl> has errors (line #).
+scenes/player/player.pet	37	missing-member	T has no property <name>.
+scenes/player/player.pet	43	missing-member	T has no property <name>.
+scenes/projectiles/grenade.pet	15	missing-member	T has no property <name>.
+scenes/projectiles/grenade.pet	17	missing-member	T has no method <name>.
+scenes/projectiles/laser.pet	13	slot-unchecked	Parameter <name> needs a type.

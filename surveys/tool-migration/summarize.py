@@ -1,11 +1,16 @@
 """Derive the committed results of the tool-migration survey from the reports of measure.py.
 
-    python summarize.py CORPUS REPORTS COMMIT [--out DIR] [GAME ...]
+    python summarize.py CORPUS REPORTS COMMIT [--out DIR] [--suffix S] [GAME ...]
 
 CORPUS is the corpus clone the reports were measured on, read for first-party lines. REPORTS is
 the work directory of measure.py, holding GAME.txt. COMMIT is the Petrichor commit of the build.
 Writes summary.tsv, fixes.tsv, templates.tsv, causes.tsv and errors-GAME.tsv to DIR (default
 results/ beside this script).
+
+With --suffix .forward.txt, REPORTS is instead round-trip/measure.py's WORK/run, whose forward
+reports stand in for the dry run's, and a GAME is a project such as Reia/godot (errors-Reia-godot.tsv);
+by default every project with a report there. A report without its totals line is left out with a
+message.
 
 An error's template is its message with names, types, paths and numbers replaced. Its cause
 comes from the template; for a slot left without a type, from the report's hint at that slot.
@@ -13,6 +18,7 @@ comes from the template; for a slot left without a type, from the report's hint 
 import argparse
 import collections
 import csv
+import functools
 import os
 import re
 import sys
@@ -23,14 +29,17 @@ import gdcorpus as G  # noqa: E402
 
 GAMES = ["Starter-Kit-FPS", "deck_builder_tutorial", "tanks-of-freedom-ii"]
 DIAGNOSTIC = re.compile(r"^(?P<path>[^:]+\.pet):(?P<line>\d+):(?P<col>\d+): (?P<kind>error|hint): (?P<msg>.*)$")
-MIGRATED = re.compile(r"^(?P<gd>\S+\.gd) → ")
+MIGRATED = re.compile(r"^(?P<gd>.+?\.gd) → ")
 FIX = re.compile(r"^(?P<n>\d+) × (?P<fix>.+)$")
 SUMMARY = re.compile(r"^petrichor migrate: (?P<scripts>\d+) script\(s\), (?P<added>\d+) added, (?P<left_out>\d+) left out, "
                      r"(?P<types>\d+) type\(s\), (?P<withdrawn>\d+) withdrawn, (?P<fixes>\d+) fix\(es\), "
                      r"(?P<paths>\d+) path\(s\) renamed, (?P<errors>\d+) error\(s\)")
-LEFT = re.compile(r'^"(?P<name>\w+)" is left without a type: .*?(?P<why> has no name here| does not check)\.(?P<none> Nothing flows into it\.)?')
+# The hint's wording of bbdd797, then of 194d609 and 0.3.0 ("as nothing flows into it", "as no type fits ...").
+LEFT = re.compile(r'^"(?P<name>\w+)" is left without a type(?:: .*?(?P<why> has no name here| does not check)\.(?P<none> Nothing flows into it\.)?'
+                  r'|, as (?:(?P<as_none>nothing flows into it)|no type fits all the values it receives))')
 SLOT = re.compile(r'^(?:Parameter "(?P<p>\w+)" needs a type\.|"(?P<v>\w+)" needs a type( or an initial value|: None does not say)'
                   r'|"(?P<f>\w+)\(\)" returns void\. Declare its return type|An empty (array|dictionary) needs a declared type)')
+UNKNOWN = re.compile(r'^(?:Unknown type|Unknown base class|Identifier) "(?P<name>\w+)[".]')
 WORDS = {"A", "An", "As", "Base", "Cannot", "Convert", "Declare", "Function", "Narrow", "Not", "Parameter", "The", "There", "This", "To"}
 KEPT = {"Variant", "None", "Object"}
 
@@ -57,6 +66,9 @@ CAUSES = [
              r"|^None does not say which \S+ the (elements|values) are|which have no common type|does not fit its type: Array\["
              r"|^Cannot (assign|return) a value of type \w+ as \w+\.$|^Function \"new\(\)\" not found"
              r"|^A signal is connected to a function value|the root has no node at|^An empty (array|dictionary) needs a declared type"),
+    # Added on corpus v2 (surveys/migration-v2.md), after reading samples of their templates.
+    ("dictionary-member", r'^Dictionary(\[[^\]]*\])? has no member "'),
+    ("stays-gdscript", r'^[\w.]+ has no constant "|\(res://[^)]*\.gd\) cannot be read\.$|is a class of another language, which has no interfaces\.$'),
 ]
 
 
@@ -82,10 +94,27 @@ def template(msg):
     return re.sub(r"\bT(, T)*( and T)?\b", "T", msg)
 
 
-def cause(e, hints, source):
+def declared(repo):
+    """The class names that the repository's scripts, C# files and project settings declare."""
+    names = set()
+    for f in repo.files:
+        if f.endswith(".gd"):
+            names.update(re.findall(r"(?m)^[^#\n]*?\bclass(?:_name)?\s+(\w+)", repo.read(f)))
+        elif f.endswith(".cs"):
+            names.update(re.findall(r"\bclass\s+(\w+)", repo.read(f)))
+        elif f.endswith("project.godot"):
+            names.update(re.findall(r'(?m)^(\w+)="\*?(?:res|uid)://', repo.read(f)))
+    return names
+
+
+def cause(e, hints, source, names=lambda: set()):
     """A slot's error takes the reason of its hint: the hint on its line naming it, else one naming it in its
-    file, else one naming it anywhere (a return in an override). An empty literal is named by its assignment."""
+    file, else one naming it anywhere (a return in an override). An empty literal is named by its assignment.
+    A name that the repository declares nowhere is undeclared; names() gives those it declares."""
     msg, path, line = e["msg"], e["path"], e["line"]
+    unknown = UNKNOWN.match(msg)
+    if unknown and unknown["name"] not in names():
+        return "undeclared"
     slot = SLOT.match(msg)
     if slot:
         named = slot["p"] or slot["v"] or slot["f"]
@@ -117,7 +146,7 @@ def read(report):
             elif d:
                 left = LEFT.match(d["msg"])
                 if left:
-                    why = "no-class-name" if left["why"] == " has no name here" else "slot-no-inflow" if left["none"] else "slot-unchecked"
+                    why = "no-class-name" if left["why"] == " has no name here" else "slot-no-inflow" if left["none"] or left["as_none"] else "slot-unchecked"
                     hints[d["path"], d["line"], left["name"]] = why
             elif MIGRATED.match(line):
                 migrated.append(MIGRATED.match(line)["gd"])
@@ -141,42 +170,50 @@ def main():
     ap.add_argument("reports")
     ap.add_argument("commit")
     ap.add_argument("--out", default=os.path.join(HERE, "results"))
-    ap.add_argument("games", nargs="*", default=GAMES)
+    ap.add_argument("--suffix", default=".txt")
+    ap.add_argument("games", nargs="*")
     args = ap.parse_intermixed_args()
+    games = args.games or (GAMES if args.suffix == ".txt" else sorted(
+        os.path.relpath(os.path.join(d, f), args.reports).replace("\\", "/")[:-len(args.suffix)]
+        for d, _, fs in os.walk(args.reports) for f in fs if f.endswith(args.suffix)))
     os.makedirs(args.out, exist_ok=True)
     summary_rows, fix_rows, template_rows, cause_counts = [], [], [], collections.Counter()
-    for game in args.games:
-        errors, hints, fixes, migrated, summary = read(os.path.join(args.reports, game + ".txt"))
+    for game in games:
+        errors, hints, fixes, migrated, summary = read(os.path.join(args.reports, game + args.suffix))
         if summary is None:
-            sys.exit(f"{game}: no summary line in the report")
+            print(f"{game}: left out, as the report has no totals line", file=sys.stderr)
+            continue
         s = SUMMARY.match(summary)
         if int(s["errors"]) != len(errors):
             sys.exit(f"{game}: the summary counts {s['errors']} errors, the report lists {len(errors)}")
-        repo = G.Repo(args.corpus, game, G.REPO_METADATA[game]["group"])
-        lines = sum(repo.read(f).count("\n") + 1 for f in migrated if repo.first_party(f))
-        rows, by_template = [], collections.defaultdict(list)
+        name, _, root = game.partition("/")
+        prefix = root + "/" if root else ""
+        repo = G.Repo(args.corpus, name, G.REPO_METADATA[name]["group"])
+        # Every first-party file counts, not only a manifest's sample under its line cap, as errors count in every file.
+        lines = sum(repo.read(prefix + f).count("\n") + 1 for f in migrated if repo.source_first_party(prefix + f))
+        rows, by_template, names = [], collections.defaultdict(list), functools.cache(lambda: declared(repo))
         for e in errors:
             # The lines that the tool adds, as constants that name classes, may put the line past the end.
-            source = (repo.read(e["path"][:-len(".pet")] + ".gd").split("\n")[int(e["line"]) - 1:] + [""])[0]
-            t, c = template(e["msg"]), cause(e, hints, source)
+            source = (repo.read(prefix + e["path"][:-len(".pet")] + ".gd").split("\n")[int(e["line"]) - 1:] + [""])[0]
+            t, c = template(e["msg"]), cause(e, hints, source, names)
             rows.append((e["path"], e["line"], c, t))
             by_template[c, t].append(e)
             cause_counts[game, c] += 1
         missing = sum(1 for r in rows if r[2] == "missing-resource")
         summary_rows.append((game, args.commit, s["scripts"], s["left_out"], s["types"], s["withdrawn"], s["fixes"], s["errors"],
-                             missing, lines, f"{100 * len(errors) / lines:.1f}", f"{100 * (len(errors) - missing) / lines:.1f}", summary))
+                             missing, lines, *(f"{100 * n / lines:.1f}" if lines else "" for n in (len(errors), len(errors) - missing)), summary))
         fix_rows += [(game, n, fix) for n, fix in fixes]
         for (c, t), es in sorted(by_template.items(), key=lambda kv: (-len(kv[1]), kv[0])):
             template_rows.append((game, c, len(es), len({e["path"] for e in es}), f"{es[0]['path']}:{es[0]['line']}", t))
-        write(os.path.join(args.out, f"errors-{game}.tsv"), ["file", "line", "cause", "template"], rows)
+        write(os.path.join(args.out, f"errors-{game.replace('/', '-')}.tsv"), ["file", "line", "cause", "template"], rows)
     write(os.path.join(args.out, "summary.tsv"),
           ["game", "petrichor", "scripts", "left_out", "types", "withdrawn", "fixes", "errors", "missing_resource",
            "lines", "errors_per_100_lines", "without_missing_resource", "report"], summary_rows)
     write(os.path.join(args.out, "fixes.tsv"), ["game", "count", "fix"], fix_rows)
     write(os.path.join(args.out, "templates.tsv"), ["game", "cause", "errors", "files", "first", "template"], template_rows)
-    causes = sorted({c for _, c in cause_counts}, key=lambda c: (-sum(cause_counts[g, c] for g in args.games), c))
-    write(os.path.join(args.out, "causes.tsv"), ["cause"] + args.games,
-          [[c] + [cause_counts[g, c] for g in args.games] for c in causes])
+    done = [row[0] for row in summary_rows]
+    causes = sorted({c for _, c in cause_counts}, key=lambda c: (-sum(cause_counts[g, c] for g in done), c))
+    write(os.path.join(args.out, "causes.tsv"), ["cause"] + done, [[c] + [cause_counts[g, c] for g in done] for c in causes])
     for row in summary_rows:
         print("\t".join(str(v) for v in row[:12]))
 

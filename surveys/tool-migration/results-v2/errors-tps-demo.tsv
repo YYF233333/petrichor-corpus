@@ -1,0 +1,93 @@
+file	line	cause	template
+door/door.pet	6	rule	<path>: the root has no node at <name>.
+enemies/red_robot/parts/part.pet	15	unwrap	The value may be None (T); check it before calling <name>.
+enemies/red_robot/parts/part.pet	23	other	<path>: T/T has no node at <name>.
+enemies/red_robot/parts/part.pet	23	other	<path>: T/T has no node at <name>.
+enemies/red_robot/parts/part.pet	23	other	<path>: T/T has no node at <name>.
+enemies/red_robot/red_robot.pet	40	rule	<path>: the root has no node at <name>.
+enemies/red_robot/red_robot.pet	83	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	96	missing-member	T has no method <name>.
+enemies/red_robot/red_robot.pet	97	missing-member	T has no method <name>.
+enemies/red_robot/red_robot.pet	98	missing-member	T has no method <name>.
+enemies/red_robot/red_robot.pet	115	unwrap	The value may be None (T); check it before calling <name>.
+enemies/red_robot/red_robot.pet	115	other	Cannot put a value of type red_robot.pet in T.
+enemies/red_robot/red_robot.pet	117	dictionary-member	T has no member <name>.
+enemies/red_robot/red_robot.pet	118	dictionary-member	T has no member <name>.
+enemies/red_robot/red_robot.pet	124	rule	<path>: the root has no node at <name>.
+enemies/red_robot/red_robot.pet	130	missing-member	T has no property <name>.
+enemies/red_robot/red_robot.pet	130	dictionary-member	T has no member <name>.
+enemies/red_robot/red_robot.pet	131	dictionary-member	T has no member <name>.
+enemies/red_robot/red_robot.pet	133	unwrap	The value may be None (T); check it before calling <name>.
+enemies/red_robot/red_robot.pet	142	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	144	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	146	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	148	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	150	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	154	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	154	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+enemies/red_robot/red_robot.pet	159	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+enemies/red_robot/red_robot.pet	168	other	T of type T cannot be indexed.
+enemies/red_robot/red_robot.pet	209	unwrap	The value may be None (T); check it before calling <name>.
+enemies/red_robot/red_robot.pet	209	other	Cannot put a value of type red_robot.pet in T.
+enemies/red_robot/red_robot.pet	211	dictionary-member	T has no member <name>.
+enemies/red_robot/red_robot.pet	233	unwrap	The value may be None (T); check it before calling <name>.
+enemies/red_robot/red_robot.pet	233	other	Cannot put a value of type red_robot.pet in T.
+enemies/red_robot/red_robot.pet	234	dictionary-member	T has no member <name>.
+enemies/red_robot/red_robot.pet	243	other	T constructor of T takes (T).
+enemies/red_robot/red_robot.pet	271	unwrap	The value may be None (T); check it before calling <name>.
+level/forklift/flying_forklift.pet	8	variant	<name> requires T, found Variant.
+level/forklift/flying_forklift.pet	18	missing-member	T has no property <name>.
+level/level.pet	96	slot-unchecked	Parameter <name> needs a type.
+level/level.pet	99	missing-member	T has no property <name>.
+level/level.pet	119	missing-member	T has no property <name>.
+main/main.pet	5	unwrap	The value may be None (T); check it before reading <name>.
+main/main.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+main/main.pet	31	missing-member	T has no property <name>.
+main/main.pet	33	missing-member	T has no property <name>.
+menu/menu.pet	144	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+menu/menu.pet	165	signature	Function <name> takes # argument(s), # given.
+menu/menu.pet	215	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/menu.pet	217	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/menu.pet	219	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/menu.pet	221	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/menu.pet	223	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/menu.pet	260	variant	<name> requires T, found Variant.
+menu/menu.pet	281	variant	<name> requires T, found Variant.
+menu/menu.pet	300	variant	<name> requires T, found Variant.
+menu/menu.pet	305	variant	<name> requires T, found Variant.
+menu/menu.pet	451	missing-member	T has no method <name>.
+menu/menu.pet	458	missing-member	T has no method <name>.
+menu/settings.pet	60	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+menu/settings.pet	61	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	62	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	71	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	72	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	74	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	76	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	77	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	78	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	80	variant	<name> requires T, found Variant.
+menu/settings.pet	106	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+menu/settings.pet	107	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+player/bullet/bullet.pet	32	missing-member	T has no property <name>.
+player/bullet/bullet.pet	44	variant	A condition must be T, found Variant.
+player/player.pet	28	rule	<path>: the root has no node at <name>.
+player/player.pet	62	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+player/player.pet	65	other	T of type T cannot be indexed.
+player/player.pet	68	other	T of type T cannot be indexed.
+player/player.pet	71	other	T of type T cannot be indexed.
+player/player.pet	73	other	T of type T cannot be indexed.
+player/player.pet	75	other	T of type T cannot be indexed.
+player/player.pet	79	other	T of type T cannot be indexed.
+player/player.pet	81	other	T of type T cannot be indexed.
+player/player.pet	83	other	T of type T cannot be indexed.
+player/player.pet	131	other	T constructor of T takes (T).
+player/player.pet	156	other	T constructor of T takes (T).
+player/player.pet	193	rule	<path>: the root has no node at <name>.
+player/player.pet	196	rule	<path>: the root has no node at <name>.
+player/player.pet	211	missing-member	T has no method <name>.
+player/player_input.pet	91	unwrap	The value may be None (T); check it before calling <name>.
+player/player_input.pet	91	other	Cannot pass a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+player/player_input.pet	100	unwrap	The value may be None (T); check it before reading <name>.
