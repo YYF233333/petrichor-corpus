@@ -1,0 +1,87 @@
+file	line	cause	template
+effects/block_effect.pet	12	missing-member	T has no property <name>.
+effects/damage_effect.pet	13	missing-member	T has no method <name>.
+effects/status_effect.pet	12	missing-member	T has no property <name>.
+relics/wooden_sword.pet	13	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+relics/wooden_sword.pet	19	signature	T(T) passes # argument(s), but func() takes #.
+scenes/battle_reward/battle_reward.pet	6	missing-resource	There is no resource at <path>.
+scenes/battle_reward/battle_reward.pet	8	missing-resource	There is no resource at <path>.
+scenes/battle_reward/battle_reward.pet	103	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/card_ui/card_ui.pet	55	missing-member	T has no property <name>.
+scenes/card_ui/card_ui.pet	66	signature	Function <name> takes # argument(s), # given.
+scenes/card_ui/card_ui.pet	66	downcast	Cannot pass a value of type T as T.
+scenes/map/map_room.pet	8	rule	None does not say which T the elements are; declare the type.
+scenes/map/map_room.pet	9	missing-resource	There is no resource at <path>.
+scenes/map/map_room.pet	10	missing-resource	There is no resource at <path>.
+scenes/map/map_room.pet	11	missing-resource	There is no resource at <path>.
+scenes/map/map_room.pet	12	missing-resource	There is no resource at <path>.
+scenes/map/map_room.pet	13	missing-resource	There is no resource at <path>.
+scenes/map/map_room.pet	14	missing-resource	There is no resource at <path>.
+scenes/relic_handler/relic_handler.pet	14	downcast	T(T) passes T as argument #, which func(T) does not take.
+scenes/treasure/treasure.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/ui/card_tooltip_popup.pet	24	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scenes/ui/tooltip.pet	14	signature	T(T) passes # argument(s), but func(T) takes #.
+statuses/exposed.pet	12	variant	A condition must be T, found Variant.
+statuses/exposed.pet	12	missing-member	T has no property <name>.
+statuses/exposed.pet	14	missing-member	T has no property <name>.
+statuses/exposed.pet	24	signature	T() passes # argument(s), but func(T) takes #.
+statuses/muscle.pet	15	variant	A condition must be T, found Variant.
+statuses/muscle.pet	15	missing-member	T has no property <name>.
+statuses/muscle.pet	17	missing-member	T has no property <name>.
+custom_resources/character_stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/character_stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/character_stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	23	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/card.pet	25	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+custom_resources/stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+custom_resources/stats.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+custom_resources/intent.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/enemy/enemy_action.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/relic.pet	12	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scenes/battle/battle.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/ui/reward_button.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/ui/reward_button.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+custom_resources/status.pet	19	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/status.pet	19	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_resources/status.pet	19	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

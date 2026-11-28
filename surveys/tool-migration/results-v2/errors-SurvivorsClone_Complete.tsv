@@ -1,0 +1,104 @@
+file	line	cause	template
+Enemy/enemy.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+Enemy/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+Enemy/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+Enemy/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+Objects/experience_gem.pet	5	missing-resource	There is no resource at <path>.
+Objects/experience_gem.pet	6	missing-resource	There is no resource at <path>.
+Objects/experience_gem.pet	7	missing-resource	There is no resource at <path>.
+Objects/experience_gem.pet	9	slot-unchecked	<name> needs a type: None does not say which T it is.
+Player/Attack/ice_spear.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/ice_spear.pet	31	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/ice_spear.pet	37	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/ice_spear.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	18	missing-resource	There is no resource at <path>.
+Player/Attack/javelin.pet	19	missing-resource	There is no resource at <path>.
+Player/Attack/javelin.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	45	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	52	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	53	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	60	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	61	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	68	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	69	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	80	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	85	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/javelin.pet	93	unwrap	The value may be None (T); check it before calling <name>.
+Player/Attack/javelin.pet	97	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player/Attack/javelin.pet	123	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player/Attack/javelin.pet	139	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/tornado.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/tornado.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/tornado.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Player/Attack/tornado.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+Player/GUI/item_container.pet	7	cascade	<decl> has errors (<path>).
+Player/player.pet	122	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	122	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	122	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	176	missing-member	T has no method <name>.
+Player/player.pet	194	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	198	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	223	other	This expression has no effect.
+Player/player.pet	244	cascade	This call returns void and has no value.
+Player/player.pet	270	rule	Cannot assign a value of type T as T.
+Player/player.pet	290	rule	Cannot assign a value of type T as T.
+Player/player.pet	310	cascade	<decl> has errors (<path>).
+Player/player.pet	315	cascade	<decl> has errors (<path>).
+Player/player.pet	317	cascade	<decl> has errors (<path>).
+Player/player.pet	319	cascade	<decl> has errors (<path>).
+Player/player.pet	329	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Player/player.pet	331	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Player/player.pet	338	rule	Cannot assign a value of type T as T.
+Player/player.pet	340	rule	Cannot assign a value of type T as T.
+Player/player.pet	344	cascade	<decl> has errors (<path>).
+Player/player.pet	345	cascade	<decl> has errors (<path>).
+Player/player.pet	349	cascade	<decl> has errors (<path>).
+Utility/enemy_spawner.pet	13	unwrap	The value may be None (T); check it before taking its method.
+Utility/enemy_spawner.pet	27	missing-member	T has no method <name>.
+Utility/enemy_spawner.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+Utility/enemy_spawner.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+Utility/enemy_spawner.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+Utility/enemy_spawner.pet	36	unwrap	The value may be None (T); check it before reading <name>.
+Utility/enemy_spawner.pet	37	unwrap	The value may be None (T); check it before reading <name>.
+Utility/enemy_spawner.pet	37	unwrap	The value may be None (T); check it before reading <name>.
+Utility/enemy_spawner.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Utility/enemy_spawner.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Utility/hurt_box.pet	12	slot-unchecked	Parameter <name> needs a type.
+Utility/hurt_box.pet	42	slot-no-inflow	Parameter <name> needs a type.
+Utility/item_option.pet	15	unwrap	The value may be None (T); check it before taking its method.
+Utility/item_option.pet	18	cascade	<decl> has errors (<path>).
+Utility/item_option.pet	19	cascade	<decl> has errors (<path>).
+Utility/item_option.pet	20	cascade	<decl> has errors (<path>).
+Utility/item_option.pet	21	cascade	<decl> has errors (<path>).
+Utility/upgrade_db.pet	12	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	20	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	28	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	36	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	44	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	52	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	60	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	68	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	76	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	84	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	92	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	100	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	108	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	116	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	124	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	132	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	140	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	148	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	156	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	164	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	172	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	180	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	188	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	196	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	204	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	212	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	220	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	228	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	236	rule	An empty array needs a declared type, for example var a: T = [].
+Utility/upgrade_db.pet	244	rule	The values have types T, which have no common type; declare the type.
+Utility/upgrade_db.pet	252	rule	An empty array needs a declared type, for example var a: T = [].

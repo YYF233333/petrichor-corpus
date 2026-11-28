@@ -1,0 +1,111 @@
+file	line	cause	template
+Scenes/enemies/enemy_mover.pet	6	cascade	<decl> has errors (<path>).
+Scenes/enemies/enemy_mover.pet	7	cascade	<decl> has errors (<path>).
+Scenes/enemies/enemy_mover.pet	8	cascade	<decl> has errors (<path>).
+Scenes/enemies/enemy_mover.pet	40	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/enemies/enemy_mover.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/main/Data.pet	13	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	14	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	35	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	36	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	57	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	58	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	59	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	60	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	78	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	79	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	119	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	129	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	139	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	149	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	159	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	163	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	166	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scenes/main/Data.pet	173	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	177	rule	The values have types T, which have no common type; declare the type.
+Scenes/main/Data.pet	180	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scenes/main/Globals.pet	25	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/main/main.pet	5	cascade	<decl> has errors (<path>).
+Scenes/main/main.pet	6	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/maps/EnemySpawner.pet	7	cascade	<decl> has errors (<path>).
+Scenes/maps/EnemySpawner.pet	8	cascade	<decl> has errors (<path>).
+Scenes/maps/EnemySpawner.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	31	cascade	<decl> has errors (<path>).
+Scenes/maps/EnemySpawner.pet	32	cascade	<decl> has errors (<path>).
+Scenes/maps/EnemySpawner.pet	39	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	39	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	39	variant	A condition must be T, found Variant.
+Scenes/maps/EnemySpawner.pet	39	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/baseMap.pet	6	cascade	<decl> has errors (<path>).
+Scenes/maps/baseMap.pet	7	cascade	<decl> has errors (<path>).
+Scenes/maps/baseMap.pet	8	cascade	<decl> has errors (<path>).
+Scenes/turrets/meleeTurret/melee_turret.pet	1	cascade	Base script <decl> has errors (line #).
+Scenes/turrets/meleeTurret/melee_turret.pet	4	cascade	<decl> has errors (<path>).
+Scenes/turrets/meleeTurret/melee_turret.pet	9	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/turrets/projectileTurret/bullet/bulletBase.pet	8	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scenes/turrets/projectileTurret/bullet/bulletBase.pet	26	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/turrets/projectileTurret/projectileTurret.pet	1	cascade	Base script <decl> has errors (line #).
+Scenes/turrets/projectileTurret/projectileTurret.pet	7	cascade	<decl> has errors (<path>).
+Scenes/turrets/projectileTurret/projectileTurret.pet	10	cascade	<decl> has errors (<path>).
+Scenes/turrets/projectileTurret/projectileTurret.pet	16	cascade	<decl> has errors (<path>).
+Scenes/turrets/projectileTurret/projectileTurret.pet	16	cascade	<decl> has errors (<path>).
+Scenes/turrets/rayTurret/ray_turret.pet	1	cascade	Base script <decl> has errors (line #).
+Scenes/turrets/rayTurret/ray_turret.pet	24	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/turrets/rayTurret/ray_turret.pet	25	cascade	<decl> has errors (<path>).
+Scenes/turrets/rayTurret/ray_turret.pet	34	cascade	<decl> has errors (<path>).
+Scenes/turrets/rayTurret/ray_turret.pet	35	cascade	<decl> has errors (<path>).
+Scenes/turrets/rayTurret/ray_turret.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/turrets/rayTurret/ray_turret.pet	43	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/turrets/turretBase/turret_base.pet	9	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	10	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	10	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	11	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	12	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	13	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	21	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scenes/turrets/turretBase/turret_base.pet	30	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/turrets/turretBase/turret_base.pet	37	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	37	other	This expression has no effect.
+Scenes/turrets/turretBase/turret_base.pet	37	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	40	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	40	other	This expression has no effect.
+Scenes/turrets/turretBase/turret_base.pet	40	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	44	other	Cannot pass a value of type T as T.
+Scenes/turrets/turretBase/turret_base.pet	111	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	112	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	113	cascade	<decl> has errors (<path>).
+Scenes/turrets/turretBase/turret_base.pet	115	cascade	<decl> has errors (<path>).
+Scenes/ui/mainMenu/map_container.pet	6	cascade	<decl> has errors (<path>).
+Scenes/ui/mainMenu/map_container.pet	7	cascade	<decl> has errors (<path>).
+Scenes/ui/mainMenu/select_map_container.pet	8	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_buy_container.pet	7	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_buy_container.pet	8	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	19	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	20	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	22	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	23	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	27	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	29	variant	round() takes numbers or vectors, not Variant.
+Scenes/ui/turretUI/turret_details.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turret_details.pet	34	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	39	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+Scenes/ui/turretUI/turret_details.pet	39	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	42	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	44	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	45	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+Scenes/ui/turretUI/turret_details.pet	48	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_details.pet	52	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turret_details.pet	52	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	58	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turret_details.pet	58	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_drag_texture.pet	8	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scenes/ui/turretUI/turret_drag_texture.pet	14	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	28	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	44	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	44	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_drag_texture.pet	53	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_drag_texture.pet	54	unwrap	The value may be None (T); check it before calling <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	62	cascade	<decl> has errors (<path>).
+Scenes/ui/turretUI/turret_drag_texture.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	65	unwrap	The value may be None (T); check it before reading <name>.
+Scenes/ui/turretUI/turrets_panel.pet	10	cascade	<decl> has errors (<path>).

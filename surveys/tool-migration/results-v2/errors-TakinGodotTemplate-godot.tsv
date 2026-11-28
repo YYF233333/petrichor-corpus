@@ -1,0 +1,232 @@
+file	line	cause	template
+root/artifacts/example_3d_fp_controller/scenes/player/player.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/_configuration_controller/_tree_configuration_controller.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/_configuration_controller/_tree_configuration_controller.pet	64	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/audio/audio_slider_cfg/audio_slider_cfg.pet	21	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/autoload/configuration/configuration_controller/audio/audio_toggle_cfg/audio_toggle_cfg.pet	21	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/autoload/configuration/configuration_controller/audio/music_slider_cfg/music_slider_cfg.pet	21	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/autoload/configuration/configuration_controller/audio/sfx_slider_cfg/sfx_slider_cfg.pet	21	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/autoload/configuration/configuration_controller/controls/keybinds_tree_cfg/keybinds_tree_cfg.pet	51	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/controls/keybinds_tree_cfg/keybinds_tree_cfg.pet	65	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/autoload/configuration/configuration_controller/controls/keybinds_tree_cfg/keybinds_tree_cfg.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/controls/keybinds_tree_cfg/keybinds_tree_cfg.pet	67	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/autoload/configuration/configuration_controller/controls/keybinds_tree_cfg/keybinds_tree_cfg.pet	68	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/game/autosave_toggle_cfg/autosave_toggle_cfg.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/game/game_mode_list_cfg/game_mode_list_cfg.pet	31	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/game/locale_list_cfg/locale_list_cfg.pet	31	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/game/number_format_list_cfg/number_format_list_cfg.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/game/number_format_list_cfg/number_format_list_cfg.pet	45	other	translation_server_wrapper.gd has no property <name>.
+root/autoload/configuration/configuration_controller/other/theme_list_cfg/theme_list_cfg.pet	9	other	preload() takes one literal path, a T.
+root/autoload/configuration/configuration_controller/other/theme_list_cfg/theme_list_cfg.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+root/autoload/configuration/configuration_controller/video/anti_alias_list_cfg/anti_alias_list_cfg.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/video/display_mode_list_cfg/display_mode_list_cfg.pet	67	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/video/fps_count_toggle_cfg/fps_count_toggle_cfg.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/video/fps_limit_list_cfg/fps_limit_list_cfg.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/video/resolution_list_cfg/resolution_list_cfg.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/video/vsync_mode_list_cfg/vsync_mode_list_cfg.pet	54	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller/video/window_zoom_slider_cfg/window_zoom_slider_cfg.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/configuration/configuration_controller_loader/configuration_controller_loader.pet	28	variant	Cannot return a value of type Variant as T. Narrow it first with `T`.
+root/autoload/configuration/configuration_controller_loader/configuration_controller_loader.pet	81	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	9	stays-gdscript	T is a class of another language, which has no interfaces.
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	9	missing-member	T has no property <name>.
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	11	missing-member	T has no property <name>.
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	12	missing-member	T has no property <name>.
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	28	stays-gdscript	T is a class of another language, which has no interfaces.
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	28	missing-member	T has no property <name>.
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	43	cascade	<decl> has errors (<path>).
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	50	cascade	<decl> has errors (<path>).
+root/autoload/configuration/configuration_node/logger_wrapper_configuration/logger_wrapper_configuration.pet	51	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+root/autoload/data/data.pet	244	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/autoload/data/data.pet	245	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/data/data.pet	278	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/data/data.pet	360	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/data/save_data/_save_data.pet	59	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/autoload/data/save_data/_save_data.pet	68	undeclared	T <name> is not declared in the current scope.
+root/autoload/data/save_data/_save_data.pet	74	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/data/save_data/_save_data.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/data/save_data/meta_save_data/meta_save_data.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/autoload/reference/asset_reference/asset_reference.pet	7	other	preload() takes one literal path, a T.
+root/autoload/reference/asset_reference/asset_reference.pet	12	other	preload() takes one literal path, a T.
+root/autoload/reference/asset_reference/asset_reference.pet	13	other	preload() takes one literal path, a T.
+root/autoload/reference/asset_reference/asset_reference.pet	14	other	preload() takes one literal path, a T.
+root/autoload/reference/asset_reference/asset_reference.pet	15	other	preload() takes one literal path, a T.
+root/autoload/reference/resource_reference/resource_reference.pet	67	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/autoload/reference/resource_reference/resource_reference.pet	68	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/autoload/reference/resource_reference/resource_reference.pet	69	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/autoload/reference/resource_reference/resource_reference.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/autoload/wrapper/audio_manager_wrapper/audio_banks/audio_banks.pet	29	cascade	<decl> has errors (<path>).
+root/autoload/wrapper/audio_manager_wrapper/audio_banks/audio_banks.pet	33	cascade	<decl> has errors (<path>).
+root/autoload/wrapper/audio_manager_wrapper/audio_banks/audio_banks.pet	34	cascade	<decl> has errors (<path>).
+root/autoload/wrapper/audio_manager_wrapper/audio_banks/audio_banks.pet	35	cascade	<decl> has errors (<path>).
+root/autoload/wrapper/audio_manager_wrapper/audio_banks/audio_banks.pet	36	cascade	<decl> has errors (<path>).
+root/autoload/wrapper/audio_manager_wrapper/audio_manager_wrapper.pet	20	other	Cannot use a value of type T as T.
+root/autoload/wrapper/log_wrapper/log_wrapper.pet	12	other	T set or get.
+root/autoload/wrapper/scene_manager_wrapper/scene_manager_wrapper.pet	14	stays-gdscript	T is a class of another language, which has no interfaces.
+root/resources/preload/scene_manager_options/scene_manager_options.pet	9	stays-gdscript	T is a class of another language, which has no interfaces.
+root/resources/preload/scene_manager_options/scene_manager_options.pet	9	dictionary-member	T has no member <name>.
+root/resources/preload/scene_manager_options/scene_manager_options.pet	15	stays-gdscript	T is a class of another language, which has no interfaces.
+root/resources/preload/scene_manager_options/scene_manager_options.pet	15	dictionary-member	T has no member <name>.
+root/resources/preload/scene_manager_options/scene_manager_options.pet	26	stays-gdscript	T is a class of another language, which has no interfaces.
+root/resources/preload/scene_manager_options/scene_manager_options.pet	33	stays-gdscript	T is a class of another language, which has no interfaces.
+root/resources/preload/scene_manager_options/scene_manager_options.pet	40	stays-gdscript	T is a class of another language, which has no interfaces.
+root/scenes/component/audio/button_audio/button_audio.pet	61	missing-member	T has no method <name>.
+root/scenes/component/builder/builder.pet	75	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+root/scenes/component/builder/builder.pet	79	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+root/scenes/component/builder/builder.pet	82	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+root/scenes/component/builder/builder.pet	90	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/component/builder/builder.pet	97	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/component/builder/builder.pet	119	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/component/builder/builder.pet	124	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+root/scenes/component/builder/builder.pet	131	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/component/builder/builder.pet	135	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/component/builder/builder.pet	137	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+root/scenes/component/builder/builder.pet	138	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/component/builder/builder.pet	139	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/component/builder/ui_builder/ui_builder.pet	27	other	<name> is a type, not a value.
+root/scenes/component/builder/ui_builder/ui_builder.pet	41	other	<name> is a type, not a value.
+root/scenes/component/control/control_expand_stylebox/control_expand_stylebox.pet	39	cascade	This call returns void and has no value.
+root/scenes/component/control/control_expand_stylebox/control_expand_stylebox.pet	39	other	<name> returns void. Declare its return type, for example -> T.
+root/scenes/component/control/control_expand_stylebox/control_expand_stylebox.pet	49	cascade	This call returns void and has no value.
+root/scenes/component/control/control_expand_stylebox/control_expand_stylebox.pet	49	other	<name> returns void. Declare its return type, for example -> T.
+root/scenes/component/control/control_focus_on_hover/control_focus_on_hover.pet	12	unwrap	The value may be None (T); unwrap it first.
+root/scenes/component/control/control_focus_on_hover/control_focus_on_hover.pet	13	unwrap	The value may be None (T); check it before reading <name>.
+root/scenes/component/control/control_focus_on_hover/control_focus_on_hover.pet	17	unwrap	The value may be None (T); check it before reading <name>.
+root/scenes/component/control/control_focus_on_hover/control_focus_on_hover.pet	18	unwrap	The value may be None (T); check it before calling <name>.
+root/scenes/component/emitter/particle_emitter/particle_emitter.pet	57	missing-member	T has no property <name>.
+root/scenes/component/emitter/particle_emitter/particle_emitter.pet	77	missing-member	T has no property <name>.
+root/scenes/component/emitter/particle_emitter/particle_emitter.pet	84	missing-member	T has no property <name>.
+root/scenes/component/emitter/particle_emitter/particle_emitter.pet	96	missing-member	T has no property <name>.
+root/scenes/component/motion/motion.pet	58	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/component/motion/motion.pet	60	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+root/scenes/component/motion/motion.pet	70	missing-member	T has no property <name>.
+root/scenes/component/motion/motion.pet	118	rule	A value of type T is never None.
+root/scenes/component/motion/motion.pet	123	missing-member	T has no property <name>.
+root/scenes/component/motion/motion.pet	123	missing-member	T has no property <name>.
+root/scenes/component/motion/scale_motion/scale_motion.pet	12	other	<name> is a type, not a value.
+root/scenes/component/motion/scale_motion/scale_motion.pet	18	missing-member	T has no property <name>.
+root/scenes/component/motion/scale_motion/scale_motion.pet	18	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scenes/component/motion/scale_motion/scale_motion.pet	22	missing-member	T has no property <name>.
+root/scenes/component/motion/twist_motion/twist_motion.pet	16	other	<name> is a type, not a value.
+root/scenes/component/motion/twist_motion/twist_motion.pet	20	missing-member	T has no property <name>.
+root/scenes/component/motion/twist_motion/twist_motion.pet	20	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scenes/component/motion/twist_motion/twist_motion.pet	27	missing-member	T has no property <name>.
+root/scenes/component/motion/twist_motion/twist_motion.pet	27	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scenes/component/motion/twist_motion/twist_motion.pet	31	missing-member	T has no property <name>.
+root/scenes/component/motion/twist_motion/twist_motion.pet	31	missing-member	T has no property <name>.
+root/scenes/component/tween/particle_tween/particle_tween.pet	31	missing-member	T has no property <name>.
+root/scenes/component/tween/particle_tween/particle_tween.pet	39	missing-member	T has no property <name>.
+root/scenes/component/tween/particle_tween/particle_tween.pet	51	missing-member	T has no property <name>.
+root/scenes/node/menu/menu_configuration/menu_slider_node/menu_slider_node.pet	54	stays-gdscript	T is a class of another language, which has no interfaces.
+root/scenes/node/menu/menu_configuration/menu_slider_node/menu_slider_node.pet	54	dictionary-member	T has no member <name>.
+root/scenes/node/menu/menu_configuration/menu_slider_node/menu_slider_node.pet	90	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/node/menu/menu_configuration/menu_toggle_node/menu_toggle_node.pet	68	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/node/menu/menu_configuration/menu_tree_node/menu_tree_node.pet	76	downcast	T(T) passes T as argument #, which func(T) does not take.
+root/scenes/node/menu/menu_configuration/menu_tree_node/menu_tree_ui/menu_tree_ui.pet	63	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/scenes/scene/game_scene/game_content/game_button/click_counter/click_counter.pet	22	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scenes/scene/game_scene/game_scene.pet	12	stays-gdscript	T is a class of another language, which has no interfaces.
+root/scenes/scene/game_scene/game_scene.pet	12	dictionary-member	T has no member <name>.
+root/scenes/scene/game_scene/game_scene.pet	45	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	46	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	51	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	52	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	55	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	56	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	76	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	85	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	94	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	100	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	107	missing-member	T has no property <name>.
+root/scenes/scene/game_scene/game_scene.pet	116	cascade	<decl> has errors (<path>).
+root/scenes/scene/game_scene/game_scene.pet	126	missing-member	T has no property <name>.
+root/scenes/scene/menu_scene/credits_menu/credits/credits.pet	162	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/scene/menu_scene/credits_menu/credits/credits.pet	163	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/credits_menu/credits/credits.pet	164	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scenes/scene/menu_scene/credits_menu/credits/credits.pet	165	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/credits_menu/credits/credits.pet	210	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+root/scenes/scene/menu_scene/main_menu/main_menu.pet	30	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/menu_scene.pet	30	cascade	<decl> has errors (<path>).
+root/scenes/scene/menu_scene/options_menu/options_container/controls_options/controls_options.pet	54	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/options_menu/options_container/controls_options/controls_options.pet	58	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/options_menu/options_container/controls_options/menu_keybind_dialog/menu_keybind_dialog.pet	36	other	Cannot pass a value of type T as T.
+root/scenes/scene/menu_scene/save_files_menu/menu_textbox_dialog/menu_textbox_dialog.pet	51	other	Cannot pass a value of type T as T.
+root/scenes/scene/menu_scene/save_files_menu/menu_textbox_dialog/menu_textbox_dialog.pet	115	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	6	stays-gdscript	T is a class of another language, which has no interfaces.
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	6	dictionary-member	T has no member <name>.
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	60	cascade	<decl> has errors (<path>).
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	147	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	154	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	155	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	156	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scenes/scene/menu_scene/save_files_menu/save_files_menu.pet	157	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/const/input_event_consts.pet	64	missing-member	T has no property <name>.
+root/scripts/const/input_event_consts.pet	66	missing-member	T has no property <name>.
+root/scripts/const/input_event_consts.pet	68	missing-member	T has no property <name>.
+root/scripts/const/input_event_consts.pet	76	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/const/input_event_consts.pet	82	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/object/action_handler/action_handler.pet	28	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scripts/object/action_handler/action_handler.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/object/action_handler/action_handler.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/object/config_storage/config_storage.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/object/config_storage/config_storage_app_log.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/object/config_storage/config_storage_app_log.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/object/linked_map/linked_map.pet	17	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/object/linked_map/linked_map.pet	42	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scripts/object/linked_map/linked_map.pet	51	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+root/scripts/object/linked_map/linked_map.pet	52	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	18	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	24	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+root/scripts/util/datetime_utils.pet	25	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+root/scripts/util/datetime_utils.pet	30	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	31	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	32	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	33	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	34	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/datetime_utils.pet	35	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/dictionary_utils.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/dictionary_utils.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/enum_utils.pet	11	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/scripts/util/enum_utils.pet	12	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/scripts/util/enum_utils.pet	18	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/scripts/util/enum_utils.pet	24	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+root/scripts/util/file_system_utils.pet	13	rule	A value of type T is never None.
+root/scripts/util/marshalls_utils.pet	40	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+root/scripts/util/marshalls_utils.pet	65	rule	A value of type T is never None.
+root/scripts/util/marshalls_utils.pet	74	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/node_utils.pet	28	variant	is_instance_of() takes a class name, a T* constant or a T, not Variant; test it with is T first.
+root/scripts/util/node_utils.pet	95	variant	A condition must be T, found Variant.
+root/scripts/util/random_utils.pet	12	variant	The elements are Variant, which the loop variable of type T cannot hold.
+root/scripts/util/random_utils.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/random_utils.pet	17	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/random_utils.pet	22	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/random_utils.pet	36	other	Cannot pass a value of type T as T.
+root/scripts/util/theme_utils.pet	18	missing-member	T has no property <name>.
+root/scripts/util/theme_utils.pet	30	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/theme_utils.pet	34	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/theme_utils.pet	38	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/theme_utils.pet	42	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/theme_utils.pet	46	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/theme_utils.pet	50	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/scripts/util/theme_utils.pet	54	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	71	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	106	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	106	missing-member	T has no property <name>.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	112	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	112	missing-member	T has no property <name>.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	116	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	117	rule	A value of type T is never None.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	123	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	123	missing-member	T has no property <name>.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	126	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	127	rule	A value of type T is never None.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	132	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	132	missing-member	T has no property <name>.
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	135	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+root/snippets/js/confirmation_dialog/confirmation_dialog_js_loader.pet	136	rule	A value of type T is never None.
+root/scenes/node/menu/menu_configuration/menu_dropdown_node/menu_dropdown_node.pet	30	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+root/scenes/node/menu/menu_configuration/menu_slider_node/menu_slider_node.pet	61	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+root/scenes/node/menu/menu_configuration/menu_toggle_node/menu_toggle_node.pet	42	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+root/scenes/node/menu/menu_configuration/menu_tree_node/menu_tree_node.pet	29	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+root/scenes/node/menu/menu_configuration/menu_tree_node/menu_tree_node.pet	35	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+root/scenes/node/menu/menu_configuration/menu_tree_node/menu_tree_ui/menu_tree_ui.pet	18	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+root/scenes/node/menu/menu_configuration/menu_tree_node/menu_tree_ui/menu_tree_ui.pet	19	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

@@ -1,0 +1,111 @@
+file	line	cause	template
+CharacterBody3D.pet	14	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Locations/CharacterBody3D.pet	14	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Camera.pet	13	missing-member	T has no property <name>.
+Player/HumanoidModel/Combat.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player/HumanoidModel/Combat.pet	32	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/HumanoidModel/DefaultReactions.pet	6	other	$T is typed from the scenes that use this script, and no scene does.
+Player/HumanoidModel/DefaultReactions.pet	7	other	$T is typed from the scenes that use this script, and no scene does.
+Player/HumanoidModel/DefaultReactions.pet	8	other	$T is typed from the scenes that use this script, and no scene does.
+Player/HumanoidModel/HumanoidHitbox.pet	24	missing-member	T has no property <name>.
+Player/HumanoidModel/HumanoidHitbox.pet	25	missing-member	T has no property <name>.
+Player/HumanoidModel/HumanoidHitbox.pet	25	missing-member	T has no method <name>.
+Player/HumanoidModel/HumanoidStates.pet	39	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/HumanoidModel/HumanoidStates.pet	39	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/HumanoidModel/HumanoidStates.pet	46	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Player/HumanoidModel/Model.pet	23	other	An @onready member needs an initializer.
+Player/HumanoidModel/Model.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Player/HumanoidModel/Model.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Player/HumanoidModel/MovesData.pet	14	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/HumanoidModel/MovesData.pet	19	missing-member	T has no method <name>.
+Player/HumanoidModel/MovesData.pet	22	missing-member	T has no method <name>.
+Player/HumanoidModel/MovesData.pet	25	missing-member	T has no method <name>.
+Player/HumanoidModel/MovesData.pet	28	missing-member	T has no method <name>.
+Player/HumanoidModel/MovesData.pet	31	missing-member	T has no method <name>.
+Player/HumanoidModel/MovesData.pet	37	missing-member	T has no method <name>.
+Player/HumanoidModel/MovesData.pet	40	missing-member	T has no method <name>.
+Player/HumanoidModel/MovesDataStorage.pet	18	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player/HumanoidModel/Parry.pet	1	cascade	Base script <decl> has errors (line #).
+Player/HumanoidModel/Parry.pet	10	cascade	<decl> has errors (<path>).
+Player/HumanoidModel/Parry.pet	14	missing-member	T has no method <name>.
+Player/HumanoidModel/Parry.pet	20	unwrap	The value may be None (T); check it before calling <name>.
+Player/HumanoidModel/Resources.pet	43	cascade	<decl> has errors (<path>).
+Player/HumanoidModel/SplitBodyAnimator.pet	27	cascade	<decl> has errors (<path>).
+Player/HumanoidModel/SplitBodyAnimator.pet	28	cascade	<decl> has errors (<path>).
+Player/HumanoidModel/SplitBodyAnimator.pet	36	cascade	<decl> has errors (<path>).
+Player/HumanoidModel/SplitBodyAnimator.pet	63	cascade	<decl> has errors (<path>).
+Player/HumanoidModel/SplitBodyAnimator.pet	65	cascade	<decl> has errors (<path>).
+Player/HumanoidModel/TargetableAspect.pet	9	missing-member	T has no property <name>.
+Player/Moves/Attack.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Attack.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Attack.pet	29	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Moves/Attack.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Attack.pet	45	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Attack.pet	46	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Block.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Block.pet	21	unwrap	The value may be None (T); check it before calling <name>.
+Player/Moves/Combos/Combo.pet	5	other	An @onready member needs an initializer.
+Player/Moves/Combos/ConsecutiveAttack.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Combos/Ripost.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Combos/Ripost.pet	19	missing-member	T has no property <name>.
+Player/Moves/Combos/Ripost.pet	19	cascade	<decl> has errors (<path>).
+Player/Moves/Death.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Idle.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/JumpRun.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/JumpSprint.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/LandingRun.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/LandingRun.pet	20	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Moves/LandingSprint.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/LandingSprint.pet	18	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Moves/Midair.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Midair.pet	22	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Moves/Midair.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Midair.pet	30	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Player/Moves/Midair.pet	44	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Player/Moves/Move.pet	27	other	An @onready member needs an initializer.
+Player/Moves/Move.pet	58	unwrap	The value may be None (T); check it before calling <name>.
+Player/Moves/Move.pet	66	unwrap	The value may be None (T); check it before calling <name>.
+Player/Moves/Move.pet	84	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Move.pet	128	unwrap	The value may be None (T); check it before calling <name>.
+Player/Moves/Move.pet	172	cascade	<decl> has errors (<path>).
+Player/Moves/Move.pet	187	missing-member	T has no property <name>.
+Player/Moves/Move.pet	187	missing-member	T has no property <name>.
+Player/Moves/Move.pet	188	missing-member	T has no property <name>.
+Player/Moves/Move.pet	202	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Moves/Move.pet	202	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Moves/Parried.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Ripost.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Ripost.pet	8	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Ripost.pet	10	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Ripost.pet	18	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Ripost.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Ripost.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Roll.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Roll.pet	19	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/Moves/Roll.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Roll.pet	43	unwrap	The value may be None (T); check it before calling <name>.
+Player/Moves/Run.pet	9	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	10	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	12	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	16	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	20	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	21	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	22	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	23	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	24	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	25	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	26	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	27	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	28	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	29	other	T mixes tabs and spaces.
+Player/Moves/Run.pet	33	other	T mixes tabs and spaces.
+Player/Moves/Sprint.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Sprint.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+Player/Moves/Staggered.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/TorsoPartialMove.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Walk.pet	1	cascade	Base script <decl> has errors (line #).
+Player/Moves/Walk.pet	17	unwrap	The value may be None (T); check it before reading <name>.
+Player/Visuals/PlayerVisuals.pet	4	other	An @onready member needs an initializer.
+Weapons/Models/Sword.pet	13	cascade	<decl> has errors (<path>).
+Player/Moves/Move.pet	20	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+Player/Moves/Move.pet	25	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.

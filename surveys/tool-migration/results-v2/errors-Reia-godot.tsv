@@ -1,0 +1,185 @@
+file	line	cause	template
+client/ClientMain.pet	10	undeclared	T type <name>.
+client/ClientMain.pet	20	undeclared	T <name> is not declared in the current scope.
+client/ClientMain.pet	22	cascade	<decl> has errors (<path>).
+client/ClientMain.pet	25	cascade	<decl> has errors (<path>).
+client/ClientMain.pet	31	undeclared	T <name> is not declared in the current scope.
+client/ClientMain.pet	70	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+client/ClientMain.pet	77	cascade	<decl> has errors (<path>).
+client/ClientMain.pet	85	cascade	<decl> has errors (<path>).
+client/core/MapDatabase.pet	27	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+client/core/SceneManager.pet	17	other	preload() takes one literal path, a T.
+client/core/SceneManager.pet	35	other	<name> of T.pet is not pub.
+client/core/SceneManager.pet	80	cascade	<decl> has errors (<path>).
+client/core/SceneManager.pet	81	undeclared	T type <name>.
+client/core/SceneManager.pet	81	cascade	<decl> has errors (<path>).
+client/core/SceneManager.pet	83	cascade	<decl> has errors (<path>).
+client/core/UserPreferences.pet	21	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+client/core/client_pipeline.pet	6	undeclared	T type <name>.
+client/core/client_pipeline.pet	16	undeclared	T type <name>.
+client/core/client_pipeline.pet	18	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	18	other	<name> of T.pet is not pub.
+client/core/client_pipeline.pet	21	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	22	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	23	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	24	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	25	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	27	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	29	undeclared	T type <name>.
+client/core/client_pipeline.pet	31	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	35	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	39	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	43	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	47	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/core/client_pipeline.pet	52	undeclared	T type <name>.
+client/core/client_pipeline.pet	54	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+client/features/network/systems/s_client_entity_despawn.pet	1	undeclared	T base class <name>.
+client/features/network/systems/s_client_entity_spawn.pet	1	undeclared	T base class <name>.
+client/features/player/client_player_interact.pet	7	undeclared	T type <name>.
+client/features/player/client_player_interact.pet	36	dictionary-member	T has no member <name>.
+client/features/player/client_player_interact.pet	38	dictionary-member	T has no member <name>.
+client/features/player/client_player_interact.pet	38	undeclared	T type <name>.
+client/features/player/client_player_interact.pet	39	undeclared	T type <name>.
+client/features/player/client_player_interact.pet	45	dictionary-member	T has no member <name>.
+client/features/player/client_player_interact.pet	52	other	<name> of T.pet is not pub.
+client/features/player/client_player_interact.pet	62	other	<name> of T.pet is not pub.
+client/features/player/client_player_interact.pet	67	other	<name> of T.pet is not pub.
+client/features/player/client_player_interact.pet	83	undeclared	T type <name>.
+client/features/player/client_player_interact.pet	84	other	<name> of T.pet is not pub.
+client/features/player/client_player_interact.pet	92	undeclared	T type <name>.
+client/features/player/client_player_interact.pet	93	other	<name> of T.pet is not pub.
+client/observers/o_animation_state.pet	1	undeclared	T base class <name>.
+client/observers/o_combat_vfx.pet	1	undeclared	T base class <name>.
+client/observers/o_health_ui.pet	1	undeclared	T base class <name>.
+client/observers/o_inventory_ui.pet	1	undeclared	T base class <name>.
+client/observers/o_zone_audio.pet	1	undeclared	T base class <name>.
+client/ui/components/molecules/interaction_prompt.pet	14	other	<name> of T.pet is not pub.
+client/ui/components/molecules/interaction_prompt.pet	15	other	<name> of T.pet is not pub.
+client/ui/components/molecules/player_health_bar.pet	19	other	<name> of T.pet is not pub.
+client/ui/components/organisms/chat_box.pet	8	other	<name> of T.pet is not pub.
+client/ui/screens/menus/title_screen.pet	62	other	<name> of T.pet is not pub.
+client/ui/screens/menus/title_screen.pet	67	other	<name> of T.pet is not pub.
+client/ui/screens/menus/title_screen.pet	71	other	<name> of T.pet is not pub.
+client/ui/screens/menus/title_screen.pet	74	other	<name> of T.pet is not pub.
+core/EntityMap.pet	7	undeclared	T type <name>.
+core/EntityMap.pet	7	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+core/EntityMap.pet	13	undeclared	T type <name>.
+core/EntityMap.pet	29	undeclared	T type <name>.
+core/EntityMap.pet	33	undeclared	T type <name>.
+core/GameOrchestrator.pet	5	other	This is not a constant expression.
+core/GameOrchestrator.pet	21	undeclared	T type <name>.
+core/GameOrchestrator.pet	23	undeclared	T type <name>.
+core/GameOrchestrator.pet	36	undeclared	T type <name>.
+core/GameOrchestrator.pet	49	other	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	50	undeclared	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	50	other	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	52	undeclared	T type <name>.
+core/GameOrchestrator.pet	65	other	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	66	undeclared	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	66	other	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	70	other	<name> of T.pet is not pub.
+core/GameOrchestrator.pet	71	other	<name> of T.pet is not pub.
+core/GameOrchestrator.pet	72	other	<name> of T.pet is not pub.
+core/GameOrchestrator.pet	73	other	<name> of T.pet is not pub.
+core/GameOrchestrator.pet	78	undeclared	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	78	other	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	83	undeclared	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	83	other	T <name> is not declared in the current scope.
+core/GameOrchestrator.pet	148	other	T type <name>.
+core/GameOrchestrator.pet	148	other	T type <name>.
+core/GameOrchestrator.pet	185	other	T type <name>.
+core/GameOrchestrator.pet	189	rule	The values have types T, which have no common type; declare the type.
+core/features/animation/components/c_anim_state.pet	1	undeclared	T base class <name>.
+core/features/beastiary/components/c_monster_tag.pet	1	undeclared	T base class <name>.
+core/features/beastiary/components/c_player_tag.pet	1	undeclared	T base class <name>.
+core/features/beastiary/systems/s_monster_ai.pet	1	undeclared	T base class <name>.
+core/features/combat/components/c_cast_request.pet	1	undeclared	T base class <name>.
+core/features/combat/components/c_damage_event.pet	1	undeclared	T base class <name>.
+core/features/combat/components/c_dead.pet	1	undeclared	T base class <name>.
+core/features/combat/components/c_health.pet	1	undeclared	T base class <name>.
+core/features/combat/player_input.pet	4	undeclared	T type <name>.
+core/features/combat/player_input.pet	42	other	<name> of T.pet is not pub.
+core/features/combat/player_input.pet	56	undeclared	T type <name>.
+core/features/combat/systems/s_damage_calculation.pet	1	undeclared	T base class <name>.
+core/features/combat/systems/s_server_combat_network.pet	1	undeclared	T base class <name>.
+core/features/combat/systems/s_server_death.pet	1	undeclared	T base class <name>.
+core/features/combat/systems/s_server_skill_execution.pet	1	undeclared	T base class <name>.
+core/features/inventory/components/c_bank_npc.pet	1	undeclared	T base class <name>.
+core/features/inventory/components/c_bank_tag.pet	1	undeclared	T base class <name>.
+core/features/inventory/components/c_has_item.pet	1	undeclared	T base class <name>.
+core/features/inventory/components/c_interactable.pet	1	undeclared	T base class <name>.
+core/features/inventory/components/c_inventory_action_blocked.pet	1	undeclared	T base class <name>.
+core/features/inventory/components/c_inventory_open_request.pet	1	undeclared	T base class <name>.
+core/features/inventory/components/c_item_transfer_request.pet	1	undeclared	T base class <name>.
+core/features/inventory/systems/s_inventory_execution.pet	1	undeclared	T base class <name>.
+core/features/inventory/systems/validators/s_bank_access_validator.pet	1	undeclared	T base class <name>.
+core/features/network/NetworkRouter.pet	65	undeclared	T type <name>.
+core/features/network/components/c_local_player.pet	1	undeclared	T base class <name>.
+core/features/network/components/c_network_id.pet	1	undeclared	T base class <name>.
+core/features/network/components/c_network_sync_dirty.pet	1	undeclared	T base class <name>.
+core/features/network/components/c_username.pet	1	undeclared	T base class <name>.
+core/features/network/observers/o_nameplate.pet	1	undeclared	T base class <name>.
+core/features/network/observers/o_network_id.pet	1	undeclared	T base class <name>.
+core/features/network/systems/s_client_auth_network.pet	1	undeclared	T base class <name>.
+core/features/network/systems/s_server_auth_network.pet	1	undeclared	T base class <name>.
+core/features/network/systems/s_state_sync_client.pet	1	undeclared	T base class <name>.
+core/features/network/systems/s_state_sync_server.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/components/c_character_body_3d.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/components/c_input.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/components/c_movement_sync.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/components/c_stunned.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/components/c_transform.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/components/c_velocity.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/components/c_visual_node.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/systems/s_client_interpolation.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/systems/s_server_character_physics.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/systems/s_server_kinematic_physics.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/systems/s_server_movement_network.pet	1	undeclared	T base class <name>.
+core/features/physics_and_movement/systems/s_server_player_input.pet	1	undeclared	T base class <name>.
+core/features/social/systems/s_client_chat_network.pet	1	undeclared	T base class <name>.
+core/features/social/systems/s_server_chat_network.pet	1	undeclared	T base class <name>.
+core/features/social/systems/s_server_inventory_network.pet	1	undeclared	T base class <name>.
+core/features/spawning_and_zones/components/c_chunk_active.pet	1	undeclared	T base class <name>.
+core/features/spawning_and_zones/components/c_current_zone.pet	1	undeclared	T base class <name>.
+core/features/spawning_and_zones/components/c_spawn_point.pet	1	undeclared	T base class <name>.
+core/features/spawning_and_zones/components/c_spawned_by.pet	1	undeclared	T base class <name>.
+core/features/spawning_and_zones/systems/s_spawner.pet	1	undeclared	T base class <name>.
+server/ServerMain.pet	10	undeclared	T type <name>.
+server/ServerMain.pet	19	undeclared	T <name> is not declared in the current scope.
+server/ServerMain.pet	21	cascade	<decl> has errors (<path>).
+server/ServerMain.pet	24	cascade	<decl> has errors (<path>).
+server/ServerMain.pet	39	undeclared	T <name> is not declared in the current scope.
+server/ServerMain.pet	61	other	<name> of T.pet is not pub.
+server/ServerMain.pet	66	cascade	<decl> has errors (<path>).
+server/ServerMain.pet	70	other	<name> of T.pet is not pub.
+server/ServerMain.pet	80	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+server/ServerMain.pet	91	cascade	<decl> has errors (<path>).
+server/ServerMain.pet	111	cascade	<decl> has errors (<path>).
+server/core/server_pipeline.pet	4	undeclared	T type <name>.
+server/core/server_pipeline.pet	7	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	7	other	<name> of T.pet is not pub.
+server/core/server_pipeline.pet	23	undeclared	T type <name>.
+server/core/server_pipeline.pet	24	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	28	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	32	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	36	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	40	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	44	undeclared	T type <name>.
+server/core/server_pipeline.pet	45	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	49	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	53	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	58	undeclared	T type <name>.
+server/core/server_pipeline.pet	59	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	63	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	67	undeclared	T type <name>.
+server/core/server_pipeline.pet	68	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	72	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	76	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	80	undeclared	T type <name>.
+server/core/server_pipeline.pet	81	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	85	undeclared	T type <name>.
+server/core/server_pipeline.pet	86	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/core/server_pipeline.pet	90	undeclared	T type <name>.
+server/core/server_pipeline.pet	91	other	T cannot be instantiated: the engine cannot instantiate , which it extends.
+server/utils/server_prefab_cache.pet	20	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+client/ClientMain.pet	12	other	<path>: the root has T, whose _init() has required parameters, which the engine does not pass.

@@ -1,0 +1,44 @@
+file	line	cause	template
+scripts/audio/audio_manager.pet	6	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/audio/audio_manager.pet	32	variant	Cannot pass a value of type T as T.
+scripts/gameplay/gun.pet	15	unwrap	The value may be None (T); check it before reading <name>.
+scripts/interaction/effects/color_flicker_effect.pet	22	unwrap	The value may be None (T); check it before calling <name>.
+scripts/interaction/effects/color_flicker_effect.pet	27	unwrap	The value may be None (T); check it before calling <name>.
+scripts/interaction/effects/sprite_shake_effect.pet	23	unwrap	The value may be None (T); check it before calling <name>.
+scripts/interaction/hit/base_hitbox.pet	14	other	T an expression, found <name>.
+scripts/interaction/hit/base_hitbox.pet	15	other	T an expression, found <name>.
+scripts/interaction/hit/hitbox_ref.pet	8	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/interaction/interactible.pet	15	signature	T() passes # argument(s), but func(T) takes #.
+scripts/movement/platformer_controller.pet	87	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/movement/top_down_controller.pet	28	slot-no-inflow	Parameter <name> needs a type.
+scripts/references/bool_reference.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/references/bool_reference.pet	6	other	<name> returns void. Declare its return type, for example -> T.
+scripts/references/bool_reference.pet	8	cascade	<decl> has errors (<path>).
+scripts/references/float_reference.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/references/float_reference.pet	6	other	<name> returns void. Declare its return type, for example -> T.
+scripts/references/float_reference.pet	8	cascade	<decl> has errors (<path>).
+scripts/references/int_reference.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/references/int_reference.pet	6	other	<name> returns void. Declare its return type, for example -> T.
+scripts/references/int_reference.pet	8	cascade	<decl> has errors (<path>).
+scripts/references/value_reference.pet	15	slot-unchecked	Parameter <name> needs a type.
+scripts/ui/pause_menu.pet	6	variant	T(Variant, Variant) passes Variant as argument #, which func(T) does not take.
+scripts/ui/pause_menu.pet	9	variant	T(Variant, Variant) passes Variant as argument #, which func(T) does not take.
+scripts/utilities/better_tilemap.pet	13	variant	<name> requires T, found Variant.
+scripts/utilities/better_tilemap.pet	26	variant	<name> requires T, found T.
+scripts/utilities/better_tilemap.pet	30	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utilities/better_tilemap.pet	31	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utilities/better_tilemap.pet	32	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utilities/better_tilemap.pet	33	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utilities/better_tilemap.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/utilities/better_tilemap.pet	46	unwrap	The value may be None (T); check it before calling <name>.
+scripts/utilities/better_tilemap.pet	49	variant	<name> requires T operands, found T and Variant.
+scripts/utilities/better_tilemap.pet	53	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/utilities/save_manager.pet	3	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/utilities/save_manager.pet	34	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utilities/save_manager.pet	50	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utilities/save_manager.pet	58	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/utilities/save_manager.pet	60	variant	A condition must be T, found Variant.
+scripts/utilities/save_manager.pet	69	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utilities/save_manager.pet	72	slot-unchecked	Parameter <name> needs a type.
+scripts/utilities/save_manager.pet	78	signature	T() passes # argument(s), but func(<error>) takes #.
+scripts/camera/camera_area.pet	8	rule	<path>: the root has no node at <name>.

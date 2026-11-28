@@ -1,0 +1,106 @@
+file	line	cause	template
+Runtime/AVGRuntime/UI/ChooseTab.pet	10	unwrap	The value may be None (T); check it before calling <name>.
+Runtime/AVGRuntime/UI/ChooseTable.pet	15	other	$T/T is typed from the scenes that use this script, and no scene does.
+Runtime/AVGRuntime/UI/ChooseTable.pet	18	unwrap	The value may be None (T); check it before reading <name>.
+Runtime/SettingRuntime/return.pet	3	other	<name> is typed from the scenes that use this script, and no scene does.
+breakout/scenes/balls/balls.pet	55	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/balls/balls.pet	139	missing-member	T has no method <name>.
+breakout/scenes/balls/balls.pet	145	missing-member	T has no method <name>.
+breakout/scenes/components/death_component.pet	19	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/components/death_component.pet	28	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/components/death_component.pet	29	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/components/death_component.pet	33	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/components/death_component.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/components/death_component.pet	40	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/components/health_component.pet	22	missing-member	T has no property <name>.
+breakout/scenes/components/health_component.pet	29	missing-member	T has no property <name>.
+breakout/scenes/components/health_component.pet	52	missing-member	T has no property <name>.
+breakout/scenes/components/health_component.pet	53	missing-member	T has no property <name>.
+breakout/scenes/components/health_component.pet	54	missing-member	T has no property <name>.
+breakout/scenes/components/health_component.pet	60	missing-member	T has no property <name>.
+breakout/scenes/components/health_component.pet	63	missing-member	T has no property <name>.
+breakout/scenes/components/interval_hurt_component.pet	14	other	value_manager.pet has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	56	missing-member	T has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	81	missing-member	T has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	88	null-literal	Cannot assign a value of type None as T.
+breakout/scenes/consumables/base/Consumables.pet	99	unwrap	The value may be None (T); check it before calling <name>.
+breakout/scenes/consumables/base/Consumables.pet	107	missing-member	T has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	126	missing-member	T has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	133	missing-member	T has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	145	missing-member	T has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	145	missing-member	T has no property <name>.
+breakout/scenes/consumables/base/Consumables.pet	146	missing-member	T has no method <name>.
+breakout/scenes/consumables/old_model/old_model.pet	40	missing-resource	There is no resource at <path> model.png.
+breakout/scenes/consumables/old_model/old_model.pet	43	missing-resource	There is no resource at <path> model.png.
+breakout/scenes/consumables/package/package.pet	29	missing-resource	There is no resource at <path>.
+breakout/scenes/consumables/package/package.pet	32	missing-resource	There is no resource at <path>.
+breakout/scenes/drops/base/drop.pet	28	other	await expects a T, a signal or a call to T.
+breakout/scenes/enemies/base/enemy.pet	178	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/managers/breakout_manager.pet	66	missing-resource	There is no resource at <path>.
+breakout/scenes/managers/breakout_manager.pet	68	missing-resource	There is no resource at <path>.
+breakout/scenes/managers/breakout_manager.pet	73	missing-resource	There is no resource at <path>.
+breakout/scenes/managers/breakout_manager.pet	75	missing-resource	There is no resource at <path>.
+breakout/scenes/managers/breakout_manager.pet	111	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	112	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	124	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	127	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	128	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	129	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	135	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	139	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	142	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	145	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	148	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	155	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/managers/breakout_manager.pet	192	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+breakout/scenes/screens/EndMiniGameScreen.pet	27	unwrap	The value may be None (T); check it before calling <name>.
+breakout/scenes/ui/UI.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/ui/consumable_info_screen.pet	23	variant	<name> is T, which takes no Variant.
+breakout/scenes/utility/shard_emitter.pet	38	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/utility/shard_emitter.pet	39	unwrap	The value may be None (T); check it before calling <name>.
+breakout/scenes/utility/shard_emitter.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	80	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	81	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	82	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	83	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	84	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	89	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	91	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	92	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	105	unwrap	The value may be None (T); check it before reading <name>.
+breakout/scenes/utility/shard_emitter.pet	110	missing-member	T has no property <name>.
+breakout/scenes/utility/shard_emitter.pet	123	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	123	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	124	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	124	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	125	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/utility/shard_emitter.pet	125	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+breakout/scenes/utility/utility.pet	17	missing-member	T has no property <name>.
+breakout/scenes/utility/utility.pet	18	missing-member	T has no property <name>.
+breakout/scenes/utility/utility.pet	24	missing-member	T has no property <name>.
+breakout/scenes/utility/utility.pet	25	missing-member	T has no property <name>.
+main.pet	5	other	There is no script at <path>, or it cannot be loaded.
+scenes/LoadGame.pet	4	missing-member	T has no method <name>.
+scenes/StartGame.pet	5	missing-member	T has no method <name>.
+scenes/main.pet	6	other	An @onready member needs an initializer.
+scenes/main.pet	15	missing-member	T has no method <name>.
+scenes/main.pet	25	rule	<path>: the root has no node at <name>.
+scenes/main.pet	29	missing-member	T has no method <name>.
+scenes/main.pet	30	missing-member	T has no method <name>.
+scenes/main.pet	40	missing-member	T has no property <name>.
+scenes/main.pet	41	rule	<path>: the root has no node at <name>.
+scenes/main.pet	42	rule	<path>: the root has no node at <name>.
+scenes/main.pet	46	rule	<path>: the root has no node at <name>.
+scenes/main.pet	47	rule	<path>: the root has no node at <name>.
+scenes/main.pet	48	rule	<path>: the root has no node at <name>.
+scenes/office.pet	3	slot-no-inflow	Parameter <name> needs a type.
+scenes/office.pet	8	unwrap	The value may be None (T); check it before calling <name>.
+UI/office_button.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+UI/office_button.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+UI/office_button.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+UI/office_button.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.

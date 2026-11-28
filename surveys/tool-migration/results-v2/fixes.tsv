@@ -1,0 +1,1202 @@
+game	count	fix
+BatteryAcid__godot-3d-multiplayer-template	6	Write the type
+BatteryAcid__godot-3d-multiplayer-template	5	Write the truth test
+BatteryAcid__godot-3d-multiplayer-template	1	Test both levels for null
+BatteryAcid__godot-3d-multiplayer-template	3	Write .detach()
+BatteryAcid__godot-3d-multiplayer-template	29	Make it pub
+BatteryAcid__godot-3d-multiplayer-template	20	Write .unwrap()
+BatteryAcid__godot-3d-multiplayer-template	1	Write return None
+BatteryAcid__godot-3d-multiplayer-template	8	Write async func
+CandyWrapper	14	Write the type
+CandyWrapper	1	Write the truth test
+CandyWrapper	1	Make it pub
+CandyWrapper	1	Write .unwrap()
+CandyWrapper	1	Write async func
+Cats-Godot4-Modular-Souls-like-Template	70	Write the type
+Cats-Godot4-Modular-Souls-like-Template	62	Write the truth test
+Cats-Godot4-Modular-Souls-like-Template	2	Write is_instance_valid()
+Cats-Godot4-Modular-Souls-like-Template	35	Write .detach()
+Cats-Godot4-Modular-Souls-like-Template	22	Make it pub
+Cats-Godot4-Modular-Souls-like-Template	74	Write .unwrap()
+Cats-Godot4-Modular-Souls-like-Template	21	Make the type T?
+Cats-Godot4-Modular-Souls-like-Template	3	Write return None
+Cats-Godot4-Modular-Souls-like-Template	2	Write _: pass
+Cats-Godot4-Modular-Souls-like-Template	39	Write async func
+Cats-Godot4-Modular-Souls-like-Template	10	Write as
+Cupcakes-Framework	1	Write the type
+Cupcakes-Framework	1	Write the truth test
+Cupcakes-Framework	2	Write the int arguments as float
+Cupcakes-Framework	15	Make it pub
+Cupcakes-Framework	3	Write .unwrap()
+Cupcakes-Framework	1	Make the type T?
+DOGWALK	77	Write the type
+DOGWALK	46	Write the truth test
+DOGWALK	3	Write the int arguments as float
+DOGWALK	2	Test both levels for null
+DOGWALK	2	Write is_instance_valid()
+DOGWALK	3	Write .detach()
+DOGWALK	208	Make it pub
+DOGWALK	11	Use the method or signal itself
+DOGWALK	2	Convert to the enum
+DOGWALK	633	Write .unwrap()
+DOGWALK	113	Make the type T?
+DOGWALK	3	Write _: pass
+DOGWALK	5	Convert to int
+DOGWALK	7	Write async func
+DOGWALK	1	Use it by name
+DOGWALK	36	Write as
+DOGWALK	4	Declare the untyped container
+Dororo	64	Write the type
+Dororo	2	Write the truth test
+Dororo	1	Write the int arguments as float
+Dororo	1	Test both levels for null
+Dororo	45	Make it pub
+Dororo	8	Reach the autoload by its name
+Dororo	17	Write .unwrap()
+Dororo	7	Make the type T?
+Dororo	3	Convert to int
+Dororo	1	Write async func
+Dororo	3	Write as
+FRU-Sim	107	Write the type
+FRU-Sim	28	Write the truth test
+FRU-Sim	1	Write is_instance_valid()
+FRU-Sim	18	Write .detach()
+FRU-Sim	751	Make it pub
+FRU-Sim	2	Convert to the enum
+FRU-Sim	144	Write .unwrap()
+FRU-Sim	46	Make the type T?
+FRU-Sim	1	Convert to int
+FRU-Sim	13	Write async func
+FRU-Sim	54	Write as
+FRU-Sim	7	Declare the untyped container
+Friendslop-Template	43	Write the truth test
+Friendslop-Template	1	Write .detach()
+Friendslop-Template	43	Make it pub
+Friendslop-Template	101	Write .unwrap()
+Friendslop-Template	14	Make the type T?
+Friendslop-Template	4	Write async func
+Friendslop-Template	1	Write as
+GBM2K-Framework	3	Write the type
+GBM2K-Framework	8	Write the truth test
+GBM2K-Framework	2	Write .detach()
+GBM2K-Framework	11	Make it pub
+GBM2K-Framework	1	Convert to the packed array
+GBM2K-Framework	8	Write .unwrap()
+GBM2K-Framework	3	Make the type T?
+GBM2K-Framework	1	Write return None
+GBM2K-Framework	2	Write async func
+GBM2K-Framework	2	Write as
+GDWaterKart	13	Write the type
+GDWaterKart	24	Write the truth test
+GDWaterKart	1	Write the int arguments as float
+GDWaterKart	2	Write .detach()
+GDWaterKart	53	Make it pub
+GDWaterKart	69	Write .unwrap()
+GDWaterKart	16	Make the type T?
+GDWaterKart	2	Convert to int
+GDWaterKart	2	Write async func
+GDWaterKart	1	Use it by name
+GDWaterKart	3	Write as
+Galaxy-Defiance	8	Write the type
+Galaxy-Defiance	2	Write .detach()
+Galaxy-Defiance	16	Make it pub
+Galaxy-Defiance	2	Write .unwrap()
+Galaxy-Defiance	1	Make the type T?
+Galaxy-Defiance	1	Write async func
+Genesis	7	Write the type
+Genesis	21	Write the truth test
+Genesis	2	Write the int arguments as float
+Genesis	1	Write is_instance_valid()
+Genesis	1	Write .detach()
+Genesis	64	Make it pub
+Genesis	1	Use the method or signal itself
+Genesis	1	Convert to the packed array
+Genesis	11	Write .unwrap()
+Genesis	6	Make the type T?
+Genesis	7	Write async func
+Genesis	1	Write as
+Genesis	2	Declare the untyped container
+Godot-2D-Action-Game	82	Write the type
+Godot-2D-Action-Game	30	Write the truth test
+Godot-2D-Action-Game	62	Write .detach()
+Godot-2D-Action-Game	194	Make it pub
+Godot-2D-Action-Game	351	Write .unwrap()
+Godot-2D-Action-Game	19	Make the type T?
+Godot-2D-Action-Game	2	Write return None
+Godot-2D-Action-Game	2	Convert to int
+Godot-2D-Action-Game	44	Write async func
+Godot-2D-Action-Game	7	Write as
+Godot-4-Tower-Defense-Template	39	Write the type
+Godot-4-Tower-Defense-Template	6	Write the truth test
+Godot-4-Tower-Defense-Template	60	Make it pub
+Godot-4-Tower-Defense-Template	30	Write .unwrap()
+Godot-4-Tower-Defense-Template	8	Make the type T?
+Godot-4-Tower-Defense-Template	2	Write return None
+Godot-4-Tower-Defense-Template	2	Convert to int
+Godot-4-Tower-Defense-Template	6	Write as
+Godot-Inventory	2	Write the type
+Godot-Inventory	68	Write the truth test
+Godot-Inventory	2	Test both levels for null
+Godot-Inventory	1	Write is_instance_valid()
+Godot-Inventory	113	Make it pub
+Godot-Inventory	129	Write .unwrap()
+Godot-Inventory	23	Make the type T?
+Godot-Inventory	1	Convert to int
+Godot-Inventory	8	Write as
+Godot-Plush-Character	1	Write the type
+Godot-Plush-Character	1	Write the truth test
+Godot-Plush-Character	1	Write .detach()
+Godot-Plush-Character	9	Make it pub
+Godot-Plush-Character	2	Write .unwrap()
+Godot-Plush-Character	1	Make the type T?
+Godot-Plush-Character	2	Write async func
+Godot-Roguelike-Tutorial	10	Write the type
+Godot-Roguelike-Tutorial	1	Write the truth test
+Godot-Roguelike-Tutorial	3	Write is_instance_valid()
+Godot-Roguelike-Tutorial	1	Write .detach()
+Godot-Roguelike-Tutorial	36	Make it pub
+Godot-Roguelike-Tutorial	11	Use the method or signal itself
+Godot-Roguelike-Tutorial	31	Write .unwrap()
+Godot-Roguelike-Tutorial	5	Make the type T?
+Godot-Roguelike-Tutorial	2	Convert to int
+Godot-Roguelike-Tutorial	2	Write async func
+Godot-Roguelike-Tutorial	23	Write as
+Godot4-FPS-Template	25	Write the type
+Godot4-FPS-Template	13	Write the truth test
+Godot4-FPS-Template	22	Make it pub
+Godot4-FPS-Template	1	Use the method or signal itself
+Godot4-FPS-Template	80	Write .unwrap()
+Godot4-FPS-Template	8	Make the type T?
+Godot4-FPS-Template	2	Write async func
+Godot4-FPS-Template	2	Use it by name
+Godot4-FPS-Template	1	Write as
+Godot4-FPS-Template	1	Declare the untyped container
+Godot4SourceEngineMovement	20	Write the type
+Godot4SourceEngineMovement	2	Write the truth test
+Godot4SourceEngineMovement	8	Write the int arguments as float
+Godot4SourceEngineMovement	17	Make it pub
+Godot4SourceEngineMovement	1	Use the method or signal itself
+Godot4SourceEngineMovement	31	Write .unwrap()
+Godot4SourceEngineMovement	4	Make the type T?
+Godot4SourceEngineMovement	2	Write async func
+Godot4SourceEngineMovement	3	Write as
+Godot4ThirdPersonCombatPrototype	13	Write the type
+Godot4ThirdPersonCombatPrototype	71	Write the truth test
+Godot4ThirdPersonCombatPrototype	18	Write is_instance_valid()
+Godot4ThirdPersonCombatPrototype	1	Write .detach()
+Godot4ThirdPersonCombatPrototype	320	Make it pub
+Godot4ThirdPersonCombatPrototype	1	Use the method or signal itself
+Godot4ThirdPersonCombatPrototype	281	Write .unwrap()
+Godot4ThirdPersonCombatPrototype	88	Make the type T?
+Godot4ThirdPersonCombatPrototype	2	Write async func
+Godot4ThirdPersonCombatPrototype	23	Write as
+GodotDynamicInventorySystem	15	Write the type
+GodotDynamicInventorySystem	27	Write the truth test
+GodotDynamicInventorySystem	1	Write is_instance_valid()
+GodotDynamicInventorySystem	7	Write .detach()
+GodotDynamicInventorySystem	47	Make it pub
+GodotDynamicInventorySystem	23	Write .unwrap()
+GodotDynamicInventorySystem	23	Make the type T?
+GodotDynamicInventorySystem	3	Write async func
+GodotDynamicInventorySystem	9	Write as
+GodotFPS-Template	12	Write the type
+GodotFPS-Template	47	Write the truth test
+GodotFPS-Template	4	Write .detach()
+GodotFPS-Template	36	Make it pub
+GodotFPS-Template	30	Write .unwrap()
+GodotFPS-Template	13	Make the type T?
+GodotFPS-Template	7	Write async func
+GodotFPS-Template	2	Use it by name
+GodotProjectZero	26	Write the type
+GodotProjectZero	11	Write the truth test
+GodotProjectZero	2	Write the int arguments as float
+GodotProjectZero	51	Write is_instance_valid()
+GodotProjectZero	2	Write .detach()
+GodotProjectZero	465	Make it pub
+GodotProjectZero	9	Convert to the packed array
+GodotProjectZero	168	Write .unwrap()
+GodotProjectZero	38	Make the type T?
+GodotProjectZero	3	Write return None
+GodotProjectZero	6	Write async func
+GodotProjectZero	17	Write as
+GodotProjectZero	1	Write the value without as
+Godot_Universal-Controller-tutorial	10	Write the type
+Godot_Universal-Controller-tutorial	4	Write the truth test
+Godot_Universal-Controller-tutorial	80	Make it pub
+Godot_Universal-Controller-tutorial	121	Write .unwrap()
+Godot_Universal-Controller-tutorial	20	Make the type T?
+Godot_Universal-Controller-tutorial	1	Write as
+Improved-KCC	1	Write the truth test
+Improved-KCC	4	Make it pub
+Improved-KCC	3	Write .unwrap()
+Improved-KCC	1	Make the type T?
+Improved-KCC	1	Write _: pass
+Legacy_SM63Redux	295	Write the type
+Legacy_SM63Redux	30	Write the truth test
+Legacy_SM63Redux	32	Write the int arguments as float
+Legacy_SM63Redux	10	Write is_instance_valid()
+Legacy_SM63Redux	2	Write .detach()
+Legacy_SM63Redux	217	Make it pub
+Legacy_SM63Redux	29	Use the method or signal itself
+Legacy_SM63Redux	6	Reach the autoload by its name
+Legacy_SM63Redux	4	Convert to the packed array
+Legacy_SM63Redux	198	Write .unwrap()
+Legacy_SM63Redux	13	Make the type T?
+Legacy_SM63Redux	3	Write return None
+Legacy_SM63Redux	3	Write _: pass
+Legacy_SM63Redux	2	Convert to int
+Legacy_SM63Redux	5	Write async func
+Legacy_SM63Redux	32	Write as
+Legacy_SM63Redux	6	Declare the untyped container
+LibreAim	12	Write the type
+LibreAim	2	Write the truth test
+LibreAim	2	Test both levels for null
+LibreAim	92	Make it pub
+LibreAim	3	Use the method or signal itself
+LibreAim	17	Write .unwrap()
+LibreAim	6	Make the type T?
+LibreAim	1	Write _: pass
+LibreAim	2	Convert to int
+LibreAim	3	Write async func
+LibreAim	1	Use it by name
+LibreAim	6	Write as
+Lost-Pilot	10	Write the type
+Lost-Pilot	12	Write the truth test
+Lost-Pilot	9	Write .detach()
+Lost-Pilot	56	Make it pub
+Lost-Pilot	1	Convert to the packed array
+Lost-Pilot	39	Write .unwrap()
+Lost-Pilot	11	Make the type T?
+Lost-Pilot	11	Write async func
+Lost-Pilot	3	Write as
+MultiplayerFPSTutorial	5	Write the type
+MultiplayerFPSTutorial	3	Write the truth test
+MultiplayerFPSTutorial	5	Make it pub
+MultiplayerFPSTutorial	6	Write .unwrap()
+OpMon	68	Write the type
+OpMon	1	Write the truth test
+OpMon	16	Write is_instance_valid()
+OpMon	68	Make it pub
+OpMon	24	Use the method or signal itself
+OpMon	1	Reach the autoload by its name
+OpMon	104	Write .unwrap()
+OpMon	19	Make the type T?
+OpMon	2	Convert to int
+OpMon	1	Write async func
+OpMon	4	Declare the untyped container
+OpenLiberty	9	Write the type
+OpenLiberty	3	Write the truth test
+OpenLiberty	15	Write is_instance_valid()
+OpenLiberty	78	Make it pub
+OpenLiberty	29	Write .unwrap()
+OpenLiberty	18	Make the type T?
+OpenLiberty	1	Write _: pass
+OpenLiberty	2	Convert to int
+OpenLiberty	3	Write async func
+OpenLiberty	2	Write as
+OpenLiberty	2	Write the value without as
+OpenVic/game	9	Write the type
+OpenVic/game	63	Write the truth test
+OpenVic/game	2	Test both levels for null
+OpenVic/game	8	Write is_instance_valid()
+OpenVic/game	5	Write .detach()
+OpenVic/game	236	Make it pub
+OpenVic/game	145	Write .unwrap()
+OpenVic/game	40	Make the type T?
+OpenVic/game	1	Convert to int
+OpenVic/game	5	Write async func
+OpenVic/game	12	Write as
+PSGodotTemplateRepo	32	Write the type
+PSGodotTemplateRepo	1	Write the int arguments as float
+PSGodotTemplateRepo	2	Write is_instance_valid()
+PSGodotTemplateRepo	1	Write .detach()
+PSGodotTemplateRepo	22	Make it pub
+PSGodotTemplateRepo	16	Write .unwrap()
+PSGodotTemplateRepo	3	Make the type T?
+PSGodotTemplateRepo	17	Write async func
+PSGodotTemplateRepo	3	Write as
+PVZ-Godot-Dream	133	Write the type
+PVZ-Godot-Dream	84	Write the truth test
+PVZ-Godot-Dream	3	Write the int arguments as float
+PVZ-Godot-Dream	1	Test both levels for null
+PVZ-Godot-Dream	97	Write is_instance_valid()
+PVZ-Godot-Dream	157	Write .detach()
+PVZ-Godot-Dream	1294	Make it pub
+PVZ-Godot-Dream	8	Use the method or signal itself
+PVZ-Godot-Dream	2	Convert to the packed array
+PVZ-Godot-Dream	1298	Write .unwrap()
+PVZ-Godot-Dream	265	Make the type T?
+PVZ-Godot-Dream	2	Write return None
+PVZ-Godot-Dream	21	Write _: pass
+PVZ-Godot-Dream	2	Convert to int
+PVZ-Godot-Dream	163	Write async func
+PVZ-Godot-Dream	91	Write as
+PVZ-Godot-Dream	1	Write the value without as
+PVZ-Godot-Dream	6	Declare the untyped container
+PVZ-Godot-Dream	17	Declare the owner's class
+Pocket-Godot	2	Write the type
+Pocket-Godot	1	Write the truth test
+Pocket-Godot	6	Make it pub
+Pocket-Godot	3	Write .unwrap()
+Project-Heartbeat	1214	Write the type
+Project-Heartbeat	388	Write the truth test
+Project-Heartbeat	17	Write the int arguments as float
+Project-Heartbeat	4	Write is_instance_valid()
+Project-Heartbeat	55	Write .detach()
+Project-Heartbeat	1198	Make it pub
+Project-Heartbeat	720	Use the method or signal itself
+Project-Heartbeat	6	Convert to the packed array
+Project-Heartbeat	2	Read the argument by its name
+Project-Heartbeat	26	Convert to the enum
+Project-Heartbeat	2139	Write .unwrap()
+Project-Heartbeat	244	Make the type T?
+Project-Heartbeat	14	Write return None
+Project-Heartbeat	5	Write _: pass
+Project-Heartbeat	54	Convert to int
+Project-Heartbeat	66	Write async func
+Project-Heartbeat	2	Use it by name
+Project-Heartbeat	16	Write as
+Project-Heartbeat	36	Write the value without as
+Project-Heartbeat	32	Declare the untyped container
+Reia/godot	1	Write the type
+Reia/godot	9	Write the truth test
+Reia/godot	77	Make it pub
+Reia/godot	1	Use the method or signal itself
+Reia/godot	35	Write .unwrap()
+Reia/godot	16	Make the type T?
+Resources-GDScript	8	Write the type
+Resources-GDScript	21	Write the truth test
+Resources-GDScript	1	Write the int arguments as float
+Resources-GDScript	62	Make it pub
+Resources-GDScript	1	Convert to the packed array
+Resources-GDScript	34	Write .unwrap()
+Resources-GDScript	15	Make the type T?
+Resources-GDScript	20	Write as
+RhythiaRewrite	79	Write the type
+RhythiaRewrite	9	Write the truth test
+RhythiaRewrite	4	Write is_instance_valid()
+RhythiaRewrite	5	Write .detach()
+RhythiaRewrite	179	Make it pub
+RhythiaRewrite	10	Use the method or signal itself
+RhythiaRewrite	1	Convert to the packed array
+RhythiaRewrite	1	Write the class before new()
+RhythiaRewrite	2	Convert to the enum
+RhythiaRewrite	330	Write .unwrap()
+RhythiaRewrite	63	Make the type T?
+RhythiaRewrite	2	Write return None
+RhythiaRewrite	1	Write _: pass
+RhythiaRewrite	1	Convert to int
+RhythiaRewrite	10	Write async func
+RhythiaRewrite	14	Write as
+RhythiaRewrite	1	Declare the untyped container
+Ring	46	Write the type
+Ring	30	Write the truth test
+Ring	8	Write .detach()
+Ring	113	Make it pub
+Ring	7	Use the method or signal itself
+Ring	2	Convert to the packed array
+Ring	112	Write .unwrap()
+Ring	14	Make the type T?
+Ring	3	Convert to int
+Ring	9	Write async func
+Ring	20	Write as
+Ring	16	Write the value without as
+Ring	2	Declare the owner's class
+SimpleFPSController	19	Write the type
+SimpleFPSController	32	Write the truth test
+SimpleFPSController	2	Write is_instance_valid()
+SimpleFPSController	21	Make it pub
+SimpleFPSController	78	Write .unwrap()
+SimpleFPSController	18	Make the type T?
+SimpleFPSController	1	Convert to int
+SimpleFPSController	4	Use it by name
+SimpleFPSController	11	Write as
+Slay-The-Robot	25	Write the type
+Slay-The-Robot	4	Write the truth test
+Slay-The-Robot	1	Test both levels for null
+Slay-The-Robot	253	Write is_instance_valid()
+Slay-The-Robot	60	Write .detach()
+Slay-The-Robot	986	Make it pub
+Slay-The-Robot	2	Convert to the packed array
+Slay-The-Robot	1	Write the literal without as
+Slay-The-Robot	597	Write .unwrap()
+Slay-The-Robot	107	Make the type T?
+Slay-The-Robot	6	Convert to int
+Slay-The-Robot	109	Write async func
+Slay-The-Robot	60	Write as
+Slay-The-Robot	1	Write the value without as
+SonicWorldsNext	250	Write the type
+SonicWorldsNext	18	Write the truth test
+SonicWorldsNext	11	Write the int arguments as float
+SonicWorldsNext	10	Write is_instance_valid()
+SonicWorldsNext	15	Write .detach()
+SonicWorldsNext	213	Make it pub
+SonicWorldsNext	16	Use the method or signal itself
+SonicWorldsNext	179	Write .unwrap()
+SonicWorldsNext	1	Make the type T?
+SonicWorldsNext	10	Write return None
+SonicWorldsNext	5	Write _: pass
+SonicWorldsNext	8	Convert to int
+SonicWorldsNext	19	Write async func
+SonicWorldsNext	1	Use it by name
+SonicWorldsNext	2	Write as
+SonicWorldsNext	4	Declare the untyped container
+Stardew	30	Write the type
+Stardew	21	Write the truth test
+Stardew	1	Test both levels for null
+Stardew	20	Write is_instance_valid()
+Stardew	4	Write .detach()
+Stardew	86	Make it pub
+Stardew	4	Use the method or signal itself
+Stardew	175	Write .unwrap()
+Stardew	38	Make the type T?
+Stardew	2	Write _: pass
+Stardew	2	Convert to int
+Stardew	12	Write async func
+Stardew	34	Write as
+Stardew	2	Write the value without as
+Starter-Kit-3D-Platformer	7	Write the type
+Starter-Kit-3D-Platformer	1	Write the int arguments as float
+Starter-Kit-3D-Platformer	1	Write .detach()
+Starter-Kit-3D-Platformer	4	Make it pub
+Starter-Kit-3D-Platformer	2	Write .unwrap()
+Starter-Kit-3D-Platformer	1	Write async func
+Starter-Kit-City-Builder	5	Write the type
+Starter-Kit-City-Builder	2	Write the truth test
+Starter-Kit-City-Builder	2	Write the int arguments as float
+Starter-Kit-City-Builder	1	Make it pub
+Starter-Kit-City-Builder	16	Write .unwrap()
+Starter-Kit-City-Builder	1	Make the type T?
+Starter-Kit-City-Builder	3	Write as
+Starter-Kit-FPS	7	Write the type
+Starter-Kit-FPS	2	Write the truth test
+Starter-Kit-FPS	5	Make it pub
+Starter-Kit-FPS	21	Write .unwrap()
+Starter-Kit-FPS	2	Make the type T?
+Starter-Kit-FPS	2	Use it by name
+Starter-Kit-Match-3	10	Write the type
+Starter-Kit-Match-3	3	Write .detach()
+Starter-Kit-Match-3	6	Make it pub
+Starter-Kit-Match-3	5	Write .unwrap()
+Starter-Kit-Match-3	4	Write async func
+Starter-Kit-Racing	7	Write the type
+Starter-Kit-Racing	3	Make it pub
+Starter-Kit-Racing	2	Write .unwrap()
+Strategy-GDScript	13	Write the truth test
+Strategy-GDScript	30	Make it pub
+Strategy-GDScript	35	Write .unwrap()
+Strategy-GDScript	6	Make the type T?
+Strategy-GDScript	12	Write as
+Super-Mario-Bros.-Remastered-Public	165	Write the type
+Super-Mario-Bros.-Remastered-Public	19	Write the truth test
+Super-Mario-Bros.-Remastered-Public	27	Write the int arguments as float
+Super-Mario-Bros.-Remastered-Public	94	Write is_instance_valid()
+Super-Mario-Bros.-Remastered-Public	222	Write .detach()
+Super-Mario-Bros.-Remastered-Public	1156	Make it pub
+Super-Mario-Bros.-Remastered-Public	1	Use the method or signal itself
+Super-Mario-Bros.-Remastered-Public	3	Convert to the packed array
+Super-Mario-Bros.-Remastered-Public	2	Convert to the enum
+Super-Mario-Bros.-Remastered-Public	823	Write .unwrap()
+Super-Mario-Bros.-Remastered-Public	177	Make the type T?
+Super-Mario-Bros.-Remastered-Public	45	Convert to int
+Super-Mario-Bros.-Remastered-Public	280	Write async func
+Super-Mario-Bros.-Remastered-Public	160	Write as
+Super-Mario-Bros.-Remastered-Public	14	Declare the untyped container
+Super-Mario-Bros.-Remastered-Public	13	Declare the owner's class
+SurvivorsClone_Complete	35	Write the type
+SurvivorsClone_Complete	43	Make it pub
+SurvivorsClone_Complete	15	Use the method or signal itself
+SurvivorsClone_Complete	2	Write .unwrap()
+SurvivorsClone_Complete	2	Write as
+TakinGodotTemplate/godot	8	Write the type
+TakinGodotTemplate/godot	7	Write the truth test
+TakinGodotTemplate/godot	44	Write is_instance_valid()
+TakinGodotTemplate/godot	4	Write .detach()
+TakinGodotTemplate/godot	221	Make it pub
+TakinGodotTemplate/godot	1	Convert to the packed array
+TakinGodotTemplate/godot	93	Write .unwrap()
+TakinGodotTemplate/godot	34	Make the type T?
+TakinGodotTemplate/godot	1	Write _: pass
+TakinGodotTemplate/godot	1	Convert to int
+TakinGodotTemplate/godot	19	Write async func
+TakinGodotTemplate/godot	14	Write as
+TopdownStarter	22	Write the type
+TopdownStarter	10	Write the truth test
+TopdownStarter	1	Write the int arguments as float
+TopdownStarter	1	Write is_instance_valid()
+TopdownStarter	10	Write .detach()
+TopdownStarter	48	Make it pub
+TopdownStarter	17	Write .unwrap()
+TopdownStarter	5	Make the type T?
+TopdownStarter	1	Write _: pass
+TopdownStarter	17	Write async func
+TopdownStarter	4	Write as
+TopdownStarter	1	Write the value without as
+TowDownGame	170	Write the type
+TowDownGame	28	Write the truth test
+TowDownGame	5	Write is_instance_valid()
+TowDownGame	22	Write .detach()
+TowDownGame	228	Make it pub
+TowDownGame	54	Use the method or signal itself
+TowDownGame	131	Write .unwrap()
+TowDownGame	20	Make the type T?
+TowDownGame	4	Convert to int
+TowDownGame	25	Write async func
+TowDownGame	26	Write as
+TowDownGame	1	Declare the untyped container
+UltimateGodotIntro2D/full game	35	Write the type
+UltimateGodotIntro2D/full game	1	Write the truth test
+UltimateGodotIntro2D/full game	3	Write .detach()
+UltimateGodotIntro2D/full game	52	Make it pub
+UltimateGodotIntro2D/full game	6	Write .unwrap()
+UltimateGodotIntro2D/full game	1	Make the type T?
+UltimateGodotIntro2D/full game	5	Write async func
+UltimateGodotIntro2D/full game	1	Write as
+_original_client	104	Write the type
+_original_client	55	Write the truth test
+_original_client	21	Write is_instance_valid()
+_original_client	188	Make it pub
+_original_client	5	Use the method or signal itself
+_original_client	1	Convert to the packed array
+_original_client	2	Read the argument by its name
+_original_client	1	Convert to the enum
+_original_client	319	Write .unwrap()
+_original_client	61	Make the type T?
+_original_client	1	Write return None
+_original_client	3	Convert to int
+_original_client	4	Write async func
+_original_client	12	Write as
+_original_client	1	Write the value without as
+_original_client	2	Declare the untyped container
+aarpg-tutorial	3	Write the type
+aarpg-tutorial	32	Write the truth test
+aarpg-tutorial	1	Write the int arguments as float
+aarpg-tutorial	1	Test both levels for null
+aarpg-tutorial	16	Write is_instance_valid()
+aarpg-tutorial	29	Write .detach()
+aarpg-tutorial	264	Make it pub
+aarpg-tutorial	185	Write .unwrap()
+aarpg-tutorial	90	Make the type T?
+aarpg-tutorial	1	Write _: pass
+aarpg-tutorial	1	Convert to int
+aarpg-tutorial	36	Write async func
+aarpg-tutorial	21	Write as
+aarpg-tutorial	1	Declare the untyped container
+abyssal-walker	22	Write the type
+abyssal-walker	109	Write the truth test
+abyssal-walker	3	Test both levels for null
+abyssal-walker	643	Write is_instance_valid()
+abyssal-walker	5	Write .detach()
+abyssal-walker	849	Make it pub
+abyssal-walker	36	Use the method or signal itself
+abyssal-walker	19	Convert to the packed array
+abyssal-walker	1289	Write .unwrap()
+abyssal-walker	242	Make the type T?
+abyssal-walker	3	Write _: pass
+abyssal-walker	21	Write async func
+abyssal-walker	5	Write as
+abyssal-walker	25	Write the value without as
+abyssal-walker	1	Declare the untyped container
+age-of-war	86	Write the type
+age-of-war	1	Write the int arguments as float
+age-of-war	5	Write is_instance_valid()
+age-of-war	130	Make it pub
+age-of-war	1	Use the method or signal itself
+age-of-war	1	Convert to the enum
+age-of-war	19	Write .unwrap()
+age-of-war	15	Make the type T?
+age-of-war	4	Write return None
+age-of-war	2	Use it by name
+age-of-war	50	Write as
+comedot	3	Write the type
+comedot	189	Write the truth test
+comedot	3	Write the int arguments as float
+comedot	2	Test both levels for null
+comedot	14	Write is_instance_valid()
+comedot	13	Write .detach()
+comedot	163	Make it pub
+comedot	1	Convert to the packed array
+comedot	204	Write .unwrap()
+comedot	125	Make the type T?
+comedot	1	Convert to int
+comedot	38	Write async func
+comedot	53	Write as
+comedot	6	Write the value without as
+deck_builder_tutorial	21	Write the type
+deck_builder_tutorial	101	Write the truth test
+deck_builder_tutorial	1	Write the int arguments as float
+deck_builder_tutorial	1	Write is_instance_valid()
+deck_builder_tutorial	4	Write .detach()
+deck_builder_tutorial	331	Make it pub
+deck_builder_tutorial	1	Convert to the packed array
+deck_builder_tutorial	1	Write the literal without as
+deck_builder_tutorial	1	Write the class before new()
+deck_builder_tutorial	258	Write .unwrap()
+deck_builder_tutorial	97	Make the type T?
+deck_builder_tutorial	5	Write _: pass
+deck_builder_tutorial	1	Convert to int
+deck_builder_tutorial	19	Write async func
+deck_builder_tutorial	14	Write as
+desksaw	71	Write the type
+desksaw	68	Write the truth test
+desksaw	8	Write is_instance_valid()
+desksaw	46	Write .detach()
+desksaw	96	Make it pub
+desksaw	2	Use the method or signal itself
+desksaw	221	Write .unwrap()
+desksaw	37	Make the type T?
+desksaw	3	Write _: pass
+desksaw	39	Write async func
+desksaw	10	Write as
+desksaw	2	Declare the untyped container
+devmoreir4__godot-3d-multiplayer-template	11	Write the type
+devmoreir4__godot-3d-multiplayer-template	121	Write the truth test
+devmoreir4__godot-3d-multiplayer-template	2	Write is_instance_valid()
+devmoreir4__godot-3d-multiplayer-template	2	Write .detach()
+devmoreir4__godot-3d-multiplayer-template	91	Make it pub
+devmoreir4__godot-3d-multiplayer-template	18	Use the method or signal itself
+devmoreir4__godot-3d-multiplayer-template	268	Write .unwrap()
+devmoreir4__godot-3d-multiplayer-template	25	Make the type T?
+devmoreir4__godot-3d-multiplayer-template	2	Write async func
+devmoreir4__godot-3d-multiplayer-template	1	Declare the untyped container
+escoria-demo-game	6	Write the type
+escoria-demo-game	1	Write .detach()
+escoria-demo-game	3	Make it pub
+escoria-demo-game	1	Use the method or signal itself
+escoria-demo-game	5	Write .unwrap()
+escoria-demo-game	1	Write async func
+escoria-demo-game	1	Write as
+game-base-2D	24	Write the type
+game-base-2D	16	Write the truth test
+game-base-2D	1	Write the int arguments as float
+game-base-2D	5	Write is_instance_valid()
+game-base-2D	1	Write .detach()
+game-base-2D	35	Make it pub
+game-base-2D	43	Write .unwrap()
+game-base-2D	5	Make the type T?
+game-base-2D	1	Write return None
+game-base-2D	2	Write async func
+game-base-2D	4	Write as
+godot-2d-adventure-tutorial	11	Write the type
+godot-2d-adventure-tutorial	11	Write the truth test
+godot-2d-adventure-tutorial	3	Write .detach()
+godot-2d-adventure-tutorial	37	Make it pub
+godot-2d-adventure-tutorial	16	Write .unwrap()
+godot-2d-adventure-tutorial	4	Make the type T?
+godot-2d-adventure-tutorial	1	Write _: pass
+godot-2d-adventure-tutorial	3	Write async func
+godot-2d-adventure-tutorial	1	Write as
+godot-2d-adventure-tutorial	1	Declare the untyped container
+godot-2d-builder/godot	57	Write the type
+godot-2d-builder/godot	39	Write the truth test
+godot-2d-builder/godot	2	Write the int arguments as float
+godot-2d-builder/godot	4	Write .detach()
+godot-2d-builder/godot	103	Make it pub
+godot-2d-builder/godot	11	Use the method or signal itself
+godot-2d-builder/godot	81	Write .unwrap()
+godot-2d-builder/godot	37	Make the type T?
+godot-2d-builder/godot	7	Write async func
+godot-2d-builder/godot	6	Write as
+godot-2d-builder/start-project-2	21	Write the type
+godot-2d-builder/start-project-2	9	Write the truth test
+godot-2d-builder/start-project-2	2	Write the int arguments as float
+godot-2d-builder/start-project-2	1	Write .detach()
+godot-2d-builder/start-project-2	27	Make it pub
+godot-2d-builder/start-project-2	17	Write .unwrap()
+godot-2d-builder/start-project-2	8	Make the type T?
+godot-2d-builder/start-project-2	2	Write async func
+godot-2d-builder/start-project-3	35	Write the type
+godot-2d-builder/start-project-3	12	Write the truth test
+godot-2d-builder/start-project-3	2	Write the int arguments as float
+godot-2d-builder/start-project-3	3	Write .detach()
+godot-2d-builder/start-project-3	49	Make it pub
+godot-2d-builder/start-project-3	3	Use the method or signal itself
+godot-2d-builder/start-project-3	47	Write .unwrap()
+godot-2d-builder/start-project-3	18	Make the type T?
+godot-2d-builder/start-project-3	5	Write async func
+godot-2d-builder/start-project-3	2	Write as
+godot-2d-space-game/project	61	Write the type
+godot-2d-space-game/project	45	Write the truth test
+godot-2d-space-game/project	19	Write .detach()
+godot-2d-space-game/project	192	Make it pub
+godot-2d-space-game/project	1	Use the method or signal itself
+godot-2d-space-game/project	210	Write .unwrap()
+godot-2d-space-game/project	55	Make the type T?
+godot-2d-space-game/project	26	Write async func
+godot-2d-space-game/project	14	Write as
+godot-2d-space-game/project	2	Declare the owner's class
+godot-2d-topdown-template	36	Write the type
+godot-2d-topdown-template	52	Write the truth test
+godot-2d-topdown-template	3	Write is_instance_valid()
+godot-2d-topdown-template	7	Write .detach()
+godot-2d-topdown-template	62	Make it pub
+godot-2d-topdown-template	42	Write .unwrap()
+godot-2d-topdown-template	27	Make the type T?
+godot-2d-topdown-template	2	Write _: pass
+godot-2d-topdown-template	10	Write async func
+godot-2d-topdown-template	2	Write as
+godot-3-beginner-2d-platformer/godot-4game	11	Make it pub
+godot-4-2d-visual-novel/godot	24	Write the type
+godot-4-2d-visual-novel/godot	7	Write the truth test
+godot-4-2d-visual-novel/godot	2	Write is_instance_valid()
+godot-4-2d-visual-novel/godot	3	Write .detach()
+godot-4-2d-visual-novel/godot	67	Make it pub
+godot-4-2d-visual-novel/godot	3	Use the method or signal itself
+godot-4-2d-visual-novel/godot	3	Convert to the packed array
+godot-4-2d-visual-novel/godot	40	Write .unwrap()
+godot-4-2d-visual-novel/godot	13	Make the type T?
+godot-4-2d-visual-novel/godot	7	Write async func
+godot-4-2d-visual-novel/godot	2	Declare the untyped container
+godot-4-3d-third-person-controller	9	Write the type
+godot-4-3d-third-person-controller	4	Write the truth test
+godot-4-3d-third-person-controller	3	Write is_instance_valid()
+godot-4-3d-third-person-controller	5	Write .detach()
+godot-4-3d-third-person-controller	34	Make it pub
+godot-4-3d-third-person-controller	38	Write .unwrap()
+godot-4-3d-third-person-controller	10	Make the type T?
+godot-4-3d-third-person-controller	10	Write async func
+godot-4-3d-third-person-controller	2	Write as
+godot-FirstPersonStarter	1	Make it pub
+godot-FirstPersonStarter	1	Write _: pass
+godot-FirstPersonStarter	2	Write as
+godot-card-game-frame	19	Write the type
+godot-card-game-frame	5	Write the truth test
+godot-card-game-frame	4	Write is_instance_valid()
+godot-card-game-frame	13	Write .detach()
+godot-card-game-frame	56	Make it pub
+godot-card-game-frame	3	Use the method or signal itself
+godot-card-game-frame	76	Write .unwrap()
+godot-card-game-frame	10	Make the type T?
+godot-card-game-frame	1	Write _: pass
+godot-card-game-frame	1	Convert to int
+godot-card-game-frame	18	Write async func
+godot-card-game-frame	5	Write as
+godot-chess/src	87	Write the type
+godot-chess/src	1	Write the truth test
+godot-chess/src	2	Write is_instance_valid()
+godot-chess/src	9	Write .detach()
+godot-chess/src	63	Make it pub
+godot-chess/src	18	Use the method or signal itself
+godot-chess/src	1	Convert to the packed array
+godot-chess/src	29	Write .unwrap()
+godot-chess/src	4	Make the type T?
+godot-chess/src	19	Convert to int
+godot-chess/src	4	Write async func
+godot-chess/src	4	Write as
+godot-multiplayer	8	Write the type
+godot-multiplayer	1	Write the truth test
+godot-multiplayer	39	Make it pub
+godot-multiplayer	39	Write .unwrap()
+godot-multiplayer	9	Make the type T?
+godot-multiplayer	1	Write async func
+godot-multiplayer	4	Write as
+godot-multiplayer	1	Write the value without as
+godot-open-rpg	1	Write the string in triple quotes
+godot-open-rpg	12	Write the type
+godot-open-rpg	24	Write the truth test
+godot-open-rpg	7	Write is_instance_valid()
+godot-open-rpg	6	Write .detach()
+godot-open-rpg	81	Make it pub
+godot-open-rpg	179	Write .unwrap()
+godot-open-rpg	28	Make the type T?
+godot-open-rpg	1	Convert to int
+godot-open-rpg	19	Write async func
+godot-open-rpg	2	Write as
+godot-open-rts	406	Write the type
+godot-open-rts	1	Write the int arguments as float
+godot-open-rts	3	Write is_instance_valid()
+godot-open-rts	4	Write .detach()
+godot-open-rts	159	Make it pub
+godot-open-rts	170	Write .unwrap()
+godot-open-rts	1	Make the type T?
+godot-open-rts	1	Write return None
+godot-open-rts	3	Write _: pass
+godot-open-rts	22	Write async func
+godot-open-rts	2	Write as
+godot-open-rts	4	Declare the untyped container
+godot-port	9	Write the type
+godot-port	9	Write the truth test
+godot-port	22	Write is_instance_valid()
+godot-port	72	Make it pub
+godot-port	2	Use the method or signal itself
+godot-port	78	Write .unwrap()
+godot-port	43	Make the type T?
+godot-port	2	Convert to int
+godot-port	1	Write async func
+godot-port	18	Write as
+godot-port	1	Declare the untyped container
+godot-rocket-league	21	Write the type
+godot-rocket-league	3	Write the truth test
+godot-rocket-league	2	Write .detach()
+godot-rocket-league	1	Make it pub
+godot-rocket-league	28	Write .unwrap()
+godot-rocket-league	2	Make the type T?
+godot-rocket-league	1	Write return None
+godot-rocket-league	4	Write async func
+godot-rocket-league	4	Write as
+godot-tactical-rpg	2	Write the type
+godot-tactical-rpg	55	Write the truth test
+godot-tactical-rpg	1	Write the int arguments as float
+godot-tactical-rpg	2	Write is_instance_valid()
+godot-tactical-rpg	285	Make it pub
+godot-tactical-rpg	1	Convert to the enum
+godot-tactical-rpg	126	Write .unwrap()
+godot-tactical-rpg	33	Make the type T?
+godot-tactical-rpg	2	Write return None
+godot-tactical-rpg	1	Convert to int
+godot-tactical-rpg	22	Write as
+godot-tactical-rpg	1	Write the value without as
+godot-tiny-mmo	17	Write the type
+godot-tiny-mmo	176	Write the truth test
+godot-tiny-mmo	4	Write the int arguments as float
+godot-tiny-mmo	4	Test both levels for null
+godot-tiny-mmo	404	Write is_instance_valid()
+godot-tiny-mmo	41	Write .detach()
+godot-tiny-mmo	835	Make it pub
+godot-tiny-mmo	1	Use the method or signal itself
+godot-tiny-mmo	5	Convert to the packed array
+godot-tiny-mmo	4	Read the argument by its name
+godot-tiny-mmo	1	Declare the arguments without Array
+godot-tiny-mmo	1614	Write .unwrap()
+godot-tiny-mmo	545	Make the type T?
+godot-tiny-mmo	1	Write return None
+godot-tiny-mmo	1	Write _: pass
+godot-tiny-mmo	4	Convert to int
+godot-tiny-mmo	59	Write async func
+godot-tiny-mmo	69	Write as
+godot-tiny-mmo	20	Write the value without as
+godot-xr-template	5	Write the type
+godot-xr-template	10	Write the truth test
+godot-xr-template	20	Make it pub
+godot-xr-template	9	Write .unwrap()
+godot-xr-template	2	Make the type T?
+godot4-third-person-controller	39	Write the type
+godot4-third-person-controller	1	Write the truth test
+godot4-third-person-controller	5	Write the int arguments as float
+godot4-third-person-controller	71	Make it pub
+godot4-third-person-controller	3	Use the method or signal itself
+godot4-third-person-controller	10	Write .unwrap()
+godot4-third-person-controller	3	Write async func
+godot4-third-person-controller	3	Write as
+godot_autobattler_course	14	Write the type
+godot_autobattler_course	41	Write the truth test
+godot_autobattler_course	2	Write is_instance_valid()
+godot_autobattler_course	5	Write .detach()
+godot_autobattler_course	177	Make it pub
+godot_autobattler_course	228	Write .unwrap()
+godot_autobattler_course	50	Make the type T?
+godot_autobattler_course	1	Write return None
+godot_autobattler_course	2	Write async func
+godot_autobattler_course	5	Write as
+godot_open_star_fighter	15	Write the truth test
+godot_open_star_fighter	1	Write the int arguments as float
+godot_open_star_fighter	1	Write is_instance_valid()
+godot_open_star_fighter	5	Write .detach()
+godot_open_star_fighter	119	Make it pub
+godot_open_star_fighter	1	Use the method or signal itself
+godot_open_star_fighter	93	Write .unwrap()
+godot_open_star_fighter	33	Make the type T?
+godot_open_star_fighter	5	Write async func
+godot_open_star_fighter	18	Write as
+holoDelta	351	Write the type
+holoDelta	26	Write the truth test
+holoDelta	1	Write .detach()
+holoDelta	321	Make it pub
+holoDelta	47	Use the method or signal itself
+holoDelta	6	Convert to the packed array
+holoDelta	1	Convert to the enum
+holoDelta	83	Write .unwrap()
+holoDelta	15	Make the type T?
+holoDelta	1	Write return None
+holoDelta	2	Write async func
+holoDelta	1	Write as
+holoDelta	8	Declare the untyped container
+jdungeon	45	Write the type
+jdungeon	55	Write the truth test
+jdungeon	2	Test both levels for null
+jdungeon	165	Write is_instance_valid()
+jdungeon	11	Write .detach()
+jdungeon	409	Make it pub
+jdungeon	2	Convert to the packed array
+jdungeon	2	Convert to the enum
+jdungeon	1007	Write .unwrap()
+jdungeon	283	Make the type T?
+jdungeon	4	Write return None
+jdungeon	2	Write _: pass
+jdungeon	39	Convert to int
+jdungeon	37	Write async func
+jdungeon	85	Write as
+jdungeon	7	Write the value without as
+jdungeon	3	Declare the untyped container
+knakk	12	Write the type
+knakk	1	Test both levels for null
+knakk	1	Write is_instance_valid()
+knakk	12	Write .detach()
+knakk	50	Make it pub
+knakk	1	Convert to the packed array
+knakk	13	Write .unwrap()
+knakk	1	Make the type T?
+knakk	2	Write _: pass
+knakk	28	Write async func
+knakk	3	Write as
+knakk	1	Write the value without as
+limbo-godot	28	Write the type
+limbo-godot	4	Write the truth test
+limbo-godot	1	Write is_instance_valid()
+limbo-godot	53	Make it pub
+limbo-godot	57	Write .unwrap()
+limbo-godot	5	Make the type T?
+limbo-godot	4	Write async func
+limbo-godot	2	Write as
+malware-slayer	1	Write the string in triple quotes
+malware-slayer	35	Write the type
+malware-slayer	70	Write is_instance_valid()
+malware-slayer	11	Write .detach()
+malware-slayer	295	Make it pub
+malware-slayer	3	Convert to the packed array
+malware-slayer	349	Write .unwrap()
+malware-slayer	148	Make the type T?
+malware-slayer	3	Write return None
+malware-slayer	1	Write _: pass
+malware-slayer	2	Convert to int
+malware-slayer	13	Write async func
+malware-slayer	51	Write as
+malware-slayer	3	Declare the untyped container
+malware-slayer	3	Declare the owner's class
+moddable-platformer	2	Write the type
+moddable-platformer	4	Write the truth test
+moddable-platformer	1	Make it pub
+moddable-platformer	4	Write .unwrap()
+moddable-platformer	3	Make the type T?
+museum-of-all-things	472	Write the type
+museum-of-all-things	50	Write the truth test
+museum-of-all-things	4	Test both levels for null
+museum-of-all-things	1	Write .detach()
+museum-of-all-things	282	Make it pub
+museum-of-all-things	58	Use the method or signal itself
+museum-of-all-things	5	Convert to the packed array
+museum-of-all-things	1	Convert to the enum
+museum-of-all-things	119	Write .unwrap()
+museum-of-all-things	14	Make the type T?
+museum-of-all-things	1	Write return None
+museum-of-all-things	3	Convert to int
+museum-of-all-things	4	Write async func
+museum-of-all-things	1	Use it by name
+museum-of-all-things	12	Write as
+museum-of-all-things	1	Declare the untyped container
+opengs	6	Write the type
+opengs	1	Write the truth test
+opengs	4	Write is_instance_valid()
+opengs	150	Make it pub
+opengs	1	Convert to the packed array
+opengs	89	Write .unwrap()
+opengs	34	Make the type T?
+opengs	7	Write as
+paddles_balls_blocks_walls	99	Write the type
+paddles_balls_blocks_walls	17	Write the truth test
+paddles_balls_blocks_walls	152	Make it pub
+paddles_balls_blocks_walls	1	Use the method or signal itself
+paddles_balls_blocks_walls	33	Write .unwrap()
+paddles_balls_blocks_walls	2	Write as
+poder-solar	3	Write the type
+poder-solar	1	Write .detach()
+poder-solar	22	Make it pub
+poder-solar	9	Write .unwrap()
+poder-solar	2	Make the type T?
+poder-solar	3	Write async func
+poder-solar	9	Write as
+shotcaller-godot	687	Write the type
+shotcaller-godot	51	Write the truth test
+shotcaller-godot	4	Test both levels for null
+shotcaller-godot	2	Write is_instance_valid()
+shotcaller-godot	11	Write .detach()
+shotcaller-godot	278	Make it pub
+shotcaller-godot	31	Use the method or signal itself
+shotcaller-godot	11	Convert to the packed array
+shotcaller-godot	82	Write .unwrap()
+shotcaller-godot	58	Make the type T?
+shotcaller-godot	5	Write return None
+shotcaller-godot	4	Write _: pass
+shotcaller-godot	1	Convert to int
+shotcaller-godot	30	Write async func
+shotcaller-godot	11	Use it by name
+shotcaller-godot	3	Write as
+shotcaller-godot	14	Declare the untyped container
+simgine	25	Write the truth test
+simgine	2	Write .detach()
+simgine	81	Make it pub
+simgine	57	Write .unwrap()
+simgine	16	Make the type T?
+simgine	2	Write _: pass
+simgine	3	Write async func
+simgine	4	Write as
+simple-godot-train	20	Write the type
+simple-godot-train	3	Write the truth test
+simple-godot-train	8	Write the int arguments as float
+simple-godot-train	29	Make it pub
+simple-godot-train	10	Write .unwrap()
+simple-godot-train	1	Make the type T?
+simple-godot-train	9	Write as
+soccer-course	2	Write the type
+soccer-course	13	Write is_instance_valid()
+soccer-course	169	Make it pub
+soccer-course	309	Write .unwrap()
+soccer-course	39	Make the type T?
+soccer-course	2	Write as
+soccer-course	1	Declare the untyped container
+sourceofmana	73	Write the type
+sourceofmana	866	Write the truth test
+sourceofmana	6	Test both levels for null
+sourceofmana	54	Write is_instance_valid()
+sourceofmana	3	Write .detach()
+sourceofmana	771	Make it pub
+sourceofmana	1	Use the method or signal itself
+sourceofmana	6	Convert to the packed array
+sourceofmana	1132	Write .unwrap()
+sourceofmana	308	Make the type T?
+sourceofmana	3	Write return None
+sourceofmana	11	Write _: pass
+sourceofmana	6	Write async func
+sourceofmana	4	Use it by name
+sourceofmana	95	Write as
+starship-olympics/godot	982	Write the type
+starship-olympics/godot	129	Write the truth test
+starship-olympics/godot	7	Write the int arguments as float
+starship-olympics/godot	6	Test both levels for null
+starship-olympics/godot	22	Write is_instance_valid()
+starship-olympics/godot	80	Write .detach()
+starship-olympics/godot	738	Make it pub
+starship-olympics/godot	251	Use the method or signal itself
+starship-olympics/godot	9	Convert to the packed array
+starship-olympics/godot	1	Write the literal without as
+starship-olympics/godot	1	Convert to the enum
+starship-olympics/godot	560	Write .unwrap()
+starship-olympics/godot	131	Make the type T?
+starship-olympics/godot	4	Write return None
+starship-olympics/godot	1	Write _: pass
+starship-olympics/godot	7	Convert to int
+starship-olympics/godot	146	Write async func
+starship-olympics/godot	58	Write as
+starship-olympics/godot	2	Declare the untyped container
+super-godot-galaxy	21	Write the type
+super-godot-galaxy	3	Write the truth test
+super-godot-galaxy	6	Make it pub
+super-godot-galaxy	2	Write .unwrap()
+super-godot-galaxy	1	Make the type T?
+tanks-of-freedom-ii	1780	Write the type
+tanks-of-freedom-ii	7	Write the truth test
+tanks-of-freedom-ii	4	Write the int arguments as float
+tanks-of-freedom-ii	3	Write is_instance_valid()
+tanks-of-freedom-ii	92	Write .detach()
+tanks-of-freedom-ii	1112	Make it pub
+tanks-of-freedom-ii	20	Use the method or signal itself
+tanks-of-freedom-ii	125	Reach the autoload by its name
+tanks-of-freedom-ii	2	Convert to the packed array
+tanks-of-freedom-ii	13	Convert to the enum
+tanks-of-freedom-ii	323	Write .unwrap()
+tanks-of-freedom-ii	10	Make the type T?
+tanks-of-freedom-ii	4	Write return None
+tanks-of-freedom-ii	143	Write async func
+tanks-of-freedom-ii	1	Write as
+tanks-of-freedom-ii	17	Declare the untyped container
+template-beat-em-up	2	Write the truth test
+template-beat-em-up	2	Write is_instance_valid()
+template-beat-em-up	4	Write .detach()
+template-beat-em-up	33	Make it pub
+template-beat-em-up	19	Write .unwrap()
+template-beat-em-up	5	Make the type T?
+template-beat-em-up	7	Write async func
+threadbare	22	Write the type
+threadbare	349	Write the truth test
+threadbare	7	Write is_instance_valid()
+threadbare	65	Write .detach()
+threadbare	319	Make it pub
+threadbare	10	Use the method or signal itself
+threadbare	3	Convert to the packed array
+threadbare	1	Convert to the enum
+threadbare	803	Write .unwrap()
+threadbare	178	Make the type T?
+threadbare	2	Write _: pass
+threadbare	5	Convert to int
+threadbare	134	Write async func
+threadbare	33	Write as
+threadbare	6	Write the value without as
+threadbare	1	Declare the untyped container
+top-down-action-rpg-template	34	Write the type
+top-down-action-rpg-template	39	Make it pub
+top-down-action-rpg-template	9	Use the method or signal itself
+top-down-action-rpg-template	11	Write .unwrap()
+top-down-action-rpg-template	1	Make the type T?
+top-down-action-rpg-template	1	Write return None
+top-down-action-rpg-template	3	Write async func
+top-down-action-rpg-template	3	Write as
+tower-defense-godot4	15	Write the type
+tower-defense-godot4	2	Write the truth test
+tower-defense-godot4	105	Make it pub
+tower-defense-godot4	96	Write .unwrap()
+tower-defense-godot4	5	Make the type T?
+tower-defense-godot4	3	Write as
+tower-defense-tutorial	15	Write the type
+tower-defense-tutorial	11	Write the truth test
+tower-defense-tutorial	92	Make it pub
+tower-defense-tutorial	55	Write .unwrap()
+tower-defense-tutorial	10	Make the type T?
+tower-defense-tutorial	2	Convert to int
+tower-defense-tutorial	2	Write async func
+tower-defense-tutorial	5	Write as
+tps-demo	1	Write the type
+tps-demo	5	Write the truth test
+tps-demo	3	Write is_instance_valid()
+tps-demo	1	Write .detach()
+tps-demo	26	Make it pub
+tps-demo	2	Use the method or signal itself
+tps-demo	51	Write .unwrap()
+tps-demo	7	Make the type T?
+tps-demo	7	Write async func
+tps-demo	103	Write as
+tps-demo	1	Declare the untyped container
+unto-deepest-depths-prototype	9	Write the type
+unto-deepest-depths-prototype	4	Write the truth test
+unto-deepest-depths-prototype	2	Write .detach()
+unto-deepest-depths-prototype	32	Make it pub
+unto-deepest-depths-prototype	21	Write .unwrap()
+unto-deepest-depths-prototype	8	Make the type T?
+unto-deepest-depths-prototype	6	Write async func
+unto-deepest-depths-prototype	3	Write as
+voxelgame/project	47	Write the type
+voxelgame/project	6	Write is_instance_valid()
+voxelgame/project	95	Make it pub
+voxelgame/project	4	Use the method or signal itself
+voxelgame/project	1	Convert to the enum
+voxelgame/project	91	Write .unwrap()
+voxelgame/project	21	Make the type T?
+voxelgame/project	8	Write _: pass
+voxelgame/project	11	Write as
+yipiantian/Game	53	Write the type
+yipiantian/Game	20	Write the truth test
+yipiantian/Game	39	Test both levels for null
+yipiantian/Game	51	Write is_instance_valid()
+yipiantian/Game	29	Write .detach()
+yipiantian/Game	880	Make it pub
+yipiantian/Game	1	Convert to the enum
+yipiantian/Game	2141	Write .unwrap()
+yipiantian/Game	412	Make the type T?
+yipiantian/Game	1	Write _: pass
+yipiantian/Game	47	Write async func
+yipiantian/Game	129	Write as
+yipiantian/Game	3	Declare the untyped container
+youtd2	70	Write the type
+youtd2	7	Write the truth test
+youtd2	3	Write the int arguments as float
+youtd2	286	Write is_instance_valid()
+youtd2	28	Write .detach()
+youtd2	1187	Make it pub
+youtd2	17	Convert to the packed array
+youtd2	2290	Write .unwrap()
+youtd2	821	Make the type T?
+youtd2	4	Write return None
+youtd2	5	Write _: pass
+youtd2	21	Convert to int
+youtd2	77	Write async func
+youtd2	5	Use it by name
+youtd2	167	Write as

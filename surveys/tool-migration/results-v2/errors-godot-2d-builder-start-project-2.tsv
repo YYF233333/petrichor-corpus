@@ -1,0 +1,44 @@
+file	line	cause	template
+Entities/Blueprints/BlueprintEntity.pet	11	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Blueprints/BlueprintEntity.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/BatteryEntity.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+Entities/Entities/BatteryEntity.pet	39	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	29	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	30	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	31	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	35	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	36	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	37	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	86	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	92	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	98	dictionary-member	T has no member <name>.
+Systems/EntityPlacer.pet	123	missing-member	T has no method <name>.
+Systems/EntityPlacer.pet	123	other	The keys of T are T, not T.
+Systems/EntityPlacer.pet	128	missing-member	T has no property <name>.
+Systems/EntityPlacer.pet	132	other	Cannot pass a value of type T as T.
+Systems/EntityPlacer.pet	134	missing-member	T has no method <name>.
+Systems/EntityPlacer.pet	140	other	Cannot pass a value of type T as T.
+Systems/EntityPlacer.pet	147	unwrap	The value may be None (T); check it before calling <name>.
+Systems/EntityPlacer.pet	156	unwrap	The value may be None (T); check it before reading <name>.
+Systems/EntityPlacer.pet	162	rule	Cannot assign a value of type T as T.
+Systems/EntityPlacer.pet	172	signature	T() passes # argument(s), but func(T) takes #.
+Systems/EntityPlacer.pet	173	signature	T() passes # argument(s), but func(T) takes #.
+Systems/Power/PowerSystem.pet	18	variant	T(Variant, Variant) passes Variant as argument #, which func(<error>, T) does not take.
+Systems/Power/PowerSystem.pet	19	variant	T(Variant, Variant) passes Variant as argument #, which func(Variant, T) does not take.
+Systems/Power/PowerSystem.pet	20	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Systems/Power/PowerSystem.pet	45	variant	<name> looks for a value of type T in T, not Variant.
+Systems/Power/PowerSystem.pet	46	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	48	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	74	variant	<name> looks for a value of type T in T, not Variant.
+Systems/Power/PowerSystem.pet	75	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	111	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	119	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	122	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	141	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	167	slot-unchecked	Parameter <name> needs a type.
+Systems/Simulation.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Entities/Entities/BatteryEntity.pet	42	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/BatteryEntity.pet	42	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/BatteryEntity.pet	46	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/BatteryEntity.pet	46	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.

@@ -1,0 +1,11 @@
+file	line	cause	template
+objects/brick.pet	4	rule	<path>: the root has no node at <name>.
+objects/coin.pet	8	slot-unchecked	Parameter <name> needs a type.
+scripts/audio.pet	8	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/player.pet	25	other	$T is a , which is not supported yet.
+scripts/player.pet	26	rule	<path>: the root has no node at <name>.
+scripts/player.pet	132	slot-unchecked	Parameter <name> needs a type.
+scripts/player.pet	163	signature	Function <name> takes # argument(s), # given.
+scripts/view.pet	29	missing-member	T has no property <name>.
+scripts/view.pet	38	slot-unchecked	Parameter <name> needs a type.
+scripts/hud.pet	3	signature	<path>: the signal <name> of T is connected to <f>(), which passes # argument(s); <f>() takes #.

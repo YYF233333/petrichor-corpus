@@ -1,0 +1,200 @@
+file	line	cause	template
+scripts/GameStateManager.pet	3	slot-unchecked	<name> needs a type or an initial value.
+scripts/ball.pet	6	missing-resource	There is no resource at <path>.
+scripts/ball.pet	7	missing-resource	There is no resource at <path>.
+scripts/ball.pet	8	missing-resource	There is no resource at <path>.
+scripts/ball.pet	9	missing-resource	There is no resource at <path>.
+scripts/ball_classic.pet	72	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	17	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	19	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	20	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	24	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	34	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	42	slot-unchecked	Parameter <name> needs a type.
+scripts/ball_controller.pet	56	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	57	cascade	This call returns void and has no value.
+scripts/ball_controller.pet	68	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	74	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	77	cascade	This call returns void and has no value.
+scripts/ball_controller.pet	84	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	89	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	96	cascade	<decl> has errors (<path>).
+scripts/ball_controller.pet	113	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/ball_controller.pet	123	slot-unchecked	Parameter <name> needs a type.
+scripts/ball_controller.pet	157	missing-member	T has no property <name>.
+scripts/ball_controller.pet	158	missing-member	T has no property <name>.
+scripts/blocks/block_blue.pet	14	cascade	<decl> has errors (<path>).
+scripts/blocks/block_blue.pet	17	cascade	<decl> has errors (<path>).
+scripts/blocks/block_blue.pet	23	cascade	<decl> has errors (<path>).
+scripts/blocks/block_blue_cracked.pet	20	cascade	<decl> has errors (<path>).
+scripts/blocks/block_blue_cracked.pet	26	cascade	<decl> has errors (<path>).
+scripts/blocks/block_clear.pet	15	rule	<path>: the root has no node at <name>.
+scripts/blocks/block_clear.pet	16	rule	<path>: the root has no node at <name>.
+scripts/blocks/block_clear.pet	32	cascade	<decl> has errors (<path>).
+scripts/blocks/block_clear.pet	46	cascade	<decl> has errors (<path>).
+scripts/blocks/block_clear.pet	52	cascade	<decl> has errors (<path>).
+scripts/blocks/block_green.pet	8	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/blocks/block_green.pet	22	cascade	<decl> has errors (<path>).
+scripts/blocks/block_green.pet	25	cascade	<decl> has errors (<path>).
+scripts/blocks/block_green.pet	31	cascade	<decl> has errors (<path>).
+scripts/blocks/block_magnet.pet	36	cascade	<decl> has errors (<path>).
+scripts/blocks/block_magnet.pet	42	cascade	<decl> has errors (<path>).
+scripts/blocks/block_magnet_cracked.pet	20	cascade	<decl> has errors (<path>).
+scripts/blocks/block_pink.pet	17	cascade	<decl> has errors (<path>).
+scripts/blocks/block_pink.pet	21	cascade	<decl> has errors (<path>).
+scripts/blocks/block_pink.pet	25	cascade	<decl> has errors (<path>).
+scripts/blocks/block_pink.pet	31	cascade	<decl> has errors (<path>).
+scripts/blocks/block_pink_cracked.pet	27	cascade	<decl> has errors (<path>).
+scripts/blocks/block_yellow.pet	14	cascade	<decl> has errors (<path>).
+scripts/blocks/block_yellow.pet	20	cascade	<decl> has errors (<path>).
+scripts/blocks/block_yellow.pet	24	cascade	<decl> has errors (<path>).
+scripts/blocks/block_yellow_cracked.pet	20	cascade	<decl> has errors (<path>).
+scripts/blocks/block_yellow_cracked.pet	26	cascade	<decl> has errors (<path>).
+scripts/blocks/seed.pet	4	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/blocks/seed.pet	20	cascade	<decl> has errors (<path>).
+scripts/blocks/seed.pet	26	missing-member	T has no property <name>.
+scripts/blocks/seed.pet	27	cascade	<decl> has errors (<path>).
+scripts/blocks/seed.pet	36	cascade	<decl> has errors (<path>).
+scripts/flow_arrows/flow_arrows_up.pet	38	slot-no-inflow	Parameter <name> needs a type.
+scripts/flow_arrows/flow_arrows_up.pet	38	slot-no-inflow	Parameter <name> needs a type.
+scripts/global.pet	65	cascade	This call returns void and has no value.
+scripts/global.pet	66	cascade	This call returns void and has no value.
+scripts/global.pet	69	cascade	This call returns void and has no value.
+scripts/global.pet	70	cascade	This call returns void and has no value.
+scripts/global.pet	74	cascade	<decl> has errors (<path>).
+scripts/global.pet	75	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+scripts/global.pet	99	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/global.pet	161	slot-unchecked	Parameter <name> needs a type.
+scripts/global.pet	168	slot-no-inflow	Parameter <name> needs a type.
+scripts/global.pet	177	cascade	<decl> has errors (<path>).
+scripts/main.pet	79	rule	<path>: the root has no node at <name>.
+scripts/main.pet	169	cascade	<decl> has errors (<path>).
+scripts/main.pet	170	cascade	<decl> has errors (<path>).
+scripts/menus/all_stages_clear_menu.pet	21	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/all_stages_clear_menu.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+scripts/menus/confirm_quit_menu.pet	2	slot-unchecked	<name> needs a type: None does not say which T it is.
+scripts/menus/game_over_menu.pet	13	cascade	<decl> has errors (<path>).
+scripts/menus/game_over_menu.pet	16	cascade	<decl> has errors (<path>).
+scripts/menus/help_menu.pet	13	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	14	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	15	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	16	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	17	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	18	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	19	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	20	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	21	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	22	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	23	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu.pet	27	cascade	<decl> has errors (<path>).
+scripts/menus/help_menu.pet	28	cascade	<decl> has errors (<path>).
+scripts/menus/help_menu.pet	34	cascade	<decl> has errors (<path>).
+scripts/menus/help_menu_2.pet	11	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu_2.pet	12	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu_2.pet	13	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu_2.pet	14	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu_2.pet	15	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu_2.pet	16	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu_2.pet	17	rule	<path>: the root has no node at <name>.
+scripts/menus/help_menu_2.pet	21	cascade	<decl> has errors (<path>).
+scripts/menus/help_menu_2.pet	22	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu.pet	20	unwrap	The value may be None (T); check it before reading <name>.
+scripts/menus/main_menu.pet	21	unwrap	The value may be None (T); check it before reading <name>.
+scripts/menus/main_menu.pet	22	unwrap	The value may be None (T); check it before reading <name>.
+scripts/menus/main_menu.pet	28	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menus/main_menu.pet	67	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu.pet	94	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu.pet	98	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu_3d.pet	3	missing-resource	There is no resource at <path>.
+scripts/menus/main_menu_3d.pet	4	missing-resource	There is no resource at <path>.
+scripts/menus/main_menu_3d.pet	5	missing-resource	There is no resource at <path>.
+scripts/menus/main_menu_3d.pet	15	rule	<path>: the root has no node at <name>.
+scripts/menus/main_menu_3d.pet	17	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu_3d.pet	24	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menus/main_menu_3d.pet	27	rule	<path>: the root has no node at <name>.
+scripts/menus/main_menu_3d.pet	29	missing-member	T has no property <name>.
+scripts/menus/main_menu_3d.pet	33	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu_3d.pet	35	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu_3d.pet	38	missing-member	T has no property <name>.
+scripts/menus/main_menu_3d.pet	43	cascade	<decl> has errors (<path>).
+scripts/menus/play_button_3d.pet	20	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/play_button_3d.pet	22	cascade	<decl> has errors (<path>).
+scripts/menus/play_button_3d.pet	24	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/play_button_3d.pet	32	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/quit_button_3d.pet	20	cascade	<decl> has errors (<path>).
+scripts/menus/quit_button_3d.pet	27	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/selector_rect_3d.pet	11	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/selector_rect_3d.pet	12	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/settings_button_3d.pet	20	cascade	<decl> has errors (<path>).
+scripts/menus/settings_button_3d.pet	28	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/settings_menu.pet	14	cascade	<decl> has errors (<path>).
+scripts/menus/settings_menu.pet	30	missing-member	T has no method <name>.
+scripts/menus/settings_menu.pet	33	missing-member	T has no method <name>.
+scripts/menus/settings_menu.pet	44	unwrap	The value may be None (T); check it before calling <name>.
+scripts/menus/stage_cleared_menu.pet	15	cascade	<decl> has errors (<path>).
+scripts/menus/stage_cleared_menu.pet	16	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menus/stage_cleared_menu.pet	18	cascade	<decl> has errors (<path>).
+scripts/menus/stage_cleared_menu.pet	28	cascade	<decl> has errors (<path>).
+scripts/menus/stage_cleared_menu.pet	30	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menus/stage_cleared_menu.pet	32	cascade	<decl> has errors (<path>).
+scripts/menus/stage_cleared_menu.pet	43	cascade	<decl> has errors (<path>).
+scripts/menus/stage_cleared_menu.pet	46	cascade	<decl> has errors (<path>).
+scripts/menus/stage_selection_menu_web.pet	59	cascade	<decl> has errors (<path>).
+scripts/menus/stage_selection_menu_web.pet	76	missing-member	T has no property <name>.
+scripts/menus/stage_selection_menu_web.pet	78	missing-member	T has no property <name>.
+scripts/music_server.pet	10	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	6	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	7	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	8	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	9	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	10	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	11	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	12	missing-resource	There is no resource at <path>.
+scripts/paddle.pet	33	unwrap	The value may be None (T); check it before reading <name>.
+scripts/paddle.pet	34	unwrap	The value may be None (T); check it before reading <name>.
+scripts/paddle.pet	35	unwrap	The value may be None (T); check it before reading <name>.
+scripts/pickup_item.pet	33	missing-resource	There is no resource at <path>.
+scripts/pickup_item.pet	34	missing-resource	There is no resource at <path>.
+scripts/pickup_item.pet	35	missing-resource	There is no resource at <path>.
+scripts/pickup_item.pet	36	missing-resource	There is no resource at <path>.
+scripts/pickup_item.pet	37	missing-resource	There is no resource at <path>.
+scripts/pickup_item.pet	38	missing-resource	There is no resource at <path>.
+scripts/pickup_item.pet	39	missing-resource	There is no resource at <path>.
+scripts/pickup_item.pet	51	rule	<path>: the root has no node at <name>.
+scripts/pickup_item.pet	53	rule	<path>: the root has no node at <name>.
+scripts/pickup_item.pet	55	rule	<path>: the root has no node at <name>.
+scripts/pickup_item.pet	57	rule	<path>: the root has no node at <name>.
+scripts/pickup_item.pet	59	rule	<path>: the root has no node at <name>.
+scripts/pickup_item.pet	62	rule	<path>: the root has no node at <name>.
+scripts/pickup_item.pet	65	rule	<path>: the root has no node at <name>.
+scripts/pickup_item.pet	118	cascade	<decl> has errors (<path>).
+scripts/pickup_item.pet	154	cascade	<decl> has errors (<path>).
+scripts/pickup_item.pet	161	cascade	<decl> has errors (<path>).
+scripts/pickup_item.pet	167	cascade	<decl> has errors (<path>).
+scripts/pickup_item.pet	175	cascade	<decl> has errors (<path>).
+scripts/pickup_item.pet	199	cascade	<decl> has errors (<path>).
+scripts/pickup_item.pet	205	cascade	<decl> has errors (<path>).
+scripts/stage.pet	5	slot-unchecked	<name> needs a type or an initial value.
+scripts/stage.pet	40	cascade	<decl> has errors (<path>).
+scripts/stage.pet	54	unwrap	The value may be None (T); check it before calling <name>.
+scripts/stage.pet	76	cascade	<decl> has errors (<path>).
+scripts/stage.pet	78	cascade	<decl> has errors (<path>).
+scripts/stage.pet	94	missing-member	T has no method <name>.
+scripts/stage.pet	98	cascade	<decl> has errors (<path>).
+scripts/stage.pet	99	cascade	<decl> has errors (<path>).
+scripts/stage.pet	106	cascade	<decl> has errors (<path>).
+scripts/tests/file_io_test.pet	11	cascade	<decl> has errors (<path>).
+scripts/tests/file_io_test.pet	36	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/tests/music_player.pet	9	missing-member	T has no property <name>.
+scripts/time_label.pet	7	cascade	<decl> has errors (<path>).
+scripts/time_label.pet	13	cascade	<decl> has errors (<path>).
+scripts/timed_labels/blocks_cleared_label.pet	10	cascade	<decl> has errors (<path>).
+scripts/timed_labels/blocks_cleared_label.pet	25	cascade	<decl> has errors (<path>).
+scripts/timed_labels/click_to_continue_label.pet	23	cascade	<decl> has errors (<path>).
+scripts/timed_labels/points_gained_label.pet	11	cascade	<decl> has errors (<path>).
+scripts/timed_labels/points_gained_label.pet	24	cascade	<decl> has errors (<path>).
+scripts/timed_labels/stage_cleared_label.pet	24	cascade	<decl> has errors (<path>).
+scripts/timed_labels/timed_score_label.pet	17	cascade	<decl> has errors (<path>).
+scripts/total_time_label.pet	11	cascade	<decl> has errors (<path>).
+scripts/total_time_label.pet	18	cascade	<decl> has errors (<path>).
+scripts/ball_classic.pet	2	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.

@@ -1,0 +1,202 @@
+file	line	cause	template
+scripts/gd/anim/anim_controller.pet	10	other	T of type T cannot be indexed.
+scripts/gd/anim/anim_controller.pet	13	other	T of type T cannot be indexed.
+scripts/gd/anim/anim_controller.pet	16	other	T of type T cannot be indexed.
+scripts/gd/anim/anim_controller.pet	19	other	T of type T cannot be indexed.
+scripts/gd/anim/anim_controller.pet	22	other	T of type T cannot be indexed.
+scripts/gd/interact/drag_inertia.pet	1	undeclared	T base class <name>.
+scripts/gd/interact/drop_remove.pet	7	other	get_node(<name>) is the autoload T; write T.
+scripts/gd/interact/drop_remove.pet	12	unwrap	The value may be None (T); check it before calling <name>.
+scripts/gd/interact/hit_area_handler.pet	1	undeclared	T base class <name>.
+scripts/gd/interact/mouse_follow.pet	4	undeclared	T type <name>.
+scripts/gd/interact/move.pet	6	undeclared	T type <name>.
+scripts/gd/interact/move.pet	18	missing-member	T has no property <name>.
+scripts/gd/interact/move.pet	18	missing-member	T has no property <name>.
+scripts/gd/interact/move.pet	30	missing-member	T has no property <name>.
+scripts/gd/interact/move.pet	31	missing-member	T has no property <name>.
+scripts/gd/interact/move.pet	56	rule	Cannot return a value of type T as T.
+scripts/gd/interact/touch.pet	5	undeclared	T type <name>.
+scripts/gd/interact/window.pet	5	undeclared	T type <name>.
+scripts/gd/interact/window.pet	25	other	get_node(<name>) is the autoload T; write T.
+scripts/gd/interact/window.pet	26	other	get_node(<name>) is the autoload T; write T.
+scripts/gd/interact/window.pet	27	other	get_node(<name>) is the autoload T; write T.
+scripts/gd/interact/window.pet	71	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	80	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	83	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	117	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/interact/window.pet	118	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/interact/window.pet	121	signature	T() passes # argument(s), but func(T, Variant) takes #.
+scripts/gd/interact/window.pet	122	signature	T() passes # argument(s), but func(T, Variant) takes #.
+scripts/gd/interact/window.pet	123	cascade	<decl> has errors (<path>).
+scripts/gd/interact/window.pet	131	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/interact/window.pet	158	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	170	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	180	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	190	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	200	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	209	signature	Function <name> takes # argument(s), # given.
+scripts/gd/interact/window.pet	256	signature	Function <name> takes # argument(s), # given.
+scripts/gd/ui/chat_dialog/chat_dialog_window.pet	28	missing-member	T has no property <name>.
+scripts/gd/ui/chat_dialog/chat_dialog_window.pet	29	missing-member	T has no property <name>.
+scripts/gd/ui/chatbar/chatbar.pet	13	signature	T() passes # argument(s), but func(T) takes #.
+scripts/gd/ui/chatbar/chatbar.pet	18	variant	A condition must be T, found Variant.
+scripts/gd/ui/chatbar/chatbar.pet	18	other	Cannot pass a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/gd/ui/chatbar/chatbar.pet	21	missing-member	T has no method <name>.
+scripts/gd/ui/chatbar/chatbar.pet	25	missing-member	T has no method <name>.
+scripts/gd/ui/chatbar/chatbar.pet	36	missing-member	T has no method <name>.
+scripts/gd/ui/chatbar/chatbar.pet	39	missing-member	T has no method <name>.
+scripts/gd/ui/setting/setting_about.pet	12	unwrap	The value may be None (T); check it before calling <name>.
+scripts/gd/ui/setting/setting_about.pet	13	unwrap	The value may be None (T); check it before reading <name>.
+scripts/gd/ui/setting/setting_about.pet	14	downcast	Cannot pass a value of type T as T.
+scripts/gd/ui/setting/setting_chat.pet	19	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	25	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	28	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	31	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	34	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	37	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	40	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	43	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	44	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	46	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	49	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	50	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	52	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	55	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	56	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	58	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_chat.pet	61	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	62	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	63	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	64	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	65	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	66	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	67	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	68	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	69	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	70	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	71	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	72	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	74	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	75	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	77	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	80	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	81	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	82	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	83	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	84	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	86	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	88	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	89	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	90	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	92	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	93	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	94	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	95	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	96	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_chat.pet	98	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	101	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	104	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	107	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	110	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	113	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	116	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	119	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	122	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	125	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	128	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	131	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	134	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_chat.pet	137	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_display.pet	18	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	19	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	26	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	29	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	30	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	33	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_display.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_display.pet	38	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_display.pet	41	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_display.pet	43	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_display.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_display.pet	49	slot-unchecked	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_display.pet	58	slot-unchecked	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_display.pet	64	slot-unchecked	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_interact.pet	4	other	get_node(<name>) is the autoload T; write T.
+scripts/gd/ui/setting/setting_interact.pet	20	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	21	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	24	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	25	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	28	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	29	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	32	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	33	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	36	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	39	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_interact.pet	42	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	43	missing-member	T has no method <name>.
+scripts/gd/ui/setting/setting_interact.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	47	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	48	missing-member	T has no method <name>.
+scripts/gd/ui/setting/setting_interact.pet	49	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	52	missing-member	T has no method <name>.
+scripts/gd/ui/setting/setting_interact.pet	53	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	55	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	56	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	57	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	58	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	59	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	61	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_interact.pet	62	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	64	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_interact.pet	69	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	72	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	75	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	78	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_interact.pet	81	missing-member	T has no property <name>.
+scripts/gd/ui/setting/setting_system.pet	4	other	get_node(<name>) is the autoload T; write T.
+scripts/gd/ui/setting/setting_system.pet	18	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_system.pet	21	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_system.pet	24	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/gd/ui/setting/setting_system.pet	28	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_system.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_system.pet	30	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/setting/setting_system.pet	31	missing-member	T has no method <name>.
+scripts/gd/ui/setting/setting_system.pet	33	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_system.pet	39	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/setting/setting_system.pet	43	missing-member	T has no method <name>.
+scripts/gd/ui/setting/title_bar_dragging.pet	20	other	<name> is a setting_window.pet in <path> but a update_message_box.pet in <path> assign it to a variable typed with a class both extend.
+scripts/gd/ui/setting/title_bar_dragging.pet	27	other	<name> is a setting_window.pet in <path> but a update_message_box.pet in <path> assign it to a variable typed with a class both extend.
+scripts/gd/ui/setting/update_message_box.pet	36	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/gd/ui/setting/update_message_box.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/ui/toolbar/toolbar.pet	10	other	chatbar.pet has no property <name>.
+scripts/gd/ui/toolbar/toolbar.pet	14	other	chatbar.pet has no property <name>.
+scripts/gd/ui/tray.pet	15	missing-member	T has no method <name>.
+scripts/gd/ui/tray.pet	26	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/tray.pet	49	missing-member	T has no method <name>.
+scripts/gd/ui/tray.pet	50	missing-member	T has no method <name>.
+scripts/gd/ui/tray.pet	53	missing-member	T has no method <name>.
+scripts/gd/ui/tray.pet	54	missing-member	T has no method <name>.
+scripts/gd/utils/config/config_section.pet	16	unwrap	The value may be None (T); check it before calling <name>.
+scripts/gd/utils/config/config_section.pet	26	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/gd/utils/config/config_section.pet	30	slot-no-inflow	Parameter <name> needs a type.
+scripts/gd/ui/toolbar/toolbar.pet	1	other	<path>: the signal <name> of T/T/T/T/T is connected to <f>(), which this class does not declare.
+scripts/gd/ui/toolbar/toolbar.pet	1	other	<path>: the signal <name> of T/T/T/T/T is connected to <f>(), which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/attributes/model.pet	1	other	<path>: the animation <name> of T/T/T animates <name> of T, which this class does not declare.
+scripts/gd/ui/chat_dialog/chat_dialog_window.pet	103	signature	<path>: the signal <name> of . is connected to <f>(), which passes # argument(s); <f>() takes #.
+scripts/gd/ui/chatbar/chatbar.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/gd/ui/chatbar/chatbar.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/gd/ui/gui.pet	6	signature	<path>: the signal <name> of . is connected to <f>(), which passes # argument(s); <f>() takes #.

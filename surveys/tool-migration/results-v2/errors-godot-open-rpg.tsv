@@ -1,0 +1,52 @@
+file	line	cause	template
+src/combat/battlers/battler_roster.pet	15	other	Cannot pass a value of type T as T.
+src/combat/battlers/battler_roster.pet	69	stays-gdscript	T has no constant <name>.
+src/combat/battlers/battler_stats.pet	135	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/combat/battlers/battler_stats.pet	142	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/combat/battlers/battler_stats.pet	180	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/combat/combat.pet	36	other	An @onready member needs an initializer.
+src/combat/combat.pet	72	signature	Function <name> takes # argument(s), # given.
+src/combat/combat.pet	185	stays-gdscript	T has no constant <name>.
+src/combat/combat_ai_random.pet	27	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/combat/combat_ai_random.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/combat/combat_ai_random.pet	29	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/combat/elements.pet	11	rule	An empty array needs a declared type, for example var a: T = [].
+src/combat/ui/battler_entry/ui_energy_bar.pet	25	missing-member	T has no method <name>.
+src/combat/ui/battler_entry/ui_energy_bar.pet	30	missing-member	T has no method <name>.
+src/combat/ui/battler_entry/ui_energy_bar.pet	39	missing-member	T has no method <name>.
+src/combat/ui/battler_entry/ui_energy_bar.pet	42	missing-member	T has no method <name>.
+src/combat/ui/cursors/ui_battler_target_cursor.pet	24	other	<name> looks for a value of type T in T, not T.
+src/combat/ui/ui_combat.pet	55	other	Cannot pass a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+src/field/field.pet	34	missing-member	T has no property <name>.
+src/field/field.pet	42	signature	T(T) passes # argument(s), but func() takes #.
+src/field/field_camera.pet	67	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/field_camera.pet	68	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/field_camera.pet	73	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/field_camera.pet	74	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/field_camera.pet	80	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/field_camera.pet	81	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/field_camera.pet	83	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/field_camera.pet	84	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/gameboard/gameboard.pet	85	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/field/gameboard/gameboard.pet	95	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/field/gameboard/gameboard_layer.pet	57	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/gameboard/pathfinder.pet	83	downcast	The elements are T, which the loop variable of type T cannot hold.
+src/field/gamepieces/gamepiece_registry.pet	78	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/field/ui/inventory/ui_inventory.pet	14	stays-gdscript	T (<path>) cannot be read.
+src/field/ui/inventory/ui_inventory.pet	16	stays-gdscript	T (<path>) cannot be read.
+src/field/ui/inventory/ui_inventory.pet	17	stays-gdscript	T (<path>) cannot be read.
+src/field/ui/inventory/ui_inventory.pet	24	stays-gdscript	T is a class of another language, which has no interfaces.
+src/field/ui/inventory/ui_inventory.pet	32	stays-gdscript	T is a class of another language, which has no interfaces.
+src/field/ui/inventory/ui_inventory.pet	32	stays-gdscript	T (<path>) cannot be read.
+src/field/ui/inventory/ui_inventory.pet	40	stays-gdscript	T (<path>) cannot be read.
+src/field/ui/inventory/ui_inventory.pet	50	stays-gdscript	T is a class of another language, which has no interfaces.
+src/field/ui/inventory/ui_inventory.pet	50	stays-gdscript	T (<path>) cannot be read.
+src/field/ui/inventory/ui_inventory_item.pet	6	stays-gdscript	T (<path>) cannot be read.
+src/combat/actions/battler_action.pet	13	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+src/combat/actions/battler_action.pet	13	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+src/combat/actions/battler_action.pet	13	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+src/combat/actions/battler_action.pet	13	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+src/combat/combat_arena.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+src/combat/combat_arena.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+src/field/field.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+src/field/field.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

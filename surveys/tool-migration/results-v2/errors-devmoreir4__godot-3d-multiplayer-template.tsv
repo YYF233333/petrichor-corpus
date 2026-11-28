@@ -1,0 +1,64 @@
+file	line	cause	template
+scripts/autoload/item_database.pet	3	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	4	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	5	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	6	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	7	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	8	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	9	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	10	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	11	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	12	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	13	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	14	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	15	missing-resource	There is no resource at <path>.
+scripts/autoload/item_database.pet	25	variant	Cannot return a value of type T as T.
+scripts/autoload/network.pet	29	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoload/network.pet	48	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoload/network.pet	53	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoload/network.pet	195	slot-unchecked	Parameter <name> needs a type.
+scripts/inventory/inventory_slot.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/inventory_slot.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/player_inventory.pet	261	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/inventory/player_inventory.pet	262	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/inventory/player_inventory.pet	263	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/inventory/player_inventory.pet	265	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/player_inventory.pet	266	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/inventory/player_inventory.pet	267	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/level/level.pet	108	slot-no-inflow	Parameter <name> needs a type.
+scripts/level/level.pet	108	slot-no-inflow	Parameter <name> needs a type.
+scripts/level/level.pet	122	cascade	This call returns void and has no value.
+scripts/level/level.pet	133	cascade	This call returns void and has no value.
+scripts/level/level.pet	158	cascade	<decl> has errors (<path>).
+scripts/player/3d_godot_robot.pet	27	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player.pet	104	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player.pet	162	missing-member	T has no method <name>.
+scripts/player/player.pet	164	missing-member	T has no method <name>.
+scripts/player/player.pet	166	missing-member	T has no method <name>.
+scripts/player/player.pet	180	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player.pet	214	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player.pet	221	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/player/player.pet	247	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player.pet	312	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player.pet	319	object-none	The value may be None (T); check it before reading <name>.
+scripts/player/player.pet	333	missing-member	T has no method <name>.
+scripts/player/player.pet	360	unwrap	The value may be None (T); check it before calling <name>.
+scripts/player/player.pet	434	missing-member	T has no method <name>.
+scripts/player/player.pet	689	missing-member	T has no method <name>.
+scripts/player/spring_arm_offset.pet	45	missing-member	T has no method <name>.
+scripts/ui/inventory_slot_ui.pet	113	unwrap	The value may be None (T); check it before calling <name>.
+scripts/ui/inventory_slot_ui.pet	113	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/inventory_slot_ui.pet	115	unwrap	The value may be None (T); check it before calling <name>.
+scripts/ui/inventory_slot_ui.pet	115	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/inventory_slot_ui.pet	117	unwrap	The value may be None (T); check it before calling <name>.
+scripts/ui/inventory_slot_ui.pet	117	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/inventory_slot_ui.pet	119	unwrap	The value may be None (T); check it before calling <name>.
+scripts/ui/inventory_slot_ui.pet	119	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/inventory_ui.pet	116	unwrap	The value may be None (T); check it before calling <name>.
+scripts/ui/inventory_ui.pet	133	null-literal	Cannot pass a value of type None as T.
+scripts/ui/inventory_ui.pet	199	other	Cannot pass a value of type T as T.
+scripts/ui/inventory_ui.pet	218	missing-member	T has no property <name>.
+scripts/ui/inventory_ui.pet	411	dictionary-member	T has no member <name>.
+scripts/ui/inventory_ui.pet	416	dictionary-member	T has no member <name>.
+scripts/ui/inventory_ui.pet	421	dictionary-member	T has no member <name>.
+scripts/ui/player_list_ui.pet	60	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.

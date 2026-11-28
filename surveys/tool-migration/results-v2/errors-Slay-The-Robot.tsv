@@ -1,0 +1,904 @@
+file	line	cause	template
+autoload/ActionGenerator.pet	15	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/ActionGenerator.pet	16	unwrap	The value may be None (T); check it before calling <name>.
+autoload/ActionGenerator.pet	19	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/ActionGenerator.pet	109	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+autoload/ActionGenerator.pet	264	null-literal	Cannot pass a value of type None as T.
+autoload/ActionGenerator.pet	279	null-literal	Cannot pass a value of type None as T.
+autoload/ActionGenerator.pet	332	missing-member	T has no property <name>.
+autoload/ActionHandler.pet	108	unwrap	The value may be None (T); check it before reading <name>.
+autoload/ActionHandler.pet	110	unwrap	The value may be None (T); check it before calling <name>.
+autoload/ActionHandler.pet	129	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/ActionHandler.pet	135	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	102	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/FileLoader.pet	108	unwrap	The value may be None (T); check it before reading <name>.
+autoload/FileLoader.pet	111	unwrap	The value may be None (T); check it before reading <name>.
+autoload/FileLoader.pet	114	unwrap	The value may be None (T); check it before reading <name>.
+autoload/FileLoader.pet	139	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/FileLoader.pet	175	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	214	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	232	variant	The elements are Variant, which the loop variable of type T cannot hold.
+autoload/FileLoader.pet	234	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	237	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	241	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	242	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	260	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/FileLoader.pet	263	missing-member	T has no method <name>.
+autoload/FileLoader.pet	272	other	The keys of T are T, not T.
+autoload/FileLoader.pet	284	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	285	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	306	variant	The elements are Variant, which the loop variable of type T cannot hold.
+autoload/FileLoader.pet	307	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	308	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	309	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	312	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	315	variant	The elements are Variant, which the loop variable of type T cannot hold.
+autoload/FileLoader.pet	316	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/FileLoader.pet	359	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	360	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/FileLoader.pet	361	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/FileLoader.pet	363	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Global.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Global.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/Global.pet	127	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Global.pet	129	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Global.pet	137	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/Global.pet	145	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Global.pet	279	other	Cannot pass a value of type T as T.
+autoload/Global.pet	339	unwrap	The value may be None (T); check it before calling <name>.
+autoload/Global.pet	386	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	401	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	414	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	419	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	424	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	434	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	444	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	449	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	454	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	464	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	469	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	479	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	485	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	490	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	495	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	500	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	505	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	582	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	602	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	625	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	628	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	644	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	660	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	676	null-literal	Cannot pass a value of type None as T.
+autoload/Global.pet	683	variant	The elements are Variant, which the loop variable of type T cannot hold.
+autoload/Global.pet	685	unwrap	The value may be None (T); check it before calling <name>.
+autoload/Global.pet	688	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/HandManager.pet	160	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+autoload/HandManager.pet	162	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+autoload/HandManager.pet	206	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	210	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	234	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+autoload/HandManager.pet	239	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+autoload/HandManager.pet	278	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+autoload/HandManager.pet	289	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+autoload/HandManager.pet	296	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+autoload/HandManager.pet	313	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/HandManager.pet	314	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/HandManager.pet	410	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	480	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	511	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	622	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	675	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	687	other	Cannot put a value of type None in T.
+autoload/HandManager.pet	728	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+autoload/HandManager.pet	736	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+autoload/Random.pet	41	variant	The elements are Variant, which the loop variable of type T cannot hold.
+autoload/Random.pet	42	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+autoload/Random.pet	53	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+autoload/Random.pet	75	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Random.pet	108	other	Cannot pass a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+autoload/Random.pet	118	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+autoload/Random.pet	160	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+autoload/Random.pet	181	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Random.pet	192	variant	Cannot assign a value of type T as T.
+autoload/Random.pet	305	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Random.pet	311	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Random.pet	325	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Random.pet	326	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+autoload/Random.pet	327	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+autoload/Random.pet	340	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Random.pet	341	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+autoload/Random.pet	342	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+autoload/Random.pet	355	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+autoload/Random.pet	356	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+autoload/Random.pet	357	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+autoload/StatsHandler.pet	88	dictionary-member	T has no member <name>.
+autoload/StatsHandler.pet	88	dictionary-member	T has no member <name>.
+autoload/StatsHandler.pet	304	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/PrototypeData.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/PrototypeData.pet	38	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/PrototypeData.pet	48	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/PrototypeData.pet	54	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/PrototypeData.pet	55	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/PrototypeData.pet	65	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/PrototypeData.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/PrototypeData.pet	73	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/PrototypeData.pet	74	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	34	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	35	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	59	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	63	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	66	variant	The keys of T are T, not Variant.
+data/SerializableData.pet	69	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	75	variant	The keys of T are T, not Variant.
+data/SerializableData.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	79	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	84	variant	The keys of T are T, not Variant.
+data/SerializableData.pet	118	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	121	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	142	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	146	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	160	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	169	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	171	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	180	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/SerializableData.pet	202	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	203	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	208	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	209	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	224	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	226	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	230	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	232	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	234	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	244	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	245	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	251	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	252	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	253	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	255	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	261	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	262	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	263	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	269	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	270	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	271	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	272	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	277	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	280	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	282	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	292	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	293	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	295	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	296	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	297	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	301	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	302	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	304	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	305	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	306	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	310	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	316	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	316	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	320	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	323	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+data/SerializableData.pet	323	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	327	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	329	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	339	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	340	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	344	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	345	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	349	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	350	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	354	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	355	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/SerializableData.pet	359	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	360	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/SerializableData.pet	414	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	417	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	418	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	425	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	428	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	429	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	436	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	439	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	440	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	441	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	448	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	451	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	452	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	453	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	460	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/SerializableData.pet	463	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	464	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/SerializableData.pet	492	variant	T constructor of T takes (Variant, Variant).
+data/SerializableData.pet	501	variant	T constructor of T takes (Variant, Variant, Variant).
+data/filters/ArtifactFilter.pet	38	other	Cannot use a value of type T as T.
+data/filters/ArtifactFilter.pet	139	other	T.pet has no method <name>.
+data/filters/CardFilter.pet	44	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/filters/CardFilter.pet	45	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/filters/CardFilter.pet	48	unwrap	The value may be None (T); check it before calling <name>.
+data/filters/CardFilter.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/filters/CardFilter.pet	58	null-literal	Cannot pass a value of type None as T.
+data/filters/CardFilter.pet	69	other	Cannot use a value of type T as T.
+data/filters/CardFilter.pet	88	other	Cannot use a value of type T as T.
+data/mutable/CombatStatsData.pet	96	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	98	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	99	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	120	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	121	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	127	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	128	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	132	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/mutable/CombatStatsData.pet	136	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/mutable/ShopData.pet	96	variant	Cannot assign a value of type T as T.
+data/mutable/ShopData.pet	97	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/ShopData.pet	101	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/ShopData.pet	125	variant	Cannot assign a value of type T as T.
+data/mutable/ShopData.pet	126	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/ShopData.pet	130	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/ShopData.pet	162	variant	Cannot assign a value of type T as T.
+data/mutable/ShopData.pet	163	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/ShopData.pet	167	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/mutable/ShopData.pet	189	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/prototype/ArtifactData.pet	97	null-literal	Cannot pass a value of type None as T.
+data/prototype/CardData.pet	308	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/prototype/CardData.pet	313	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/prototype/CardData.pet	313	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/prototype/CardData.pet	325	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/prototype/CardData.pet	330	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/prototype/CardData.pet	331	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/prototype/CardData.pet	363	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/prototype/EnemyData.pet	98	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/prototype/EnemyData.pet	138	variant	Cannot pass a value of type T as T.
+data/prototype/EnemyData.pet	139	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/prototype/EnemyData.pet	144	null-literal	Cannot pass a value of type None as T.
+data/prototype/EnemyData.pet	148	null-literal	Cannot pass a value of type None as T.
+data/prototype/PlayerData.pet	230	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/prototype/PlayerData.pet	266	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/prototype/PlayerData.pet	279	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+data/prototype/PlayerData.pet	489	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/prototype/PlayerData.pet	520	missing-member	T has no method <name>.
+data/prototype/PlayerData.pet	535	missing-member	T has no method <name>.
+data/readonly/ActData.pet	76	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/readonly/AnimationData.pet	97	variant	Cannot assign a value of type T as T.
+data/readonly/AnimationData.pet	98	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/AnimationData.pet	106	variant	Cannot assign a value of type T as T.
+data/readonly/AnimationData.pet	109	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/AnimationData.pet	111	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/AnimationData.pet	112	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/AnimationData.pet	113	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/ArtifactPackData.pet	23	cascade	<decl> has errors (<path>).
+data/readonly/CardPackData.pet	37	cascade	<decl> has errors (<path>).
+data/readonly/CardPackData.pet	39	cascade	<decl> has errors (<path>).
+data/readonly/ConsumableData.pet	49	null-literal	Cannot pass a value of type None as T.
+data/readonly/ConsumableData.pet	57	other	Cannot put a value of type None in T.
+data/readonly/embedded/EnemyIntentData.pet	101	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/readonly/embedded/EnemyIntentData.pet	102	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/embedded/EnemyIntentData.pet	109	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/embedded/EnemyIntentData.pet	110	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/embedded/EnemyIntentData.pet	148	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/readonly/embedded/EnemyIntentData.pet	149	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/embedded/EnemyIntentData.pet	154	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/embedded/EnemyIntentData.pet	180	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/embedded/EnemyIntentData.pet	181	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/embedded/EnemyIntentData.pet	182	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/modding/ModListData.pet	23	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/readonly/modding/ModListData.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/modding/ModListData.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/modding/ModListData.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/modding/ModListData.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/modding/ModListData.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/readonly/modding/ModListData.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	52	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	71	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	75	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	80	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	91	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	99	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	111	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/action_interceptors/ActionInterceptorProcessor.pet	134	unwrap	The value may be None (T); check it before calling <name>.
+scripts/action_interceptors/InterceptorCapDamage.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorCapDamage.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorDamageFromBlock.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorDamageFromOvershield.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorDamageIncrease.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorDuplicateCardPlays.pet	13	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/action_interceptors/InterceptorDuplicateCardPlays.pet	24	other	Cannot pass a value of type T as T.
+scripts/action_interceptors/InterceptorIncreaseTurnDraw.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorIncreaseTurnDraw.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorNegateAddMoney.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorNegateDamage.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorNegateDebuff.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorNegateDebuff.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorNextAttackFree.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorOvershield.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorOvershield.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorReboundCardPlays.pet	23	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/action_interceptors/InterceptorVulnerable.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/InterceptorWeaken.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/action_interceptors/status_effect_decay_interceptors/InterceptorPreserveOvershield.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	54	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	55	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	87	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	113	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	114	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	127	missing-member	T has no method <name>.
+scripts/actions/BaseAction.pet	131	missing-member	T has no method <name>.
+scripts/actions/BaseAction.pet	134	missing-member	T has no method <name>.
+scripts/actions/BaseAction.pet	138	missing-member	T has no method <name>.
+scripts/actions/BaseAction.pet	149	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	158	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	161	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/actions/BaseAction.pet	174	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	175	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	198	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	199	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/BaseAction.pet	236	other	Cannot put a value of type None in T.
+scripts/actions/artifact_actions/ActionChangeArtifactCharge.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionChangeArtifactCharge.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionChangeArtifactCharge.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/actions/artifact_actions/ActionChangeArtifactCharge.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionChangeArtifactEnabled.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionChangeArtifactEnabled.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionChangeArtifactEnabled.pet	18	other	Cannot pass a value of type T as T.
+scripts/actions/artifact_actions/ActionChangeArtifactEnabled.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/actions/artifact_actions/ActionChangeArtifactEnabled.pet	26	other	Cannot pass a value of type T as T.
+scripts/actions/artifact_actions/ActionChangeArtifactEnabled.pet	32	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionIncreaseArtifactCharge.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionIncreaseArtifactCharge.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/artifact_actions/ActionIncreaseArtifactCharge.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/actions/artifact_actions/ActionIncreaseArtifactCharge.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/audio_actions/ActionPlayMusic.pet	6	other	Cannot put a value of type None in T.
+scripts/actions/audio_actions/ActionPlayMusic.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/audio_actions/ActionPlayMusic.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/audio_actions/ActionPlayMusic.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/audio_actions/ActionPlayMusic.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/audio_actions/ActionPlaySound.pet	5	other	Cannot put a value of type None in T.
+scripts/actions/audio_actions/ActionPlaySound.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/audio_actions/ActionPlaySound.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/card_play_actions/ActionChangeCardPlayDestination.pet	12	other	Cannot put a value of type None in T.
+scripts/actions/card_actions/card_play_actions/ActionChangeCardPlayDestination.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/card_play_actions/ActionChangeCardPlayDestination.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionAddCardsToDraw.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionAddCardsToHand.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardEnergies.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardEnergies.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardEnergies.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardEnergies.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardProperties.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardProperties.pet	24	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardValues.pet	6	other	Cannot put a value of type None in T.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardValues.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionChangeCardValues.pet	23	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionClampCardValues.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionClampCardValues.pet	24	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionDecorateCards.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionDecorateCards.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionDecorateCards.pet	16	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionDecorateCards.pet	21	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionDecorateCards.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionDecorateCards.pet	38	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/actions/card_actions/cardset_actions/ActionDiscardCards.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionImproveCardValues.pet	7	other	Cannot put a value of type None in T.
+scripts/actions/card_actions/cardset_actions/ActionImproveCardValues.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionImproveCardValues.pet	24	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionImproveCardValuesUnusedEnergy.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionImproveCardValuesUnusedEnergy.pet	12	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionImproveCardValuesUnusedEnergy.pet	18	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionImproveCardValuesUnusedEnergy.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionPlayCards.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionPlayCards.pet	19	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/actions/card_actions/cardset_actions/ActionRandomizeCardEnergies.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionRandomizeCardEnergies.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionRandomizeCardEnergies.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionRandomizeCardEnergies.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionRandomizeCardEnergies.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionRandomizeCardEnergies.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionRandomizeCardEnergies.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionSwapHandCards.pet	6	other	Cannot put a value of type None in T.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	58	cascade	<decl> has errors (<path>).
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionTransformCards.pet	68	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/actions/card_actions/cardset_actions/ActionUpgradeCards.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/ActionUpgradeCards.pet	7	variant	The arguments of max() must have the same type, found T and Variant.
+scripts/actions/card_actions/cardset_actions/ActionUpgradeCards.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/BaseCardsetAction.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/BaseCardsetAction.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/BaseCardsetAction.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/actions/card_actions/cardset_actions/BaseCardsetAction.pet	51	unwrap	The value may be None (T); check it before reading <name>.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	48	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	74	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	77	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	86	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	100	rule	Cannot assign a value of type T as T.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	101	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	134	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	138	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	172	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	175	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	178	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	180	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	190	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	191	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	201	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	212	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	219	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	223	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	228	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	234	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	238	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	243	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionBasePickCards.pet	252	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionCreateCards.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionCreateCards.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionPickCards.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionPickUpgradeCards.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionPickUpgradeCards.pet	11	variant	The arguments of max() must have the same type, found T and Variant.
+scripts/actions/card_actions/pick_card_actions/ActionPickUpgradeCards.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionPickUpgradeCards.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionPickUpgradeCards.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/card_actions/pick_card_actions/ActionPickUpgradeCards.pet	25	variant	The arguments of max() must have the same type, found T and Variant.
+scripts/actions/card_actions/pick_card_actions/ActionPickUpgradeCards.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAddHealth.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAddHealth.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAddHealth.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAddHealth.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	54	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttack.pet	57	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	32	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	35	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionAttackGenerator.pet	84	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionBlock.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionBlock.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionCreateEffectAnimation.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionDirectDamage.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionDirectDamage.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionDirectDamage.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionDirectDamage.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionDirectDamage.pet	31	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionDirectDamage.pet	38	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionDirectDamage.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionHealPercent.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionHealPercent.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionPlayAnimation.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionPlayAnimation.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionSetHealth.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionSetHealth.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionSetHealth.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionSetHealth.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/ActionTalk.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/enemy_actions/ActionCycleEnemyIntent.pet	20	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/enemy_actions/ActionSummonEnemies.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/enemy_actions/ActionSummonEnemies.pet	14	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/enemy_actions/ActionSummonEnemies.pet	16	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/actions/combatant_actions/enemy_actions/ActionSummonEnemies.pet	23	other	Cannot pass a value of type T as T.
+scripts/actions/combatant_actions/enemy_actions/ActionSummonEnemies.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/enemy_actions/ActionSummonEnemies.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddArtifact.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddArtifact.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddArtifactsFromPool.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddArtifactsFromPool.pet	16	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddArtifactsFromPool.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddArtifactsFromPool.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddArtifactsFromPool.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	13	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	15	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddConsumable.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddEnergy.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddEnergy.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddEnergy.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddEnergy.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddMoney.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionAddMoney.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionDraw.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionDrawGenerator.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionDrawGenerator.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionEndTurn.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionReshuffle.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateCardDrafts.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateCardDrafts.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateCardDrafts.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateCardDrafts.pet	30	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateCardDrafts.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateCardDrafts.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	11	missing-member	T has no property <name>.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	11	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	13	missing-member	T has no property <name>.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	18	missing-member	T has no property <name>.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	18	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	25	missing-member	T has no property <name>.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	26	missing-member	T has no property <name>.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	30	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	33	missing-member	T has no property <name>.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateConsumableDrafts.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdatePlayerValue.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateRestActions.pet	12	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUpdateRestActions.pet	19	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUseConsumable.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUseConsumable.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/player_actions/ActionUseConsumable.pet	28	null-literal	Cannot pass a value of type None as T.
+scripts/actions/combatant_actions/player_actions/ActionUseConsumable.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionApplyStatus.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionApplyStatus.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionApplyStatus.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionApplyStatus.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionApplyStatus.pet	22	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionApplyStatus.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionApplyStatus.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionBlockToStatus.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionDecayStatus.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionDecayStatus.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionDecayStatus.pet	22	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionDecayStatus.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionDecayStatus.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionMultiplyStatus.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionMultiplyStatus.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionMultiplyStatus.pet	36	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionMultiplyStatus.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/combatant_actions/status_actions/ActionMultiplyStatus.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/custom_actions/ActionCustomUI.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/custom_actions/ActionCustomUI.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/custom_actions/ActionEmitCustomSignal.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/custom_actions/ActionEmitCustomSignal.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/debug_actions/ActionDebugLog.pet	5	other	Cannot put a value of type None in T.
+scripts/actions/debug_actions/ActionDebugLog.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/debug_actions/ActionDebugLog.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/debug_actions/ActionDebugLog.pet	10	other	T constructor of T takes (T).
+scripts/actions/debug_actions/ActionDebugLog.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionRandomSelection.pet	5	other	Cannot put a value of type None in T.
+scripts/actions/meta_actions/ActionRandomSelection.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionRandomSelection.pet	13	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionRandomSelection.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionRandomSelection.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionRandomSelection.pet	20	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/actions/meta_actions/ActionRandomSelection.pet	28	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionValidator.pet	9	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionValidator.pet	13	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionValidator.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableActionGenerator.pet	12	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableActionGenerator.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	16	variant	The arguments of max() must have the same type, found T and Variant.
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCardsetModifier.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	34	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCombatStatsModifier.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	16	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	17	variant	The arguments of max() must have the same type, found T and Variant.
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/meta_actions/ActionVariableCostModifier.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/rewards/ActionClearRewards.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/rewards/ActionGrantRewards.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/rewards/ActionGrantRewards.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/rewards/ActionGrantRewards.pet	14	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/rewards/ActionGrantRewards.pet	15	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/rewards/ActionGrantRewards.pet	32	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	17	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	17	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	18	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	18	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	20	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	20	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	21	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	21	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	23	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	23	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	24	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/shop_actions/ActionShopPopulateItems.pet	24	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/actions/shop_actions/ActionShopPurchaseItems.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/actions/shop_actions/ActionShopPurchaseItems.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/shop_actions/ActionShopPurchaseItems.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/shop_actions/ActionShopPurchaseItems.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	129	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/actions/world_generation_actions/ActionGenerateAct.pet	134	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	31	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	35	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	47	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	49	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	57	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionOpenChest.pet	62	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/actions/world_interaction_actions/ActionRestActionEnd.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionStartCombat.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionVisitLocation.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/actions/world_interaction_actions/ActionVisitLocation.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/artifacts/ArtifactDrawOnKill.pet	14	null-literal	Cannot pass a value of type None as T.
+scripts/card_decorators/CardDecoratorDynamicCostModifier.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicCostModifier.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicCostModifier.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicCostModifier.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicCostModifier.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicCostModifier.pet	31	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicCostModifier.pet	58	null-literal	Cannot pass a value of type None as T.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	35	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	39	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	51	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	53	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	54	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	60	variant	min() takes numbers or vectors, not Variant.
+scripts/card_decorators/CardDecoratorDynamicValueModifier.pet	63	variant	max() takes numbers or vectors, not Variant.
+scripts/combatants/BaseCombatant.pet	26	missing-resource	There is no resource at <path>.
+scripts/combatants/BaseCombatant.pet	100	other	Cannot pass a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/combatants/BaseCombatant.pet	155	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	161	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/combatants/BaseCombatant.pet	227	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/combatants/BaseCombatant.pet	232	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/combatants/BaseCombatant.pet	293	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/combatants/BaseCombatant.pet	308	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/combatants/BaseCombatant.pet	322	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	327	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	330	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	338	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	341	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	351	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/combatants/BaseCombatant.pet	369	variant	len() takes a T, a T, an T, a T or a packed array, not Variant.
+scripts/combatants/BaseCombatant.pet	374	missing-member	T has no method <name>.
+scripts/combatants/BaseCombatant.pet	378	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/combatants/BaseCombatant.pet	421	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	423	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/combatants/BaseCombatant.pet	434	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	440	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/combatants/Enemy.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/combatants/Enemy.pet	179	null-literal	Cannot pass a value of type None as T.
+scripts/combatants/Enemy.pet	203	variant	The arguments of max() must have the same type, found T and Variant.
+scripts/combatants/Enemy.pet	221	variant	The arguments of max() must have the same type, found T and Variant.
+scripts/combatants/LayeredHealthBar.pet	51	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/combatants/LayeredHealthBar.pet	77	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/combatants/LayeredHealthBar.pet	79	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/combatants/LayeredHealthBar.pet	96	missing-member	T has no method <name>.
+scripts/combatants/LayeredHealthBar.pet	97	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/combatants/LayeredHealthBar.pet	98	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/combatants/LayeredHealthBar.pet	99	missing-member	T has no property <name>.
+scripts/combatants/LayeredHealthBar.pet	100	missing-member	T has no property <name>.
+scripts/combatants/LayeredHealthBar.pet	105	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/combatants/LayeredHealthBar.pet	111	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/combatants/LayeredHealthBar.pet	112	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/combatants/Player.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/status_effects/BaseStatusEffect.pet	78	null-literal	Cannot pass a value of type None as T.
+scripts/status_effects/StatusEffectAttachedCard.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/status_effects/StatusEffectDuplicateCardPlays.pet	11	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/status_effects/StatusEffectFeedbackLoop.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Artifact.pet	21	missing-member	T has no method <name>.
+scripts/ui/ArtifactContainer.pet	14	missing-member	T has no method <name>.
+scripts/ui/Combat.pet	191	other	Cannot pass a value of type T as T.
+scripts/ui/Combat.pet	324	other	Cannot pass a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/ui/Combat.pet	370	null-literal	Cannot pass a value of type None as T.
+scripts/ui/Combat.pet	399	null-literal	Cannot pass a value of type None as T.
+scripts/ui/Combat.pet	402	null-literal	Cannot pass a value of type None as T.
+scripts/ui/Combat.pet	513	cascade	<decl> has errors (<path>).
+scripts/ui/Combat.pet	516	unwrap	The value may be None (T); check it before reading <name>.
+scripts/ui/Combat.pet	519	cascade	<decl> has errors (<path>).
+scripts/ui/CombatEndTurn.pet	16	slot-unchecked	Parameter <name> needs a type.
+scripts/ui/Consumables.pet	69	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Consumables.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Consumables.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Consumables.pet	139	missing-member	T has no method <name>.
+scripts/ui/Consumables.pet	155	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/DialogueOverlay.pet	40	other	Function <name> takes at least # argument(s), # given.
+scripts/ui/DialogueOverlay.pet	121	null-literal	Cannot pass a value of type None as T.
+scripts/ui/EnemyContainer.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/EnemyContainer.pet	77	variant	T constructor of T takes (Variant, Variant).
+scripts/ui/Hand.pet	168	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/Hand.pet	333	other	Cannot pass a value of type T as T.
+scripts/ui/Hand.pet	427	null-literal	Cannot pass a value of type None as T.
+scripts/ui/RestOverlay.pet	50	null-literal	Cannot pass a value of type None as T.
+scripts/ui/RewardOverlay.pet	41	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/RewardOverlay.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/RewardOverlay.pet	45	variant	Cannot assign a value of type T as T.
+scripts/ui/RewardOverlay.pet	57	null-literal	Cannot pass a value of type None as T.
+scripts/ui/RewardOverlay.pet	68	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/RewardOverlay.pet	81	null-literal	Cannot pass a value of type None as T.
+scripts/ui/RewardOverlay.pet	92	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/RewardOverlay.pet	104	null-literal	Cannot pass a value of type None as T.
+scripts/ui/RewardOverlay.pet	135	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/RewardOverlay.pet	145	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/RewardOverlay.pet	148	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/RewardOverlay.pet	153	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/RewardOverlay.pet	158	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/RunStartOptions.pet	21	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/ui/RunStartOptions.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/ui/RunStartOptions.pet	29	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/ui/RunStartOptions.pet	30	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/ui/RunStartOptions.pet	31	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/ui/RunStartOptions.pet	93	null-literal	Cannot pass a value of type None as T.
+scripts/ui/ShopOverlay.pet	55	null-literal	Cannot pass a value of type None as T.
+scripts/ui/ShopOverlay.pet	80	null-literal	Cannot pass a value of type None as T.
+scripts/ui/ShopOverlay.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/ShopOverlay.pet	93	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/ShopOverlay.pet	105	null-literal	Cannot pass a value of type None as T.
+scripts/ui/Tooltips.pet	56	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/Tooltips.pet	57	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Tooltips.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Tooltips.pet	59	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Tooltips.pet	60	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/Tooltips.pet	61	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/Tooltips.pet	130	missing-member	T has no property <name>.
+scripts/ui/Tooltips.pet	131	missing-member	T has no property <name>.
+scripts/ui/Tooltips.pet	141	missing-member	T has no property <name>.
+scripts/ui/Tooltips.pet	142	missing-member	T has no property <name>.
+scripts/ui/card/Card.pet	120	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	121	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	151	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	153	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	156	variant	<name> requires T, found Variant.
+scripts/ui/card/Card.pet	199	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	200	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	207	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	211	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/Card.pet	226	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/card/CardDecorator.pet	29	unwrap	The value may be None (T); check it before calling <name>.
+scripts/ui/card/CardDecorator.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/codex/CodexArtifactMenu.pet	25	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/codex/CodexArtifactMenu.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/codex/CodexArtifactMenu.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/codex/CodexCardsMenu.pet	54	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/codex/CodexCardsMenu.pet	84	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/codex/CodexCardsMenu.pet	116	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/codex/CodexCardsMenu.pet	117	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/codex/CodexConsumablesMenu.pet	24	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/codex/CodexConsumablesMenu.pet	35	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/codex/CodexConsumablesMenu.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/codex/CodexEnemiesMenu.pet	46	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/codex/CodexEnemiesMenu.pet	50	missing-member	T has no method <name>.
+scripts/ui/codex/CodexEnemyIntent.pet	34	null-literal	Cannot pass a value of type None as T.
+scripts/ui/general/KeywordContainer.pet	43	missing-member	T has no method <name>.
+scripts/ui/menus/NewRunMenu.pet	67	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/NewRunMenu.pet	151	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/NewRunMenu.pet	155	missing-member	T has no method <name>.
+scripts/ui/menus/NewRunMenu.pet	171	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/menus/RunHistoryMenu.pet	103	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/menus/RunHistoryMenu.pet	115	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/RunHistoryMenu.pet	116	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/RunHistoryMenu.pet	119	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/RunHistoryMenu.pet	120	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/RunHistoryMenu.pet	127	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/menus/RunHistoryMenu.pet	128	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/RunHistoryMenu.pet	129	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/menus/RunHistoryMenu.pet	130	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/menus/RunHistoryMenu.pet	137	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/rewards/ArtifactRewardButton.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/shop/ArtifactShopButton.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/shop/BaseShopButton.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/shop/CardShopButton.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/shop/ConsumableShopButton.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/BaseValidator.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/BaseValidator.pet	35	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/validators/BaseValidator.pet	36	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/validators/BaseValidator.pet	37	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/validators/BaseValidator.pet	38	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/validators/BaseValidator.pet	41	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/validators/ValidatorCombatStats.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorCombatStats.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorCombatStats.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorCombatStats.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorEnemyType.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorHasArtifact.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorLocationType.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorMoney.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorPlayerCharacter.pet	7	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorPlayerHealth.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorRNG.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorRNG.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorRunModifier.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorRunStats.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorRunStats.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorRunStats.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorTurnCount.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/ValidatorTurnCount.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardColor.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardColor.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardEnergyCost.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardEnergyCost.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardHasDecorator.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardID.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardIsDecoratable.pet	10	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardLocation.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardProperties.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardProperties.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardRarity.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardRarity.pet	11	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardTag.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardTag.pet	11	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardTag.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardTag.pet	17	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/validators/card/ValidatorCardTag.pet	28	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/validators/card/ValidatorCardType.pet	11	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardValues.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card/ValidatorCardValues.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/card_plays/ValidatorCardPlayEnergyInput.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/deck/ValidatorDeckHasDecoratableCard.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/deck/ValidatorDeckHasValidatedCards.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/deck/ValidatorDeckHasValidatedCards.pet	14	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/deck/ValidatorPileSize.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/deck/ValidatorPileSize.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/deck/ValidatorPileSize.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardIDAdjacentInHand.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardIDAdjacentInHand.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardPositionInHand.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardTypeAdjacentInHand.pet	8	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardTypeAdjacentInHand.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardTypeInHand.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardTypeInHand.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/validators/hand/ValidatorCardTypeInHand.pet	10	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/combatants/BaseCombatant.pet	10	other	<path>: %T leads out of the scene, and no scene instances it.

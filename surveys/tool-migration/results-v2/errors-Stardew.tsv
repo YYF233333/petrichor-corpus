@@ -1,0 +1,95 @@
+file	line	cause	template
+Bag/projectiles/cat_line_2d.pet	9	unwrap	The value may be None (T); check it before reading <name>.
+Bag/projectiles/rainbow_cat.pet	23	missing-member	T has no property <name>.
+Bag/projectiles/暗影焰刀.pet	19	missing-member	T has no property <name>.
+Bag/scene/bag_ui.pet	23	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/bag_ui.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/bag_ui.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/bag_ui.pet	26	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/bag_ui.pet	36	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Bag/scene/bag_ui.pet	40	missing-member	T has no method <name>.
+Bag/scene/bag_ui.pet	47	missing-member	T has no property <name>.
+Bag/scene/bag_ui.pet	53	missing-member	T has no method <name>.
+Bag/scene/bag_ui.pet	59	missing-member	T has no method <name>.
+Bag/scene/box.pet	18	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+Bag/scene/box_ui.pet	23	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	26	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	29	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	36	slot-no-inflow	Parameter <name> needs a type.
+Bag/scene/box_ui.pet	39	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	41	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/box_ui.pet	51	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Bag/scene/box_ui.pet	55	missing-member	T has no method <name>.
+Bag/scene/box_ui.pet	67	missing-member	T has no method <name>.
+Bag/scene/box_ui.pet	73	missing-member	T has no method <name>.
+Bag/scene/inventory_system.pet	52	null-literal	Cannot assign a value of type None as T.
+Bag/scene/inventory_system.pet	60	null-literal	Cannot assign a value of type None as T.
+Bag/scene/tool_bar.pet	22	missing-member	T has no property <name>.
+Bag/scene/tool_bar.pet	31	missing-member	T has no method <name>.
+Bag/scene/tool_bar.pet	41	missing-member	T has no property <name>.
+Bag/scene/tool_bar.pet	47	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/tool_bar.pet	70	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Bag/scene/tool_bar.pet	72	other	Cannot assign a value of type T as T.
+Bag/scene/ui_manager.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/ui_manager.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Bag/scene/ui_manager.pet	53	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Bag/scene/ui_manager.pet	58	slot-no-inflow	Parameter <name> needs a type.
+Component/hit_component.pet	4	rule	<path>: the root has no node at <name>.
+FallObjects/fall_object_component.pet	46	signature	Function <name> takes # argument(s), # given.
+Global/save_manager.pet	11	missing-member	T has no method <name>.
+Global/save_manager.pet	24	missing-member	T has no method <name>.
+Global/scene_manager.pet	29	unwrap	The value may be None (T); check it before calling <name>.
+Global/scene_manager.pet	38	unwrap	The value may be None (T); check it before calling <name>.
+Global/scene_manager.pet	38	variant	Cannot pass a value of type T as T.
+Global/scene_manager.pet	48	rule	A value of type T is never None.
+Global/scene_manager.pet	61	rule	A value of type T is never None.
+Global/scene_manager.pet	63	missing-member	T has no property <name>.
+Global/scene_manager.pet	67	missing-member	T has no property <name>.
+Map/MyHouse/bed.pet	13	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Map/MyHouse/bed.pet	18	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Map/MyHouse/bed.pet	21	missing-member	T has no property <name>.
+Map/Store/commodity.pet	18	missing-member	T has no property <name>.
+Map/Store/commodity.pet	28	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Map/Store/store.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Map/Store/store.pet	10	unwrap	The value may be None (T); check it before reading <name>.
+NPC/emily.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+NPC/emily.pet	63	unwrap	The value may be None (T); check it before reading <name>.
+NPC/emily.pet	67	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+NPC/pig.pet	35	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+NPC/pig.pet	62	unwrap	The value may be None (T); check it before reading <name>.
+NPC/pig.pet	66	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Placeables/Crops/crops_component.pet	34	signature	T() passes # argument(s), but func(Variant) takes #.
+Placeables/Crops/crops_component.pet	50	variant	A condition must be T, found Variant.
+Placeables/Crops/crops_component.pet	91	unwrap	The value may be None (T); check it before calling <name>.
+Placeables/place_component.pet	41	unwrap	The value may be None (T); check it before calling <name>.
+Placeables/placeable.pet	27	unwrap	The value may be None (T); check it before calling <name>.
+Placeables/placeable.pet	28	unwrap	The value may be None (T); check it before calling <name>.
+Player/States/swing.pet	73	slot-unchecked	<name> needs a type or an initial value.
+Player/States/swing.pet	78	unwrap	The value may be None (T); check it before calling <name>.
+Player/player.pet	49	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+Player/player.pet	83	unwrap	The value may be None (T); check it before reading <name>.
+Player/player.pet	86	unwrap	The value may be None (T); check it before reading <name>.
+Player/player.pet	104	signature	Function <name> takes # argument(s), # given.
+Terrain/Trees/trees.pet	29	missing-member	T has no property <name>.
+Terrain/Trees/trees.pet	47	unwrap	The value may be None (T); check it before calling <name>.
+Terrain/Trees/trees.pet	53	unwrap	The value may be None (T); check it before calling <name>.
+Terrain/Trees/trees.pet	58	missing-member	T has no property <name>.
+UI/get_item_tip.pet	16	signature	T() passes # argument(s), but func(T) takes #.
+Weapons/jian_qi.pet	15	unwrap	The value may be None (T); check it before calling <name>.
+Weapons/jian_qi.pet	17	unwrap	The value may be None (T); check it before calling <name>.
+Bag/scene/item.pet	38	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Bag/scene/item.pet	38	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Bag/scene/item.pet	38	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Bag/scene/item.pet	38	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Map/Farm/farm.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Map/Town/town.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Map/Town/town.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+NPC/dialogue/dialogue.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Player/player.pet	23	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Terrain/Rocks/rock.pet	8	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Bag/scene/item.pet	38	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+Terrain/Trees/trees.pet	13	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+UI/game_start_menu.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

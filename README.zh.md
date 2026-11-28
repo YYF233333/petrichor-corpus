@@ -8,6 +8,7 @@
 
 报告用中文写成，每篇末尾附复现命令。
 
+- [迁移工具在 corpus v2 的游戏上留下了什么？](surveys/migration-v2.md)
 - [迁移再转回的文件与原文差在哪里？](surveys/round-trip.md)
 - [迁移工具在三个游戏中留下了什么？](surveys/tool-migration.md)
 - [在语料 v2 上重跑设计证据](surveys/v2-rerun.md)

@@ -1,0 +1,147 @@
+file	line	cause	template
+00_Globals/global_level_manager.pet	41	other	await expects a T, a signal or a call to T.
+00_Globals/global_save_manager.pet	56	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+00_Globals/global_save_manager.pet	59	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	63	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	63	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	64	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	64	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	67	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	68	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	69	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	70	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	71	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	72	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	74	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	75	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	86	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	87	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	88	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	89	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	90	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	91	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	92	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	93	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	94	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	95	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	96	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	104	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	108	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	113	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	119	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	125	dictionary-member	T has no member <name>.
+00_Globals/global_save_manager.pet	132	dictionary-member	T has no member <name>.
+Enemies/Scripts/states/enemy_state_destroy.pet	81	implicit-null	instantiate() needs <member> = ..., an export of T that must be assigned and <path> does not assign.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	64	null-literal	Cannot assign a value of type None as T.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	82	dictionary-member	T has no member <name>.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	84	dictionary-member	T has no member <name>.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	93	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	95	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	101	dictionary-member	T has no member <name>.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	104	dictionary-member	T has no member <name>.
+GUI/pause_menu/inventory/scripts/inventory_data.pet	105	dictionary-member	T has no member <name>.
+GUI/pause_menu/inventory/scripts/inventory_ui.pet	28	missing-member	T has no method <name>.
+GUI/pause_menu/inventory/scripts/inventory_ui.pet	49	missing-member	T has no method <name>.
+GUI/pause_menu/inventory/scripts/inventory_ui.pet	54	missing-member	T has no method <name>.
+GUI/pause_menu/inventory/scripts/inventory_ui.pet	65	signature	T() passes # argument(s), but func(T) takes #.
+GUI/pause_menu/inventory/scripts/inventory_ui.pet	68	signature	T() passes # argument(s), but func(T) takes #.
+GUI/pause_menu/pause_menu.pet	126	missing-member	T has no property <name>.
+GUI/pause_menu/pause_menu.pet	128	missing-member	T has no property <name>.
+GUI/pause_menu/quests/quest_item.pet	9	slot-unchecked	Parameter <name> needs a type.
+GUI/pause_menu/quests_ui.pet	30	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GUI/pause_menu/quests_ui.pet	35	cascade	<decl> has errors (<path>).
+GUI/pause_menu/quests_ui.pet	53	dictionary-member	T has no member <name>.
+GUI/pause_menu/quests_ui.pet	54	dictionary-member	T has no member <name>.
+GUI/player_hud/notifications.pet	31	unwrap	The value may be None (T); check it before reading <name>.
+GUI/player_hud/notifications.pet	32	unwrap	The value may be None (T); check it before reading <name>.
+GUI/player_hud/player_hud.pet	3	missing-resource	There is no resource at <path>.
+GUI/player_hud/player_hud.pet	4	missing-resource	There is no resource at <path>.
+GUI/player_hud/player_hud.pet	157	missing-member	T has no property <name>.
+GUI/player_hud/player_hud.pet	159	missing-member	T has no property <name>.
+GUI/player_hud/player_hud.pet	166	missing-member	T has no property <name>.
+GUI/player_hud/player_hud.pet	167	missing-member	T has no property <name>.
+GUI/player_hud/player_hud.pet	168	missing-member	T has no property <name>.
+GUI/player_hud/player_hud.pet	169	missing-member	T has no property <name>.
+GUI/shop_menu/shop_menu.pet	3	missing-resource	There is no resource at <path>.
+GUI/shop_menu/shop_menu.pet	4	missing-resource	There is no resource at <path>.
+GUI/shop_menu/shop_menu.pet	5	missing-resource	There is no resource at <path>.
+GUI/shop_menu/shop_menu.pet	6	missing-resource	There is no resource at <path>.
+GUI/shop_menu/shop_menu.pet	7	missing-resource	There is no resource at <path>.
+GUI/shop_menu/shop_menu.pet	60	missing-member	T has no method <name>.
+GeneralNodes/EnemyCounter/enemy_counter.pet	8	downcast	T(T) passes T as argument #, which func(T) does not take.
+GeneralNodes/footstep_audio_2d/footstep_audio_2d.pet	28	unwrap	The value may be None (T); check it before calling <name>.
+GeneralNodes/footstep_audio_2d/footstep_audio_2d.pet	28	variant	An index must be T, found Variant.
+Interactables/dungeon/scripts/pressure_plate.pet	13	missing-resource	There is no resource at <path>.
+Interactables/dungeon/scripts/pressure_plate.pet	14	missing-resource	There is no resource at <path>.
+Levels/Dungeon01/dark_wizard/script/dark_wizard_boss.pet	9	missing-resource	There is no resource at <path>.
+Levels/Dungeon01/dark_wizard/script/dark_wizard_boss.pet	10	missing-resource	There is no resource at <path>.
+Levels/Dungeon01/dark_wizard/script/dark_wizard_boss.pet	50	missing-member	T has no property <name>.
+Player/scripts/abilities/abilities.pet	126	dictionary-member	T has no member <name>.
+Player/scripts/abilities/abilities.pet	138	missing-member	T has no property <name>.
+Player/scripts/abilities/abilities.pet	140	missing-member	T has no property <name>.
+Player/scripts/abilities/abilities.pet	142	missing-member	T has no property <name>.
+Player/scripts/abilities/abilities.pet	144	missing-member	T has no property <name>.
+Player/scripts/player_camera.pet	38	rule	An empty array needs a declared type, for example var a: T = [].
+Player/scripts/player_sprite.pet	25	unwrap	The value may be None (T); check it before reading <name>.
+Player/scripts/player_sprite.pet	26	unwrap	The value may be None (T); check it before reading <name>.
+Player/scripts/player_sprite.pet	27	unwrap	The value may be None (T); check it before reading <name>.
+Player/scripts/states/state_death.pet	19	null-literal	Cannot pass a value of type None as T.
+Player/scripts/states/state_grapple.pet	95	variant	An index must be T, found Variant.
+quests/scripts/global_quest_manager.pet	63	dictionary-member	T has no member <name>.
+quests/scripts/global_quest_manager.pet	74	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	78	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	80	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	83	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	109	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	110	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	126	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	138	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+quests/scripts/global_quest_manager.pet	152	slot-no-inflow	Parameter <name> needs a type.
+quests/scripts/global_quest_manager.pet	152	slot-no-inflow	Parameter <name> needs a type.
+title_scene/title_scene.pet	26	missing-member	T has no property <name>.
+Interactables/arrow/arrow.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Interactables/dungeon/scripts/locked_door.pet	8	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Interactables/dungeon/scripts/locked_door.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Items/scripts/equipable_item_data.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Items/scripts/equipable_item_data.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Items/item_effects/item_effect_heal.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+Items/item_effects/item_effect_heal.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+Items/item_effects/item_effect_heal.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+Items/scripts/item_data.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Items/item_effects/item_effect_heal.pet	4	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+Items/scripts/equipable_item_data.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Items/scripts/equipable_item_data.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Enemies/Scripts/enemy.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/scripts/level.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/Dungeon01/dark_wizard/script/energy_orb.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Levels/Dungeon01/dark_wizard/script/energy_orb.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/abilities/boomerang.pet	12	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_attack.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_carry.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_charge_attack.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_charge_attack.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_dash.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_death.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_grapple.pet	15	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_grapple.pet	16	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_grapple.pet	17	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Player/scripts/states/state_lift.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+npc/scripts/npc_resource.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+title_scene/title_scene.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+title_scene/title_scene.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+title_scene/title_scene.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
