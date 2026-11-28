@@ -193,7 +193,7 @@ yipiantian 的 5,247 个错误中，2,460 个是字典上的点号访问。
 迁移给没有 `class_name` 的类补上常量时，其后的行号后移。
 所以结果文件中的行号是迁移后的行号，例子的链接已换成原文的行。
 
-与 v1 相比：
+与 v1 相比（v1 的原因表是 `bbdd797` 的）：
 - `variant` 和 `cascade` 仍是最大的两种，v1 合计 59%，这里 37%；
 - `unwrap` 和 `missing-member` 在 v1 的三个游戏中不到 1% 和 3%，这里各占约一成，分布在八成以上的项目中；
 - `no-class-name` 在 v1 是 tanks 的 339 个，这里只有 148 个。
@@ -271,7 +271,8 @@ godot-tactical-rpg 的 3 处另有来历：代码写的是 `TacticsControlsResou
 - 对留下文件的类级访问，92 个；
 - 迁移写下了反向转换不能写回的写法，2 个。
 
-最后两个是：
+最后一种在 v1 没有出现（[round-trip](round-trip.md#未转回的原因)）。
+它的两个文件是：
 - comedot 的 `cellData.get(coordinates)` 迁移成 `.unwrap_or(null)`，反向报 `GDScript has no T?? or Variant?` 和 `unwrap_or() of T? on more than a name` 尚未转换（[GridDictionary.gd:29](https://github.com/InvadingOctopus/comedot/blob/5a6cfce61eca87436b4ebcd635da6a86d228175e/Scripts/Data/GridDictionary.gd#L29)）；
 - TowDownGame 的两个 `match` 每个分支都 `return`、没有 `_`，反向报“a match that returns on every path without _”尚未转换（[Utils.gd:127](https://github.com/SakuyaCN/TowDownGame/blob/898e2b0ad74583d97b914dd1fa5493e1d887b0d4/autoload/Utils.gd#L127)）。
 
@@ -316,7 +317,8 @@ SonicWorldsNext 的三步都在 700 秒上下，构建和反向转换也要再�
 
 ## 结论
 
-- 没有崩溃、内部编译错误或复核报出的缺陷。5 个最大或最慢的项目迁移超时，原因待查。
+- 没有崩溃、内部编译错误或复核报出的缺陷。5 个项目的迁移超时，原因待查，其中 Freedom-Hunter 只有 50 个脚本。
+- 2 个文件未转回，因为迁移写下了反向转换不能写回的写法。v1 没有这样的文件。
 - 导入的崩溃是引擎的 godot#111048，只在载入扩展时出现，不影响结果。
 - 117 个项目留下 56,148 个错误，每百行 8.2 个，各项目的中位数 5.7。工具未见过的项目中位数 5.7，调过规则的三个是 2.4。
 - v1 的原因解释 72% 的错误。新出现的最大三种是字典上的点号访问、经类名使用留在 GDScript 的类和仓库中没有声明的名字，合计 19%。
