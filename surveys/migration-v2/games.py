@@ -1,14 +1,17 @@
 """Join the per-project results of a round-trip/measure.py run on the games of a manifest.
 
-    python games.py CORPUS WORK [--group G] [--out DIR]
+    python games.py CORPUS WORK [--group G] [--results NAME] [--out DIR]
 
 CORPUS is the corpus clone, WORK the work directory of round-trip/measure.py. Reads the results that
-tool-migration/summarize.py and round-trip/summarize.py wrote to their results-v2/. Writes to DIR
-(default results/ beside this script):
+tool-migration/summarize.py and round-trip/summarize.py wrote to their NAME/ (default results-v2).
+Writes to DIR (default results/ beside this script):
 - games.tsv: per project, the engine version, the migration's counts, the round trip's counts and
   each step's exit code and seconds;
 - internal.tsv: each internal error found in the reports: an exit code other than 0, 1 and 2, a
-  timeout, a report without its totals line, an internal compiler error, or a defect of the reverse.
+  timeout, a report without its totals line, an internal compiler error, or a defect of the reverse;
+- added.tsv: the constants that the forward report says the migration added to a file to name
+  classes without a class_name, by the line they start at and how many lines they take, which
+  compare.py takes out to find an error's line in the original.
 """
 import argparse
 import csv
@@ -31,6 +34,7 @@ STEPS = ["import", "forward", "build", "reverse"]
 TOTALS = {"forward": "petrichor migrate: ", "build": "petrichor build: ", "reverse": "petrichor migrate --reverse: "}
 INTERNAL = re.compile(r"[Ii]nternal compiler error")
 REVERSE = re.compile(r" (\d+) defect\(s\), (\d+) error\(s\)")
+ADDED = re.compile(r"^(?P<file>\S+\.pet):(?P<line>\d+):\d+: hint: Added (?P<constants>.*) to name classes without a class_name in types\.$")
 
 
 def table(path, key):
@@ -49,13 +53,14 @@ def main():
     ap.add_argument("corpus")
     ap.add_argument("work")
     ap.add_argument("--group", default="game")
+    ap.add_argument("--results", default="results-v2")
     ap.add_argument("--out", default=os.path.join(HERE, "results"))
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
-    migration = table(os.path.join(HERE, "..", "tool-migration", "results-v2", "summary.tsv"), "game")
-    trip = table(os.path.join(HERE, "..", "round-trip", "results-v2", "summary.tsv"), "project")
+    migration = table(os.path.join(HERE, "..", "tool-migration", args.results, "summary.tsv"), "game")
+    trip = table(os.path.join(HERE, "..", "round-trip", args.results, "summary.tsv"), "project")
     run = os.path.join(args.work, "run")
-    rows, internal = [], []
+    rows, internal, added = [], [], []
     for project in projects(args.corpus, args.group):
         name = project.split("/")[0]
         steps, reverse = {}, ("", "")
@@ -75,6 +80,9 @@ def main():
             if not any(line.startswith(TOTALS[step]) for line in report):
                 internal.append((project, step, "no totals line", report[-1] if report else ""))
             internal += [(project, step, "internal compiler error", line) for line in report if INTERNAL.search(line)]
+            if step == "forward":
+                # A line before the constants, each on its own (Petrichor's migration.cpp, Aliases::added()).
+                added += [(project, m["file"], m["line"], m["constants"].count("const ") + 1) for m in map(ADDED.match, report) if m]
             if step == "reverse":
                 reverse = next((m.groups() for m in map(REVERSE.search, report) if m), ("", ""))
                 if reverse[0] not in ("", "0"):
@@ -95,6 +103,10 @@ def main():
         out = csv.writer(fh, delimiter="\t", lineterminator="\n")
         out.writerow(["project", "step", "kind", "line"])
         out.writerows(internal)
+    with open(os.path.join(args.out, "added.tsv"), "w", encoding="utf-8", newline="") as fh:
+        out = csv.writer(fh, delimiter="\t", lineterminator="\n")
+        out.writerow(["project", "file", "line", "lines"])
+        out.writerows(added)
     print(len(rows), "projects,", len(internal), "internal error rows")
 
 
