@@ -1,7 +1,8 @@
 """Migrate copies of corpus projects with Petrichor's `pet migrate`, build them with `pet build`,
 then convert them back with `pet migrate --reverse`, and save the three reports.
 
-    python measure.py GODOT PETRICHOR CORPUS [--work DIR] [--jobs N|auto] [--group G] [--timeout S] [PROJECT ...]
+    python measure.py GODOT PETRICHOR CORPUS [--work DIR] [--jobs N|auto] [--group G] [--timeout S]
+                      [--before GAMES] [PROJECT ...]
 
 GODOT, PETRICHOR and CORPUS are those of tool-migration/measure.py, whose preparation this reuses.
 A PROJECT is the directory of a project.godot under CORPUS, such as Starter-Kit-FPS or
@@ -14,9 +15,11 @@ copies that to WORK/run/PROJECT, migrates it, builds it, converts it back, and w
 WORK/run/PROJECT.forward.txt, .build.txt and .reverse.txt, and each step's exit code and seconds to
 .steps.tsv. A step that takes longer than S seconds (default 1200) is killed and recorded as
 "timeout". summarize.py compares the copy with the corpus. N projects run at once (default 1); with
-auto, as many as the free memory allows (by_memory()).
+auto, as many as the free memory allows (by_memory()). With GAMES, the games.tsv of an earlier run
+(migration-v2/games.py), the projects that took longest there start first.
 """
 import argparse
+import csv
 import ctypes
 import os
 import re
@@ -33,10 +36,13 @@ import gdcorpus as G  # noqa: E402
 from measure import PET, ROOT, prepare, run  # noqa: E402
 
 GB = 1 << 30
-# With --jobs auto, a project starts while the free memory leaves RESERVE after its FOOTPRINT, about
-# a large game's editor. A project started less than SETTLE seconds ago counts as not grown yet, as an
-# editor grows while it loads; at most half as many run as the processors.
-FOOTPRINT, RESERVE, SETTLE = 1.5 * GB, 4 * GB, 60
+# With --jobs auto, a project starts while the free memory leaves RESERVE after what the running
+# projects and itself count as not yet taken: FOOTPRINT, about a game's editor, for the first SETTLE
+# seconds; for a game that took SLOW seconds or more in the run of --before, LARGE for the first SLOW
+# seconds, as such a game grows for minutes. At most half as many run as the processors.
+FOOTPRINT, LARGE, RESERVE = 1.5 * GB, 3 * GB, 4 * GB
+SETTLE, SLOW = 60, 300
+STEPS = ("import", "forward", "build", "reverse")
 
 
 def free_memory():
@@ -50,25 +56,27 @@ def free_memory():
     return os.sysconf("SC_AVPHYS_PAGES") * os.sysconf("SC_PAGE_SIZE")
 
 
-def by_memory(measure_one, todo):
+def by_memory(measure_one, todo, slow=()):
     """The result of `measure_one` on each of `todo`, in order, each started as the memory allows
-    and at least one at a time."""
+    and at least one at a time; those of `slow` count as large."""
+    def size(project):
+        return (LARGE, SLOW) if project in slow else (FOOTPRINT, SETTLE)
+
     most = max(1, (os.cpu_count() or 2) // 2)
     with ThreadPoolExecutor(most) as pool:
-        running, starts = [], []
+        running = []
         for project in todo:
             while True:
-                while running and running[0].done():
-                    yield running.pop(0).result()
+                while running and running[0][2].done():
+                    yield running.pop(0)[2].result()
                 now = time.monotonic()
-                growing = sum(now - t < SETTLE for t in starts)
-                busy = sum(not f.done() for f in running)
-                if not busy or (busy < most and free_memory() - growing * FOOTPRINT >= RESERVE + FOOTPRINT):
+                busy = [(p, t) for p, t, f in running if not f.done()]
+                untaken = sum(size(p)[0] for p, t in busy if now - t < size(p)[1])
+                if not busy or (len(busy) < most and free_memory() - untaken >= RESERVE + size(project)[0]):
                     break
                 time.sleep(5)
-            running.append(pool.submit(measure_one, project))
-            starts.append(time.monotonic())
-        for future in running:
+            running.append((project, time.monotonic(), pool.submit(measure_one, project)))
+        for _, _, future in running:
             yield future.result()
 
 
@@ -127,14 +135,20 @@ def main():
     ap.add_argument("--jobs", default="1")
     ap.add_argument("--group")
     ap.add_argument("--timeout", type=int, default=1200)
+    ap.add_argument("--before", type=Path)
     ap.add_argument("projects", nargs="*")
     args = ap.parse_intermixed_args()
     godot = str(Path(shutil.which(args.godot) or args.godot).resolve())
     work = args.work.resolve()
     todo = args.projects or projects(args.corpus, args.group)
+    took = {}
+    if args.before:
+        with args.before.open(encoding="utf-8") as fh:
+            took = {r["project"]: sum(float(r[s + "_seconds"] or 0) for s in STEPS) for r in csv.DictReader(fh, delimiter="\t")}
+        todo.sort(key=lambda p: -took.get(p, 0))
     measure_one = lambda p: measure(godot, args.petrichor.resolve(), args.corpus.resolve(), work, p, args.timeout)  # noqa: E731
     if args.jobs == "auto":
-        lines = by_memory(measure_one, todo)
+        lines = by_memory(measure_one, todo, {p for p, s in took.items() if s >= SLOW})
     else:
         lines = ThreadPoolExecutor(int(args.jobs)).map(measure_one, todo)
     for line in lines:
