@@ -13,6 +13,7 @@
 
 这是架构 §5 第 12 步所列 0.4 探针的一项。
 文中的章节号（§）指上面所链提交的架构。
+“0.3.1 的重跑”一节用 Petrichor `1bd40303` 重跑全部项目，与 0.3.0 比较。
 
 ## 素材
 
@@ -325,6 +326,232 @@ SonicWorldsNext 的三步都在 700 秒上下，构建和反向转换也要再�
 - 1,889 个文件转回，99% 与原文相同或只差已知改写，另有差异的 17 个都没有改变含义。
 - 迁移的用时差别很大，最慢的一步超过 800 秒。
 
+## 0.3.1 的重跑（`1bd40303`，2026-11-30）
+
+Petrichor 0.3.1 的迁移改写在 main 的 `1bd40303` 上齐备（[架构 §6.6](https://github.com/YYF233333/Petrichor/blob/1bd40303/docs/architecture.md#66-迁移工具)）。
+本节用它在同样的 125 个项目上重跑，与上文的 0.3.0 比较。
+本节只列计数。
+【待定】持平的原因、别处冒出的错误怎样计入验收，owner 尚未裁定。
+
+### 方法
+
+1. **插件。** 由 `1bd40303` 构建打包的 `addons/petrichor`。版本号尚未改，`pet --version` 仍输出 `petrichor 0.3.0`。
+2. **引擎。** 同上，Godot 4.7.2-stable（`ed1daf0`）。
+3. **运行。** `round-trip/measure.py` 以 `--jobs auto --timeout 1200` 在新的工作目录中运行一次，进程优先级低于正常。
+   - 0.3.0 中四步合计最慢的项目先起跑。
+   - `--jobs auto` 按空闲内存决定同时运行几个项目，这次最多 10 个。
+4. **归类。** 两个 `summarize.py` 写入各自的 `results-0.3.1/`，`games.py` 写入 [`migration-v2/results-0.3.1/`](migration-v2/results-0.3.1/)。
+5. **比较。** [`migration-v2/compare.py`](migration-v2/compare.py) 对照 0.3.0 的结果，写入 [`migration-v2/compare-0.3.1/`](migration-v2/compare-0.3.1/)。
+   - 一个位置是项目、`.pet` 文件和行号。行号减去迁移在其前补上的别名常量，常量取自 `added.tsv`。
+   - 一个位置上若有别的原因的错误减少，该位置多出的错误都算挪动。改写暴露出的错误由此计为挪动（owner 2026-11-30 的裁定）。
+   - 只多不少的位置列在 `new.tsv`，下文称“仅新”。
+
+全部运行用时 1,761 秒，约 29 分钟。
+起跑后的几分钟内，空闲内存一度降到 2.90 GB，此后不低于 5 GB。
+
+### 合计
+
+两次都有报告的 120 个项目：
+
+| | 0.3.0 | 0.3.1 |
+|---|---:|---:|
+| 第一方行数 | 680,920 | 680,920 |
+| 留下的错误 | 56,148 | 49,894 |
+| 每百行 | 8.25 | 7.33 |
+| 各项目每百行的中位数 | 5.7 | 4.9 |
+| 在原位挪了原因的错误 | | 8,447 |
+
+中位数取迁移了脚本的 117 个项目。
+算上 0.3.0 超时的 4 个，重跑有 121 个项目迁移了脚本，留下 57,788 个错误，每百行 7.82。
+
+0.3.0 超时、这次跑完的 4 个：
+
+| 项目 | 脚本 | 行数 | 错误 | 每百行 | 迁移（秒） |
+|---|---:|---:|---:|---:|---:|
+| Microverse | 30 | 7,800 | 730 | 9.4 | 33 |
+| Super-Mario-World-Remastered-Public | 507 | 26,557 | 3,698 | 13.9 | 303 |
+| wutw-public/wutw | 353 | 20,073 | 3,159 | 15.7 | 288 |
+| Freedom-Hunter | 48 | 3,294 | 307 | 9.3 | 20 |
+
+每百行上升的项目有 5 个：
+
+| 项目 | 每百行 | 错误 | 其中挪动 |
+|---|---|---|---:|
+| [Godot-2D-Action-Game](https://github.com/SakuyaCN/Godot-2D-Action-Game) | 5.35 → 5.51 | 170 → 175 | 27 |
+| [godot-2d-builder/start-project-3](https://github.com/gdquest-demos/godot-2d-builder) | 7.33 → 7.60 | 106 → 110 | 52 |
+| [godot-open-rts](https://github.com/lampe-games/godot-open-rts) | 12.00 → 12.06 | 835 → 839 | 365 |
+| [museum-of-all-things](https://github.com/m4ym4y/museum-of-all-things) | 9.39 → 10.04 | 578 → 618 | 14 |
+| [top-down-action-rpg-template](https://github.com/noidexe/top-down-action-rpg-template) | 1.88 → 2.07 | 20 → 22 | 0 |
+
+- 前三个多出的主要是解包之后才看到的缺成员，如 Godot-2D-Action-Game 原文拼错的 `shiled_ui`。
+- museum-of-all-things 的 `_grid`（`scenes/Hall.gd`）在 0.3.0 报“需要类型”。这次写成 `Node?`，40 多处 `_grid.set_cell_item()` 随之报 Node 没有这个方法。
+- top-down-action-rpg-template 的 `dialog_box` 这次写了类型，于是它的 `show_dialog()` 和 `dialog_started` 报 Node 上没有。
+
+### 留下的错误按原因
+
+“挪入”是挪动的位置上多出的该原因错误，“挪出”是这些位置上少掉的。
+“仅新”是只多不少的位置上该原因的错误。
+
+| 原因 | 0.3.0 | 0.3.1 | 挪入 | 挪出 | 0.3.1 减挪入 | 仅新 |
+|---|---:|---:|---:|---:|---:|---:|
+| `variant` | 11,564 | 15,209 | 3,045 | 1 | 12,164 | 688 |
+| `cascade` | 9,430 | 8,460 | 185 | 450 | 8,275 | 53 |
+| `dictionary-member` | 7,009 | 2,471 | 0 | 3,077 | 2,471 | 3 |
+| `unwrap` | 6,218 | 7 | 7 | 5,244 | 0 | 0 |
+| `missing-member` | 5,709 | 11,145 | 4,996 | 20 | 6,149 | 562 |
+| `other` | 5,159 | 4,036 | 165 | 35 | 3,871 | 62 |
+| `stays-gdscript` | 2,388 | 2,388 | 0 | 0 | 2,388 | 5 |
+| `slot-unchecked` | 1,921 | 1,482 | 10 | 34 | 1,472 | 30 |
+| `rule` | 1,656 | 722 | 4 | 26 | 718 | 7 |
+| `missing-resource` | 1,655 | 1,356 | 0 | 0 | 1,356 | 6 |
+| `undeclared` | 1,345 | 1,345 | 0 | 0 | 1,345 | 1 |
+| `slot-no-inflow` | 854 | 712 | 3 | 11 | 709 | 4 |
+| `signature` | 467 | 209 | 0 | 7 | 209 | 0 |
+| `null-literal` | 326 | 31 | 0 | 0 | 31 | 0 |
+| `no-class-name` | 148 | 129 | 27 | 28 | 102 | 14 |
+| `downcast` | 110 | 112 | 4 | 0 | 108 | 3 |
+| `object-none` | 96 | 0 | 0 | 72 | 0 | 0 |
+| `conversion` | 58 | 56 | 1 | 0 | 55 | 1 |
+| `setter-parameter` | 14 | 3 | 0 | 0 | 3 | 1 |
+| `setter-await` | 10 | 10 | 0 | 0 | 10 | 0 |
+| `exported-scene` | 8 | 8 | 0 | 0 | 8 | 0 |
+| `implicit-null` | 3 | 3 | 0 | 0 | 3 | 0 |
+| **合计** | **56,148** | **49,894** | **8,447** | | | **1,440** |
+
+各项目的数目在 [`compare-0.3.1/projects.tsv`](migration-v2/compare-0.3.1/projects.tsv)，各位置在 `moved.tsv` 和 `new.tsv`。
+
+- 减去挪入后仍多于 0.3.0 的原因有两个：`variant` 多 600 个，`missing-member` 多 440 个。
+- 两者的仅新错误是 688 个和 562 个。
+- 持平的原因有五个：`stays-gdscript`、`undeclared`、`setter-await`、`exported-scene` 和 `implicit-null`。
+- `downcast` 多 2 个，减去挪入后少 2 个。
+
+### 内部错误
+
+结果在 [`results-0.3.1/internal.tsv`](migration-v2/results-0.3.1/internal.tsv)：
+- 0.3.0 的 5 个超时，4 个这次跑完了，没有超时；
+- 没有内部编译错误：121 个构建以 1 结束，3 个以 0 结束；
+- 复核没有报出缺陷，124 个反向报告都是 `0 defect(s)`；
+- Castlevania-Remnants-of-Darkness 的迁移以引擎崩溃结束，见下文。
+
+**Castlevania 的崩溃。**
+迁移在 101 秒时以退出码 2 结束，报告缺总计行，构建和反向转换跳过。
+`pet` 报无头编辑器以 -1 结束、没有结果，输出中是 Godot 的 `Program crashed with signal 11`。
+原因在 Petrichor 的待办中（[BACKLOG](https://github.com/YYF233333/Petrichor/blob/7bb4c81a/BACKLOG.md)）：
+- 稀疏克隆缺图片，引擎为它报约 19.6 万个错误；
+- 编辑器的提示框为每个错误延后一次调用（`editor/gui/editor_toaster.cpp:154-157`，`ed1daf0`）；
+- 消息队列满后，统计信息销毁消息而不释放其页，下一次清空时崩溃（`core/object/message_queue.cpp:347-440`）。
+
+带全部文件的克隆不报这些错误。
+0.3.0 的这个项目是超时。
+
+**导入的崩溃。**
+101 个项目的导入以 0 结束，24 个以 `3221225477`（`0xC0000005`）结束。
+0.3.0 的 125 个都以后者结束（见上文 0.3.0 的“导入的崩溃”）。
+本文没有查这次少了的原因。
+
+### 往返
+
+两次都有报告的 120 个项目：
+
+| | 0.3.0 | 0.3.1 |
+|---|---:|---:|
+| 转回的 | 1,889 | 2,044 |
+| 其中与原文相同 | 1,309 | 1,361 |
+| 其中只差已知改写 | 563 | 672 |
+| 其中另有差异 | 17 | 11 |
+| 复核报出的缺陷 | 0 | 0 |
+| 复核列出的错误 | 3,856 | 4,532 |
+
+全部 125 个项目迁移 9,278 个文件，转回 2,163 个。
+其中 1,449 个与原文相同，701 个只差已知改写，13 个另有差异。
+每个项目的数字在 [`round-trip/results-0.3.1/summary.tsv`](round-trip/results-0.3.1/summary.tsv)。
+
+**第一次归类。**
+0.3.1 有四种改写，`round-trip/summarize.py` 起初认不出。
+第一次归类时，120 个项目中另有差异的是 21 个：
+- 比 0.3.0 新出 6 个，逐个读过，见下表；
+- 少了 2 个，Project-Heartbeat 和 abyssal-walker 各 1 个。
+
+| 文件 | 原文 → 转回 | 含义 |
+|---|---|---|
+| Godot-4-Tower-Defense-Template [`Data.gd:93`](https://github.com/ape1121/Godot-4-Tower-Defense-Template/blob/cfdbf5e9bf92c24561fc1ad39d8a1a390a3c5a27/Scenes/main/Data.gd#L93) | 常量字典中的 `{"name": "Damage"}` 写成 `{…} as Dictionary[String, String]` | 相同。常量只读，值不变，只有 `is_typed()` 一类反射不同 |
+| OpMon [`Enumerations.gd:56`](https://github.com/OpMonTeam/OpMon/blob/9cea69106ab6b6f876cceceec31dfdd0f9988c62/Objects/Enumerations.gd#L56) | 常量 `TYPE_EFFECTIVENESS` 的内层数组写成 `[…] as Array[float]` | 相同。元素本都是浮点字面量 |
+| GodotProjectZero [`enemy_texture.gd:37`](https://github.com/TinyTakinTeller/GodotProjectZero/blob/1ea0458cbe1b4f1bee9981491d7be6401adc3ac7/scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.gd#L37) | `_display_mode(1, 1, 0, 0)` 写成 `_display_mode(bool(1), …)` | 相同。参数写着 `bool`，GDScript 在此同样转换 |
+| Legacy_SM63Redux [`wooden_platform.gd:10`](https://github.com/Redux-Team/Legacy_SM63Redux/blob/cde0b9e748d3c7c0827eff644120aae027dfb80c/classes/solid/wooden_platform/wooden_platform.gd#L10) | setter 中 `if safety_net == null:` 写成 `if not (is_node_ready() and is_instance_valid(safety_net)):` | 相同。成员是 `@onready`，就绪前两者都为真，就绪后相等 |
+| opengs [`map_mode.gd:91`](https://github.com/Thomas-Holtvedt/opengs/blob/06838d963cac06b4d345baa6cfe1293a1a237e88/map/map_mode.gd#L91) | `var lookup: Color = d.get(k, null)` 和 `if lookup:` 写成 `var lookup = d.get(k)` 和 `if lookup != Color():` | 键存在时相同。键不存在时两者都报脚本错误，原文在 91 行，转回在 93 行 |
+| Super-Mario-Bros.-Remastered-Public [`ChallengeModeHandler.gd:95`](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/blob/7fe1ff7340ec7fd8ace6854faa0e620dd7dba05a/Scripts/Classes/Singletons/ChallengeModeHandler.gd#L95) | `var target` 写成 `var target: Array[Array]` | **不同**，是反向转换的缺陷 |
+
+前五个是 0.3.1 的已知改写，只是词法单元的模式没有认出。
+opengs 的 `Color?` 是值类型的 `T?`，GDScript 写不出，所以不写类型。
+
+**SMB 的缺陷。**
+`check_for_achievement()` 把三个常量之一赋给 `target`。
+常量以 `:=` 声明，外层字面量没有类型，内层写成 `[…] as Array[int]`。
+GDScript 把这样的常量读作无类型的 `Array`。
+所以赋给 `Array[Array]` 时，Godot 4.7.2 报 `Trying to assign an array of type "Array" to a variable of type "Array[Array]"`（`modules/gdscript/gdscript_vm.cpp:1454`，`ed1daf0`）。
+只有收齐全部红币时，这个函数才运行到这一行。
+按同样的模式扫描全部转回的文件，只有这一处把这样的值赋给写了类型的位置。
+
+Petrichor 在 `7bb4c81a` 中修了它：类的常量以带类型容器的字面量初始化时，转回时写上类型。
+修复后单独重跑 SMB：
+- 84 个文件转回，复核没有缺陷；
+- `ChallengeModeHandler.gd` 运行无误；
+- 它唯一的另有差异是 `summarize.py` 在重复的 `[0, 0, 0, 0]` 上对齐错位，含义不变。
+
+**补上的模式。**
+`round-trip/summarize.py` 随后认出这四种改写：
+- 写了 `bool` 的位置上的 `bool(x)`；
+- setter 中先判 `is_node_ready()` 的 `@onready` 成员的空值判断；
+- 放进嵌套容器的字面量写成 `[…] as Array[T]` 或 `{…} as Dictionary[…]`；
+- 值类型的 `T?` 不写类型（`optional-value-untyped`）。
+
+重新归类后，120 个项目中另有差异的是 11 个，都是 0.3.0 已逐个读过的文件。
+除上表的六个外，另有 7 个文件随之归入只差已知改写：
+- 4 个在 0.3.0 已读过，是 threadbare 的两个 setter 和 godot-2d-builder 的两个 `as Array[Rect2]`；
+- 3 个在 0.3.0 超时的 Microverse 和 SMW 中，读过，是放进嵌套容器的字面量。
+
+全部 125 个项目中另多 2 个另有差异，在 0.3.0 超时的项目中：
+- SMW 的 `sprite_test.gd` 只差指向 `.pet` 的路径，与 0.3.0 的 6 个同类；
+- wutw 的 `assert(related_button)` 写成 `assert(is_instance_valid(related_button))`，是真值判断，只是对齐不同。
+
+已提交的 `results-0.3.1` 出自 `1bd40303`，其中 SMB 的这个文件算作只差已知改写。
+写下的类型是已知改写，`summarize.py` 看不出它在运行时失败。
+
+### 用时
+
+各步合计的秒数：
+
+| 导入 | 迁移 | 构建 | 反向 | 合计 |
+|---:|---:|---:|---:|---:|
+| 2,211 | 4,619 | 2,042 | 2,373 | 11,245 |
+
+迁移的中位数是 10.0 秒。
+这次最多 10 个项目同时运行，0.3.0 是 3 个，所以各步的秒数不能直接比较。
+最慢的一步是 Microverse 的导入，658 秒。
+迁移最慢的是 PVZ-Godot-Dream 的 381 秒，其次是 starship-olympics 的 323 秒。
+
+### 位置归属的局限
+
+**补上的行，报告只给出一部分。**
+`added.tsv` 只有别名常量，报告不给出另外三种补行：
+- `@owner(T)` 和 `@parent(T)` 让整个文件下移一行；
+- `return None` 让其后的行下移。
+
+两种方法估计受影响的文件：
+- 按报告的修复计数，25 个项目两次的补行不同。重跑最多多出 18 处 `@parent`、16 处 `@owner` 和 10 处 `return None`，所以至多约 44 个文件错开；
+- 按错误比对，17 个文件的错误整体下移一行后吻合得更多。例如 SonicWorldsNext 的 `Hanger.gd` 下移后吻合 18 处，原位只吻合 1 处。
+
+在这些文件中，挪动少算，仅新多算。
+
+**位置只看一行。**
+改写在别处补写了类型，错误在使用处冒出，这样的错误计入仅新。
+
+**读过的 22 处仅新。**
+按 `new.tsv` 中位置数从多到少取项目，每个项目取第一处和居中的一处，不是随机抽样：
+- 12 处是别处补写了类型，错误在使用处冒出，如 museum-of-all-things 的 `_grid`；
+- 9 处是行号错开一行，如 SonicWorldsNext 补了 `@parent(Node2D)` 的 `Hanger.gd`；
+- 1 处是补上 `None` 的类型之后，下一行冒出 `This is not a constant expression`（PVZ-Godot-Dream 的 `sound_manager.gd:52`）。
+
 ## 局限
 
 - **克隆只有文本文件。** 缺图片、音频、模型，也缺不在仓库中的插件和二进制文件。
@@ -365,3 +592,24 @@ v1 已提交的结果中没有 `other`，所以不变。
 在 v1 工作目录中现存的报告上核对过：
 - `round-trip/summarize.py` 改动前后的输出相同；
 - 现存的三份 v1 预演报告出自 `194d609`，已是新措辞。`tool-migration/summarize.py` 改动后把其中 417 个 `other` 的 414 个归入槽位的原因，其余输出相同。
+
+**0.3.1 的重跑。**
+插件换成由 Petrichor `1bd40303` 构建的 `addons/petrichor`：
+
+```
+set CORPUS_MANIFEST=corpus/v2.json
+python surveys/round-trip/measure.py <godot> <addons/petrichor> corpus/v2 --work work/v2-0.3.1 --jobs auto --timeout 1200 --group game --before surveys/migration-v2/results/games.tsv
+python surveys/tool-migration/summarize.py corpus/v2 work/v2-0.3.1/run 1bd4030 --suffix .forward.txt --out surveys/tool-migration/results-0.3.1
+python surveys/round-trip/summarize.py corpus/v2 work/v2-0.3.1 1bd4030 --out surveys/round-trip/results-0.3.1
+python surveys/migration-v2/games.py corpus/v2 work/v2-0.3.1 --results results-0.3.1 --out surveys/migration-v2/results-0.3.1
+python surveys/migration-v2/compare.py surveys/migration-v2/results,surveys/tool-migration/results-v2 surveys/migration-v2/results-0.3.1,surveys/tool-migration/results-0.3.1 --out surveys/migration-v2/compare-0.3.1
+```
+
+重跑对脚本的改动：
+- `round-trip/measure.py` 加了 `--jobs auto` 和 `--before`。`--before` 读一次较早运行的 `games.tsv`，慢的项目先起跑，并预留更多内存；
+- `migration-v2/games.py` 加了 `--results` 和 `--out`，并列出迁移补上的别名常量（`added.tsv`）；
+- `migration-v2/compare.py` 比较两次运行；
+- `round-trip/summarize.py` 认出 0.3.1 的已知改写。
+
+这次重跑时 `--before` 尚未加入，起跑的顺序由一个调用 `measure.py` 的脚本给出，与 `--before` 的相同。
+所以这次的内存预留是旧的规则：每个项目在起跑后 60 秒内预留 1.5 GB。
