@@ -1,7 +1,7 @@
 """Migrate copies of corpus projects with Petrichor's `pet migrate`, build them with `pet build`,
 then convert them back with `pet migrate --reverse`, and save the three reports.
 
-    python measure.py GODOT PETRICHOR CORPUS [--work DIR] [--jobs N] [--group G] [--timeout S] [PROJECT ...]
+    python measure.py GODOT PETRICHOR CORPUS [--work DIR] [--jobs N|auto] [--group G] [--timeout S] [PROJECT ...]
 
 GODOT, PETRICHOR and CORPUS are those of tool-migration/measure.py, whose preparation this reuses.
 A PROJECT is the directory of a project.godot under CORPUS, such as Starter-Kit-FPS or
@@ -13,9 +13,12 @@ imported once; the import's exit code and seconds go to WORK/imported/PROJECT.im
 copies that to WORK/run/PROJECT, migrates it, builds it, converts it back, and writes the reports to
 WORK/run/PROJECT.forward.txt, .build.txt and .reverse.txt, and each step's exit code and seconds to
 .steps.tsv. A step that takes longer than S seconds (default 1200) is killed and recorded as
-"timeout". summarize.py compares the copy with the corpus.
+"timeout". summarize.py compares the copy with the corpus. N projects run at once (default 1); with
+auto, as many as the free memory allows (by_memory()).
 """
 import argparse
+import ctypes
+import os
 import re
 import shutil
 import sys
@@ -28,6 +31,45 @@ sys.path.insert(0, str(HERE.parent / "tool-migration"))
 sys.path.insert(0, str(HERE.parent / "cross-branch-duplication"))
 import gdcorpus as G  # noqa: E402
 from measure import PET, ROOT, prepare, run  # noqa: E402
+
+GB = 1 << 30
+# With --jobs auto, a project starts while the free memory leaves RESERVE after its FOOTPRINT, about
+# a large game's editor. A project started less than SETTLE seconds ago counts as not grown yet, as an
+# editor grows while it loads; at most half as many run as the processors.
+FOOTPRINT, RESERVE, SETTLE = 1.5 * GB, 4 * GB, 60
+
+
+def free_memory():
+    if sys.platform == "win32":
+        class Status(ctypes.Structure):
+            _fields_ = [("length", ctypes.c_ulong), ("load", ctypes.c_ulong)] + [
+                (name, ctypes.c_ulonglong) for name in ("total", "free", "page", "free_page", "virtual", "free_virtual", "extended")]
+        status = Status(ctypes.sizeof(Status))
+        ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(status))
+        return status.free
+    return os.sysconf("SC_AVPHYS_PAGES") * os.sysconf("SC_PAGE_SIZE")
+
+
+def by_memory(measure_one, todo):
+    """The result of `measure_one` on each of `todo`, in order, each started as the memory allows
+    and at least one at a time."""
+    most = max(1, (os.cpu_count() or 2) // 2)
+    with ThreadPoolExecutor(most) as pool:
+        running, starts = [], []
+        for project in todo:
+            while True:
+                while running and running[0].done():
+                    yield running.pop(0).result()
+                now = time.monotonic()
+                growing = sum(now - t < SETTLE for t in starts)
+                busy = sum(not f.done() for f in running)
+                if not busy or (busy < most and free_memory() - growing * FOOTPRINT >= RESERVE + FOOTPRINT):
+                    break
+                time.sleep(5)
+            running.append(pool.submit(measure_one, project))
+            starts.append(time.monotonic())
+        for future in running:
+            yield future.result()
 
 
 def projects(corpus, group=None):
@@ -82,7 +124,7 @@ def main():
     ap.add_argument("petrichor", type=Path)
     ap.add_argument("corpus", type=Path)
     ap.add_argument("--work", type=Path, default=ROOT / "work" / "round-trip")
-    ap.add_argument("--jobs", type=int, default=1)
+    ap.add_argument("--jobs", default="1")
     ap.add_argument("--group")
     ap.add_argument("--timeout", type=int, default=1200)
     ap.add_argument("projects", nargs="*")
@@ -90,9 +132,13 @@ def main():
     godot = str(Path(shutil.which(args.godot) or args.godot).resolve())
     work = args.work.resolve()
     todo = args.projects or projects(args.corpus, args.group)
-    with ThreadPoolExecutor(args.jobs) as pool:
-        for line in pool.map(lambda p: measure(godot, args.petrichor.resolve(), args.corpus.resolve(), work, p, args.timeout), todo):
-            print(line, flush=True)
+    measure_one = lambda p: measure(godot, args.petrichor.resolve(), args.corpus.resolve(), work, p, args.timeout)  # noqa: E731
+    if args.jobs == "auto":
+        lines = by_memory(measure_one, todo)
+    else:
+        lines = ThreadPoolExecutor(int(args.jobs)).map(measure_one, todo)
+    for line in lines:
+        print(line, flush=True)
 
 
 if __name__ == "__main__":
