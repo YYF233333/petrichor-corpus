@@ -1,0 +1,46 @@
+file	line	cause	template
+Example World/Scripts/physic_objects/targetable_objects.pet	12	other	Parameter <name> needs a type.
+Example World/Scripts/target.pet	5	other	Parameter <name> needs a type.
+Player_Controller/scripts/Player_Character/HUD.pet	36	signature	T() passes # argument(s), but func(T = ...) takes # to #.
+Player_Controller/scripts/Player_Character/player_character.pet	119	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player_Controller/scripts/Player_Character/player_character.pet	132	other	T of type T cannot be indexed.
+Player_Controller/scripts/Player_Character/player_character.pet	133	other	T of type T cannot be indexed.
+Player_Controller/scripts/Player_Character/player_character.pet	135	other	T of type T cannot be indexed.
+Player_Controller/scripts/Player_Character/player_character.pet	136	other	T of type T cannot be indexed.
+Player_Controller/scripts/Player_Character/player_character.pet	217	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player_Controller/scripts/Player_Character/player_character.pet	224	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Player_Controller/scripts/Projectiles/Projectile.pet	46	missing-member	T has no method <name>.
+Player_Controller/scripts/Projectiles/Projectile.pet	64	variant	A condition must be T, found Variant.
+Player_Controller/scripts/Projectiles/Projectile.pet	65	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player_Controller/scripts/Projectiles/Projectile.pet	67	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Player_Controller/scripts/Projectiles/Projectile.pet	70	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player_Controller/scripts/Projectiles/Projectile.pet	74	other	Cannot pass a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+Player_Controller/scripts/Projectiles/Projectile.pet	79	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Player_Controller/scripts/Projectiles/Projectile.pet	79	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player_Controller/scripts/Projectiles/Projectile.pet	82	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player_Controller/scripts/Projectiles/Projectile.pet	93	slot-no-inflow	Parameter <name> needs a type.
+Player_Controller/scripts/Projectiles/Projectile.pet	99	slot-unchecked	Parameter <name> needs a type.
+Player_Controller/scripts/Projectiles/Projectile.pet	115	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player_Controller/scripts/Projectiles/Projectile.pet	120	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player_Controller/scripts/Projectiles/Projectile.pet	123	slot-unchecked	Parameter <name> needs a type.
+Player_Controller/scripts/Projectiles/melee_weapon_projectile.pet	1	cascade	Base script <decl> has errors (line #).
+Player_Controller/scripts/Projectiles/melee_weapon_projectile.pet	10	missing-member	Object has no method <name>.
+Player_Controller/scripts/Projectiles/melee_weapon_projectile.pet	12	missing-member	Object has no property <name>.
+Player_Controller/scripts/Projectiles/rocket_launcher_projectile.pet	1	cascade	Base script <decl> has errors (line #).
+Player_Controller/scripts/Projectiles/rocket_launcher_projectile.pet	5	cascade	<decl> has errors (<path>).
+Player_Controller/scripts/Projectiles/shotgun_projectile.pet	1	cascade	Base script <decl> has errors (line #).
+Player_Controller/scripts/Projectiles/shotgun_projectile.pet	11	cascade	This call returns void and has no value.
+Player_Controller/scripts/Projectiles/shotgun_projectile.pet	11	other	<name> returns void. Declare its return type, for example -> T.
+Player_Controller/scripts/Projectiles/shotgun_projectile.pet	15	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	42	missing-member	T has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	43	missing-member	T has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	136	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	146	missing-member	T has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	193	missing-member	Object has no method <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	195	missing-member	Object has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	195	missing-member	T has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	232	missing-member	T has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	245	missing-member	T has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	249	missing-member	T has no property <name>.
+Player_Controller/scripts/Weapon_State_Machine/bullet.pet	7	slot-no-inflow	Parameter <name> needs a type.
+Player_Controller/scripts/Weapon_State_Machine/Weapon_State_Machine.pet	231	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.

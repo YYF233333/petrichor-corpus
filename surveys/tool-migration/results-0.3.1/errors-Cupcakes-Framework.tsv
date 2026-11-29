@@ -1,0 +1,7 @@
+file	line	cause	template
+Scripts/Nights/Camera/camera.pet	40	other	T of type T cannot be indexed.
+Scripts/Nights/Camera/camera.pet	45	other	Cannot pass a value of type T as T.
+Scripts/Nights/Camera/camera.pet	46	other	Cannot pass a value of type T as T.
+Scripts/Nights/Camera/camera.pet	50	variant	Cannot pass a value of type Variant as T. Narrow it first with `T`.
+Scripts/Nights/Office/office_scrolling.pet	24	missing-member	T has no property <name>.
+Scripts/Nights/Office/office_scrolling.pet	26	missing-member	T has no property <name>.

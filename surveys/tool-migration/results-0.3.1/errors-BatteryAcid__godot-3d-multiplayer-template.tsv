@@ -1,0 +1,24 @@
+file	line	cause	template
+scripts/menus/enet_menu.pet	19	signature	Function <name> takes # argument(s), # given.
+scripts/menus/in_game_menu.pet	7	other	in_game_menu.pet has no member <name>.
+scripts/menus/in_game_menu.pet	14	other	in_game_menu.pet has no member <name>.
+scripts/menus/in_game_menu.pet	18	other	in_game_menu.pet has no member <name>.
+scripts/menus/in_game_menu.pet	23	other	in_game_menu.pet has no member <name>.
+scripts/menus/main_menu.pet	33	cascade	<decl> has errors (<path>).
+scripts/menus/main_menu.pet	34	missing-member	T has no method <name>.
+scripts/menus/noray_menu.pet	39	signature	Function <name> takes # argument(s), # given.
+scripts/menus/noray_menu.pet	45	signature	Function <name> takes # argument(s), # given.
+scripts/network/multiplayer_manager.pet	51	variant	A condition must be T, found Variant.
+scripts/network/multiplayer_manager.pet	52	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/network/network_manager.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/network/network_manager.pet	27	slot-unchecked	<name> needs a type or an initial value.
+scripts/network/network_manager.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/network/network_manager.pet	46	missing-member	T has no method <name>.
+scripts/network/network_manager.pet	62	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/network/network_manager.pet	63	missing-member	T has no method <name>.
+scripts/network/network_manager.pet	74	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/network/network_manager.pet	108	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/network/network_manager.pet	112	other	preload() takes one literal path, a T.
+scripts/player.pet	46	missing-member	T has no property <name>.
+scripts/player.pet	49	missing-member	T has no method <name>.
+scripts/player.pet	52	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.

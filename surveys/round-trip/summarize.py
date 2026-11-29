@@ -53,6 +53,13 @@ def known(original, back, names):
     # Callable(obj, "m") is the method itself, obj.m, and on self m or self.m (0.3.1).
     methods = set(re.findall(r'Callable\(\s*self\s*,\s*["\'](\w+)["\']\s*\)', original))
     original, back = (itself(text, methods) for text in (original, back))
+    # bool(x) where a bool is written, as GDScript converts; the null test of an @onready member,
+    # ready first; and the type that a literal put in a nested container takes (0.3.1).
+    for pattern, replacement in ((r"\bbool\(([^()]*)\)", r"\1"),
+                                 (r"not \(is_node_ready\(\) and is_instance_valid\(([\w.]+)\)\)", r"\1 == null"),
+                                 (r"is_node_ready\(\) and is_instance_valid\(([\w.]+)\)", r"\1 != null"),
+                                 (r"(?<=[\]}])[ \t]+as[ \t]+(?:Array|Dictionary)\[[\w., ]*\]", "")):
+        original, back = (re.sub(pattern, replacement, text) for text in (original, back))
 
     def lines(text):
         text = re.sub(r"(?m)^[ \t]*_[ \t]*:[ \t]*pass[ \t]*\r?\n", "", text)
@@ -97,13 +104,16 @@ RULES = [
     ("guarded-node", r"^\$ (?P<n>\w+) => get_node_or_null \( '(?P=n)' \)$|^get_node => get_node_or_null$"),
     ("runtime-load", r"^preload => load$"),
     ("callable-narrowed", r"^Callable => $"),
+    # A value type's T?, which GDScript cannot write (0.3.1's architecture §6.6).
+    ("optional-value-untyped", rf"^: ({BUILTIN})( \[ [\w. ,\[\]]* \])? => $"),
 ]
 PARENTHESES = re.compile(r"^ => [()]$|^[()] => $")
 # The rules among the known rewrites of architecture §6.6, beside those known() applies:
 # typed-array-as from 49b6da7, cast and preload-constant from 7921875, cast-dropped from 2226c49,
 # those of 0.3.1 from its architecture §6.6, the others added by this survey.
 KNOWN = {"type-written", "type-changed", "truth-test", "conversion", "method-or-signal-itself", "typed-array-as", "cast", "preload-constant", "cast-dropped",
-         "construct", "key-index", "never-none", "get-null", "signal-parameters", "guarded-node", "runtime-load", "callable-narrowed"}
+         "construct", "key-index", "never-none", "get-null", "signal-parameters", "guarded-node", "runtime-load", "callable-narrowed",
+         "optional-value-untyped"}
 
 
 def changes(a, b):

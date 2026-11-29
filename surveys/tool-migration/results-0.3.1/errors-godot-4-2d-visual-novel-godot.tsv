@@ -1,0 +1,104 @@
+file	line	cause	template
+Autoloads/ResourceDB.pet	12	variant	Cannot return a value of type T as T.
+Autoloads/ResourceDB.pet	16	variant	Cannot return a value of type T as T.
+Autoloads/ResourceDB.pet	20	variant	Cannot return a value of type T as T.
+Autoloads/ResourceDB.pet	24	variant	Cannot return a value of type T as T.
+Autoloads/ResourceDB.pet	43	variant	<name> requires T, found Variant.
+Autoloads/ResourceDB.pet	46	missing-member	T has no property <name>.
+Autoloads/Variables.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Autoloads/Variables.pet	25	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Autoloads/Variables.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Autoloads/Variables.pet	53	slot-unchecked	Parameter <name> needs a type.
+Autoloads/Variables.pet	59	missing-member	T has no method <name>.
+Characters/Character.pet	24	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Characters/Character.pet	28	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Characters/CharacterDisplayer.pet	98	missing-member	T has no method <name>.
+Characters/CharacterDisplayer.pet	99	missing-member	T has no method <name>.
+Main.pet	38	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Parser/SceneParser.pet	33	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Parser/SceneParser.pet	39	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Parser/SceneParser.pet	50	slot-unchecked	<name> needs a type or an initial value.
+Parser/SceneParser.pet	149	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Parser/SceneParser.pet	149	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Parser/SceneParser.pet	154	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Parser/SceneParser.pet	161	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Parser/SceneParser.pet	167	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Parser/SceneParser.pet	172	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Parser/SceneParser.pet	252	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+Parser/SceneTranspiler.pet	229	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	255	other	T has no property <name>.
+Parser/SceneTranspiler.pet	271	other	new() needs if_block = ..., a member of T that must be assigned.
+Parser/SceneTranspiler.pet	273	other	new() needs condition = ..., a member of T that must be assigned.
+Parser/SceneTranspiler.pet	277	other	T has no property <name>.
+Parser/SceneTranspiler.pet	283	other	T has no property <name>.
+Parser/SceneTranspiler.pet	290	other	T has no property <name>.
+Parser/SceneTranspiler.pet	293	other	T has no property <name>.
+Parser/SceneTranspiler.pet	302	other	new() needs condition = ..., a member of T that must be assigned.
+Parser/SceneTranspiler.pet	308	other	T has no property <name>.
+Parser/SceneTranspiler.pet	310	other	T has no property <name>.
+Parser/SceneTranspiler.pet	317	other	new() needs condition = ..., a member of T that must be assigned.
+Parser/SceneTranspiler.pet	325	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	334	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	335	other	T has no property <name>.
+Parser/SceneTranspiler.pet	338	other	T has no property <name>.
+Parser/SceneTranspiler.pet	339	other	T has no property <name>.
+Parser/SceneTranspiler.pet	339	other	T has no property <name>.
+Parser/SceneTranspiler.pet	341	other	T has no property <name>.
+Parser/SceneTranspiler.pet	343	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	345	other	T has no property <name>.
+Parser/SceneTranspiler.pet	348	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	356	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	358	other	T has no property <name>.
+Parser/SceneTranspiler.pet	371	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	372	other	T has no property <name>.
+Parser/SceneTranspiler.pet	375	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	376	other	T has no property <name>.
+Parser/SceneTranspiler.pet	377	other	T has no property <name>.
+Parser/SceneTranspiler.pet	380	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	381	other	T has no property <name>.
+Parser/SceneTranspiler.pet	394	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	395	other	T has no property <name>.
+Parser/SceneTranspiler.pet	399	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	405	cascade	<decl> has errors (<path>).
+Parser/SceneTranspiler.pet	407	other	T has no property <name>.
+Parser/SceneTranspiler.pet	408	other	T has no property <name>.
+Parser/SceneTranspiler.pet	411	other	T has no property <name>.
+Parser/SceneTranspiler.pet	411	other	T has no property <name>.
+Parser/SceneTranspiler.pet	412	other	T has no property <name>.
+Parser/SceneTranspiler.pet	412	other	T has no property <name>.
+Parser/SceneTranspiler.pet	413	other	T has no property <name>.
+Parser/SceneTranspiler.pet	413	other	T has no property <name>.
+Parser/SceneTranspiler.pet	431	variant	The keys of T are T, not Variant.
+Parser/SceneTranspiler.pet	431	variant	The keys of T are T, not Variant.
+ScenePlayer.pet	32	other	T has no property <name>.
+ScenePlayer.pet	33	other	T has no property <name>.
+ScenePlayer.pet	58	other	T has no property <name>.
+ScenePlayer.pet	59	other	T has no property <name>.
+ScenePlayer.pet	60	other	T has no property <name>.
+ScenePlayer.pet	61	other	T has no property <name>.
+ScenePlayer.pet	70	other	T has no property <name>.
+ScenePlayer.pet	76	other	T has no property <name>.
+ScenePlayer.pet	77	other	T has no property <name>.
+ScenePlayer.pet	123	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ScenePlayer.pet	123	other	<name> of T is not pub.
+ScenePlayer.pet	124	other	<name> of T is not pub.
+ScenePlayer.pet	126	other	<name> of T is not pub.
+ScenePlayer.pet	135	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+ScenePlayer.pet	135	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ScenePlayer.pet	136	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ScenePlayer.pet	138	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+ScenePlayer.pet	143	other	<name> of T is not pub.
+ScenePlayer.pet	145	other	<name> of T is not pub.
+ScenePlayer.pet	161	missing-member	T has no method <name>.
+ScenePlayer.pet	166	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+ScenePlayer.pet	167	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+ScenePlayer.pet	168	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+TextBox/ChoiceSelector.pet	10	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+TextBox/ChoiceSelector.pet	11	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+TextBox/TextBox.pet	19	other	Cannot assign a value of type T.pet as T.
+TextBox/TextBox.pet	20	other	Cannot assign a value of type T.pet as T.
+TextBox/TextBox.pet	66	missing-member	T has no method <name>.
+TextBox/TextBox.pet	73	missing-member	T has no method <name>.
+TextBox/TextBox.pet	123	missing-member	T has no method <name>.
+Backgrounds/Background.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Backgrounds/Background.pet	7	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

@@ -1,0 +1,549 @@
+file	line	cause	template
+Scripts/commandsGlobal.pet	36	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	50	missing-member	T has no property <name>.
+Scripts/commandsGlobal.pet	56	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	57	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	60	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	77	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	80	missing-member	T has no method <name>.
+Scripts/commandsGlobal.pet	101	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/commandsGlobal.pet	102	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	128	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	129	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	136	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	137	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	141	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	142	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/commandsGlobal.pet	154	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	162	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	163	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	165	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	168	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	169	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	170	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	172	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	183	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	184	other	T <name> is not declared in the current scope.
+Scripts/commandsGlobal.pet	185	other	T <name> is not declared in the current scope.
+Scripts/impo/audiomanager.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/audiomanager.pet	78	variant	<name> requires T, found Variant.
+Scripts/impo/audiomanager.pet	81	variant	<name> requires T, found Variant.
+Scripts/impo/audiomanager.pet	83	variant	<name> requires T, found Variant.
+Scripts/impo/audiomanager.pet	85	variant	<name> requires T, found Variant.
+Scripts/impo/audiomanager.pet	131	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/behavior.pet	244	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	252	other	<name> of movement_handler.pet is not pub.
+Scripts/impo/behavior.pet	252	other	movement_handler.pet has no property <name>.
+Scripts/impo/behavior.pet	254	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	280	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	285	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	295	rule	Cannot assign a value of type T as T.
+Scripts/impo/behavior.pet	330	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	384	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	409	other	<name> of movement_handler.pet is not pub.
+Scripts/impo/behavior.pet	409	other	movement_handler.pet has no property <name>.
+Scripts/impo/behavior.pet	418	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	420	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	422	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	434	variant	<name> requires T, found Variant.
+Scripts/impo/behavior.pet	446	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	450	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	453	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	457	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	460	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	475	other	<name> of movement_handler.pet is not pub.
+Scripts/impo/behavior.pet	475	other	movement_handler.pet has no property <name>.
+Scripts/impo/behavior.pet	504	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	551	cascade	<decl> has errors (<path>).
+Scripts/impo/behavior.pet	570	missing-member	T has no property <name>.
+Scripts/impo/behavior.pet	571	missing-member	T has no property <name>.
+Scripts/impo/behavior.pet	574	cascade	<decl> has errors (<path>).
+Scripts/impo/commands.pet	6	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/commands.pet	6	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/commands.pet	8	signature	T(T) passes # argument(s), but func(T) takes #.
+Scripts/impo/det_radius.pet	21	missing-member	T has no property <name>.
+Scripts/impo/dialogueManager.pet	4	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/dialogueManager.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/dialogueManager.pet	34	variant	A condition must be T, found Variant.
+Scripts/impo/dialogueManager.pet	39	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/dialogueManager.pet	46	variant	<name> requires T, found Variant.
+Scripts/impo/dialogueManager.pet	83	missing-member	T has no property <name>.
+Scripts/impo/dialogueManager.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/dragEXj_OLD.pet	18	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/dragEXj_OLD.pet	54	other	globalVariable.pet has no method <name>.
+Scripts/impo/dragEXj_OLD.pet	76	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/dragEXj_OLD.pet	82	missing-member	T has no property <name>.
+Scripts/impo/dragEXj_OLD.pet	99	missing-member	T has no property <name>.
+Scripts/impo/dragEXj_OLD.pet	136	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	34	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	52	missing-member	T has no property <name>.
+Scripts/impo/dragExp.pet	83	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	162	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	167	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	172	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	187	variant	Cannot assign a value of type Variant as Object. Convert it first with v as Object, or narrow it with `T`.
+Scripts/impo/dragExp.pet	252	missing-member	T has no method <name>.
+Scripts/impo/dragExp.pet	254	missing-member	T has no method <name>.
+Scripts/impo/dragExp.pet	282	other	T <name> is not declared in the current scope.
+Scripts/impo/dragExp.pet	297	missing-member	T has no property <name>.
+Scripts/impo/dragExp.pet	318	missing-member	T has no property <name>.
+Scripts/impo/dragObj.pet	35	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	95	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	98	missing-member	T has no method <name>.
+Scripts/impo/dragObj.pet	101	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	186	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	187	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	230	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObj.pet	270	other	T <name> is not declared in the current scope.
+Scripts/impo/dragObjStatic.pet	136	other	T <name> is not declared in the current scope.
+Scripts/impo/faceSys.pet	36	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	37	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	49	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	56	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	93	missing-member	T has no property <name>.
+Scripts/impo/faceSys.pet	108	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	6	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/hunger_handler.pet	11	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/hunger_handler.pet	20	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/hunger_handler.pet	25	variant	A condition must be T, found Variant.
+Scripts/impo/hunger_handler.pet	42	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	46	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	46	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	46	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	51	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	58	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	58	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	59	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	63	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	63	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	64	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	69	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	70	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	71	missing-member	T has no method <name>.
+Scripts/impo/hunger_handler.pet	83	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	85	missing-member	T has no property <name>.
+Scripts/impo/hunger_handler.pet	87	missing-member	T has no property <name>.
+Scripts/impo/live_body.pet	55	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/impo/live_body.pet	111	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	114	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	116	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	120	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	120	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	121	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	152	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	153	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	154	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	155	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	191	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	201	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	205	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	210	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	212	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	240	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	260	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	260	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	268	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	269	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	283	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	287	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	288	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	298	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	300	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	302	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/live_body.pet	305	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	322	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	325	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	325	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	325	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	345	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	359	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	360	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	361	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/live_body.pet	413	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/impo/live_body.pet	437	variant	A condition must be T, found Variant.
+Scripts/impo/main.pet	24	other	T <name> is not declared in the current scope.
+Scripts/impo/main.pet	35	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/main.pet	37	variant	A condition must be T, found Variant.
+Scripts/impo/main.pet	45	variant	A condition must be T, found Variant.
+Scripts/impo/main.pet	76	missing-member	T has no property <name>.
+Scripts/impo/main.pet	105	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/main.pet	106	variant	<name> requires T, found Variant.
+Scripts/impo/main.pet	113	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/main.pet	126	missing-member	T has no property <name>.
+Scripts/impo/main.pet	127	missing-member	T has no property <name>.
+Scripts/impo/moodSys.pet	22	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/moodSys.pet	30	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/moodSys.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/moodSys.pet	51	variant	A condition must be T, found Variant.
+Scripts/impo/moodSys.pet	55	variant	The arguments of clamp() must have the same type, found T and Variant.
+Scripts/impo/moodSys.pet	61	variant	The arguments of clamp() must have the same type, found T and Variant.
+Scripts/impo/moodSys.pet	64	variant	The arguments of clamp() must have the same type, found T and Variant.
+Scripts/impo/moodSys.pet	66	variant	A condition must be T, found Variant.
+Scripts/impo/moodSys.pet	72	variant	The arguments of clamp() must have the same type, found T and Variant.
+Scripts/impo/moodSys.pet	74	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/moodSys.pet	75	variant	The arguments of clamp() must have the same type, found T and Variant.
+Scripts/impo/moodSys.pet	82	missing-member	T has no property <name>.
+Scripts/impo/moodSys.pet	82	missing-member	T has no property <name>.
+Scripts/impo/moodSys.pet	86	missing-member	T has no property <name>.
+Scripts/impo/moodSys.pet	95	variant	The arguments of clamp() must have the same type, found T and Variant.
+Scripts/impo/movement_handler.pet	151	missing-member	T has no method <name>.
+Scripts/impo/movement_handler.pet	151	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	153	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	162	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	164	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	201	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	208	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	214	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	220	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	225	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	233	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	267	cascade	<decl> has errors (<path>).
+Scripts/impo/movement_handler.pet	287	missing-member	T has no method <name>.
+Scripts/impo/movement_handler.pet	287	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	290	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	292	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	325	stays-gdscript	T (<path>) cannot be read.
+Scripts/impo/movement_handler.pet	334	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	335	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	340	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	341	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	343	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	344	missing-member	T has no property <name>.
+Scripts/impo/movement_handler.pet	446	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/movement_handler.pet	457	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/movement_handler.pet	544	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	27	variant	A condition must be T, found Variant.
+Scripts/impo/otherManager.pet	29	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	31	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	48	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	48	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	50	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	50	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	52	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	52	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	59	variant	A condition must be T, found Variant.
+Scripts/impo/otherManager.pet	63	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	64	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	65	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/otherManager.pet	79	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/recodedBehavior.pet	13	other	$faceHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	14	other	$moodHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	15	other	$movementHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	16	other	$sleepManager is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	17	other	$hungerHandler is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	18	other	$dialogue is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	19	other	$detRadius is typed from the scenes that use this script, and no scene does.
+Scripts/impo/recodedBehavior.pet	20	other	$statWatcher is typed from the scenes that use this script, and no scene does.
+Scripts/impo/settings.pet	46	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	64	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	65	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	65	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	68	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	69	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	69	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	72	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	73	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	73	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	76	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	76	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	77	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	77	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/impo/settings.pet	101	variant	<name> requires T, found Variant.
+Scripts/impo/settings.pet	127	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/impo/settings.pet	132	missing-member	T has no property <name>.
+Scripts/impo/settings.pet	135	cascade	This call returns void and has no value.
+Scripts/impo/skinSpawner.pet	42	missing-member	T has no method <name>.
+Scripts/impo/sleep_manager.pet	10	slot-unchecked	<name> needs a type or an initial value.
+Scripts/impo/sleep_manager.pet	14	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/sleep_manager.pet	18	variant	A condition must be T, found Variant.
+Scripts/impo/sleep_manager.pet	25	missing-member	T has no property <name>.
+Scripts/impo/smooth_getup.pet	6	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/impo/smooth_getup.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/smooth_getup.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/impo/smooth_getup.pet	30	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	33	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	34	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	38	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	41	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	42	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	42	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	48	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	48	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	60	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	82	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	83	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	84	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	86	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	90	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	94	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/smooth_getup.pet	97	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/stat_watcher.pet	28	missing-member	T has no method <name>.
+Scripts/impo/stat_watcher.pet	29	missing-member	T has no property <name>.
+Scripts/impo/talk_icon.pet	4	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	5	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	6	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	7	missing-resource	There is no resource at <path>.
+Scripts/impo/talk_icon.pet	19	cascade	This call returns void and has no value.
+Scripts/impo/talk_icon.pet	36	variant	<name> is T, which takes no Variant.
+Scripts/impo/talk_icon.pet	44	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/impo/talk_icon.pet	45	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/impo/yap_handler.pet	65	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	71	variant	<name> requires T, found Variant.
+Scripts/impo/yap_handler.pet	82	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	82	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	82	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	82	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	86	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	87	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	90	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	110	slot-unchecked	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	112	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	112	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	120	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	121	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	123	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	124	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	124	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	125	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	137	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	147	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	148	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	149	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	149	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	151	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	154	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	156	variant	<name> requires T, found Variant.
+Scripts/impo/yap_handler.pet	157	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	167	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	170	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	181	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	181	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	183	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	194	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	198	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	200	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	201	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	201	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	202	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	202	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	204	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	218	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	219	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	222	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	226	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	227	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	231	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	233	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	235	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	237	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	242	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	259	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	260	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	260	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	261	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	262	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	268	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	268	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	274	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	280	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	289	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	291	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	294	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	298	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	298	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	301	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	328	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	335	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	343	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	355	missing-member	T has no method <name>.
+Scripts/impo/yap_handler.pet	372	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	372	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	382	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	383	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	384	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	385	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	386	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	389	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	390	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	393	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	394	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	395	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	399	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	399	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/impo/yap_handler.pet	401	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	420	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	421	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	422	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	429	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	429	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	430	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	430	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	432	slot-no-inflow	Parameter <name> needs a type.
+Scripts/impo/yap_handler.pet	433	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	436	missing-member	T has no property <name>.
+Scripts/impo/yap_handler.pet	437	missing-member	T has no property <name>.
+Scripts/nimpo/clickArea.pet	24	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	29	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	47	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	52	other	T <name> is not declared in the current scope.
+Scripts/nimpo/clickArea.pet	70	other	T <name> is not declared in the current scope.
+Scripts/nimpo/item_spawner.pet	58	missing-member	T has no method <name>.
+Scripts/nimpo/item_spawner.pet	73	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	76	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	77	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	79	missing-member	T has no property <name>.
+Scripts/nimpo/item_spawner.pet	87	other	T <name> is not declared in the current scope.
+Scripts/nimpo/item_spawner.pet	90	missing-member	T has no method <name>.
+Scripts/nimpo/items/sawbody.pet	9	missing-member	T has no property <name>.
+Scripts/nimpo/items/staticOBJ.pet	28	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	115	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	126	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	144	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	161	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	167	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	245	other	T <name> is not declared in the current scope.
+Scripts/nimpo/items/staticOBJ.pet	246	other	T <name> is not declared in the current scope.
+Scripts/nimpo/popUpTemplate.pet	9	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popUpTemplate.pet	31	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popUpTemplate.pet	37	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popUpTemplate.pet	42	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popupMenu.pet	9	other	$T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popupMenu.pet	29	other	$T/T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popupMenu.pet	30	other	$T/T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/popupMenu.pet	31	other	$T/T is typed from the scenes that use this script, and no scene does.
+Scripts/nimpo/skinmapper.pet	40	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/nimpo/skinmapper.pet	41	cascade	This call returns void and has no value.
+Scripts/nimpo/skinmapper.pet	41	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/nimpo/skinmapper.pet	45	other	Cannot pass a value of type T as T.
+Scripts/nimpo/skinmapper.pet	51	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	56	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	58	rule	The values have types T, which have no common type; declare the type.
+Scripts/nimpo/skinmapper.pet	66	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	68	rule	The values have types T, which have no common type; declare the type.
+Scripts/nimpo/skinmapper.pet	71	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/nimpo/skinmapper.pet	73	rule	The values have types T, which have no common type; declare the type.
+Scripts/nimpo/windowHandler.pet	37	signature	T(T) passes # argument(s), but func() takes #.
+Scripts/preload/LocalizationManager.pet	16	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/LocalizationManager.pet	21	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/LocalizationManager.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	43	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/OLDSlS.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	91	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	92	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	93	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	190	variant	A condition must be T, found Variant.
+Scripts/preload/OLDSlS.pet	191	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/OLDSlS.pet	191	other	T.pet has no property <name>.
+Scripts/preload/OLDSlS.pet	204	variant	A condition must be T, found Variant.
+Scripts/preload/OLDSlS.pet	211	variant	<name> requires T, found Variant.
+Scripts/preload/SaveLoadSys.pet	40	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	41	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	44	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	46	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	54	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	55	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	61	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	62	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	81	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	86	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	86	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	99	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	109	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	111	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	120	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	120	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	121	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	123	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	125	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	132	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	134	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	135	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/SaveLoadSys.pet	142	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	148	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	215	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/preload/SaveLoadSys.pet	219	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	219	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/preload/SaveLoadSys.pet	223	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/preload/SaveLoadSys.pet	223	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/preload/SaveLoadSys.pet	231	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/SaveLoadSys.pet	234	cascade	This call returns void and has no value.
+Scripts/preload/SaveLoadSys.pet	266	variant	A condition must be T, found Variant.
+Scripts/preload/SaveLoadSys.pet	273	variant	<name> requires T, found Variant.
+Scripts/preload/globalVariable.pet	110	slot-unchecked	Parameter <name> needs a type.
+Scripts/preload/versionNotifier.pet	29	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/preload/versionNotifier.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/preload/versionNotifier.pet	41	variant	A condition must be T, found Variant.
+Scripts/ui/terminal/itemsView.pet	55	missing-member	T has no method <name>.
+Scripts/ui/terminal/itemsView.pet	77	missing-member	T has no property <name>.
+Scripts/ui/terminal/itemsView.pet	82	missing-member	T has no method <name>.
+Scripts/ui/terminal/itemsView.pet	91	missing-member	T has no property <name>.
+Scripts/ui/terminal/skinsView.pet	22	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/ui/terminal/skinsView.pet	54	missing-member	T has no method <name>.
+Scripts/ui/terminal/skinsView.pet	119	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/ui/terminal/skinsView.pet	162	cascade	This call returns void and has no value.
+Scripts/ui/terminal/terminalMain.pet	23	variant	<name> requires T operands, found T and Variant. T it explicitly, for example not x.is_empty().
+Scripts/ui/terminal/terminalMain.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/ui/terminal/terminalMain.pet	26	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/ui/terminal/terminalMain.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/ui/terminal/terminalMain.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/ui/terminal/terminalMain.pet	35	cascade	<decl> has errors (<path>).
+Scripts/ui/terminal/terminalMain.pet	50	missing-member	T has no method <name>.
+Scripts/ui/terminal/terminalMain.pet	52	missing-member	T has no method <name>.
+Scripts/ui/windowController.pet	52	slot-unchecked	Parameter <name> needs a type.
+Scripts/ui/windowController.pet	72	other	T <name> is not declared in the current scope.
+Scripts/ui/windowController.pet	96	other	T <name> is not declared in the current scope.
+Scripts/ui/windowController.pet	131	other	T <name> is not declared in the current scope.
+Scripts/ui/windowController.pet	158	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/ui/windowController.pet	159	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/useVulkan is connected to <f>(), which this class does not declare.
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/expieFontSize is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found settings.pet.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/impo/dragEXj_OLD.pet	18	other	<path>: drag2 has no value for <name>, which must be assigned and is not exported. T it @late if later code assigns it.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of mood is connected to <f>(), which this class does not declare.
+Scripts/impo/dialogueManager.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/impo/dragEXj_OLD.pet	18	other	<path>: drag2 has no value for <name>, which must be assigned and is not exported. T it @late if later code assigns it.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/expiePhy.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of dialogue is connected to <f>(), which this class does not declare.
+Scripts/impo/moodSys.pet	1	other	<path>: the signal <name> of other is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T is connected to <f>(), which this class does not declare.
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/useVulkan is connected to <f>(), which this class does not declare.
+Scripts/impo/settings.pet	1	other	<path>: the signal <name> of T/T/T/T/T/expieFontSize is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/nimpo/windowHandler.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found settings.pet.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/menu is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/pet is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/tempFeed is connected to <f>(), which this class does not declare.
+Scripts/ui/popUpMain.pet	2	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+Scripts/ui/terminal/terminalMain.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+Scripts/ui/terminal/terminalMain.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.

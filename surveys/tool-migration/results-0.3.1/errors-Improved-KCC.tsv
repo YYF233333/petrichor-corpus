@@ -1,0 +1,4 @@
+file	line	cause	template
+entities/trigger/checkpoint/checkpoint.pet	11	stays-gdscript	T (<path>) cannot be read.
+gui/main_menu/pages/level_select.pet	14	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+gui/main_menu/pages/options.pet	59	stays-gdscript	T is a class of another language, which has no interfaces.

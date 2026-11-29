@@ -1,0 +1,16 @@
+file	line	cause	template
+components/border_bounce_component.pet	31	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+components/border_bounce_component.pet	33	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+components/hitbox_component.pet	13	downcast	T(T) passes T as argument #, which func(T) does not take.
+components/hurt_component.pet	15	rule	Cannot assign a value of type T as T.
+components/hurtbox_component.pet	17	missing-member	T has no property <name>.
+components/position_clamp_component.pet	18	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+components/shake_component.pet	24	rule	Cannot assign a value of type T as T.
+components/shake_component.pet	30	other	<name> is T, which takes no T.
+enemies/enemy.pet	29	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+enemies/enemy_generator.pet	33	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+enemies/pink_enemy.pet	18	missing-member	T has no method <name>.
+menus/game_over.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+projectiles/laser.pet	12	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+projectiles/pink_enemy_projectile.pet	9	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+world.pet	14	setter-await	await requires an async function and cannot appear in an initializer.

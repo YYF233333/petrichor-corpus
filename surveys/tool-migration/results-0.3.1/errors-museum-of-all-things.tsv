@@ -1,0 +1,619 @@
+file	line	cause	template
+scenes/AmbienceController.pet	6	missing-resource	There is no resource at <path> T/T ambience #.ogg.
+scenes/AmbienceController.pet	7	missing-resource	There is no resource at <path> T/T ambience #.ogg.
+scenes/AmbienceController.pet	8	missing-resource	There is no resource at <path> T/T ambience #.ogg.
+scenes/AmbienceController.pet	9	missing-resource	There is no resource at <path> T/T ambience #.ogg.
+scenes/AmbienceController.pet	15	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	16	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	17	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	18	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	19	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	20	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	21	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	22	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	23	missing-resource	There is no resource at <path> #.ogg.
+scenes/AmbienceController.pet	29	missing-resource	There is no resource at <path> T/T T #.ogg.
+scenes/AmbienceController.pet	30	missing-resource	There is no resource at <path> T/T T #.ogg.
+scenes/AmbienceController.pet	31	missing-resource	There is no resource at <path> T/T #.ogg.
+scenes/AmbienceController.pet	32	missing-resource	There is no resource at <path> T/T T.ogg.
+scenes/AmbienceController.pet	33	missing-resource	There is no resource at <path> T/T T pen drop #.ogg.
+scenes/AmbienceController.pet	34	missing-resource	There is no resource at <path> T/T T #.ogg.
+scenes/AmbienceController.pet	35	missing-resource	There is no resource at <path> T/T T #.ogg.
+scenes/AmbienceController.pet	36	missing-resource	There is no resource at <path> T/T T #.ogg.
+scenes/AmbienceController.pet	37	missing-resource	There is no resource at <path> T/T T #.ogg.
+scenes/AmbienceController.pet	77	slot-unchecked	Parameter <name> needs a type.
+scenes/CacheCleaner.pet	9	cascade	This call returns void and has no value.
+scenes/FootstepPlayer.pet	13	missing-resource	There is no resource at <path> T # reverb.ogg.
+scenes/FootstepPlayer.pet	14	missing-resource	There is no resource at <path> T # reverb.ogg.
+scenes/FootstepPlayer.pet	17	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	18	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	19	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	20	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	21	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	22	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	23	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	24	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	25	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	26	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	27	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	30	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	31	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	32	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	33	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	34	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	35	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	36	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	37	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	38	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	39	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	42	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	43	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	44	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	45	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	46	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	47	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	48	missing-resource	There is no resource at <path> T #.ogg.
+scenes/FootstepPlayer.pet	51	missing-resource	There is no resource at <path> T/T #.ogg.
+scenes/FootstepPlayer.pet	52	missing-resource	There is no resource at <path> T/T #.ogg.
+scenes/FootstepPlayer.pet	53	missing-resource	There is no resource at <path> T/T #.ogg.
+scenes/FootstepPlayer.pet	58	missing-resource	There is no resource at <path> T T #.ogg.
+scenes/FootstepPlayer.pet	110	slot-unchecked	Parameter <name> needs a type.
+scenes/FootstepPlayer.pet	115	missing-member	Object has no method <name>.
+scenes/FootstepPlayer.pet	117	missing-member	Object has no method <name>.
+scenes/FootstepPlayer.pet	129	slot-unchecked	<name> needs a type or an initial value.
+scenes/Hall.pet	18	other	An @onready member needs an initializer.
+scenes/Hall.pet	52	slot-unchecked	<name> needs a type or an initial value.
+scenes/Hall.pet	60	slot-unchecked	Parameter <name> needs a type.
+scenes/Hall.pet	60	slot-no-inflow	Parameter <name> needs a type.
+scenes/Hall.pet	71	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	72	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	75	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	84	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	85	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	88	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	89	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	91	cascade	<decl> has errors (<path>).
+scenes/Hall.pet	106	missing-member	T has no method <name>.
+scenes/Hall.pet	107	missing-member	T has no method <name>.
+scenes/Hall.pet	108	missing-member	T has no method <name>.
+scenes/Hall.pet	109	missing-member	T has no method <name>.
+scenes/Hall.pet	110	missing-member	T has no method <name>.
+scenes/Hall.pet	111	missing-member	T has no method <name>.
+scenes/Hall.pet	114	missing-member	T has no method <name>.
+scenes/Hall.pet	115	missing-member	T has no method <name>.
+scenes/Hall.pet	116	missing-member	T has no method <name>.
+scenes/Hall.pet	117	missing-member	T has no method <name>.
+scenes/Hall.pet	120	missing-member	T has no method <name>.
+scenes/Hall.pet	121	missing-member	T has no method <name>.
+scenes/Hall.pet	122	missing-member	T has no method <name>.
+scenes/Hall.pet	123	missing-member	T has no method <name>.
+scenes/Hall.pet	134	missing-member	T has no method <name>.
+scenes/Hall.pet	135	missing-member	T has no method <name>.
+scenes/Hall.pet	136	missing-member	T has no method <name>.
+scenes/Hall.pet	140	missing-member	T has no method <name>.
+scenes/Hall.pet	141	missing-member	T has no method <name>.
+scenes/Hall.pet	142	missing-member	T has no method <name>.
+scenes/Hall.pet	143	missing-member	T has no method <name>.
+scenes/Hall.pet	146	missing-member	T has no method <name>.
+scenes/Hall.pet	147	missing-member	T has no method <name>.
+scenes/Hall.pet	148	missing-member	T has no method <name>.
+scenes/Hall.pet	158	missing-member	T has no method <name>.
+scenes/Hall.pet	164	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/Hall.pet	164	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/Hall.pet	198	slot-unchecked	Parameter <name> needs a type.
+scenes/Hall.pet	198	slot-unchecked	Parameter <name> needs a type.
+scenes/Hall.pet	201	cascade	<decl> has errors (<path>).
+scenes/HallDirectionDetector.pet	6	cascade	This call returns void and has no value.
+scenes/HallDirectionDetector.pet	34	missing-member	T has no property <name>.
+scenes/HallDirectionDetector.pet	35	missing-member	T has no property <name>.
+scenes/Lobby.pet	5	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/Lobby.pet	6	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/Lobby.pet	30	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/Lobby.pet	39	cascade	This call returns void and has no value.
+scenes/Main.pet	29	cascade	This call returns void and has no value.
+scenes/Main.pet	42	cascade	This call returns void and has no value.
+scenes/Main.pet	48	missing-member	T has no property <name>.
+scenes/Main.pet	49	missing-member	T has no property <name>.
+scenes/Main.pet	50	missing-member	T has no property <name>.
+scenes/Main.pet	51	missing-member	T has no property <name>.
+scenes/Main.pet	53	missing-member	T has no method <name>.
+scenes/Main.pet	65	cascade	This call returns void and has no value.
+scenes/Main.pet	67	missing-member	T has no property <name>.
+scenes/Main.pet	69	cascade	This call returns void and has no value.
+scenes/Main.pet	71	missing-member	T has no method <name>.
+scenes/Main.pet	73	missing-member	T has no property <name>.
+scenes/Main.pet	75	missing-member	T has no method <name>.
+scenes/Main.pet	76	missing-member	T has no property <name>.
+scenes/Main.pet	77	missing-member	T has no property <name>.
+scenes/Main.pet	78	missing-member	T has no property <name>.
+scenes/Main.pet	79	missing-member	T has no property <name>.
+scenes/Main.pet	88	cascade	This call returns void and has no value.
+scenes/Main.pet	91	missing-member	T has no method <name>.
+scenes/Main.pet	106	missing-member	T has no property <name>.
+scenes/Main.pet	107	missing-member	T has no property <name>.
+scenes/Main.pet	108	missing-member	T has no property <name>.
+scenes/Main.pet	114	missing-member	T has no method <name>.
+scenes/Main.pet	124	missing-member	T has no method <name>.
+scenes/Main.pet	168	cascade	This call returns void and has no value.
+scenes/Main.pet	169	missing-member	T has no property <name>.
+scenes/Main.pet	171	missing-member	T has no property <name>.
+scenes/Main.pet	178	other	A condition must be T, found (func())?.
+scenes/Main.pet	200	cascade	This call returns void and has no value.
+scenes/Main.pet	203	cascade	This call returns void and has no value.
+scenes/Main.pet	205	cascade	This call returns void and has no value.
+scenes/Main.pet	213	slot-no-inflow	Parameter <name> needs a type.
+scenes/Main.pet	238	slot-no-inflow	Parameter <name> needs a type.
+scenes/Museum.pet	15	cascade	This call returns void and has no value.
+scenes/Museum.pet	54	signature	T() passes # argument(s), but func(Variant) takes #.
+scenes/Museum.pet	90	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	131	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/Museum.pet	133	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/Museum.pet	158	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	158	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	175	undeclared	T <name> is not declared in the current scope.
+scenes/Museum.pet	181	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/Museum.pet	184	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/Museum.pet	186	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	186	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	195	missing-member	T has no property <name>.
+scenes/Museum.pet	195	missing-member	T has no property <name>.
+scenes/Museum.pet	199	missing-member	T has no property <name>.
+scenes/Museum.pet	201	missing-member	T has no property <name>.
+scenes/Museum.pet	203	missing-member	T has no property <name>.
+scenes/Museum.pet	205	missing-member	T has no method <name>.
+scenes/Museum.pet	225	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	235	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	236	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	254	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	255	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	291	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/Museum.pet	291	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/Museum.pet	292	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/Museum.pet	303	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	305	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	305	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	324	slot-no-inflow	Parameter <name> needs a type.
+scenes/Museum.pet	331	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	331	slot-no-inflow	Parameter <name> needs a type.
+scenes/Museum.pet	331	slot-no-inflow	Parameter <name> needs a type.
+scenes/Museum.pet	331	slot-no-inflow	Parameter <name> needs a type.
+scenes/Museum.pet	332	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	341	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/Museum.pet	342	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/Museum.pet	349	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	356	cascade	This call returns void and has no value.
+scenes/Museum.pet	361	slot-unchecked	<name> needs a type or an initial value.
+scenes/Museum.pet	369	slot-unchecked	<name> needs a type or an initial value.
+scenes/Museum.pet	371	cascade	This call returns void and has no value.
+scenes/Museum.pet	400	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	405	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/Museum.pet	406	variant	The keys of T are T, not Variant.
+scenes/Museum.pet	407	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/Museum.pet	407	missing-member	T has no property <name>.
+scenes/Museum.pet	409	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/Museum.pet	409	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	411	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/Museum.pet	415	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/Museum.pet	435	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	435	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	437	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	439	slot-no-inflow	Parameter <name> needs a type.
+scenes/Museum.pet	439	slot-no-inflow	Parameter <name> needs a type.
+scenes/Museum.pet	443	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	448	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	452	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	454	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	458	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	459	cascade	This call returns void and has no value.
+scenes/Museum.pet	469	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	469	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	471	cascade	<decl> has errors (<path>).
+scenes/Museum.pet	481	slot-unchecked	Parameter <name> needs a type.
+scenes/Museum.pet	494	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/Museum.pet	510	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/Museum.pet	512	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/Museum.pet	514	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/MusicController.pet	4	missing-resource	There is no resource at <path> T # - T on the T.ogg.
+scenes/MusicController.pet	5	missing-resource	There is no resource at <path> T # - T on the way.ogg.
+scenes/MusicController.pet	6	missing-resource	There is no resource at <path> T # - T is T T T T.ogg.
+scenes/MusicController.pet	7	missing-resource	There is no resource at <path> T # - T T T.ogg.
+scenes/MusicController.pet	8	missing-resource	There is no resource at <path> T # - T for a ride.ogg.
+scenes/MusicController.pet	9	missing-resource	There is no resource at <path> T # - T T T.ogg.
+scenes/MusicController.pet	10	missing-resource	There is no resource at <path> T # - T T T.ogg.
+scenes/MusicController.pet	11	missing-resource	There is no resource at <path> T # - T T T.ogg.
+scenes/Player.pet	73	missing-member	T has no property <name>.
+scenes/Player.pet	74	missing-member	T has no property <name>.
+scenes/Speaker.pet	12	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	14	other	An @onready member needs an initializer.
+scenes/TiledExhibitGenerator.pet	15	other	An @onready member needs an initializer.
+scenes/TiledExhibitGenerator.pet	15	slot-unchecked	<name> needs a type or an initial value.
+scenes/TiledExhibitGenerator.pet	16	other	An @onready member needs an initializer.
+scenes/TiledExhibitGenerator.pet	18	slot-unchecked	<name> needs a type or an initial value.
+scenes/TiledExhibitGenerator.pet	38	slot-unchecked	<name> needs a type or an initial value.
+scenes/TiledExhibitGenerator.pet	39	slot-unchecked	<name> needs a type or an initial value.
+scenes/TiledExhibitGenerator.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	74	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	74	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	75	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/TiledExhibitGenerator.pet	77	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	77	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	78	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/TiledExhibitGenerator.pet	110	rule	The elements have types T, which have no common type; declare the type.
+scenes/TiledExhibitGenerator.pet	111	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	113	variant	<name> requires T operands, found T and Variant.
+scenes/TiledExhibitGenerator.pet	119	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	132	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	149	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	151	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	179	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	181	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	239	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	240	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	240	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	240	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	240	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	242	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	242	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	242	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	245	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	245	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	247	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	247	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	248	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	251	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	251	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	254	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	255	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	255	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	263	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	263	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	264	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	264	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	265	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	265	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	274	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	274	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	279	missing-member	T has no property <name>.
+scenes/TiledExhibitGenerator.pet	284	cascade	This call returns void and has no value.
+scenes/TiledExhibitGenerator.pet	285	cascade	This call returns void and has no value.
+scenes/TiledExhibitGenerator.pet	289	variant	min() takes numbers or vectors, not Variant.
+scenes/TiledExhibitGenerator.pet	293	variant	min() takes numbers or vectors, not Variant.
+scenes/TiledExhibitGenerator.pet	300	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	302	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	311	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	311	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	314	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	317	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	317	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	318	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	318	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	320	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	320	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	321	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	321	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	328	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	328	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	329	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	329	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	330	slot-unchecked	<name> needs a type or an initial value.
+scenes/TiledExhibitGenerator.pet	337	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	337	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	339	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	339	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	346	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	346	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	348	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	348	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	356	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	356	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	356	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	359	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	373	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/TiledExhibitGenerator.pet	379	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	393	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	394	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	395	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	396	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	402	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/TiledExhibitGenerator.pet	410	slot-no-inflow	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	415	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	419	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	441	slot-unchecked	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	447	slot-unchecked	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	447	slot-unchecked	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	447	slot-unchecked	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	457	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	463	cascade	<decl> has errors (<path>).
+scenes/TiledExhibitGenerator.pet	474	slot-unchecked	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	474	slot-unchecked	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	474	slot-unchecked	Parameter <name> needs a type.
+scenes/TiledExhibitGenerator.pet	477	cascade	<decl> has errors (<path>).
+scenes/XRRoot.pet	49	cascade	This call returns void and has no value.
+scenes/XRRoot.pet	75	missing-member	T has no method <name>.
+scenes/XRRoot.pet	78	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+scenes/XRRoot.pet	88	missing-member	T has no property <name>.
+scenes/XRRoot.pet	94	cascade	This call returns void and has no value.
+scenes/XRRoot.pet	96	missing-member	Object has no method <name>.
+scenes/XRRoot.pet	102	missing-member	T has no property <name>.
+scenes/XRRoot.pet	111	slot-unchecked	Parameter <name> needs a type.
+scenes/XRRoot.pet	114	missing-member	T has no property <name>.
+scenes/XRRoot.pet	115	missing-member	T has no property <name>.
+scenes/XRRoot.pet	117	missing-member	T has no property <name>.
+scenes/XRRoot.pet	118	missing-member	T has no property <name>.
+scenes/XRRoot.pet	121	missing-member	T has no property <name>.
+scenes/XRRoot.pet	124	missing-member	T has no property <name>.
+scenes/XRRoot.pet	126	slot-unchecked	Parameter <name> needs a type.
+scenes/XRRoot.pet	127	missing-member	T has no property <name>.
+scenes/XRRoot.pet	127	dictionary-member	T has no member <name>.
+scenes/XRRoot.pet	127	dictionary-member	T has no member <name>.
+scenes/XRRoot.pet	131	missing-member	T has no property <name>.
+scenes/XRRoot.pet	131	missing-member	T has no property <name>.
+scenes/XRRoot.pet	245	missing-member	T has no property <name>.
+scenes/XRRoot.pet	295	missing-member	T has no property <name>.
+scenes/items/FogWall.pet	23	missing-member	T has no property <name>.
+scenes/items/HallDoor.pet	27	variant	<name> is T, which takes no Variant.
+scenes/items/HallDoor.pet	42	slot-no-inflow	Parameter <name> needs a type.
+scenes/items/ImageItem.pet	9	slot-unchecked	<name> needs a type or an initial value.
+scenes/items/ImageItem.pet	50	missing-member	T has no method <name>.
+scenes/items/ImageItem.pet	53	cascade	<decl> has errors (<path>).
+scenes/items/ImageItem.pet	65	missing-member	T has no property <name>.
+scenes/items/ImageItem.pet	72	slot-unchecked	Parameter <name> needs a type.
+scenes/items/ImageItem.pet	74	cascade	This call returns void and has no value.
+scenes/items/ImageItem.pet	80	slot-unchecked	Parameter <name> needs a type.
+scenes/items/ImageItem.pet	85	cascade	<decl> has errors (<path>).
+scenes/items/ImageItem.pet	90	cascade	<decl> has errors (<path>).
+scenes/items/ImageItem.pet	91	signature	T(T) passes # argument(s), but func(T, Variant) takes #.
+scenes/items/ImageItem.pet	107	slot-no-inflow	Parameter <name> needs a type.
+scenes/items/ImageItem.pet	112	cascade	This call returns void and has no value.
+scenes/items/RichTextItem.pet	11	cascade	<decl> has errors (<path>).
+scenes/items/RichTextItem.pet	15	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scenes/items/RichTextItem.pet	20	slot-no-inflow	Parameter <name> needs a type.
+scenes/items/RichTextItem.pet	30	cascade	<decl> has errors (<path>).
+scenes/items/Terminal.pet	11	cascade	This call returns void and has no value.
+scenes/items/TextItem.pet	15	cascade	<decl> has errors (<path>).
+scenes/items/WallItem.pet	13	other	An @onready member needs an initializer.
+scenes/items/WallItem.pet	32	missing-member	T has no property <name>.
+scenes/items/WallItem.pet	77	missing-member	T has no method <name>.
+scenes/items/WallItem.pet	86	slot-unchecked	Parameter <name> needs a type.
+scenes/items/WallItem.pet	98	missing-member	T has no property <name>.
+scenes/items/WallItem.pet	99	missing-member	T has no method <name>.
+scenes/items/WallItem.pet	103	missing-member	T has no method <name>.
+scenes/items/WallItem.pet	108	missing-member	T has no method <name>.
+scenes/menu/ActionPanel.pet	71	slot-no-inflow	Parameter <name> needs a type.
+scenes/menu/ActionPanel.pet	71	slot-no-inflow	Parameter <name> needs a type.
+scenes/menu/ActionPanel.pet	96	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	98	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	100	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	102	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	105	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	107	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	109	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	111	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	114	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/ActionPanel.pet	116	other	The pattern is T, but the value matched is T; a value pattern must have its type.
+scenes/menu/AudioSettings.pet	22	cascade	This call returns void and has no value.
+scenes/menu/ControlSettings.pet	27	cascade	This call returns void and has no value.
+scenes/menu/ControlSettings.pet	51	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	52	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	53	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	54	missing-member	T has no method <name>.
+scenes/menu/ControlSettings.pet	59	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	60	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	61	missing-member	T has no method <name>.
+scenes/menu/ControlSettings.pet	69	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	70	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	70	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	71	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	71	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	72	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	73	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	75	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	76	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	77	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	78	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	78	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	80	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	94	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menu/ControlSettings.pet	97	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menu/ControlSettings.pet	100	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/menu/ControlSettings.pet	104	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/menu/ControlSettings.pet	114	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	115	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	116	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	119	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	123	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	126	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	127	missing-member	T has no property <name>.
+scenes/menu/ControlSettings.pet	130	missing-member	T has no method <name>.
+scenes/menu/ControlSettings.pet	132	missing-member	T has no method <name>.
+scenes/menu/ControlSettings.pet	133	missing-member	T has no method <name>.
+scenes/menu/DataSettings.pet	14	cascade	This call returns void and has no value.
+scenes/menu/DataSettings.pet	43	slot-unchecked	Parameter <name> needs a type.
+scenes/menu/GraphicsSettings.pet	5	cascade	This call returns void and has no value.
+scenes/menu/GraphicsSettings.pet	14	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	15	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	16	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	17	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	19	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	22	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	35	cascade	This call returns void and has no value.
+scenes/menu/GraphicsSettings.pet	38	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	39	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	40	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	41	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	42	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	43	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	44	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	45	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	46	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	47	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	48	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	49	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	50	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	51	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	54	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	67	cascade	This call returns void and has no value.
+scenes/menu/GraphicsSettings.pet	68	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	71	cascade	This call returns void and has no value.
+scenes/menu/GraphicsSettings.pet	74	cascade	This call returns void and has no value.
+scenes/menu/GraphicsSettings.pet	77	cascade	This call returns void and has no value.
+scenes/menu/GraphicsSettings.pet	78	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	82	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	91	cascade	This call returns void and has no value.
+scenes/menu/GraphicsSettings.pet	95	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	98	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	102	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	106	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	112	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	113	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	115	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	116	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	118	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	121	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	122	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	125	missing-member	T has no property <name>.
+scenes/menu/GraphicsSettings.pet	131	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	133	missing-member	T has no method <name>.
+scenes/menu/GraphicsSettings.pet	142	missing-member	T has no property <name>.
+scenes/menu/PauseMenu.pet	9	cascade	This call returns void and has no value.
+scenes/menu/PauseMenu.pet	13	missing-member	T has no method <name>.
+scenes/menu/PauseMenu.pet	16	signature	T() passes # argument(s), but func(T) takes #.
+scenes/menu/PauseMenu.pet	34	missing-member	T has no property <name>.
+scenes/menu/PauseMenu.pet	35	missing-member	T has no property <name>.
+scenes/menu/ScrollContainer.pet	10	cascade	This call returns void and has no value.
+scenes/menu/ScrollContainer.pet	23	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+scenes/menu/Settings.pet	5	cascade	This call returns void and has no value.
+scenes/menu/Settings.pet	33	missing-member	T has no property <name>.
+scenes/menu/Settings.pet	35	missing-member	T has no property <name>.
+scenes/menu/TerminalMenu.pet	26	missing-member	T has no property <name>.
+scenes/menu/TerminalMenu.pet	27	missing-member	T has no property <name>.
+scenes/menu/TerminalMenu.pet	49	slot-unchecked	Parameter <name> needs a type.
+scenes/menu/XrControlsMenu.pet	15	cascade	This call returns void and has no value.
+scenes/menu/XrControlsMenu.pet	27	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	34	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	36	variant	A condition must be T, found Variant.
+scenes/menu/XrControlsMenu.pet	43	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	44	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	45	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	46	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	57	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	62	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	63	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	64	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	68	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	69	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	70	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	73	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	78	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	79	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	83	missing-member	T has no property <name>.
+scenes/menu/XrControlsMenu.pet	84	missing-member	T has no property <name>.
+scenes/util/CacheControl.pet	34	cascade	This call returns void and has no value.
+scenes/util/CacheControl.pet	47	cascade	This call returns void and has no value.
+scenes/util/CacheControl.pet	65	cascade	<decl> has errors (<path>).
+scenes/util/CacheControl.pet	95	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/CacheControl.pet	111	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/CacheControl.pet	142	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/util/CacheControl.pet	144	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/util/CacheControl.pet	145	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/util/DataManager.pet	82	other	T <name>, found <name>.
+scenes/util/DataManager.pet	84	other	T an expression, found <name>.
+scenes/util/ExhibitFetcher.pet	259	other	T <name>, found <name>.
+scenes/util/ExhibitFetcher.pet	261	other	T an expression, found <name>.
+scenes/util/GlobalMenuEvents.pet	36	signature	Function <name> takes # argument(s), # given.
+scenes/util/GraphicsManager.pet	33	cascade	This call returns void and has no value.
+scenes/util/GraphicsManager.pet	94	missing-member	T has no property <name>.
+scenes/util/GraphicsManager.pet	103	missing-member	T has no property <name>.
+scenes/util/GraphicsManager.pet	109	missing-member	T has no property <name>.
+scenes/util/GraphicsManager.pet	109	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+scenes/util/GraphicsManager.pet	111	slot-unchecked	Parameter <name> needs a type.
+scenes/util/GraphicsManager.pet	112	missing-member	T has no property <name>.
+scenes/util/GraphicsManager.pet	115	cascade	This call returns void and has no value.
+scenes/util/GraphicsManager.pet	135	missing-member	T has no property <name>.
+scenes/util/GraphicsManager.pet	177	missing-member	T has no property <name>.
+scenes/util/GraphicsManager.pet	198	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/util/GraphicsManager.pet	202	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/util/GraphicsManager.pet	211	slot-unchecked	Parameter <name> needs a type.
+scenes/util/GridWrapper.pet	3	other	An @onready member needs an initializer.
+scenes/util/GridWrapper.pet	28	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/util/GridWrapper.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/util/GridWrapper.pet	36	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/GridWrapper.pet	38	cascade	This call returns void and has no value.
+scenes/util/GridWrapper.pet	53	cascade	This call returns void and has no value.
+scenes/util/GridWrapper.pet	58	slot-unchecked	Parameter <name> needs a type.
+scenes/util/GridWrapper.pet	58	slot-unchecked	Parameter <name> needs a type.
+scenes/util/GridWrapper.pet	59	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+scenes/util/ItemProcessor.pet	76	cascade	This call returns void and has no value.
+scenes/util/ItemProcessor.pet	94	slot-unchecked	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	106	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	107	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+scenes/util/ItemProcessor.pet	113	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	129	cascade	This call returns void and has no value.
+scenes/util/ItemProcessor.pet	135	cascade	This call returns void and has no value.
+scenes/util/ItemProcessor.pet	138	cascade	This call returns void and has no value.
+scenes/util/ItemProcessor.pet	164	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	242	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	242	slot-unchecked	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	242	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	245	cascade	<decl> has errors (<path>).
+scenes/util/ItemProcessor.pet	269	cascade	<decl> has errors (<path>).
+scenes/util/ItemProcessor.pet	271	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	271	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/ItemProcessor.pet	273	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scenes/util/ItemProcessor.pet	274	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scenes/util/ItemProcessor.pet	276	cascade	<decl> has errors (<path>).
+scenes/util/ItemProcessor.pet	350	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/util/LanguageManager.pet	12	cascade	This call returns void and has no value.
+scenes/util/MipmapThread.pet	29	cascade	This call returns void and has no value.
+scenes/util/MipmapThread.pet	59	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scenes/util/MipmapThread.pet	66	cascade	<decl> has errors (<path>).
+scenes/util/MipmapThread.pet	68	rule	The values have types T, which have no common type; declare the type.
+scenes/util/MipmapThread.pet	75	cascade	<decl> has errors (<path>).
+scenes/util/MipmapThread.pet	77	rule	The values have types T, which have no common type; declare the type.
+scenes/util/MipmapThread.pet	85	cascade	<decl> has errors (<path>).
+scenes/util/MipmapThread.pet	87	rule	The values have types T, which have no common type; declare the type.
+scenes/util/MipmapThread.pet	92	cascade	<decl> has errors (<path>).
+scenes/util/RequestSync.pet	84	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scenes/util/SettingsManager.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/util/SettingsManager.pet	24	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/ThreadSafeWorkQueue.pet	48	slot-unchecked	Parameter <name> needs a type.
+scenes/util/ThreadSafeWorkQueue.pet	52	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/ThreadSafeWorkQueue.pet	53	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/ThreadSafeWorkQueue.pet	54	rule	An empty array needs a declared type, for example var a: T = [].
+scenes/util/ThreadSafeWorkQueue.pet	60	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/ThreadSafeWorkQueue.pet	67	cascade	This call returns void and has no value.
+scenes/util/ThreadSafeWorkQueue.pet	69	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/ThreadSafeWorkQueue.pet	74	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/util/ThreadSafeWorkQueue.pet	75	cascade	This call returns void and has no value.
+scenes/util/ThreadSafeWorkQueue.pet	78	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/ThreadSafeWorkQueue.pet	79	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/ThreadSafeWorkQueue.pet	83	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/ThreadSafeWorkQueue.pet	86	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/ThreadSafeWorkQueue.pet	88	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/ThreadSafeWorkQueue.pet	89	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/util/ThreadSafeWorkQueue.pet	90	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/ThreadSafeWorkQueue.pet	91	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/Util.pet	27	missing-member	T has no method <name>.
+scenes/util/Util.pet	35	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/Util.pet	36	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/Util.pet	41	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/util/Util.pet	44	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scenes/util/Util.pet	51	cascade	This call returns void and has no value.
+scenes/util/Util.pet	51	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+scenes/util/Util.pet	79	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/Util.pet	88	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/Util.pet	108	slot-unchecked	Parameter <name> needs a type.
+scenes/util/Util.pet	126	slot-unchecked	Parameter <name> needs a type.
+scenes/util/Util.pet	137	missing-member	T has no method <name>.
+scenes/util/Util.pet	145	cascade	<decl> has errors (<path>).
+scenes/util/Util.pet	152	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/Util.pet	180	slot-unchecked	Parameter <name> needs a type.
+scenes/util/Util.pet	184	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/Util.pet	188	slot-no-inflow	Parameter <name> needs a type.
+scenes/util/Util.pet	188	slot-no-inflow	Parameter <name> needs a type.
+scenes/menu/Settings.pet	1	other	<path>: the signal <name> of T/T/T/T is connected to <f>(), which this class does not declare.
+scenes/menu/XrMenuCanvas.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+scenes/util/UISoundManager.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/util/UISoundManager.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/util/UISoundManager.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

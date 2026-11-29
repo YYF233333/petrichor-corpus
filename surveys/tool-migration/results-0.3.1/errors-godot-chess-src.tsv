@@ -1,0 +1,82 @@
+file	line	cause	template
+Board.pet	106	slot-unchecked	<name> needs a type or an initial value.
+Board.pet	114	other	A T's characters cannot be assigned. T one with s = s.erase(i), or replace it with s = s.erase(i).insert(i, c).
+Board.pet	114	cascade	This call returns void and has no value.
+Board.pet	132	cascade	This call returns void and has no value.
+Board.pet	143	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	143	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	152	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	152	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	153	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Board.pet	154	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Board.pet	160	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	160	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	162	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	163	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Board.pet	164	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	175	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Board.pet	175	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	180	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Board.pet	180	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	181	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Board.pet	234	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	235	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	243	cascade	This call returns void and has no value.
+Board.pet	243	cascade	This call returns void and has no value.
+Board.pet	245	cascade	This call returns void and has no value.
+Board.pet	245	cascade	This call returns void and has no value.
+Board.pet	247	cascade	This call returns void and has no value.
+Board.pet	247	cascade	This call returns void and has no value.
+Board.pet	249	cascade	This call returns void and has no value.
+Board.pet	249	cascade	This call returns void and has no value.
+Board.pet	265	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+Board.pet	265	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	270	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Board.pet	279	cascade	This call returns void and has no value.
+Board.pet	306	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Board.pet	336	missing-member	T has no property <name>.
+Board.pet	371	missing-member	T has no property <name>.
+Board.pet	379	cascade	This call returns void and has no value.
+Board.pet	398	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Board.pet	454	other	Cannot put a value of type T in T.
+Board.pet	460	cascade	This call returns void and has no value.
+Board.pet	465	slot-no-inflow	Parameter <name> needs a type.
+Board.pet	512	slot-unchecked	Parameter <name> needs a type.
+Board.pet	516	slot-unchecked	<name> needs a type: None does not say which T it is.
+Board.pet	522	cascade	This call returns void and has no value.
+Board.pet	527	slot-no-inflow	Parameter <name> needs a type.
+Board.pet	530	cascade	This call returns void and has no value.
+Board.pet	556	missing-member	T has no property <name>.
+Board.pet	570	slot-unchecked	Parameter <name> needs a type.
+Board.pet	589	cascade	This call returns void and has no value.
+Board.pet	637	cascade	This call returns void and has no value.
+Main.pet	30	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Main.pet	31	variant	T(Variant, Variant) passes Variant as argument #, which func(T) does not take.
+Main.pet	43	variant	A condition must be T, found Variant.
+Main.pet	49	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Main.pet	168	cascade	This call returns void and has no value.
+Main.pet	185	slot-no-inflow	Parameter <name> needs a type.
+Main.pet	194	slot-no-inflow	Parameter <name> needs a type.
+Main.pet	200	cascade	<decl> has errors (<path>).
+Main.pet	206	slot-unchecked	<name> needs a type: None does not say which T it is.
+Main.pet	222	cascade	This call returns void and has no value.
+Main.pet	224	cascade	This call returns void and has no value.
+Main.pet	227	cascade	<decl> has errors (<path>).
+Main.pet	252	other	Cannot compare T with T.
+Main.pet	276	slot-no-inflow	Parameter <name> needs a type.
+Main.pet	307	slot-no-inflow	Parameter <name> needs a type.
+Main.pet	307	slot-no-inflow	Parameter <name> needs a type.
+Main.pet	444	slot-unchecked	Parameter <name> needs a type.
+Main.pet	477	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Main.pet	496	slot-unchecked	Parameter <name> needs a type.
+Main.pet	496	slot-unchecked	Parameter <name> needs a type.
+Pieces.pet	13	missing-member	T has no property <name>.
+Pieces.pet	14	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Pieces.pet	22	cascade	This call returns void and has no value.
+Pieces.pet	53	missing-member	T has no property <name>.
+Pieces.pet	54	missing-member	T has no property <name>.
+engine/Engine.pet	8	slot-unchecked	<name> needs a type or an initial value.
+engine/Engine.pet	25	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+engine/Engine.pet	54	other	T operands T for <name>.
+engine/TestChessEngine.pet	5	variant	A condition must be T, found Variant.
+engine/TestChessEngine.pet	7	missing-member	T has no property <name>.

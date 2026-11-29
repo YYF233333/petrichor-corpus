@@ -1,0 +1,150 @@
+file	line	cause	template
+Mockups/TestResourceSavers.pet	29	missing-member	T has no property <name>.
+Mockups/TestResourceSavers.pet	38	missing-member	T has no property <name>.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	5	stays-gdscript	T is a class of another language, which has no interfaces.
+Scripts/Data/Entities/EntityPlayer.pet	28	variant	A condition must be T, found Variant.
+Scripts/Data/Entities/EntityPlayer.pet	29	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Data/Entities/EntityPlayer.pet	40	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	41	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	42	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	43	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	44	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	45	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	46	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	47	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	48	dictionary-member	T has no member <name>.
+Scripts/Data/Entities/EntityPlayer.pet	55	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/Data/Entities/EntityPlayer.pet	64	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Game.pet	16	dictionary-member	T has no member <name>.
+Scripts/Game.pet	18	dictionary-member	T has no member <name>.
+Scripts/Game.pet	26	dictionary-member	T has no member <name>.
+Scripts/GameState.pet	7	dictionary-member	T has no member <name>.
+Scripts/GameState.pet	66	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/GameState.pet	73	cascade	<decl> has errors (<path>).
+Scripts/GameState.pet	89	variant	<name> requires T operands, found Variant and T.
+Scripts/GameState.pet	90	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/GameState.pet	95	missing-member	T has no method <name>.
+Scripts/GameState.pet	105	dictionary-member	T has no member <name>.
+Scripts/Player.pet	9	dictionary-member	T has no member <name>.
+Scripts/Player.pet	33	missing-member	T has no method <name>.
+Scripts/Player.pet	34	missing-member	T has no method <name>.
+Scripts/Player.pet	36	missing-member	T has no property <name>.
+Scripts/Player.pet	37	missing-member	T has no method <name>.
+Scripts/UI/ConrolWithItem.pet	11	other	As the getter of <name>, <f>() takes no argument and returns T.
+Scripts/UI/UICharacterItemSlot.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/UI/UICharacterItemSlot.pet	3	stays-gdscript	T is a class of another language, which has no interfaces.
+Scripts/UI/UICharacterItemSlot.pet	7	missing-resource	There is no resource at <path>.
+Scripts/UI/UICharacterItemSlot.pet	8	missing-resource	There is no resource at <path>.
+Scripts/UI/UICharacterItemSlot.pet	12	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/UI/UICharacterItemSlot.pet	13	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/UI/UICharacterItemSlots.pet	21	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/UI/UICharacterItemSlots.pet	22	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/UI/UICharacterItemSlots.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/UI/UICharacterItemSlots.pet	51	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/UI/UICharacterItemSlots.pet	53	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/UI/UICharacterItemSlots.pet	54	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/UI/UIInventory.pet	62	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/UI/UIInventory.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/UI/UIInventory.pet	107	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/UI/UIInventory.pet	113	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/UI/UIInventory.pet	117	missing-member	T has no property <name>.
+Scripts/UI/UIInventory.pet	118	missing-member	T has no property <name>.
+Scripts/UI/UIInventory.pet	119	missing-member	T has no property <name>.
+Scripts/UI/UIInventory.pet	119	variant	Cannot pass a value of type T as T.
+Scripts/UI/UIInventory.pet	121	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/UI/UIInventory.pet	133	variant	<name> requires T, found T.
+Scripts/UI/UIInventory.pet	137	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	139	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/UI/UIInventory.pet	140	variant	Cannot assign a value of type T as T.
+Scripts/UI/UIInventory.pet	141	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/UI/UIInventory.pet	142	variant	Cannot pass a value of type T as T.
+Scripts/UI/UIInventory.pet	152	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	154	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	167	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	187	variant	<name> requires T operands, found T.
+Scripts/UI/UIInventory.pet	190	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	213	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/UI/UIInventory.pet	215	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/UI/UIInventory.pet	242	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/UI/UIInventory.pet	246	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/UI/UIInventory.pet	246	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/UI/UIInventory.pet	250	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	252	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	364	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	366	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	370	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	379	cascade	<decl> has errors (<path>).
+Scripts/UI/UIInventory.pet	379	cascade	<decl> has errors (<path>).
+Scripts/UI/UIInventory.pet	382	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	387	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	399	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	399	missing-member	T has no method <name>.
+Scripts/UI/UIInventory.pet	413	cascade	<decl> has errors (<path>).
+Scripts/UI/UIInventory.pet	414	cascade	<decl> has errors (<path>).
+Scripts/UI/UIInventory.pet	432	cascade	<decl> has errors (<path>).
+Scripts/UI/UIInventory.pet	433	cascade	<decl> has errors (<path>).
+Scripts/UI/UIInventory.pet	440	cascade	<decl> has errors (<path>).
+Scripts/UI/UIInventoryCategory.pet	31	cascade	This call returns void and has no value.
+Scripts/UI/UIInventoryCategory.pet	31	other	This expression has no effect.
+Scripts/UI/UIInventoryCategory.pet	31	cascade	This call returns void and has no value.
+Scripts/UI/UIInventoryItem.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/UI/UIInventoryItem.pet	8	missing-resource	There is no resource at <path>.
+Scripts/UI/UIInventoryItem.pet	9	missing-resource	There is no resource at <path>.
+Scripts/UI/UIInventoryItem.pet	18	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/UI/UIInventoryItem.pet	19	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/UI/UIInventoryItem.pet	22	other	The override narrows its base parameter type.
+Scripts/UI/UIInventoryItemContextMenu.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/UI/UIInventoryItemContextMenu.pet	21	missing-member	T has no method <name>.
+Scripts/UI/UIInventoryItemContextMenu.pet	32	other	As the getter of <name>, <f>() takes no argument and returns T.
+Scripts/UI/UIItemInfo.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/UI/UIItemInfo.pet	17	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	18	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	19	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	21	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	22	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	26	other	The override narrows its base parameter type.
+Scripts/UI/UIItemInfo.pet	30	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/UI/UIItemInfo.pet	33	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	37	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	40	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	44	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	46	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	50	missing-member	T has no method <name>.
+Scripts/UI/UIItemInfo.pet	52	missing-member	T has no method <name>.
+Scripts/Utils/DevUtils.pet	28	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Utils/DevUtils.pet	32	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Utils/DevUtils.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Utils/DevUtils.pet	38	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Utils/DevUtils.pet	45	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	48	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	52	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	55	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	58	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	61	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	61	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	61	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	64	dictionary-member	T has no member <name>.
+Scripts/Utils/DevUtils.pet	76	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Utils/DevUtils.pet	76	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Utils/DevUtils.pet	77	other	Cannot pass a value of type T as T.
+Scripts/Utils/DevUtils.pet	85	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Utils/FileUtils.pet	49	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Utils/FileUtils.pet	50	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Utils/FileUtils.pet	52	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Scripts/Data/Entities/EntityItemCategoryDisplay.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Scripts/Game.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Game.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Game.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Game.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/UI/UIInventory.pet	8	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/UI/UIInventory.pet	9	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/UI/UIInventory.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/UI/UIInventory.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/UI/UIInventory.pet	12	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/UI/UIInventory.pet	13	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

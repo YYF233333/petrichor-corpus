@@ -1,0 +1,73 @@
+file	line	cause	template
+Enemy/enemy.pet	30	missing-member	T has no property <name>.
+Enemy/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+Enemy/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+Enemy/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+Objects/experience_gem.pet	5	missing-resource	There is no resource at <path>.
+Objects/experience_gem.pet	6	missing-resource	There is no resource at <path>.
+Objects/experience_gem.pet	7	missing-resource	There is no resource at <path>.
+Objects/experience_gem.pet	9	slot-unchecked	<name> needs a type: None does not say which T it is.
+Player/Attack/ice_spear.pet	25	missing-member	T has no property <name>.
+Player/Attack/ice_spear.pet	31	missing-member	T has no property <name>.
+Player/Attack/ice_spear.pet	37	missing-member	T has no property <name>.
+Player/Attack/ice_spear.pet	43	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	18	missing-resource	There is no resource at <path>.
+Player/Attack/javelin.pet	19	missing-resource	There is no resource at <path>.
+Player/Attack/javelin.pet	36	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	44	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	45	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	52	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	53	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	60	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	61	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	68	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	69	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	80	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	85	missing-member	T has no property <name>.
+Player/Attack/javelin.pet	93	missing-member	T has no method <name>.
+Player/Attack/javelin.pet	97	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player/Attack/javelin.pet	123	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Player/Attack/javelin.pet	139	missing-member	T has no property <name>.
+Player/Attack/tornado.pet	26	missing-member	T has no property <name>.
+Player/Attack/tornado.pet	32	missing-member	T has no property <name>.
+Player/Attack/tornado.pet	38	missing-member	T has no property <name>.
+Player/Attack/tornado.pet	44	missing-member	T has no property <name>.
+Player/GUI/item_container.pet	7	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/player.pet	122	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	122	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	122	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	176	missing-member	T has no method <name>.
+Player/player.pet	194	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	198	slot-unchecked	Parameter <name> needs a type.
+Player/player.pet	223	other	This expression has no effect.
+Player/player.pet	244	cascade	This call returns void and has no value.
+Player/player.pet	270	rule	Cannot assign a value of type T as T.
+Player/player.pet	290	rule	Cannot assign a value of type T as T.
+Player/player.pet	311	variant	<name> looks for a value of type T in T, not Variant.
+Player/player.pet	315	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/player.pet	317	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/player.pet	319	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/player.pet	329	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Player/player.pet	331	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Player/player.pet	338	rule	Cannot assign a value of type T as T.
+Player/player.pet	340	rule	Cannot assign a value of type T as T.
+Player/player.pet	344	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/player.pet	345	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Player/player.pet	349	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Utility/enemy_spawner.pet	13	missing-member	T has no method <name>.
+Utility/enemy_spawner.pet	27	missing-member	T has no method <name>.
+Utility/enemy_spawner.pet	35	missing-member	T has no property <name>.
+Utility/enemy_spawner.pet	35	missing-member	T has no property <name>.
+Utility/enemy_spawner.pet	36	missing-member	T has no property <name>.
+Utility/enemy_spawner.pet	36	missing-member	T has no property <name>.
+Utility/enemy_spawner.pet	37	missing-member	T has no property <name>.
+Utility/enemy_spawner.pet	37	missing-member	T has no property <name>.
+Utility/enemy_spawner.pet	38	missing-member	T has no property <name>.
+Utility/enemy_spawner.pet	38	missing-member	T has no property <name>.
+Utility/hurt_box.pet	12	slot-unchecked	Parameter <name> needs a type.
+Utility/hurt_box.pet	42	slot-no-inflow	Parameter <name> needs a type.
+Utility/item_option.pet	15	missing-member	T has no method <name>.
+Utility/item_option.pet	18	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Utility/item_option.pet	19	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Utility/item_option.pet	20	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Utility/item_option.pet	21	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.

@@ -1,0 +1,107 @@
+file	line	cause	template
+assets/balloon.pet	57	missing-member	Object has no property <name>.
+assets/npcBalloon.pet	57	missing-member	Object has no property <name>.
+assets/npcBalloon.pet	134	slot-unchecked	<name> needs a type or an initial value.
+cards/card.pet	37	missing-member	T has no method <name>.
+cards/card.pet	37	missing-member	T has no property <name>.
+cards/card.pet	71	missing-member	T has no property <name>.
+cards/card.pet	72	missing-member	T has no property <name>.
+cards/card.pet	74	missing-member	T has no method <name>.
+cards/card.pet	84	missing-member	T has no method <name>.
+cards/card.pet	88	slot-unchecked	<name> needs a type or an initial value.
+cards/card.pet	98	missing-member	T has no method <name>.
+cards/card.pet	110	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/card.pet	112	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/card.pet	113	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/card.pet	123	other	$T is a T in <path> but a get_in_button.pet in <path> assign it to a variable typed with a class both extend.
+cards/card.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/card.pet	132	missing-member	T has no property <name>.
+cards/card.pet	133	missing-member	T has no property <name>.
+cards/npc_card.pet	1	cascade	Base script <decl> has errors (line #).
+cards/npc_card.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/npc_card.pet	24	missing-member	T has no property <name>.
+cards/npc_card.pet	28	missing-member	T has no property <name>.
+cards/shop_card.pet	1	cascade	Base script <decl> has errors (line #).
+cards/shop_card.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/shop_card.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/shop_card.pet	12	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+cards/shop_card.pet	43	missing-member	T has no property <name>.
+cards/shop_card.pet	74	missing-member	shopItemCard has no property <name>.
+cards/shop_card.pet	95	missing-member	T has no property <name>.
+cards/shop_item_card.pet	1	cascade	Base script <decl> has errors (line #).
+cards/shop_item_card.pet	4	slot-unchecked	<name> needs a type or an initial value.
+cards/shop_item_card.pet	12	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/shop_item_card.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/site_card.pet	1	cascade	Base script <decl> has errors (line #).
+cards/site_card.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/site_card.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+cards/site_card.pet	17	missing-member	T has no method <name>.
+deck/changeable_deck.pet	1	cascade	Base script <decl> has errors (line #).
+deck/changeable_deck.pet	9	missing-member	T has no method <name>.
+deck/changeable_deck.pet	17	missing-member	T has no property <name>.
+deck/changeable_deck.pet	20	missing-member	T has no property <name>.
+deck/changeable_deck.pet	26	missing-member	T has no property <name>.
+deck/changeable_deck.pet	32	missing-member	T has no property <name>.
+deck/changeable_deck.pet	32	missing-member	T has no property <name>.
+deck/changeable_deck.pet	33	missing-member	T has no property <name>.
+deck/changeable_deck.pet	40	missing-member	T has no property <name>.
+deck/changeable_deck.pet	40	missing-member	T has no property <name>.
+deck/changeable_deck.pet	41	missing-member	T has no property <name>.
+deck/changeable_deck.pet	47	missing-member	T has no method <name>.
+deck/deck.pet	17	other	infos.pet has no property <name>.
+deck/deck.pet	26	slot-unchecked	Parameter <name> needs a type.
+deck/deck.pet	33	slot-no-inflow	Parameter <name> needs a type.
+deck/deck.pet	33	slot-no-inflow	Parameter <name> needs a type.
+deck/deck.pet	65	missing-member	card has no property <name>.
+deck/deck.pet	71	missing-member	T has no property <name>.
+deck/deck.pet	71	missing-member	T has no property <name>.
+deck/deck.pet	72	missing-member	T has no property <name>.
+deck/deck.pet	72	missing-member	T has no property <name>.
+deck/deck.pet	82	missing-member	T has no property <name>.
+deck/deck.pet	82	missing-member	T has no property <name>.
+deck/deck.pet	82	missing-member	T has no property <name>.
+deck/deck.pet	83	missing-member	T has no method <name>.
+deck/deck.pet	94	missing-member	T has no property <name>.
+deck/deck.pet	95	missing-member	T has no property <name>.
+deck/deck.pet	95	missing-member	T has no property <name>.
+deck/deck.pet	97	missing-member	T has no property <name>.
+deck/deck.pet	99	missing-member	T has no property <name>.
+deck/deck.pet	99	missing-member	T has no property <name>.
+deck/deck.pet	111	missing-member	T has no property <name>.
+deck/deck.pet	129	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+deck/deck.pet	130	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+deck/deck.pet	135	other	infos.pet has no property <name>.
+deck/hand_deck.pet	1	cascade	Base script <decl> has errors (line #).
+deck/shop_card_deck.pet	1	cascade	Base script <decl> has errors (line #).
+deck/shop_card_deck.pet	6	other	The override narrows its base parameter type.
+deck/shop_card_deck.pet	7	missing-member	T has no property <name>.
+deck/shop_card_deck.pet	11	missing-member	T has no property <name>.
+deck/shop_card_deck.pet	11	missing-member	T has no property <name>.
+infos.pet	15	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+infos.pet	29	missing-member	T has no property <name>.
+infos.pet	31	missing-member	T has no method <name>.
+infos.pet	38	missing-member	T has no property <name>.
+infos.pet	40	missing-member	T has no method <name>.
+infos.pet	48	missing-member	T has no method <name>.
+npc_manager.pet	10	other	await expects a T, a signal or a call to T.
+npc_manager.pet	10	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+npc_manager.pet	14	missing-member	T has no method <name>.
+npc_manager.pet	20	missing-member	T has no method <name>.
+site/go_to_button.pet	7	missing-member	T has no method <name>.
+site/main.pet	28	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+site/main.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+site/main.pet	43	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+cards/card.pet	125	rule	<path>: the root has no node at <name>.
+cards/card.pet	126	rule	<path>: the root has no node at <name>.
+cards/card.pet	127	rule	<path>: the root has no node at <name>.
+cards/card.pet	125	rule	<path>: the root has no node at <name>.
+cards/card.pet	126	rule	<path>: the root has no node at <name>.
+cards/card.pet	127	rule	<path>: the root has no node at <name>.
+cards/card.pet	125	rule	<path>: the root has no node at <name>.
+cards/card.pet	126	rule	<path>: the root has no node at <name>.
+cards/card.pet	127	rule	<path>: the root has no node at <name>.
+cards/card.pet	123	rule	<path>: the root has no node at <name>.
+cards/card.pet	125	rule	<path>: the root has no node at <name>.
+cards/card.pet	126	rule	<path>: the root has no node at <name>.
+cards/card.pet	127	rule	<path>: the root has no node at <name>.
+cards/site_card.pet	1	other	<path>: the signal <name> of . is connected to <f>(), which this class does not declare.

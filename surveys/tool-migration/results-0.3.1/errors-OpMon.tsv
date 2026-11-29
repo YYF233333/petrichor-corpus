@@ -1,0 +1,182 @@
+file	line	cause	template
+Data/GodotResources/Items/ItemEffects/StatPlus.pet	5	other	T.pet has no constant, static variable or static function <name>.
+Data/GodotResources/Items/ItemEffects/StatPlus.pet	7	undeclared	T type <name>.
+Data/GodotResources/Moves/Effects/ChangeStatEffect.pet	5	other	T.pet has no constant, static variable or static function <name>.
+Data/GodotResources/Moves/Effects/ChangeStatEffect.pet	7	undeclared	T type <name>.
+Data/GodotResources/Moves/Effects/ChangeStatEffect.pet	18	cascade	<decl> has errors (<path>).
+Data/GodotResources/Moves/Effects/ChangeStatEffect.pet	18	cascade	<decl> has errors (<path>).
+Objects/Item.pet	5	other	T.pet has no constant, static variable or static function <name>.
+Objects/Move.pet	8	other	T.pet has no constant, static variable or static function <name>.
+Objects/Move.pet	15	undeclared	T type <name>.
+Objects/Nature.pet	5	other	T.pet has no constant, static variable or static function <name>.
+Objects/Nature.pet	8	undeclared	T type <name>.
+Objects/Nature.pet	9	undeclared	T type <name>.
+Objects/OpMon.pet	5	other	T.pet has no constant, static variable or static function <name>.
+Objects/OpMon.pet	6	other	T.pet has no constant, static variable or static function <name>.
+Objects/OpMon.pet	7	other	T.pet has no constant, static variable or static function <name>.
+Objects/OpMon.pet	35	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Objects/OpMon.pet	49	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+Objects/OpMon.pet	50	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+Objects/OpMon.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpMon.pet	52	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Objects/OpMon.pet	54	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Objects/OpMon.pet	58	other	new() needs data = ..., a member of T that must be assigned.
+Objects/OpMon.pet	60	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpMon.pet	61	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Objects/OpMon.pet	63	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Objects/OpMon.pet	79	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	80	rule	Cannot assign a value of type T as T.
+Objects/OpMon.pet	81	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	82	rule	Cannot assign a value of type T as T.
+Objects/OpMon.pet	87	slot-unchecked	Parameter <name> needs a type.
+Objects/OpMon.pet	87	slot-unchecked	Parameter <name> needs a type.
+Objects/OpMon.pet	93	other	new() needs data = ..., a member of T that must be assigned.
+Objects/OpMon.pet	93	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpMon.pet	107	rule	Cannot assign a value of type T as T.
+Objects/OpMon.pet	110	rule	Cannot assign a value of type T as T.
+Objects/OpMon.pet	119	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Objects/OpMon.pet	119	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Objects/OpMon.pet	138	slot-no-inflow	Parameter <name> needs a type.
+Objects/OpMon.pet	160	other	T.pet has no constant, static variable or static function <name>.
+Objects/OpMon.pet	181	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Objects/OpMon.pet	201	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	201	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	201	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	201	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	213	missing-member	T has no property <name>.
+Objects/OpMon.pet	213	missing-member	T has no property <name>.
+Objects/OpMon.pet	215	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	215	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	215	cascade	<decl> has errors (<path>).
+Objects/OpMon.pet	215	cascade	<decl> has errors (<path>).
+Objects/OpTeam.pet	15	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpTeam.pet	36	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpTeam.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpTeam.pet	51	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpTeam.pet	56	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Objects/OpTeam.pet	63	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Objects/OpTeam.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Objects/OpTeam.pet	71	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Objects/OpTeam.pet	86	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Objects/OpTeam.pet	94	cascade	<decl> has errors (<path>).
+Objects/Species.pet	5	other	T.pet has no constant, static variable or static function <name>.
+Objects/Species.pet	6	other	T.pet has no constant, static variable or static function <name>.
+Objects/Species.pet	13	undeclared	T type <name>.
+Objects/Species.pet	14	undeclared	T type <name>.
+Objects/Species.pet	26	undeclared	T type <name>.
+Objects/Species.pet	35	undeclared	T type <name>.
+Objects/Species.pet	35	slot-unchecked	Parameter <name> needs a type.
+Objects/Species.pet	36	slot-unchecked	Parameter <name> needs a type.
+Scenes/Battle/BattleScene.pet	8	other	T.pet has no constant, static variable or static function <name>.
+Scenes/Battle/BattleScene.pet	99	other	<name> of T.pet is not pub.
+Scenes/Battle/BattleScene.pet	99	other	T.pet has no property <name>.
+Scenes/Battle/BattleScene.pet	107	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	108	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	109	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	112	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	113	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	114	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	115	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	179	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	179	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	180	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	180	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	201	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Battle/BattleScene.pet	216	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	216	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	283	undeclared	T type <name>.
+Scenes/Battle/BattleScene.pet	371	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	376	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	382	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	388	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	392	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/BattleScene.pet	399	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/MoveDialog.pet	14	missing-member	T has no method <name>.
+Scenes/Battle/MoveDialog.pet	17	missing-member	T has no property <name>.
+Scenes/Battle/MoveDialog.pet	17	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/MoveDialog.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Battle/MoveDialog.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/GameMenu/GameMenu.pet	14	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scenes/GameMenu/GameMenu.pet	32	missing-member	T has no method <name>.
+Scenes/Interface/Bag/Bag.pet	8	other	T.pet has no constant, static variable or static function <name>.
+Scenes/Interface/Bag/Bag.pet	39	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Interface/Bag/Bag.pet	44	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	44	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Interface/Bag/Bag.pet	45	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/Interface/Bag/Bag.pet	53	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Interface/Bag/Bag.pet	59	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	60	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	61	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	62	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	63	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	69	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	70	missing-member	T has no property <name>.
+Scenes/Interface/Bag/Bag.pet	152	rule	The elements have types T.pet.T, which have no common type; declare the type.
+Scenes/Interface/Bag/Bag.pet	168	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Interface/Bag/Bag.pet	183	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scenes/Interface/DialogBox.pet	53	missing-member	T has no property <name>.
+Scenes/Interface/DialogBox.pet	72	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/Interface/DialogBox.pet	102	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Interface/Fade.pet	17	missing-member	T has no method <name>.
+Scenes/Interface/Team/Team.pet	13	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+Scenes/Interface/Team/Team.pet	14	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+Scenes/Interface/Team/Team.pet	43	missing-member	T has no property <name>.
+Scenes/Interface/Team/Team.pet	44	missing-member	T has no property <name>.
+Scenes/Interface/Team/Team.pet	45	missing-member	T has no property <name>.
+Scenes/Interface/Team/Team.pet	45	cascade	<decl> has errors (<path>).
+Scenes/Interface/Team/Team.pet	46	missing-member	T has no property <name>.
+Scenes/Interface/Team/Team.pet	48	missing-member	T has no property <name>.
+Scenes/Interface/Team/Team.pet	49	missing-member	T has no property <name>.
+Scenes/Interface/Team/Team.pet	50	missing-member	T has no property <name>.
+Scenes/MainMenu/MainMenu.pet	19	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/MainMenu/MainMenu.pet	40	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Maps/MapManager.pet	30	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scenes/Maps/MapManager.pet	45	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	46	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	48	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	52	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	54	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	57	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	93	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	96	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	100	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	101	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	103	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Maps/MapManager.pet	104	missing-member	T has no property <name>.
+Scenes/Maps/MapManager.pet	106	variant	<name> takes T as argument #; found Variant.
+Scenes/Maps/MapManager.pet	107	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	108	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	109	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	117	other	T has no signal <name>.
+Scenes/Maps/MapManager.pet	127	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	128	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	129	missing-member	T has no property <name>.
+Scenes/Maps/MapManager.pet	129	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Maps/MapManager.pet	130	missing-member	T has no property <name>.
+Scenes/Maps/MapManager.pet	130	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Maps/MapManager.pet	133	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	134	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	136	missing-member	T has no property <name>.
+Scenes/Maps/MapManager.pet	138	other	T has no signal <name>.
+Scenes/Maps/MapManager.pet	144	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/Maps/MapManager.pet	148	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	150	missing-member	T has no property <name>.
+Scenes/Maps/MapManager.pet	160	slot-no-inflow	Parameter <name> needs a type.
+Scenes/Maps/MapManager.pet	165	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	168	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	172	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	180	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Maps/MapManager.pet	180	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scenes/Maps/MapManager.pet	181	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/Maps/MapManager.pet	182	missing-member	T has no method <name>.
+Scenes/Maps/MapManager.pet	185	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Objects/Species.pet	30	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Objects/Species.pet	31	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Objects/Species.pet	30	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Objects/Species.pet	31	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Objects/Species.pet	30	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Objects/Species.pet	31	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Objects/Species.pet	30	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Objects/Species.pet	31	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

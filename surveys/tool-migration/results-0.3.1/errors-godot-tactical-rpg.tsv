@@ -1,0 +1,97 @@
+file	line	cause	template
+data/main.pet	39	missing-member	T has no method <name>.
+data/models/config/debug.pet	117	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/models/config/debug.pet	130	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/models/config/debug.pet	133	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/models/config/debug.pet	133	variant	A condition must be T, found Variant.
+data/models/config/debug.pet	133	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/models/config/debug.pet	146	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/models/view/camera/tactics/service/panning.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/models/view/camera/tactics/service/panning.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/models/view/camera/tactics/service/panning.pet	54	missing-member	T has no property <name>.
+data/models/view/camera/tactics/service/rotation.pet	177	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/view/camera/tactics/service/service.pet	34	missing-member	T has no property <name>.
+data/models/view/camera/tactics/service/t_cam_serv.pet	1	other	<name> is already the class_name of <path>.
+data/models/view/camera/tactics/service/t_cam_serv.pet	34	missing-member	T has no property <name>.
+data/models/view/camera/tactics/service/zoom.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/models/view/camera/tactics/t_cam_res.pet	121	signature	Function <name> takes # argument(s), # given.
+data/models/view/control/input/capture/service/inp_capt_serv.pet	46	downcast	The elements are T, which the loop variable of type T cannot hold.
+data/models/view/control/input/capture/service/inp_capt_serv.pet	55	downcast	The elements are T, which the loop variable of type T cannot hold.
+data/models/view/control/input/capture/service/inp_capt_serv.pet	100	missing-member	T has no property <name>.
+data/models/view/control/input/capture/service/inp_capt_serv.pet	109	variant	Cannot assign a value of type T as T.
+data/models/view/control/input/capture/service/service.pet	1	other	<name> is already the class_name of <path>.
+data/models/view/control/input/capture/service/service.pet	46	downcast	The elements are T, which the loop variable of type T cannot hold.
+data/models/view/control/input/capture/service/service.pet	55	downcast	The elements are T, which the loop variable of type T cannot hold.
+data/models/view/control/input/capture/service/service.pet	100	missing-member	T has no property <name>.
+data/models/view/control/input/capture/service/service.pet	109	variant	Cannot assign a value of type T as T.
+data/models/view/control/tactics/service/input.pet	34	missing-member	T has no method <name>.
+data/models/view/control/tactics/service/input.pet	45	missing-member	T has no property <name>.
+data/models/view/control/tactics/service/selection.pet	40	other	<name> looks for a value of type T in T, not T.
+data/models/view/control/tactics/service/selection.pet	68	variant	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+data/models/view/control/tactics/service/t_ctrl_serv.pet	1	other	<name> is already the class_name of <path>.
+data/models/view/control/tactics/service/ui.pet	17	missing-member	T has no property <name>.
+data/models/view/control/tactics/service/ui.pet	19	missing-member	T has no property <name>.
+data/models/view/control/tactics/service/ui.pet	24	missing-member	T has no property <name>.
+data/models/view/control/tactics/service/ui.pet	25	missing-member	T has no method <name>.
+data/models/view/control/tactics/service/ui.pet	27	missing-member	T has no property <name>.
+data/models/view/control/tactics/service/ui.pet	33	missing-member	T has no property <name>.
+data/models/view/control/tactics/service/ui.pet	34	missing-member	T has no property <name>.
+data/models/view/control/tactics/t_ctrl_res.pet	42	signature	Function <name> takes # argument(s), # given.
+data/models/world/combat/arena/service/service.pet	38	missing-member	T has no property <name>.
+data/models/world/combat/arena/service/service.pet	51	variant	Cannot assign a value of type T as T.
+data/models/world/combat/arena/service/service.pet	58	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/arena/service/service.pet	89	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/arena/service/service.pet	91	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/arena/service/service.pet	112	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/arena/tile_service/service.pet	33	missing-member	T has no method <name>.
+data/models/world/combat/participant/opponent_service/oppnt_serv.pet	62	variant	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+data/models/world/combat/participant/opponent_service/service.pet	1	other	<name> is already the class_name of <path>.
+data/models/world/combat/participant/opponent_service/service.pet	62	variant	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+data/models/world/combat/participant/pawn/pawn_res.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/models/world/combat/participant/pawn/service/animation.pet	10	missing-member	T has no method <name>.
+data/models/world/combat/participant/pawn/service/animation.pet	17	missing-member	T has no method <name>.
+data/models/world/combat/participant/pawn/service/movement.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/models/world/combat/participant/pawn/service/movement.pet	45	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/models/world/combat/participant/pawn/service/movement.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/models/world/combat/participant/pawn/service/movement.pet	74	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+data/models/world/combat/participant/pawn/service/movement.pet	86	cascade	<decl> has errors (<path>).
+data/models/world/combat/participant/pawn/service/pawn_serv.pet	37	missing-member	T has no method <name>.
+data/models/world/combat/participant/pawn/service/service.pet	1	other	<name> is already the class_name of <path>.
+data/models/world/combat/participant/pawn/service/service.pet	37	missing-member	T has no method <name>.
+data/models/world/combat/participant/pawn/service/sprite.pet	21	other	T of type T cannot be indexed.
+data/models/world/combat/participant/player_service/plyr_serv.pet	35	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/participant/player_service/plyr_serv.pet	39	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/participant/player_service/service.pet	1	other	<name> is already the class_name of <path>.
+data/models/world/combat/participant/player_service/service.pet	35	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/participant/player_service/service.pet	39	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/models/world/combat/participant/service/ptcpt_serv.pet	76	missing-member	T has no method <name>.
+data/models/world/combat/participant/service/service.pet	1	other	<name> is already the class_name of <path>.
+data/models/world/combat/participant/service/service.pet	76	missing-member	T has no method <name>.
+data/modules/tactics/camera/camera.pet	16	undeclared	T type <name>.
+data/modules/tactics/camera/camera.pet	34	downcast	T(T) passes T as argument #, which func(T = ...) does not take.
+data/modules/tactics/camera/camera.pet	35	signature	T() passes # argument(s), but func(T) takes #.
+data/modules/tactics/controls/controls.pet	9	undeclared	T type <name>.
+data/modules/tactics/controls/controls.pet	37	variant	The elements are Variant, which the loop variable of type T cannot hold.
+data/modules/tactics/controls/controls.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/modules/tactics/controls/controls.pet	63	missing-member	T has no method <name>.
+data/modules/tactics/controls/controls.pet	69	rule	Cannot return a value of type T as T.
+data/modules/tactics/controls/controls.pet	75	missing-member	T has no method <name>.
+data/modules/tactics/controls/controls.pet	85	missing-member	T has no method <name>.
+data/modules/tactics/level/arena/tile/raycast/tile_raycasting.pet	20	missing-member	T has no property <name>.
+data/modules/tactics/level/arena/tile/tactics_tile.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/modules/tactics/level/arena/tile/tactics_tile.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/modules/tactics/level/arena/tile/tactics_tile.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/modules/tactics/level/arena/tile/tactics_tile.pet	32	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/modules/tactics/level/arena/tile/tactics_tile.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+data/modules/tactics/level/arena/tile/tactics_tile.pet	67	other	$T is typed from the scenes that use this script, and no scene does.
+data/modules/tactics/level/arena/tile/tactics_tile.pet	72	other	$T is typed from the scenes that use this script, and no scene does.
+data/modules/tactics/level/participants/opponent/tactics_opponent.pet	2	cascade	Base script <decl> has errors (line #).
+data/modules/tactics/level/participants/opponent/tactics_opponent.pet	14	cascade	<decl> has errors (<path>).
+data/modules/tactics/level/participants/player/tactics_player.pet	2	cascade	Base script <decl> has errors (line #).
+data/modules/tactics/level/participants/player/tactics_player.pet	17	cascade	<decl> has errors (<path>).
+data/modules/tactics/level/participants/tactics_participant.pet	13	undeclared	T type <name>.
+data/modules/tactics/level/pawn/pawn.pet	6	undeclared	T type <name>.
+data/modules/tactics/level/pawn/pawn.pet	14	rule	<path>: the root has no node at <name>.
+data/modules/tactics/level/pawn/pawn.pet	16	rule	<path>: the root has no node at <name>.
+data/modules/tactics/level/tactics_level.pet	14	undeclared	T type <name>.
+data/modules/ui/hints/input_hints.pet	13	undeclared	T type <name>.

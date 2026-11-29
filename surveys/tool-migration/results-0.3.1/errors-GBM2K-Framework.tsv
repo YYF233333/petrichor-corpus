@@ -1,0 +1,22 @@
+file	line	cause	template
+Scripts/Grid/Types/actor_grid.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Grid/Types/actor_grid.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Grid/Types/actor_grid.pet	26	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Grid/Types/actor_grid.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Grid/Types/actor_grid.pet	52	missing-member	T has no method <name>.
+Scripts/Grid/Types/event_grid.pet	10	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Grid/Types/event_grid.pet	11	missing-member	T has no method <name>.
+Scripts/Grid/pawn_grid.pet	20	missing-member	T has no method <name>.
+Scripts/Grid/pawn_grid.pet	22	missing-member	T has no method <name>.
+Scripts/Grid/pawn_grid.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Grid/pawn_grid.pet	31	missing-member	T has no method <name>.
+Scripts/Grid/pawn_grid.pet	40	missing-member	T has no property <name>.
+Scripts/Grid/pawn_grid.pet	41	missing-member	T has no property <name>.
+Scripts/Grid/pawn_grid.pet	42	missing-member	T has no property <name>.
+Scripts/Pawns/Characters/character_skin.pet	15	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Pawns/Characters/npc_astar.pet	16	missing-member	T has no method <name>.
+Scripts/Pawns/Characters/npc_astar.pet	24	missing-member	T has no method <name>.
+Scripts/Pawns/Characters/npc_mobile.pet	19	missing-member	T has no method <name>.
+Scripts/Pawns/Characters/player.pet	18	missing-member	T has no method <name>.
+Scripts/Pawns/Characters/player.pet	26	missing-member	T has no method <name>.
+Scripts/Pawns/Characters/player.pet	54	missing-member	T has no method <name>.

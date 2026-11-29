@@ -1,0 +1,23 @@
+file	line	cause	template
+scenes/characters/Npc.pet	38	rule	<path>: the root has no node at <name>. T is an autoload; write T.
+scenes/characters/Player.pet	36	missing-member	T has no property <name>.
+scenes/characters/debug_character.pet	24	variant	<name> on an object looks for a member by name, a T or T, not Variant.
+scenes/characters/debug_character.pet	28	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/characters/debug_character.pet	28	other	T of type T cannot be indexed.
+scenes/levels/Menu.pet	26	cascade	This call returns void and has no value.
+scenes/misc/Healthbar.pet	17	missing-member	T has no property <name>.
+scenes/misc/Healthbar.pet	19	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+scenes/misc/TouchInterface.pet	12	missing-member	T has no method <name>.
+scenes/misc/TouchInterface.pet	17	missing-member	T has no method <name>.
+scenes/misc/TouchInterface.pet	23	missing-member	T has no method <name>.
+scenes/misc/TouchInterface.pet	27	missing-member	T has no method <name>.
+singletons/Dialogs.pet	27	missing-member	T has no method <name>.
+singletons/Dialogs.pet	29	setter-parameter	As the setter of <name>, <f>() takes one argument of type T and returns nothing.
+singletons/Dialogs.pet	36	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+singletons/Dialogs.pet	37	missing-member	T has no property <name>.
+singletons/Dialogs.pet	41	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+singletons/Dialogs.pet	42	missing-member	T has no property <name>.
+singletons/Globals.pet	49	slot-unchecked	Parameter <name> needs a type.
+singletons/Music.pet	16	slot-no-inflow	Parameter <name> needs a type.
+singletons/Quest.pet	20	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+singletons/Quest.pet	27	rule	Cannot return a value of type T as T.

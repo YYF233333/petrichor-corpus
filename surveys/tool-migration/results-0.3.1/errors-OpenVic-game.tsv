@@ -1,0 +1,321 @@
+file	line	cause	template
+src/Autoload/CursorManager.pet	34	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Autoload/CursorManager.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Autoload/CursorManager.pet	45	variant	Cannot assign a value of type Variant as T.pet.T. Convert it first with v as T.pet.T, or narrow it with `T`.
+src/Autoload/CursorManager.pet	58	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	59	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	74	variant	Cannot assign a value of type Variant as T.pet.T. Convert it first with v as T.pet.T, or narrow it with `T`.
+src/Autoload/CursorManager.pet	120	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	122	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	123	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	127	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	128	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	138	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	150	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	151	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	152	undeclared	T <name> is not declared in the current scope.
+src/Autoload/CursorManager.pet	158	undeclared	T <name> is not declared in the current scope.
+src/Autoload/Events/Multiplayer.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Autoload/Events/Multiplayer.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Autoload/Events/Options.pet	32	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Autoload/MusicManager/MusicManager.pet	38	stays-gdscript	T is a class of another language, which has no interfaces.
+src/Autoload/MusicManager/MusicManager.pet	38	missing-member	T has no property <name>.
+src/Autoload/MusicManager/MusicManager.pet	130	undeclared	T <name> is not declared in the current scope.
+src/Autoload/MusicManager/MusicManager.pet	148	undeclared	T <name> is not declared in the current scope.
+src/Autoload/MusicManager/MusicManager.pet	168	undeclared	T <name> is not declared in the current scope.
+src/Autoload/SaveManager.pet	15	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Autoload/SaveManager.pet	41	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Autoload/SoundManager.pet	24	variant	Cannot assign a value of type T as T.
+src/Autoload/SoundManager.pet	38	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/Autoload/SoundManager.pet	53	undeclared	T <name> is not declared in the current scope.
+src/Autoload/SoundManager.pet	54	undeclared	T <name> is not declared in the current scope.
+src/Autoload/WindowOverride.pet	10	undeclared	T <name> is not declared in the current scope.
+src/Model/FileAccessUtils.pet	65	other	T() is deprecated in T and left out of this language; use T.from_rgba8() instead.
+src/Model/XACLoader.pet	25	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	28	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	34	variant	<name> requires T, found Variant.
+src/Model/XACLoader.pet	36	variant	A condition must be T, found Variant.
+src/Model/XACLoader.pet	54	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	169	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	171	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	173	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+src/Model/XACLoader.pet	175	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	177	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	393	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	403	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	412	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	422	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	429	other	new() needs mat = ..., a member of T that must be assigned.
+src/Model/XACLoader.pet	436	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	442	other	new() needs mat = ..., a member of T that must be assigned.
+src/Model/XACLoader.pet	453	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	463	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	473	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Model/XACLoader.pet	479	other	new() needs mat = ..., a member of T that must be assigned.
+src/Model/XACLoader.pet	490	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	497	undeclared	T <name> is not declared in the current scope.
+src/Model/XACLoader.pet	508	other	new() needs mat = ..., a member of T that must be assigned.
+src/Model/XACLoader.pet	588	other	new() needs transform = ..., a member of T that must be assigned.
+src/Model/XACLoader.pet	667	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Model/XACLoader.pet	671	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Model/XACLoader.pet	673	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+src/Model/XACLoader.pet	677	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Model/XACLoader.pet	681	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Model/XACLoader.pet	685	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Model/XACLoader.pet	689	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Model/XACLoader.pet	693	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/Model/XSMLoader.pet	15	variant	<name> requires T, found Variant.
+src/Model/XSMLoader.pet	17	variant	A condition must be T, found Variant.
+src/Model/XSMLoader.pet	32	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	78	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Billboard/BillboardManager.pet	82	variant	The elements are Variant, which the loop variable of type T.pet.T cannot hold.
+src/Systems/Session/Billboard/BillboardManager.pet	90	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Billboard/BillboardManager.pet	91	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Billboard/BillboardManager.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Billboard/BillboardManager.pet	94	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	106	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/Systems/Session/Billboard/BillboardManager.pet	118	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	120	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	139	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	140	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	147	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	149	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Billboard/BillboardManager.pet	179	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Billboard/BillboardManager.pet	186	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	188	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Billboard/BillboardManager.pet	190	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/GameSession.pet	9	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/GameSession.pet	23	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/GameSession.pet	28	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/GameSession.pet	43	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/GameSession.pet	56	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/GameSession.pet	62	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapText.pet	12	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapText.pet	27	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapText.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/MapText.pet	47	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapText.pet	49	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/MapText.pet	52	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/MapText.pet	54	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/Systems/Session/Map/MapView.pet	64	undeclared	T type <name>.
+src/Systems/Session/Map/MapView.pet	104	undeclared	T type <name>.
+src/Systems/Session/Map/MapView.pet	113	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	126	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	177	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/MapView.pet	220	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	240	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	282	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	283	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	285	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	287	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	293	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	303	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	310	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	312	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	314	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	320	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	328	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/MapView.pet	437	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/ProjectionManager.pet	57	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/ProjectionManager.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	61	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	68	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	69	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	72	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ProjectionManager.pet	76	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/Map/ProjectionManager.pet	96	variant	An index must be T, found Variant.
+src/Systems/Session/Map/ProjectionManager.pet	115	variant	An index must be T, found Variant.
+src/Systems/Session/Map/ProjectionManager.pet	124	variant	An index must be T, found Variant.
+src/Systems/Session/Map/SelectionMarkers.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/SelectionMarkers.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/SelectionMarkers.pet	137	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/SelectionMarkers.pet	162	variant	The elements are Variant, which the loop variable of type T cannot hold.
+src/Systems/Session/Map/ValidMoveMarkers.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ValidMoveMarkers.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/Map/ValidMoveMarkers.pet	64	variant	An index must be T, found Variant.
+src/Systems/Session/Map/ValidMoveMarkers.pet	74	variant	T constructor of T takes (Variant, T).
+src/Systems/Session/Map/ValidMoveMarkers.pet	86	variant	T constructor of T takes (Variant, T).
+src/Systems/Session/ModelManager.pet	12	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/ModelManager.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	29	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	41	missing-member	T has no method <name>.
+src/Systems/Session/ModelManager.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	48	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/ModelManager.pet	52	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	61	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	67	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	68	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	74	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/ModelManager.pet	83	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	88	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	89	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	116	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	119	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	123	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	125	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	128	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	130	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	131	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	133	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	135	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	136	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	139	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	141	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	145	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/Systems/Session/ModelManager.pet	153	undeclared	T <name> is not declared in the current scope.
+src/Systems/Session/ModelManager.pet	161	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	16	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	32	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	33	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	35	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	35	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	35	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	46	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	48	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	50	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	53	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	55	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	60	stays-gdscript	T is a class of another language, which has no interfaces.
+src/Systems/Startup/GameStart.pet	60	missing-member	T has no property <name>.
+src/Systems/Startup/GameStart.pet	62	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	69	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	69	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	75	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	78	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	79	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	84	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	86	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	89	undeclared	T <name> is not declared in the current scope.
+src/Systems/Startup/GameStart.pet	102	stays-gdscript	The autoload T (<path>) cannot be read.
+src/Systems/Startup/GameStart.pet	107	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	41	missing-member	T has no property <name>.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	51	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	53	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	54	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	65	variant	The elements are Variant, which the loop variable of type T cannot hold.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	132	slot-unchecked	Parameter <name> needs a type.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	156	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	163	missing-member	T has no property <name>.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	164	missing-member	T has no property <name>.
+src/UI/GameMenu/LobbyMenu/LobbyMenu.pet	199	missing-member	T has no property <name>.
+src/UI/GameMenu/MainMenu/MainMenu.pet	23	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/MainMenu/MainMenu.pet	23	missing-member	T has no property <name>.
+src/UI/GameMenu/MainMenu/MainMenu.pet	24	cascade	<decl> has errors (<path>).
+src/UI/GameMenu/MainMenu/MainMenu.pet	33	missing-member	T has no property <name>.
+src/UI/GameMenu/MultiplayerMenu/ConnectionFailDialog.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/MultiplayerMenu/DirectConnectionTab.pet	46	other	This expression has no effect.
+src/UI/GameMenu/MultiplayerMenu/MultiplayerMenu.pet	177	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/MultiplayerMenu/MultiplayerMenu.pet	178	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/MultiplayerMenu/MultiplayerMenu.pet	179	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/MultiplayerMenu/MultiplayerMenu.pet	198	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/MultiplayerMenu/MultiplayerMenu.pet	199	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/OptionMenu/OptionsMenu.pet	55	stays-gdscript	The autoload T (<path>) cannot be read.
+src/UI/GameMenu/OptionMenu/OptionsMenu.pet	73	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/OptionsMenu.pet	86	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/OptionsMenu.pet	87	cascade	<decl> has errors (<path>).
+src/UI/GameMenu/OptionMenu/OptionsMenu.pet	91	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/OptionsMenu.pet	92	cascade	<decl> has errors (<path>).
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	7	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	32	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	38	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	43	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	70	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	79	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	80	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	94	missing-member	T has no method <name>.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	101	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	105	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	119	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	125	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	127	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	140	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	142	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	160	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	162	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	175	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	178	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	194	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	195	rule	An empty array needs a declared type, for example var a: T = [].
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	210	rule	An empty array needs a declared type, for example var a: T = [].
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	218	rule	An empty array needs a declared type, for example var a: T = [].
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	234	rule	An empty array needs a declared type, for example var a: T = [].
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	240	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	244	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	267	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	272	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	311	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	313	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	324	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	326	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	351	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	354	stays-gdscript	T is a class of another language, which has no interfaces.
+src/UI/GameMenu/OptionMenu/SettingsContainer.pet	372	stays-gdscript	T (<path>) cannot be read.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	18	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	19	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	20	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	21	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	23	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	39	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	43	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	52	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/ReleaseInfoBox/ReleaseInfoBox.pet	53	undeclared	T <name> is not declared in the current scope.
+src/UI/GameMenu/SaveLoadMenu/SaveLoadMenu.pet	26	missing-member	T has no property <name>.
+src/UI/GameMenu/SaveLoadMenu/SaveLoadMenu.pet	58	variant	The elements are Variant, which the loop variable of type T cannot hold.
+src/UI/GameMenu/SaveLoadMenu/SaveLoadMenu.pet	59	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/UI/GameMenu/SaveLoadMenu/SaveLoadMenu.pet	92	missing-member	T has no property <name>.
+src/UI/GameMenu/SaveLoadMenu/SaveLoadMenu.pet	122	missing-member	T has no property <name>.
+src/UI/GameMenu/SaveLoadMenu/SaveLoadMenu.pet	123	missing-member	T has no property <name>.
+src/UI/GameMenu/SaveLoadMenu/SaveResource.pet	49	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/GameMenu/SaveLoadMenu/SaveResource.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/Session/BudgetMenu.pet	1	undeclared	T base class <name>.
+src/UI/Session/DiplomacyMenu.pet	1	undeclared	T base class <name>.
+src/UI/Session/Ledger.pet	1	undeclared	T base class <name>.
+src/UI/Session/Menubar.pet	1	undeclared	T base class <name>.
+src/UI/Session/MilitaryMenu.pet	1	undeclared	T base class <name>.
+src/UI/Session/PoliticsMenu.pet	1	undeclared	T base class <name>.
+src/UI/Session/PopulationMenu.pet	1	undeclared	T base class <name>.
+src/UI/Session/ProductionMenu.pet	1	undeclared	T base class <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	1	undeclared	T base class <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	399	undeclared	T type <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	402	undeclared	T type <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	405	undeclared	T type <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	408	undeclared	T type <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	411	undeclared	T type <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	424	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	428	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	430	missing-member	T has no method <name>.
+src/UI/Session/ProvinceOverviewPanel.pet	432	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	434	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	435	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	437	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	438	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	439	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	443	undeclared	T <name> is not declared in the current scope.
+src/UI/Session/ProvinceOverviewPanel.pet	454	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/UI/Session/ProvinceOverviewPanel.pet	456	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/UI/Session/SearchPanel.pet	1	undeclared	T base class <name>.
+src/UI/Session/TechnologyMenu.pet	1	undeclared	T base class <name>.
+src/UI/Session/Topbar.pet	1	undeclared	T base class <name>.
+src/UI/Session/TradeMenu.pet	1	undeclared	T base class <name>.
+src/UI/Shared/Tooltip.pet	1	undeclared	T base class <name>.
+src/Utilities/GameDebug.pet	25	undeclared	T <name> is not declared in the current scope.
+src/Utilities/GameDebug.pet	30	undeclared	T <name> is not declared in the current scope.
+src/Utilities/ShaderManager.pet	46	undeclared	T <name> is not declared in the current scope.
+src/Utilities/ShaderManager.pet	66	undeclared	T <name> is not declared in the current scope.
+src/Utilities/ShaderManager.pet	71	undeclared	T <name> is not declared in the current scope.
+src/Utilities/ShaderManager.pet	92	undeclared	T <name> is not declared in the current scope.
+src/Utilities/ShaderManager.pet	101	undeclared	T <name> is not declared in the current scope.
+src/UI/Shared/Theme/TextureSetting.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+src/UI/Shared/Theme/TextureSetting.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+src/UI/Shared/Theme/TextureSetting.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+src/UI/Shared/Theme/TextureSetting.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.

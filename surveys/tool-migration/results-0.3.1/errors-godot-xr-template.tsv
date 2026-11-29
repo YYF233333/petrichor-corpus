@@ -1,0 +1,12 @@
+file	line	cause	template
+components/persistent/persistent_world.pet	108	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+components/persistent/persistent_world.pet	123	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+game/game_state.pet	82	cascade	This call returns void and has no value.
+game/game_state.pet	97	stays-gdscript	T has no constant <name>.
+game/game_state.pet	116	stays-gdscript	T has no constant <name>.
+game/game_state.pet	120	cascade	This call returns void and has no value.
+game/game_state.pet	126	cascade	This call returns void and has no value.
+game/game_state.pet	132	cascade	This call returns void and has no value.
+game/game_state.pet	140	stays-gdscript	T has no constant <name>.
+game/start_scene/start_ui.pet	16	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+game/start_scene/start_ui.pet	65	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.

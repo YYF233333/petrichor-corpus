@@ -1,0 +1,1244 @@
+file	line	cause	template
+Scripts/Boss/BossBase.pet	4	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Boss/BossBase.pet	25	rule	Cannot assign a value of type T as T.
+Scripts/Boss/BossBase.pet	40	rule	Cannot assign a value of type T as T.
+Scripts/Boss/BossBase.pet	72	slot-unchecked	Parameter <name> needs a type.
+Scripts/Boss/BossBase.pet	80	slot-unchecked	Parameter <name> needs a type.
+Scripts/Boss/BossBoundrySetter.pet	34	missing-member	T has no property <name>.
+Scripts/Boss/BossBoundrySetter.pet	41	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Boss/BossBoundrySetter.pet	43	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Boss/BossBoundrySetter.pet	45	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Boss/BossBoundrySetter.pet	47	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Boss/BossBoundrySetter.pet	54	missing-member	T has no property <name>.
+Scripts/Boss/BossBoundrySetter.pet	57	other	T has no signal <name>.
+Scripts/Boss/RobotnikTemplate.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/Enemies/EnemyProjectileBase.pet	5	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Enemies/EnemyProjectileBase.pet	13	other	$projectile is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+Scripts/Enemies/EnemyProjectileBase.pet	36	slot-unchecked	Parameter <name> needs a type.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	There is no resource at <path>.
+Scripts/Enemies/coconuts_projectile.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/Gimmicks/BubbleGenerator.pet	10	cascade	<decl> has errors (<path>).
+Scripts/Gimmicks/BubbleGenerator.pet	11	cascade	<decl> has errors (<path>).
+Scripts/Gimmicks/CNZBarrel.pet	36	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/CNZBarrel.pet	37	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/CNZBarrel.pet	43	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/CNZBarrel.pet	49	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/CNZBarrel.pet	110	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/CNZBarrel.pet	112	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Gimmicks/CNZBarrel.pet	114	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/CNZBarrel.pet	126	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/CNZBarrel.pet	141	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/CNZBarrel.pet	154	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/CNZBarrel.pet	187	cascade	This call returns void and has no value.
+Scripts/Gimmicks/CNZBarrel.pet	200	cascade	This call returns void and has no value.
+Scripts/Gimmicks/CNZBarrel.pet	200	cascade	This call returns void and has no value.
+Scripts/Gimmicks/CNZBarrel.pet	223	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/CNZBarrel.pet	227	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Gimmicks/CNZBarrel.pet	265	cascade	This call returns void and has no value.
+Scripts/Gimmicks/CNZBarrel.pet	267	cascade	This call returns void and has no value.
+Scripts/Gimmicks/CNZBarrel.pet	268	cascade	This call returns void and has no value.
+Scripts/Gimmicks/CNZBarrel.pet	268	cascade	This call returns void and has no value.
+Scripts/Gimmicks/CNZBarrelChild.pet	6	missing-member	T has no method <name>.
+Scripts/Gimmicks/Hanger.pet	63	missing-resource	There is no resource at <path>.
+Scripts/Gimmicks/Hanger.pet	88	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/Hanger.pet	89	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/Hanger.pet	120	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/Hanger.pet	130	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/Hanger.pet	151	cascade	This call returns void and has no value.
+Scripts/Gimmicks/Hanger.pet	160	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/Hanger.pet	170	missing-member	T has no property <name>.
+Scripts/Gimmicks/Hanger.pet	192	cascade	This call returns void and has no value.
+Scripts/Gimmicks/Hanger.pet	202	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/Hanger.pet	208	cascade	This call returns void and has no value.
+Scripts/Gimmicks/Hanger.pet	217	cascade	This call returns void and has no value.
+Scripts/Gimmicks/Hanger.pet	230	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/Hanger.pet	232	cascade	This call returns void and has no value.
+Scripts/Gimmicks/Hanger.pet	261	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/Hanger.pet	279	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/Hanger.pet	279	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/Hanger.pet	279	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/Hanger.pet	295	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/Hanger.pet	297	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	96	other	<name> of T is not pub.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	96	missing-member	T has no property <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	110	other	<name> of T is not pub.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	110	missing-member	T has no property <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	151	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	162	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	174	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	221	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	250	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	257	missing-member	T has no property <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	261	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	268	missing-member	T has no property <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	295	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	301	missing-member	T has no method <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	303	missing-member	T has no method <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	309	missing-member	T has no method <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	311	missing-member	T has no method <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	317	missing-member	T has no method <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	323	missing-member	T has no method <name>.
+Scripts/Gimmicks/MonkeyBar/MonkeyBar.pet	369	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/horizontal_slider.pet	147	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/horizontal_slider.pet	147	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/MonkeyBar/horizontal_slider.pet	149	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/horizontal_slider.pet	149	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/MonkeyBar/horizontal_slider.pet	151	cascade	This call returns void and has no value.
+Scripts/Gimmicks/MonkeyBar/horizontal_slider.pet	151	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Gimmicks/SpinningBarrel.pet	23	other	The arguments of snapped() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Gimmicks/SpinningBarrel.pet	23	other	The arguments of snapped() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Gimmicks/SpinningBarrel.pet	25	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/SpinningBarrel.pet	27	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/SpinningBarrel.pet	44	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/SpinningBarrel.pet	46	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/SpinningBarrel.pet	47	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/SpinningBarrel.pet	47	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/SpinningBarrel.pet	49	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/SpinningBarrel.pet	51	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/SpinningBarrel.pet	55	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/SpinningBarrel.pet	56	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Gimmicks/SpinningBarrel.pet	62	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Gimmicks/TeleporterOrb.pet	10	missing-member	T has no method <name>.
+Scripts/Gimmicks/TrampolineChild.pet	6	missing-member	T has no method <name>.
+Scripts/Gimmicks/VerticalBar.pet	8	missing-resource	There is no resource at <path>.
+Scripts/Gimmicks/VerticalBar.pet	29	variant	@export_enum applies to T, not Variant.
+Scripts/Gimmicks/VerticalBar.pet	31	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Gimmicks/VerticalBar.pet	115	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/VerticalBar.pet	129	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/WaterBar.pet	8	missing-resource	There is no resource at <path>.
+Scripts/Gimmicks/WaterBar.pet	10	missing-resource	There is no resource at <path>.
+Scripts/Gimmicks/WaterBar.pet	24	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/Gimmicks/WaterBar.pet	80	missing-member	T has no property <name>.
+Scripts/Gimmicks/WaterBar.pet	98	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/WaterBar.pet	107	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/WaterBar.pet	122	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/WaterLevel.pet	10	missing-resource	There is no resource at <path>.
+Scripts/Gimmicks/WaterLevel.pet	10	missing-resource	There is no resource at <path>.
+Scripts/Gimmicks/WaterLevel.pet	17	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/WaterLevel.pet	18	cascade	<decl> has errors (<path>).
+Scripts/Gimmicks/WaterLevel.pet	23	cascade	This call returns void and has no value.
+Scripts/Gimmicks/WaterLevel.pet	25	cascade	<decl> has errors (<path>).
+Scripts/Gimmicks/WaterLevel.pet	29	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/WaterLevel.pet	30	rule	Cannot assign a value of type T as T.
+Scripts/Gimmicks/WaterLevel.pet	40	cascade	<decl> has errors (<path>).
+Scripts/Gimmicks/WaterLevel.pet	46	cascade	<decl> has errors (<path>).
+Scripts/Gimmicks/WindCurrent.pet	3	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Gimmicks/WindCurrent.pet	68	slot-unchecked	Parameter <name> needs a type.
+Scripts/Gimmicks/ZoomTubePath.pet	48	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Global/ControlerMenu.pet	5	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/Global/ControlerMenu.pet	156	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/ControlerMenu.pet	164	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/ControlerMenu.pet	167	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/ControlerMenu.pet	176	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/ControlerMenu.pet	177	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/ControlerMenu.pet	180	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/Global.pet	58	missing-resource	There is no resource at <path>. T.ogg.
+Scripts/Global/Global.pet	59	missing-resource	There is no resource at <path>. T.ogg.
+Scripts/Global/Global.pet	60	missing-resource	There is no resource at <path>. T.ogg.
+Scripts/Global/Global.pet	88	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/Global/Global.pet	156	other	Parameter <name> needs a type.
+Scripts/Global/Global.pet	200	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/Global.pet	208	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/Global.pet	216	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/Global.pet	223	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/Global.pet	226	variant	A condition must be T, found Variant.
+Scripts/Global/Global.pet	229	variant	Cannot assign a value of type Variant as T.pet.T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Global/GlobalFunctions.pet	4	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Global/GlobalFunctions.pet	11	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Global/GlobalFunctions.pet	16	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Global/GlobalFunctions.pet	17	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Global/Main.pet	121	cascade	<decl> has errors (<path>).
+Scripts/Level/CharacterSelect.pet	4	missing-resource	There is no resource at <path>. T.ogg.
+Scripts/Level/CharacterSelect.pet	27	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Level/CharacterSelect.pet	52	other	as only converts objects; convert to T.pet.T with T.pet.T(x) or T.pet.T.try_from(x).
+Scripts/Level/CharacterSelect.pet	54	other	as only converts objects; convert to T.pet.T with T.pet.T(x) or T.pet.T.try_from(x).
+Scripts/Level/Level.pet	3	missing-resource	There is no resource at <path>. T.ogg.
+Scripts/Level/Title.pet	3	missing-resource	There is no resource at <path>. T.ogg.
+Scripts/Misc/Animal.pet	91	rule	Cannot assign a value of type T as T.
+Scripts/Misc/Bubbles.pet	28	cascade	<decl> has errors (<path>).
+Scripts/Misc/Bubbles.pet	29	cascade	<decl> has errors (<path>).
+Scripts/Misc/Bubbles.pet	47	slot-unchecked	Parameter <name> needs a type.
+Scripts/Misc/ControlBind.pet	9	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	22	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	29	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	30	missing-member	T has no method <name>.
+Scripts/Misc/ControlBind.pet	38	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	39	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	40	missing-member	T has no method <name>.
+Scripts/Misc/ControlBind.pet	41	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	43	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	47	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	48	missing-member	T has no property <name>.
+Scripts/Misc/ControlBind.pet	49	missing-member	T has no method <name>.
+Scripts/Misc/ControlBind.pet	53	missing-member	T has no property <name>.
+Scripts/Misc/FreeOnAnimationCompletion.pet	16	cascade	<decl> has errors (<path>).
+Scripts/Misc/FreeOnAnimationCompletion.pet	17	cascade	<decl> has errors (<path>).
+Scripts/Misc/HUD.pet	46	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	46	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	129	cascade	<decl> has errors (<path>).
+Scripts/Misc/HUD.pet	131	cascade	This call returns void and has no value.
+Scripts/Misc/HUD.pet	134	cascade	<decl> has errors (<path>).
+Scripts/Misc/HUD.pet	134	cascade	This call returns void and has no value.
+Scripts/Misc/HUD.pet	136	cascade	<decl> has errors (<path>).
+Scripts/Misc/HUD.pet	136	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	145	other	<name> of T is not pub.
+Scripts/Misc/HUD.pet	146	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	148	other	<name> of T is not pub.
+Scripts/Misc/HUD.pet	148	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	152	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	152	cascade	<decl> has errors (<path>).
+Scripts/Misc/HUD.pet	152	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	154	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	155	missing-member	T has no method <name>.
+Scripts/Misc/HUD.pet	159	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	161	other	<name> of T is not pub.
+Scripts/Misc/HUD.pet	161	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	216	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Misc/HUD.pet	217	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Misc/HUD.pet	226	missing-member	T has no property <name>.
+Scripts/Misc/HUD.pet	268	other	Parameter <name> needs a type.
+Scripts/Misc/HUD.pet	279	cascade	<decl> has errors (<path>).
+Scripts/Misc/HUD.pet	281	rule	Cannot assign a value of type T as T.
+Scripts/Misc/HUD.pet	282	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Misc/HUD.pet	291	cascade	This call returns void and has no value.
+Scripts/Misc/HUD.pet	293	cascade	This call returns void and has no value.
+Scripts/Misc/HUD.pet	297	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	85	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	88	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	90	other	as only converts objects; convert to T.pet.T with T.pet.T(x) or T.pet.T.try_from(x).
+Scripts/Misc/PauseManager.pet	91	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	165	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Misc/PauseManager.pet	170	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	175	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	178	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	196	missing-member	T has no property <name>.
+Scripts/Misc/PauseManager.pet	198	missing-member	T has no property <name>.
+Scripts/Misc/Score.pet	13	cascade	<decl> has errors (<path>).
+Scripts/Misc/Score.pet	23	rule	Cannot assign a value of type T as T.
+Scripts/Misc/SpecialStageResult.pet	12	missing-member	T has no property <name>.
+Scripts/Misc/SpecialStageResult.pet	24	missing-member	T has no property <name>.
+Scripts/Objects/BreakableBlock.pet	4	missing-resource	There is no resource at <path>.
+Scripts/Objects/BreakableBlock.pet	7	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/BreakableBlock.pet	29	other	lerp() interpolates T, vectors, T, not T.
+Scripts/Objects/BreakableBlock.pet	35	rule	Cannot assign a value of type T as T.
+Scripts/Objects/BreakableBlock.pet	36	rule	Cannot assign a value of type T as T.
+Scripts/Objects/BreakableBlock.pet	39	other	lerp() interpolates T, vectors, T, not T.
+Scripts/Objects/BreakableBlock.pet	40	other	lerp() interpolates T, vectors, T, not T.
+Scripts/Objects/BreakableWall.pet	4	missing-resource	There is no resource at <path>.
+Scripts/Objects/BreakableWall.pet	9	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/BreakableWall.pet	29	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Objects/BreakableWall.pet	35	rule	Cannot assign a value of type T as T.
+Scripts/Objects/BreakableWall.pet	36	rule	Cannot assign a value of type T as T.
+Scripts/Objects/BreakableWall.pet	39	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Objects/BreakableWall.pet	40	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Objects/Bumper.pet	6	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/Capsule.pet	30	missing-member	T has no method <name>.
+Scripts/Objects/Capsule.pet	62	rule	Cannot assign a value of type T as T.
+Scripts/Objects/Capsule.pet	63	rule	Cannot assign a value of type T as T.
+Scripts/Objects/Capsule.pet	82	missing-member	T has no method <name>.
+Scripts/Objects/CapsuleButton.pet	14	missing-member	T has no method <name>.
+Scripts/Objects/Checkpoint.pet	24	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Objects/Checkpoint.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/Checkpoint.pet	26	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/Checkpoint.pet	27	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Objects/Checkpoint.pet	29	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/CollapseLayer.pet	25	other	@export_node_path applies to T, not <error>.
+Scripts/Objects/CollapseLayer.pet	25	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Objects/CollapseLayer.pet	32	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Objects/CollapseLayer.pet	38	missing-resource	There is no resource at <path>.
+Scripts/Objects/CollapseLayer.pet	70	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/CollapseLayer.pet	71	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/CollapsePlatform.pet	17	other	@export_node_path applies to T, not <error>.
+Scripts/Objects/CollapsePlatform.pet	17	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Objects/CollapsePlatform.pet	24	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Objects/CollapsePlatform.pet	30	missing-resource	There is no resource at <path>.
+Scripts/Objects/CollapsePlatform.pet	62	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/CollapsePlatform.pet	63	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	14	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	15	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	16	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	17	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	17	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	18	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Objects/ForceRoll.pet	18	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	19	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	20	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Objects/ForceRoll.pet	22	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/ForceRoll.pet	29	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/GoalPost.pet	3	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/Objects/PhysicsObject.pet	23	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	84	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	97	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Objects/PhysicsObject.pet	123	rule	Cannot assign a value of type T as T.
+Scripts/Objects/PhysicsObject.pet	133	rule	Cannot assign a value of type T as T.
+Scripts/Objects/PhysicsObject.pet	201	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Objects/PhysicsObject.pet	253	rule	Cannot assign a value of type T as T.
+Scripts/Objects/PhysicsObject.pet	262	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	263	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	267	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	294	rule	Cannot assign a value of type T as T.
+Scripts/Objects/PhysicsObject.pet	316	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Objects/PhysicsObject.pet	340	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	340	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	341	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	343	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	343	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	344	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	346	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	346	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	347	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	349	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	349	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	350	missing-member	T has no property <name>.
+Scripts/Objects/PhysicsObject.pet	427	missing-member	T has no property <name>.
+Scripts/Objects/PlatformChild.pet	6	missing-member	T has no property <name>.
+Scripts/Objects/PlatformChild.pet	7	missing-member	T has no property <name>.
+Scripts/Objects/Ring.pet	27	missing-member	T has no property <name>.
+Scripts/Objects/Ring.pet	27	missing-member	T has no property <name>.
+Scripts/Objects/Ring.pet	30	missing-member	T has no method <name>.
+Scripts/Objects/Ring.pet	59	missing-member	T has no property <name>.
+Scripts/Objects/SpecialStageRing.pet	48	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/Spikes.pet	14	rule	Cannot assign a value of type T as T.
+Scripts/Objects/Spikes.pet	19	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/StateMovers/StateMoverMaster.pet	33	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	10	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	11	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	20	missing-member	T has no method <name>.
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	27	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	28	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	39	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	42	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPathFollower.pet	45	missing-member	T has no method <name>.
+Scripts/Objects/StateMovers/StateMoverPositional.pet	5	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Objects/StateMovers/StateMoverPositional.pet	20	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPositional.pet	28	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPositional.pet	30	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPositional.pet	33	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverPositional.pet	34	missing-member	T has no method <name>.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	5	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	6	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	20	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	21	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	29	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	31	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	34	missing-member	T has no property <name>.
+Scripts/Objects/StateMovers/StateMoverTranslational.pet	35	missing-member	T has no method <name>.
+Scripts/Objects/Switch.pet	5	other	@export_node_path applies to T, not <error>.
+Scripts/Objects/Switch.pet	5	slot-no-inflow	<name> needs a type or an initial value.
+Scripts/Objects/Switch.pet	62	missing-member	T has no method <name>.
+Scripts/Objects/WaterSlide.pet	3	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+Scripts/Objects/WaterSlide.pet	41	slot-unchecked	Parameter <name> needs a type.
+Scripts/Objects/ZSwitch.pet	5	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Player/ElecParticle.pet	9	rule	Cannot assign a value of type T as T.
+Scripts/Player/InvincibilityBarrier.pet	48	missing-resource	There is no resource at <path>.
+Scripts/Player/InvincibilityBarrier.pet	70	missing-member	T has no property <name>.
+Scripts/Player/InvincibilityBarrier.pet	78	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1	cascade	Base script <decl> has errors (line #).
+Scripts/Player/Player.pet	341	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	342	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	343	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	348	variant	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	350	variant	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	351	variant	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	358	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	360	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	376	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	387	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	388	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	394	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	410	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Player/Player.pet	491	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	494	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	496	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	515	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	518	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	523	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	533	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	555	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	569	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	605	other	The arguments of snapped() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	606	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	608	other	The arguments of snapped() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	612	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	614	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	647	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	680	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	689	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	709	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	714	other	lerp() interpolates T, vectors, T, not T.
+Scripts/Player/Player.pet	714	other	lerp() interpolates T, vectors, T, not T.
+Scripts/Player/Player.pet	720	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	727	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	738	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	750	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	761	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	773	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	797	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	799	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	802	cascade	<decl> has errors (<path>).
+Scripts/Player/Player.pet	804	cascade	<decl> has errors (<path>).
+Scripts/Player/Player.pet	810	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	812	other	T.pet has no property <name>.
+Scripts/Player/Player.pet	813	cascade	<decl> has errors (<path>).
+Scripts/Player/Player.pet	820	cascade	<decl> has errors (<path>).
+Scripts/Player/Player.pet	824	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	826	other	T.pet has no property <name>.
+Scripts/Player/Player.pet	827	cascade	<decl> has errors (<path>).
+Scripts/Player/Player.pet	833	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	839	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	840	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	841	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	843	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	871	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	871	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	874	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	883	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	883	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	884	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	884	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	885	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	885	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	886	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	886	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Player/Player.pet	887	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	887	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	888	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	888	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Player/Player.pet	954	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	959	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	960	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	973	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	976	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	979	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	983	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	986	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	989	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	991	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	995	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1001	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1003	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1018	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1021	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1025	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1028	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1041	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1057	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1085	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1094	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1095	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1108	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1138	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1145	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1181	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	1219	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1246	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Player/Player.pet	1248	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Player/Player.pet	1250	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Player/Player.pet	1254	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Player/Player.pet	1256	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/Player/Player.pet	1267	rule	Cannot assign a value of type T as T.
+Scripts/Player/Player.pet	1273	cascade	This call returns void and has no value.
+Scripts/Player/Player.pet	1299	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1300	other	A pattern is a literal, a constant expression, an identifier or an attribute access.
+Scripts/Player/Player.pet	1305	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1306	other	A pattern is a literal, a constant expression, an identifier or an attribute access.
+Scripts/Player/Player.pet	1327	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	1329	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	1332	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	1334	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/Player.pet	1338	variant	The arguments of max() must have the same type, found Variant and T.
+Scripts/Player/Player.pet	1400	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1415	missing-member	Object has no method <name>.
+Scripts/Player/Player.pet	1421	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1425	missing-member	T has no property <name>.
+Scripts/Player/Player.pet	1426	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1428	missing-member	T has no method <name>.
+Scripts/Player/Player.pet	1430	slot-unchecked	Parameter <name> needs a type.
+Scripts/Player/Player.pet	1565	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Player/States/Air.pet	41	other	T <name>, found <name>.
+Scripts/Player/States/Air.pet	58	other	T <name>, found <name>.
+Scripts/Player/States/Air.pet	70	other	T <name>, found <name>.
+Scripts/Player/States/Air.pet	87	other	T <name>, found <name>.
+Scripts/Player/States/AmyHammerSwing.pet	7	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	7	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	7	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	8	missing-member	T has no method <name>.
+Scripts/Player/States/AmyHammerSwing.pet	8	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	9	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	14	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	14	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	15	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	15	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	15	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	17	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	17	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	33	missing-member	T has no method <name>.
+Scripts/Player/States/AmyHammerSwing.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	36	missing-member	T has no method <name>.
+Scripts/Player/States/AmyHammerSwing.pet	37	missing-member	T has no method <name>.
+Scripts/Player/States/AmyHammerSwing.pet	37	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	42	missing-member	T has no property <name>.
+Scripts/Player/States/AmyHammerSwing.pet	47	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	9	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/Player/States/Animation.pet	19	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	19	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	21	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	25	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	28	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	33	missing-member	T has no method <name>.
+Scripts/Player/States/Animation.pet	33	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	36	missing-member	T has no property <name>.
+Scripts/Player/States/Animation.pet	37	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	6	missing-member	T has no method <name>.
+Scripts/Player/States/CorkScrew.pet	9	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	10	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	11	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	19	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	19	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	24	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	24	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	24	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	25	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	25	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	36	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	36	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	36	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	38	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	38	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	41	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	42	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	43	missing-member	T has no method <name>.
+Scripts/Player/States/CorkScrew.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	45	missing-member	T has no method <name>.
+Scripts/Player/States/CorkScrew.pet	45	missing-member	T has no property <name>.
+Scripts/Player/States/CorkScrew.pet	46	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	8	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	8	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	10	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	15	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	28	missing-member	T has no property <name>.
+Scripts/Player/States/Die.pet	29	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	8	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Player/States/Fly.pet	9	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Player/States/Fly.pet	10	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Player/States/Fly.pet	28	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	36	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	38	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	40	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	42	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	46	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	48	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	53	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	56	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	58	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	59	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	61	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	62	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	63	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	65	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	66	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	72	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/Player/States/Fly.pet	80	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	81	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	83	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	84	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	88	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	89	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	90	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	92	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	93	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	93	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	99	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	101	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	101	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	101	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	102	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	102	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	103	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	103	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	103	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	103	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	103	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	103	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	106	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	106	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	106	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	107	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	107	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	110	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	111	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	111	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	113	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	116	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	116	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	119	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	123	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	123	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	123	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	123	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	124	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	124	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	124	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	130	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	130	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	131	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	131	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	134	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	137	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	138	missing-member	T has no method <name>.
+Scripts/Player/States/Fly.pet	138	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	142	missing-member	T has no property <name>.
+Scripts/Player/States/Fly.pet	143	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	27	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	30	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	37	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	41	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	44	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	52	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	53	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	54	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	55	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	56	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	57	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	57	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	58	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	61	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	62	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	62	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	68	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	69	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	70	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	70	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	72	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	72	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	74	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	78	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	78	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	79	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	79	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	79	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	88	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	90	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	92	rule	Cannot assign a value of type T as T.
+Scripts/Player/States/Glide.pet	93	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	95	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	97	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	99	rule	Cannot assign a value of type T as T.
+Scripts/Player/States/Glide.pet	100	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	105	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	108	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	108	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	112	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	115	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	116	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	116	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	116	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	116	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	119	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	120	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	121	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	122	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	125	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	126	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	127	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	128	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	128	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	129	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	129	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	131	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	136	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	142	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	143	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	143	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	145	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	146	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	146	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	147	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	147	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	149	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	149	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	149	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	151	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	152	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	153	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	156	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	156	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	157	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	158	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	158	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	159	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	164	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	165	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	165	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	166	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	166	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	169	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	169	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	170	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	170	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	170	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	171	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	172	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	172	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	173	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	175	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	176	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	176	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	177	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	177	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	180	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	180	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	180	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	180	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	181	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	184	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	186	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	187	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	187	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	189	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	189	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	194	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	199	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	201	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	201	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	203	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	203	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	203	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	203	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	204	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	204	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	205	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	205	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	205	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	205	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	205	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	205	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	205	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	207	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	207	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	210	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	213	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	215	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	216	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	218	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	219	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	219	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	220	missing-member	T has no method <name>.
+Scripts/Player/States/Glide.pet	220	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	225	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	225	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	226	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	226	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	228	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	229	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	231	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	231	missing-member	T has no property <name>.
+Scripts/Player/States/Glide.pet	234	missing-member	T has no property <name>.
+Scripts/Player/States/Hit.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/Hit.pet	7	missing-member	T has no property <name>.
+Scripts/Player/States/Hit.pet	7	missing-member	T has no property <name>.
+Scripts/Player/States/Hit.pet	10	missing-member	T has no property <name>.
+Scripts/Player/States/Hit.pet	10	missing-member	T has no property <name>.
+Scripts/Player/States/Hit.pet	11	missing-member	T has no property <name>.
+Scripts/Player/States/Hit.pet	12	missing-member	T has no method <name>.
+Scripts/Player/States/Hit.pet	12	missing-member	T has no property <name>.
+Scripts/Player/States/JumpCancel.pet	6	missing-member	T has no property <name>.
+Scripts/Player/States/JumpCancel.pet	6	missing-member	T has no property <name>.
+Scripts/Player/States/JumpCancel.pet	6	missing-member	T has no property <name>.
+Scripts/Player/States/JumpCancel.pet	6	missing-member	T has no property <name>.
+Scripts/Player/States/JumpCancel.pet	6	missing-member	T has no property <name>.
+Scripts/Player/States/JumpCancel.pet	6	missing-member	T has no property <name>.
+Scripts/Player/States/JumpCancel.pet	7	missing-member	T has no method <name>.
+Scripts/Player/States/JumpCancel.pet	8	missing-member	T has no method <name>.
+Scripts/Player/States/JumpCancel.pet	8	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	30	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	30	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	33	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	38	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	39	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	39	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	39	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	40	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	41	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	42	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	44	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	45	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	45	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	47	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	47	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	47	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	47	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	48	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	51	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	54	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	56	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	57	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	58	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	58	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	61	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	62	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	63	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	63	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	64	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/States/Normal.pet	65	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	66	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	67	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	68	other	The arguments of min() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/Player/States/Normal.pet	69	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	70	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	80	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	80	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	81	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	82	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	88	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	89	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	90	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	92	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	93	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	96	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	98	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	100	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	100	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	100	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	102	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	102	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	103	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	108	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	109	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	112	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	112	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	113	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	115	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	116	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	119	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	123	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	123	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	124	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	128	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	128	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	129	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	129	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	130	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	131	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	135	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	135	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	138	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	141	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	145	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	145	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	146	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	149	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	152	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	155	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	157	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	157	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	157	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	158	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	159	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	160	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	161	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	162	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	164	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	166	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	167	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	167	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	168	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	168	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	170	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	170	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	171	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	171	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	173	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	173	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	174	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	174	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	174	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	175	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	176	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	176	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	179	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	185	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	185	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	185	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	185	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	185	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	186	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	186	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	187	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	188	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	192	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	193	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	193	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	197	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	197	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	197	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	197	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	197	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	197	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	197	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	199	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	200	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	204	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	204	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	206	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	206	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	207	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	208	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	210	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	210	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	211	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	211	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	214	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	214	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	216	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	216	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	220	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	223	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	223	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	228	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	229	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	229	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	229	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	229	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	236	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	236	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	238	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	239	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	242	missing-member	T has no method <name>.
+Scripts/Player/States/Normal.pet	246	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	246	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	250	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	252	missing-member	T has no property <name>.
+Scripts/Player/States/Normal.pet	252	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	7	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	9	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	17	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	21	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	25	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	31	missing-member	T has no method <name>.
+Scripts/Player/States/PeelOut.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	36	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	37	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	38	missing-member	T has no method <name>.
+Scripts/Player/States/PeelOut.pet	38	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	42	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/PeelOut.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/Respawn.pet	73	other	T <name>, found <name>.
+Scripts/Player/States/Roll.pet	7	missing-member	T has no method <name>.
+Scripts/Player/States/Roll.pet	7	missing-member	T has no method <name>.
+Scripts/Player/States/Roll.pet	10	missing-member	T has no method <name>.
+Scripts/Player/States/Roll.pet	12	missing-member	T has no method <name>.
+Scripts/Player/States/Roll.pet	17	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	18	missing-member	T has no method <name>.
+Scripts/Player/States/Roll.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	21	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	22	missing-member	T has no method <name>.
+Scripts/Player/States/Roll.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	30	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	30	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	30	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	30	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	39	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	39	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	41	missing-member	T has no method <name>.
+Scripts/Player/States/Roll.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	48	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	53	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	53	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	53	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	55	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	56	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	56	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	59	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	59	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	59	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	59	missing-member	T has no property <name>.
+Scripts/Player/States/Roll.pet	63	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	5	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	8	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	8	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	13	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	15	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	21	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	21	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	25	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	27	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	31	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	32	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	33	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	36	missing-member	T has no method <name>.
+Scripts/Player/States/SpinDash.pet	36	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	39	missing-member	T has no method <name>.
+Scripts/Player/States/SpinDash.pet	39	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	41	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	44	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	44	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	48	missing-member	T has no property <name>.
+Scripts/Player/States/SpinDash.pet	49	missing-member	T has no method <name>.
+Scripts/Player/States/SpinDash.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	6	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	7	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	8	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	10	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	12	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	16	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	17	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	19	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	21	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	22	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	24	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	26	missing-member	T has no method <name>.
+Scripts/Player/States/SuperStart.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	31	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+Scripts/Player/States/SuperStart.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	37	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	38	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	39	missing-member	T has no method <name>.
+Scripts/Player/States/SuperStart.pet	40	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	42	missing-member	T has no property <name>.
+Scripts/Player/States/SuperStart.pet	43	missing-member	T has no method <name>.
+Scripts/Player/States/SuperStart.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	18	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	20	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	23	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	24	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	25	missing-member	T has no method <name>.
+Scripts/Player/States/WallClimb.pet	26	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	27	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	28	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	28	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	29	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	33	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	34	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	35	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	36	missing-member	T has no method <name>.
+Scripts/Player/States/WallClimb.pet	37	missing-member	T has no method <name>.
+Scripts/Player/States/WallClimb.pet	37	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	37	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	42	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	43	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	44	missing-member	T has no method <name>.
+Scripts/Player/States/WallClimb.pet	45	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	48	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	49	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	50	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	51	missing-member	T has no method <name>.
+Scripts/Player/States/WallClimb.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	51	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	56	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	56	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	57	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	57	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	58	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	61	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	61	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	61	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	62	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	63	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	64	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	69	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	70	rule	Cannot assign a value of type T as T.
+Scripts/Player/States/WallClimb.pet	72	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	73	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	75	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	77	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	78	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	78	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	80	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	81	missing-member	T has no method <name>.
+Scripts/Player/States/WallClimb.pet	81	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	81	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	83	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	83	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	87	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	88	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	88	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	89	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	90	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	91	missing-member	T has no property <name>.
+Scripts/Player/States/WallClimb.pet	92	missing-member	T has no method <name>.
+Scripts/Player/States/WallClimb.pet	92	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	13	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	17	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	18	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	18	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	21	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	22	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	24	missing-member	T has no property <name>.
+Scripts/Player/TailsAnimator.pet	24	missing-member	T has no property <name>.
+Tools/Audio/AudioStream2DController.pet	35	slot-no-inflow	Parameter <name> needs a type.
+Tools/Audio/AudioStream2DController.pet	39	slot-no-inflow	Parameter <name> needs a type.
+Tools/Debug/DWDebugTool.pet	63	other	<name> of T is not pub.
+Tools/Debug/DWDebugTool.pet	63	other	<name> of T is not pub.
+Tools/Debug/DWDebugTool.pet	63	missing-member	T has no property <name>.
+Tools/Debug/DWDebugTool.pet	93	slot-unchecked	<name> needs a type: None does not say which T it is.
+Tools/Gameplay/LayerController.pet	13	slot-no-inflow	Parameter <name> needs a type.
+Tools/Gameplay/LayerController.pet	17	other	T.pet has no property <name>.
+Scripts/Level/Level.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/Enemies/chopper_variables.pet	10	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

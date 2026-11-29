@@ -1,0 +1,35 @@
+file	line	cause	template
+Entities/Blueprints/BlueprintEntity.pet	11	missing-member	T has no property <name>.
+Entities/Blueprints/BlueprintEntity.pet	27	missing-member	T has no property <name>.
+Entities/Entities/BatteryEntity.pet	21	missing-member	T has no property <name>.
+Entities/Entities/BatteryEntity.pet	39	missing-member	T has no method <name>.
+Systems/EntityPlacer.pet	29	other	The keys of T are T, not T.
+Systems/EntityPlacer.pet	29	other	Cannot assign a value of type T as T.
+Systems/EntityPlacer.pet	30	other	The keys of T are T, not T.
+Systems/EntityPlacer.pet	30	other	Cannot assign a value of type T as T.
+Systems/EntityPlacer.pet	31	other	The keys of T are T, not T.
+Systems/EntityPlacer.pet	31	other	Cannot assign a value of type T as T.
+Systems/EntityPlacer.pet	123	missing-member	T has no method <name>.
+Systems/EntityPlacer.pet	123	other	The keys of T are T, not T.
+Systems/EntityPlacer.pet	128	missing-member	T has no property <name>.
+Systems/EntityPlacer.pet	134	missing-member	T has no method <name>.
+Systems/EntityPlacer.pet	156	missing-member	T has no property <name>.
+Systems/Power/PowerSystem.pet	18	variant	T(Variant, Variant) passes Variant as argument #, which func(<error>, T) does not take.
+Systems/Power/PowerSystem.pet	19	variant	T(Variant, Variant) passes Variant as argument #, which func(Variant, T) does not take.
+Systems/Power/PowerSystem.pet	20	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Systems/Power/PowerSystem.pet	45	variant	<name> looks for a value of type T in T, not Variant.
+Systems/Power/PowerSystem.pet	46	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	48	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	74	variant	<name> looks for a value of type T in T, not Variant.
+Systems/Power/PowerSystem.pet	75	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	111	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	119	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	122	variant	The keys of T are T, not Variant.
+Systems/Power/PowerSystem.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	141	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Systems/Power/PowerSystem.pet	167	slot-unchecked	Parameter <name> needs a type.
+Systems/Simulation.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Entities/Entities/BatteryEntity.pet	42	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/BatteryEntity.pet	42	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/BatteryEntity.pet	46	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.
+Entities/Entities/BatteryEntity.pet	46	variant	<path>: the signal <name> of T is connected to <f>(), which passes Variant here.

@@ -1,0 +1,26 @@
+file	line	cause	template
+Scenes/NPC's/Enemy/Scripts/States/EnemyAttackState.pet	15	slot-unchecked	Parameter <name> needs a type.
+Scenes/NPC's/Enemy/Scripts/States/EnemyAttackState.pet	25	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scenes/NPC's/Npc_OfficeWorker/NpcDialogueScript.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/Player/Scripts/States/PlayerAttackState.pet	10	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scenes/Player/Scripts/States/PlayerAttackState.pet	27	slot-unchecked	Parameter <name> needs a type.
+Scenes/Player/Scripts/States/PlayerAttackState.pet	30	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scenes/Player/Scripts/States/PlayerWalkState.pet	41	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/CharacterBase.pet	39	other	T a line break, found <name>.
+Scripts/CoinPickup.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/FSM/FiniteStateMachine.pet	33	variant	<name> requires T, found T.
+Scripts/FSM/FiniteStateMachine.pet	47	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/FSM/FiniteStateMachine.pet	49	variant	Cannot assign a value of type T as T.
+Scripts/FSM/FiniteStateMachine.pet	58	variant	<name> requires T, found T.
+Scripts/FSM/FiniteStateMachine.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/FSM/FiniteStateMachine.pet	67	variant	Cannot assign a value of type T as T.
+Scripts/Managers/AudioManager.pet	5	missing-resource	There is no resource at <path>.
+Scripts/Managers/AudioManager.pet	6	missing-resource	There is no resource at <path>.
+Scripts/Managers/AudioManager.pet	7	missing-resource	There is no resource at <path>.
+Scripts/Managers/AudioManager.pet	8	missing-resource	There is no resource at <path>.
+Scripts/Managers/AudioManager.pet	9	missing-resource	There is no resource at <path>.
+Scripts/Managers/AudioManager.pet	10	missing-resource	There is no resource at <path>.
+Scripts/QuestGeneral/QuestGiver.pet	15	other	The pattern is T, but the value matched is T.pet.T; a value pattern must have its type.
+Scripts/QuestGeneral/QuestGiver.pet	16	other	The pattern is T, but the value matched is T.pet.T; a value pattern must have its type.
+Scripts/QuestGeneral/QuestGiver.pet	17	other	The pattern is T, but the value matched is T.pet.T; a value pattern must have its type.
+Scripts/QuestGeneral/QuestGiver.pet	20	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.

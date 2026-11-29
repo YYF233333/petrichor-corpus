@@ -1,0 +1,176 @@
+file	line	cause	template
+scenes/game/effect/sword_hit/hit_particles.pet	10	slot-no-inflow	Parameter <name> needs a type.
+scenes/game/enemies/Base/enemy.pet	36	cascade	<decl> has errors (<path>).
+scenes/game/enemies/Base/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+scenes/game/enemies/Base/enemy.pet	52	slot-unchecked	Parameter <name> needs a type.
+scenes/game/enemies/RogueGoblin/atk.pet	5	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	8	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	10	cascade	<decl> has errors (<path>).
+scenes/game/enemies/RogueGoblin/atk.pet	16	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	16	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	18	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	18	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	20	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	20	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	36	cascade	<decl> has errors (<path>).
+scenes/game/enemies/RogueGoblin/atk.pet	40	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/atk.pet	41	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/hit.pet	4	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/hit.pet	5	cascade	<decl> has errors (<path>).
+scenes/game/enemies/RogueGoblin/hit.pet	9	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/hit.pet	11	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/hit.pet	15	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/idle.pet	3	other	<path>: T/T has no node at <name>.
+scenes/game/enemies/RogueGoblin/idle.pet	7	cascade	<decl> has errors (<path>).
+scenes/game/enemies/RogueGoblin/pathfinding.pet	6	cascade	<decl> has errors (<path>).
+scenes/game/enemies/RogueGoblin/ranged_atk.pet	4	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/ranged_atk.pet	5	cascade	<decl> has errors (<path>).
+scenes/game/enemies/RogueGoblin/ranged_atk.pet	9	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/game/enemies/RogueGoblin/rogue_goblin.pet	1	cascade	Base script <decl> has errors (line #).
+scenes/game/roles/brave/atk.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game/roles/brave/atk.pet	55	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/atk.pet	85	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/atk.pet	92	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/atk_air.pet	4	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/atk_sprint.pet	10	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/atk_sprint.pet	19	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/atk_sprint.pet	25	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	19	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	22	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	25	missing-member	T has no property <name>.
+scenes/game/roles/brave/block.pet	26	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	73	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	76	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	84	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	90	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	104	missing-member	T has no method <name>.
+scenes/game/roles/brave/block.pet	105	missing-member	T has no property <name>.
+scenes/game/roles/brave/block.pet	107	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	113	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	116	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	118	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	131	missing-member	T has no property <name>.
+scenes/game/roles/brave/block.pet	137	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block.pet	144	missing-member	T has no method <name>.
+scenes/game/roles/brave/block_atk.pet	51	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block_atk.pet	80	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block_atk.pet	87	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block_break.pet	5	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/block_suc.pet	4	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/brave.pet	1	cascade	Base script <decl> has errors (line #).
+scenes/game/roles/brave/dash.pet	23	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game/roles/brave/dash.pet	28	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/death.pet	4	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal.pet	20	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal.pet	23	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal.pet	58	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal_slah.pet	20	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal_slah.pet	23	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal_slah.pet	28	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal_slah.pet	34	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/heal_slah.pet	77	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/hit.pet	9	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/idle.pet	5	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/jump.pet	8	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/jump.pet	10	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/jump_end.pet	8	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/jump_fall.pet	8	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/jump_fall.pet	10	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/light_cut.pet	29	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/light_cut.pet	32	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/light_cut.pet	79	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/light_cut.pet	88	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/light_cut.pet	103	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	18	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	26	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	32	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	43	missing-member	T has no method <name>.
+scenes/game/roles/brave/parry.pet	44	missing-member	T has no property <name>.
+scenes/game/roles/brave/parry.pet	46	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	51	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	54	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	56	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/parry.pet	73	missing-member	T has no method <name>.
+scenes/game/roles/brave/parry_atk.pet	6	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/run.pet	13	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/run.pet	15	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/run.pet	35	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/run_break.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game/roles/brave/run_break.pet	13	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/run_trick.pet	8	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/run_trick.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/game/roles/brave/saint_heal.pet	21	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/saint_heal.pet	24	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/saint_heal.pet	56	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/shield_buff.pet	12	other	<name> must return a value of type T.
+scenes/game/roles/brave/shield_buff.pet	23	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/sprint.pet	9	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/sprint.pet	11	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/sprint_break.pet	6	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/sprint_jump.pet	12	cascade	<decl> has errors (<path>).
+scenes/game/roles/brave/sword_buff.pet	14	other	<name> must return a value of type T.
+scenes/game/roles/brave/sword_buff.pet	24	cascade	<decl> has errors (<path>).
+scenes/ui/components/move_panel.pet	15	cascade	This call returns void and has no value.
+scenes/ui/components/move_panel.pet	20	no-class-name	Parameter <name> needs a type.
+scenes/ui/components/move_panel.pet	33	missing-member	T has no property <name>.
+scenes/ui/components/move_panel.pet	58	missing-member	T has no property <name>.
+scenes/ui/components/skill_button.pet	21	cascade	This call returns void and has no value.
+scenes/ui/components/skill_button.pet	25	no-class-name	Parameter <name> needs a type.
+scenes/ui/components/skill_button.pet	50	missing-member	T has no property <name>.
+scenes/ui/components/talent_info.pet	56	other	<name> of T.pet is not pub.
+scenes/ui/components/talent_panel.pet	9	missing-member	T has no property <name>.
+scenes/ui/components/talent_panel.pet	10	missing-member	T has no property <name>.
+scenes/ui/components/talent_panel.pet	10	missing-member	T has no property <name>.
+scenes/ui/components/talent_panel.pet	15	missing-member	T has no property <name>.
+scenes/ui/components/talent_panel.pet	26	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/components/talent_panel.pet	27	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/ui/components/talent_tree_button.pet	43	other	<name> of T.pet is not pub.
+scenes/ui/input_ui.pet	26	no-class-name	Parameter <name> needs a type.
+scenes/ui/input_ui.pet	30	no-class-name	Parameter <name> needs a type.
+scenes/ui/settings.pet	9	no-class-name	Parameter <name> needs a type.
+scenes/ui/talent_tree.pet	85	missing-member	T has no property <name>.
+scenes/ui/talent_tree.pet	96	missing-member	T has no property <name>.
+scenes/ui/talent_tree.pet	97	missing-member	T has no property <name>.
+scripts/AutoLoad/ConfigUtils.pet	23	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/AutoLoad/ConfigUtils.pet	24	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/AutoLoad/EffectUtils.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/AutoLoad/EffectUtils.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/AutoLoad/EffectUtils.pet	31	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/AutoLoad/EffectUtils.pet	32	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/AutoLoad/EffectUtils.pet	36	slot-unchecked	Parameter <name> needs a type.
+scripts/AutoLoad/EffectUtils.pet	42	missing-member	T has no property <name>.
+scripts/AutoLoad/Game.pet	116	slot-unchecked	Parameter <name> needs a type.
+scripts/AutoLoad/PlayerData.pet	44	cascade	<decl> has errors (<path>).
+scripts/AutoLoad/input_buffer.pet	54	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/AutoLoad/input_buffer.pet	62	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/AutoLoad/input_buffer.pet	71	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Player/Player.pet	62	cascade	<decl> has errors (<path>).
+scripts/Player/Player.pet	68	missing-member	T has no method <name>.
+scripts/Player/Player.pet	76	slot-unchecked	Parameter <name> needs a type.
+scripts/Player/Player.pet	76	slot-unchecked	Parameter <name> needs a type.
+scripts/Player/Player.pet	96	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/Player/Player.pet	102	missing-member	T has no method <name>.
+scripts/Player/Player.pet	109	slot-unchecked	Parameter <name> needs a type.
+scripts/Player/Player.pet	112	cascade	This call returns void and has no value.
+scripts/Resource/Talent.pet	45	variant	<name> requires T operands, found Variant and Variant.
+scripts/Resource/Talent.pet	45	missing-member	T has no property <name>.
+scripts/Resource/Talent.pet	45	missing-member	T has no property <name>.
+scripts/Resource/Talent.pet	46	other	T of type T cannot be indexed.
+scripts/Resource/Talent.pet	47	other	T of type T cannot be indexed.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/Resource/Talent.pet	21	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scenes/ui/components/skill_button.pet	5	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

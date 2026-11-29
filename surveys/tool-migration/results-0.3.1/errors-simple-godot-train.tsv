@@ -1,0 +1,18 @@
+file	line	cause	template
+Demo/Scripts/TestWorld.pet	27	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Demo/Scripts/TestWorld.pet	28	variant	round() takes numbers or vectors, not Variant.
+Demo/Scripts/TestWorld.pet	28	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Demo/Scripts/TestWorld.pet	29	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Demo/Scripts/TestWorld.pet	30	variant	abs() takes numbers or vectors, not Variant.
+Scripts/Bogie.pet	67	cascade	This call returns void and has no value.
+Scripts/Bogie.pet	67	other	This expression has no effect.
+Scripts/Bogie.pet	67	cascade	This call returns void and has no value.
+Scripts/TrackJunction.pet	13	missing-member	T has no method <name>.
+Scripts/TrainVehicle.pet	19	other	The signal <name> of T is not pub.
+Scripts/TrainVehicle.pet	19	other	<name> of T is not pub.
+Scripts/TrainVehicle.pet	38	other	The signal <name> of T is not pub.
+Scripts/TrainVehicle.pet	38	other	<name> of T is not pub.
+Scripts/TrainVehicle.pet	44	other	The signal <name> of T is not pub.
+Scripts/TrainVehicle.pet	44	other	<name> of T is not pub.
+Scripts/TrainVehicle.pet	55	missing-member	T has no property <name>.
+Scripts/TrackJunction.pet	9	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.

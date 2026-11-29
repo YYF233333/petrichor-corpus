@@ -1,0 +1,22 @@
+file	line	cause	template
+components/enemy/enemy.pet	45	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+components/enemy/enemy.pet	67	slot-unchecked	Parameter <name> needs a type.
+scripts/actions.pet	28	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/actions.pet	29	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/actions.pet	30	missing-member	T has no property <name>.
+scripts/actions.pet	30	missing-member	T has no property <name>.
+scripts/actions.pet	30	missing-member	T has no property <name>.
+scripts/actions.pet	38	missing-member	T has no property <name>.
+scripts/actions.pet	39	missing-member	T has no property <name>.
+scripts/actions.pet	40	missing-member	T has no property <name>.
+scripts/actions.pet	56	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/web_scene_selector.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/web_scene_selector.pet	44	missing-member	T has no property <name>.
+scripts/web_scene_selector.pet	53	missing-member	T has no property <name>.
+scripts/web_scene_selector.pet	86	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/web_scene_selector.pet	86	missing-member	T has no property <name>.
+scripts/web_scene_selector.pet	87	missing-member	T has no property <name>.
+scripts/web_scene_selector.pet	91	missing-member	T has no property <name>.
+scripts/web_scene_selector.pet	92	missing-member	T has no property <name>.
+scripts/web_scene_selector.pet	92	missing-member	T has no property <name>.
+scripts/web_scene_selector.pet	98	missing-member	T has no property <name>.

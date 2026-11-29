@@ -1,0 +1,56 @@
+file	line	cause	template
+scenes/menu/lobby/lobby_player_list.pet	9	missing-member	T has no property <name>.
+scenes/menu/lobby/lobby_player_list.pet	9	missing-member	T has no property <name>.
+scenes/menu/lobby/lobby_player_list.pet	10	missing-member	T has no property <name>.
+scenes/menu/lobby/lobby_player_list.pet	10	missing-member	T has no property <name>.
+scenes/menu/lobby/lobby_player_list.pet	11	missing-member	T has no property <name>.
+scenes/menu/lobby/lobby_player_list.pet	11	missing-member	T has no property <name>.
+scenes/menu/lobby/lobby_player_row.pet	51	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menu/lobby/lobby_ready_manager.pet	21	variant	<name> requires T, found Variant.
+scenes/menu/lobby/lobby_ready_manager.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menu/lobby/lobby_ready_manager.pet	24	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/menu/lobby/lobby_ready_manager.pet	38	variant	A condition must be T, found T.
+scenes/menu/lobby/lobby_ready_manager.pet	44	variant	Cannot pass a value of type T as T.
+scenes/menu/lobby/lobby_ready_manager.pet	45	variant	The keys of T are T, not T.
+scenes/menu/lobby/lobby_ready_manager.pet	48	variant	The keys of T are T, not T.
+scenes/menu/lobby/lobby_ready_manager.pet	50	variant	The keys of T are T, not T.
+scenes/menu/lobby/lobby_root.pet	26	dictionary-member	T has no member <name>.
+scenes/menu/lobby/lobby_root.pet	39	dictionary-member	T has no member <name>.
+scenes/menu/lobby/lobby_root.pet	55	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/network_level_root.pet	11	dictionary-member	T has no member <name>.
+scripts/core/network_level_root.pet	14	cascade	<decl> has errors (<path>).
+scripts/core/network_level_root.pet	38	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/input/local_coop_manager.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	107	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	124	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	129	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	132	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	152	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	160	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	184	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/input/local_coop_manager.pet	200	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/input/local_coop_manager.pet	209	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/input/local_coop_manager.pet	212	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/input/local_coop_manager.pet	218	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/multiplayer/lobby/lobby_manager.pet	19	other	<name> is a variable, not a constant.
+scripts/multiplayer/lobby/lobby_manager.pet	28	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/multiplayer/lobby/lobby_manager.pet	88	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/multiplayer/lobby/lobby_manager.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/multiplayer/lobby/lobby_manager.pet	105	dictionary-member	T has no member <name>.
+scripts/multiplayer/lobby/lobby_manager.pet	114	dictionary-member	T has no member <name>.
+scripts/multiplayer/lobby/lobby_manager.pet	115	missing-member	T has no property <name>.
+scripts/multiplayer/lobby/lobby_manager.pet	157	variant	Cannot return a value of type T as T.
+scripts/multiplayer/lobby/lobby_manager.pet	170	dictionary-member	T has no member <name>.
+scripts/multiplayer/lobby/lobby_manager.pet	171	dictionary-member	T has no member <name>.
+scripts/multiplayer/lobby/lobby_manager.pet	223	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/multiplayer/lobby/lobby_manager.pet	230	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/multiplayer/lobby/lobby_manager.pet	233	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/multiplayer/lobby/lobby_manager.pet	262	variant	A condition must be T, found Variant.
+scripts/multiplayer/lobby/lobby_manager.pet	263	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/multiplayer/lobby/lobby_manager.pet	280	dictionary-member	T has no member <name>.
+scripts/multiplayer/lobby/lobby_manager.pet	281	dictionary-member	T has no member <name>.
+scripts/multiplayer/lobby/lobby_manager.pet	363	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/multiplayer/replication/handshake_spawner.pet	93	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/multiplayer/replication/handshake_spawner.pet	117	missing-member	Object has no method <name>.
+scenes/menu/lobby/lobby_player_list.pet	17	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+scenes/menu/lobby/lobby_ready_manager.pet	36	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.

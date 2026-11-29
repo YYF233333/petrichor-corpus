@@ -1,0 +1,731 @@
+file	line	cause	template
+script/Chair.pet	37	missing-member	T has no property <name>.
+script/Chair.pet	40	missing-member	T has no property <name>.
+script/Chair.pet	41	missing-member	T has no property <name>.
+script/CharacterController.pet	10	slot-unchecked	<name> needs a type: None does not say which T it is.
+script/CharacterController.pet	107	other	Cannot put a value of type T.pet in T.
+script/CharacterController.pet	114	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/CharacterController.pet	148	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/CharacterController.pet	182	other	Cannot put a value of type T.pet in T.
+script/CharacterController.pet	263	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/CharacterController.pet	269	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/CharacterController.pet	291	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/CharacterController.pet	297	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/CharacterController.pet	335	missing-member	T has no method <name>.
+script/CharacterController.pet	340	missing-member	T has no property <name>.
+script/CharacterController.pet	354	missing-member	T has no method <name>.
+script/CharacterController.pet	423	slot-unchecked	Parameter <name> needs a type.
+script/CharacterController.pet	441	slot-unchecked	Parameter <name> needs a type.
+script/CharacterController.pet	465	missing-member	T has no property <name>.
+script/CharacterController.pet	472	missing-member	T has no property <name>.
+script/CharacterController.pet	519	other	get_node_or_null(<name>) is the autoload T; write T.
+script/CharacterController.pet	531	missing-member	T has no method <name>.
+script/CharacterManager.pet	14	missing-member	T has no method <name>.
+script/CharacterManager.pet	27	cascade	This call returns void and has no value.
+script/CharacterManager.pet	28	cascade	This call returns void and has no value.
+script/CharacterManager.pet	35	missing-member	T has no method <name>.
+script/CharacterManager.pet	41	missing-member	T has no method <name>.
+script/CharacterManager.pet	43	missing-member	T has no method <name>.
+script/CharacterManager.pet	56	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/CharacterManager.pet	57	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+script/CharacterManager.pet	58	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+script/CharacterManager.pet	65	missing-member	T has no method <name>.
+script/CharacterManager.pet	66	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+script/CharacterManager.pet	67	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+script/CharacterManager.pet	73	missing-member	T has no property <name>.
+script/CharacterManager.pet	81	missing-member	T has no method <name>.
+script/CharacterManager.pet	87	missing-member	T has no method <name>.
+script/CharacterManager.pet	95	missing-member	T has no method <name>.
+script/CharacterManager.pet	98	missing-member	T has no method <name>.
+script/CharacterManager.pet	103	missing-member	T has no method <name>.
+script/CharacterManager.pet	144	missing-member	T has no method <name>.
+script/CharacterManager.pet	147	missing-member	T has no property <name>.
+script/CharacterManager.pet	149	missing-member	T has no method <name>.
+script/CharacterManager.pet	155	missing-member	T has no property <name>.
+script/CharacterManager.pet	157	missing-member	T has no property <name>.
+script/CharacterManager.pet	157	missing-member	T has no property <name>.
+script/CharacterManager.pet	158	missing-member	T has no property <name>.
+script/CharacterManager.pet	161	missing-member	T has no method <name>.
+script/ChatHistory.pet	56	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	83	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	83	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	88	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	101	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	102	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	106	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	110	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ChatHistory.pet	140	variant	A condition must be T, found Variant.
+script/ChatHistory.pet	141	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+script/Desk.pet	27	missing-member	T has no property <name>.
+script/Desk.pet	28	missing-member	T has no property <name>.
+script/Desk.pet	30	missing-member	T has no property <name>.
+script/Desk.pet	33	missing-member	T has no property <name>.
+script/Desk.pet	37	missing-member	T has no property <name>.
+script/Desk.pet	38	missing-member	T has no property <name>.
+script/Desk.pet	40	missing-member	T has no property <name>.
+script/Desk.pet	43	missing-member	T has no property <name>.
+script/GameSaveManager.pet	63	variant	A condition must be T, found Variant.
+script/GameSaveManager.pet	64	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/GameSaveManager.pet	65	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/GameSaveManager.pet	97	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	102	missing-member	T has no method <name>.
+script/GameSaveManager.pet	103	missing-member	T has no method <name>.
+script/GameSaveManager.pet	105	missing-member	T has no property <name>.
+script/GameSaveManager.pet	106	missing-member	T has no property <name>.
+script/GameSaveManager.pet	117	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	127	missing-member	T has no property <name>.
+script/GameSaveManager.pet	127	missing-member	T has no property <name>.
+script/GameSaveManager.pet	144	missing-member	T has no method <name>.
+script/GameSaveManager.pet	145	missing-member	T has no property <name>.
+script/GameSaveManager.pet	146	missing-member	T has no method <name>.
+script/GameSaveManager.pet	147	missing-member	T has no property <name>.
+script/GameSaveManager.pet	148	missing-member	T has no method <name>.
+script/GameSaveManager.pet	148	missing-member	T has no property <name>.
+script/GameSaveManager.pet	149	missing-member	T has no property <name>.
+script/GameSaveManager.pet	154	missing-member	T has no property <name>.
+script/GameSaveManager.pet	154	missing-member	T has no method <name>.
+script/GameSaveManager.pet	157	missing-member	T has no method <name>.
+script/GameSaveManager.pet	158	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/GameSaveManager.pet	158	missing-member	T has no property <name>.
+script/GameSaveManager.pet	161	missing-member	T has no method <name>.
+script/GameSaveManager.pet	162	missing-member	T has no property <name>.
+script/GameSaveManager.pet	162	missing-member	T has no property <name>.
+script/GameSaveManager.pet	163	missing-member	T has no method <name>.
+script/GameSaveManager.pet	164	missing-member	T has no property <name>.
+script/GameSaveManager.pet	164	missing-member	T has no property <name>.
+script/GameSaveManager.pet	167	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/GameSaveManager.pet	180	other	get_node_or_null(<name>) is the autoload T; write T.
+script/GameSaveManager.pet	194	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/GameSaveManager.pet	203	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/GameSaveManager.pet	215	missing-member	T has no property <name>.
+script/GameSaveManager.pet	215	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/GameSaveManager.pet	215	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/GameSaveManager.pet	224	missing-member	T has no method <name>.
+script/GameSaveManager.pet	225	missing-member	T has no property <name>.
+script/GameSaveManager.pet	228	missing-member	T has no method <name>.
+script/GameSaveManager.pet	229	missing-member	T has no property <name>.
+script/GameSaveManager.pet	232	variant	<name> requires T operands, found T and Variant.
+script/GameSaveManager.pet	233	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/GameSaveManager.pet	234	missing-member	T has no method <name>.
+script/GameSaveManager.pet	235	missing-member	T has no property <name>.
+script/GameSaveManager.pet	242	missing-member	T has no method <name>.
+script/GameSaveManager.pet	245	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	245	missing-member	T has no method <name>.
+script/GameSaveManager.pet	246	missing-member	T has no property <name>.
+script/GameSaveManager.pet	246	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/GameSaveManager.pet	250	missing-member	T has no method <name>.
+script/GameSaveManager.pet	251	missing-member	T has no property <name>.
+script/GameSaveManager.pet	251	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	252	missing-member	T has no method <name>.
+script/GameSaveManager.pet	253	missing-member	T has no property <name>.
+script/GameSaveManager.pet	253	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	264	other	get_node_or_null(<name>) is the autoload T; write T.
+script/GameSaveManager.pet	327	variant	A condition must be T, found Variant.
+script/GameSaveManager.pet	330	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	331	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	332	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/GameSaveManager.pet	332	rule	An empty array needs a declared type, for example var a: T = [].
+script/GameSaveManager.pet	333	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/RoomManager.pet	15	missing-member	T has no property <name>.
+script/RoomManager.pet	16	missing-member	T has no property <name>.
+script/RoomManager.pet	18	missing-member	T has no property <name>.
+script/RoomManager.pet	20	missing-member	T has no property <name>.
+script/RoomManager.pet	20	missing-member	T has no property <name>.
+script/RoomManager.pet	33	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+script/RoomManager.pet	34	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+script/RoomManager.pet	55	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	73	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	73	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	73	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	90	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+script/ai/AIAgent.pet	98	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	101	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	102	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	103	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	107	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	108	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	109	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	120	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	128	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	132	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	142	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	142	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	153	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	153	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	203	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	203	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	205	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	205	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	207	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	207	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	209	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	209	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	211	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	211	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	229	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	258	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	279	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	280	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	287	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	289	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	339	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	344	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	344	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	344	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	349	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	351	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	355	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	356	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	375	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	390	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	391	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	396	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	396	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	401	cascade	This call returns void and has no value.
+script/ai/AIAgent.pet	422	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+script/ai/AIAgent.pet	448	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	448	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	454	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	460	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	460	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	466	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	466	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	480	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+script/ai/AIAgent.pet	482	rule	The values have types T, which have no common type; declare the type.
+script/ai/AIAgent.pet	561	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	573	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	579	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	579	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	616	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	674	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	683	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	688	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	688	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	708	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	708	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	752	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	752	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	763	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	769	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	769	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	781	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	781	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	814	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	834	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ai/AIAgent.pet	835	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	845	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	845	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	849	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	849	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	872	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	901	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	901	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	905	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	961	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	972	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	977	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	977	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1009	cascade	This call returns void and has no value.
+script/ai/AIAgent.pet	1012	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1016	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1026	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1034	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ai/AIAgent.pet	1035	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	1085	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1085	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1096	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	1101	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1101	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1116	other	await expects a T, a signal or a call to T.
+script/ai/AIAgent.pet	1119	other	await expects a T, a signal or a call to T.
+script/ai/AIAgent.pet	1124	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1132	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ai/AIAgent.pet	1133	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	1148	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1148	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1168	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1168	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1191	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1191	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1191	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1202	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	1207	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1207	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1237	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1237	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1275	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1275	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1275	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1286	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	1291	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1291	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1310	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1312	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1314	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1326	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1326	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1326	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1333	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1333	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1339	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1339	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1343	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1344	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1351	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1351	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1358	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	1384	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1384	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1406	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1406	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1406	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1406	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1406	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	1417	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	1422	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1422	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1435	slot-unchecked	<name> needs a type: None does not say which T it is.
+script/ai/AIAgent.pet	1443	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1443	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1444	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1444	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1479	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1479	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1480	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1480	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1499	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1499	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1545	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1545	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1545	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1556	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	1561	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1561	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1573	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1573	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1575	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ai/AIAgent.pet	1576	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	1596	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1601	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1606	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1606	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1617	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	1622	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1622	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1637	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1637	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1637	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1642	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1647	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1650	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1651	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1663	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1679	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1681	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1683	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1685	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1687	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1689	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1695	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1711	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1736	cascade	This call returns void and has no value.
+script/ai/AIAgent.pet	1741	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1744	variant	Cannot pass a value of type T as Variant. T elements exist only in this language; convert it explicitly with T(x), a copy with the elements encoded.
+script/ai/AIAgent.pet	1748	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1775	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1781	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1798	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1802	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1803	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1806	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1806	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	1806	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	1830	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1831	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/AIAgent.pet	1831	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	1831	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ai/AIAgent.pet	1838	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1838	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1840	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1843	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1854	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+script/ai/AIAgent.pet	1865	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1865	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1875	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1909	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1909	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1909	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1920	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	1925	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1925	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	1946	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1946	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	1955	missing-member	T has no method <name>.
+script/ai/AIAgent.pet	1955	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	1960	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	2000	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	2000	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	2000	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	2011	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	2016	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2016	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2028	missing-member	T has no property <name>.
+script/ai/AIAgent.pet	2041	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	2041	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	2088	slot-no-inflow	Parameter <name> needs a type.
+script/ai/AIAgent.pet	2088	slot-unchecked	Parameter <name> needs a type.
+script/ai/AIAgent.pet	2099	variant	<name> requires T, found Variant.
+script/ai/AIAgent.pet	2104	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2104	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2113	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ai/AIAgent.pet	2115	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ai/AIAgent.pet	2141	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2142	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2144	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2175	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2177	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2178	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2179	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2183	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2183	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2184	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+script/ai/AIAgent.pet	2185	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+script/ai/AIAgent.pet	2185	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2185	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2192	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2198	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2200	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2200	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2201	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+script/ai/AIAgent.pet	2201	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2201	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2206	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2207	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/AIAgent.pet	2207	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	166	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/APIConfig.pet	172	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+script/ai/APIConfig.pet	234	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/APIConfig.pet	235	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/APIConfig.pet	236	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	265	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/APIConfig.pet	268	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/APIConfig.pet	271	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	271	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	274	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	277	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/APIConfig.pet	280	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	280	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	280	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	283	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	286	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/APIConfig.pet	289	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIConfig.pet	292	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/APIManager.pet	4	slot-unchecked	<name> needs a type: None does not say which T it is.
+script/ai/APIManager.pet	13	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+script/ai/APIManager.pet	14	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+script/ai/APIManager.pet	15	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+script/ai/APIManager.pet	17	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+script/ai/APIManager.pet	17	other	T.pet has no method <name>.
+script/ai/APIManager.pet	18	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+script/ai/APIManager.pet	22	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+script/ai/APIManager.pet	23	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+script/ai/APIManager.pet	76	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/APIManager.pet	76	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/APIManager.pet	77	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/APIManager.pet	77	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/APIManager.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/APIManager.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/ConversationManager.pet	62	missing-member	T has no method <name>.
+script/ai/ConversationManager.pet	66	missing-member	T has no method <name>.
+script/ai/ConversationManager.pet	102	missing-member	T has no method <name>.
+script/ai/ConversationManager.pet	121	missing-member	T has no method <name>.
+script/ai/ConversationManager.pet	134	missing-member	T has no method <name>.
+script/ai/ConversationManager.pet	205	slot-unchecked	<name> needs a type: None does not say which T it is.
+script/ai/ConversationManager.pet	216	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/ConversationManager.pet	223	missing-member	T has no property <name>.
+script/ai/ConversationManager.pet	235	missing-member	T has no method <name>.
+script/ai/ConversationManager.pet	240	missing-member	T has no method <name>.
+script/ai/ConversationManager.pet	295	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/ConversationManager.pet	302	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/ConversationManager.pet	303	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/ConversationManager.pet	317	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/ConversationManager.pet	317	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/ConversationManager.pet	327	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/ConversationManager.pet	327	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/ConversationManager.pet	329	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/ConversationManager.pet	329	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/DialogManager.pet	71	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/DialogManager.pet	72	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	77	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/DialogManager.pet	78	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	100	missing-member	T has no method <name>.
+script/ai/DialogManager.pet	134	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	135	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	158	slot-unchecked	<name> needs a type: None does not say which T it is.
+script/ai/DialogManager.pet	161	missing-member	T has no property <name>.
+script/ai/DialogManager.pet	240	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	241	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	242	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	261	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/DialogManager.pet	262	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	262	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/DialogManager.pet	265	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	267	rule	The values have types T, which have no common type; declare the type.
+script/ai/DialogManager.pet	283	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/DialogManager.pet	284	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	284	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/DialogManager.pet	285	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogManager.pet	287	rule	The values have types T, which have no common type; declare the type.
+script/ai/DialogService.pet	58	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/DialogService.pet	67	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	67	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	71	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/DialogService.pet	77	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	77	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	87	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	87	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	104	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	105	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	106	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	130	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	131	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/DialogService.pet	142	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/DialogService.pet	151	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	151	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/DialogService.pet	151	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	104	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	109	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	217	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/background_story/BackgroundStoryManager.pet	217	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	218	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/background_story/BackgroundStoryManager.pet	219	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryManager.pet	226	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/background_story/BackgroundStoryUI.pet	6	other	An @onready member needs an initializer.
+script/ai/background_story/BackgroundStoryUI.pet	7	other	An @onready member needs an initializer.
+script/ai/background_story/BackgroundStoryUI.pet	8	other	An @onready member needs an initializer.
+script/ai/background_story/BackgroundStoryUI.pet	9	other	An @onready member needs an initializer.
+script/ai/background_story/BackgroundStoryUI.pet	10	other	An @onready member needs an initializer.
+script/ai/background_story/BackgroundStoryUI.pet	11	other	An @onready member needs an initializer.
+script/ai/background_story/BackgroundStoryUI.pet	12	other	An @onready member needs an initializer.
+script/ai/background_story/BackgroundStoryUI.pet	13	other	An @onready member needs an initializer.
+script/ai/memory/MemoryManager.pet	27	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/memory/MemoryManager.pet	27	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/memory/MemoryManager.pet	54	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/memory/MemoryManager.pet	55	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	55	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/memory/MemoryManager.pet	58	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	74	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	78	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	79	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	85	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	86	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	94	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	109	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	121	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	123	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/memory/MemoryManager.pet	132	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ai/memory/MemoryManager.pet	132	rule	An empty array needs a declared type, for example var a: T = [].
+script/ai/memory/MemoryManager.pet	148	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	149	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	157	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	164	variant	<name> requires T, found Variant.
+script/ai/memory/MemoryManager.pet	165	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	171	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ai/memory/MemoryManager.pet	175	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/AIModelLabel.pet	26	other	get_node_or_null(<name>) is the autoload T; write T.
+script/ui/AIModelLabel.pet	46	other	get_node_or_null(<name>) is the autoload T; write T.
+script/ui/AIModelLabel.pet	58	other	get_node_or_null(<name>) is the autoload T; write T.
+script/ui/AIModelLabel.pet	78	slot-no-inflow	Parameter <name> needs a type.
+script/ui/CharacterAISettings.pet	90	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/CharacterAISettings.pet	95	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/CharacterAISettings.pet	99	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ui/CharacterAISettings.pet	107	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/CharacterAISettings.pet	115	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/CharacterAISettings.pet	196	slot-unchecked	Parameter <name> needs a type.
+script/ui/DialogBubble.pet	15	missing-resource	There is no resource at <path>.
+script/ui/DialogBubble.pet	29	missing-resource	There is no resource at <path>.
+script/ui/GlobalSettingsUI.pet	64	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GlobalSettingsUI.pet	70	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GlobalSettingsUI.pet	72	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GlobalSettingsUI.pet	80	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GlobalSettingsUI.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GlobalSettingsUI.pet	86	missing-member	T has no property <name>.
+script/ui/GlobalSettingsUI.pet	96	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GodUI.pet	49	missing-member	T has no property <name>.
+script/ui/GodUI.pet	50	missing-member	T has no property <name>.
+script/ui/GodUI.pet	52	missing-member	T has no property <name>.
+script/ui/GodUI.pet	53	missing-member	T has no property <name>.
+script/ui/GodUI.pet	55	missing-member	T has no property <name>.
+script/ui/GodUI.pet	56	missing-member	T has no property <name>.
+script/ui/GodUI.pet	58	missing-member	T has no property <name>.
+script/ui/GodUI.pet	59	missing-member	T has no property <name>.
+script/ui/GodUI.pet	61	missing-member	T has no property <name>.
+script/ui/GodUI.pet	62	missing-member	T has no property <name>.
+script/ui/GodUI.pet	63	missing-member	T has no property <name>.
+script/ui/GodUI.pet	64	missing-member	T has no property <name>.
+script/ui/GodUI.pet	75	missing-member	T has no property <name>.
+script/ui/GodUI.pet	76	missing-member	T has no property <name>.
+script/ui/GodUI.pet	83	missing-member	T has no method <name>.
+script/ui/GodUI.pet	84	missing-member	T has no method <name>.
+script/ui/GodUI.pet	85	missing-member	T has no method <name>.
+script/ui/GodUI.pet	86	missing-member	T has no method <name>.
+script/ui/GodUI.pet	87	missing-member	T has no method <name>.
+script/ui/GodUI.pet	88	missing-member	T has no method <name>.
+script/ui/GodUI.pet	92	missing-member	T has no method <name>.
+script/ui/GodUI.pet	93	missing-member	T has no method <name>.
+script/ui/GodUI.pet	94	missing-member	T has no method <name>.
+script/ui/GodUI.pet	95	missing-member	T has no method <name>.
+script/ui/GodUI.pet	96	missing-member	T has no method <name>.
+script/ui/GodUI.pet	97	missing-member	T has no method <name>.
+script/ui/GodUI.pet	98	missing-member	T has no method <name>.
+script/ui/GodUI.pet	146	missing-member	T has no method <name>.
+script/ui/GodUI.pet	154	missing-member	T has no method <name>.
+script/ui/GodUI.pet	173	missing-member	T has no property <name>.
+script/ui/GodUI.pet	174	missing-member	T has no property <name>.
+script/ui/GodUI.pet	175	missing-member	T has no property <name>.
+script/ui/GodUI.pet	176	missing-member	T has no property <name>.
+script/ui/GodUI.pet	177	missing-member	T has no property <name>.
+script/ui/GodUI.pet	193	missing-member	T has no property <name>.
+script/ui/GodUI.pet	200	missing-member	T has no property <name>.
+script/ui/GodUI.pet	201	missing-member	T has no property <name>.
+script/ui/GodUI.pet	202	missing-member	T has no property <name>.
+script/ui/GodUI.pet	208	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ui/GodUI.pet	210	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ui/GodUI.pet	212	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ui/GodUI.pet	214	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ui/GodUI.pet	216	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ui/GodUI.pet	221	missing-member	T has no property <name>.
+script/ui/GodUI.pet	235	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GodUI.pet	238	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/GodUI.pet	253	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ui/GodUI.pet	332	missing-member	T has no property <name>.
+script/ui/GodUI.pet	332	missing-member	T has no property <name>.
+script/ui/GodUI.pet	335	missing-member	T has no property <name>.
+script/ui/GodUI.pet	336	missing-member	T has no property <name>.
+script/ui/GodUI.pet	349	missing-member	T has no property <name>.
+script/ui/GodUI.pet	357	missing-member	T has no property <name>.
+script/ui/GodUI.pet	357	missing-member	T has no property <name>.
+script/ui/GodUI.pet	360	missing-member	T has no property <name>.
+script/ui/GodUI.pet	361	missing-member	T has no method <name>.
+script/ui/GodUI.pet	361	missing-member	T has no property <name>.
+script/ui/GodUI.pet	362	missing-member	T has no property <name>.
+script/ui/GodUI.pet	369	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	371	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	400	missing-member	T has no property <name>.
+script/ui/GodUI.pet	400	missing-member	T has no property <name>.
+script/ui/GodUI.pet	403	missing-member	T has no property <name>.
+script/ui/GodUI.pet	404	missing-member	T has no property <name>.
+script/ui/GodUI.pet	405	missing-member	T has no property <name>.
+script/ui/GodUI.pet	427	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	429	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	451	missing-member	T has no property <name>.
+script/ui/GodUI.pet	452	missing-member	T has no property <name>.
+script/ui/GodUI.pet	461	missing-member	T has no property <name>.
+script/ui/GodUI.pet	461	missing-member	T has no property <name>.
+script/ui/GodUI.pet	461	missing-member	T has no property <name>.
+script/ui/GodUI.pet	461	missing-member	T has no property <name>.
+script/ui/GodUI.pet	464	missing-member	T has no property <name>.
+script/ui/GodUI.pet	465	missing-member	T has no property <name>.
+script/ui/GodUI.pet	470	missing-member	T has no method <name>.
+script/ui/GodUI.pet	470	missing-member	T has no property <name>.
+script/ui/GodUI.pet	471	missing-member	T has no property <name>.
+script/ui/GodUI.pet	475	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	477	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	486	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	523	slot-no-inflow	Parameter <name> needs a type.
+script/ui/GodUI.pet	532	missing-member	T has no property <name>.
+script/ui/GodUI.pet	534	slot-no-inflow	Parameter <name> needs a type.
+script/ui/GodUI.pet	547	missing-member	T has no property <name>.
+script/ui/GodUI.pet	563	missing-member	T has no property <name>.
+script/ui/GodUI.pet	563	missing-member	T has no property <name>.
+script/ui/GodUI.pet	566	missing-member	T has no property <name>.
+script/ui/GodUI.pet	569	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	570	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	578	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ui/GodUI.pet	578	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ui/GodUI.pet	615	missing-member	T has no property <name>.
+script/ui/GodUI.pet	615	missing-member	T has no property <name>.
+script/ui/GodUI.pet	618	missing-member	T has no property <name>.
+script/ui/GodUI.pet	624	missing-member	T has no property <name>.
+script/ui/GodUI.pet	625	missing-member	T has no property <name>.
+script/ui/GodUI.pet	639	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	644	missing-member	T has no property <name>.
+script/ui/GodUI.pet	645	missing-member	T has no property <name>.
+script/ui/GodUI.pet	668	missing-member	T has no property <name>.
+script/ui/GodUI.pet	668	missing-member	T has no property <name>.
+script/ui/GodUI.pet	671	missing-member	T has no property <name>.
+script/ui/GodUI.pet	674	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	675	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	706	missing-member	T has no property <name>.
+script/ui/GodUI.pet	706	missing-member	T has no property <name>.
+script/ui/GodUI.pet	709	missing-member	T has no property <name>.
+script/ui/GodUI.pet	712	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	713	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	729	missing-member	T has no property <name>.
+script/ui/GodUI.pet	729	missing-member	T has no property <name>.
+script/ui/GodUI.pet	732	missing-member	T has no property <name>.
+script/ui/GodUI.pet	741	slot-no-inflow	Parameter <name> needs a type.
+script/ui/GodUI.pet	746	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	760	slot-unchecked	Parameter <name> needs a type.
+script/ui/GodUI.pet	765	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+script/ui/GodUI.pet	768	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	777	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+script/ui/GodUI.pet	799	slot-unchecked	Parameter <name> needs a type.
+script/ui/GodUI.pet	846	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+script/ui/GodUI.pet	846	rule	An empty array needs a declared type, for example var a: T = [].
+script/ui/GodUI.pet	855	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ui/GodUI.pet	855	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+script/ui/GodUI.pet	917	missing-member	T has no property <name>.
+script/ui/GodUI.pet	926	missing-member	T has no method <name>.
+script/ui/GodUI.pet	940	missing-member	T has no method <name>.
+script/ui/GodUI.pet	941	missing-member	T has no method <name>.
+script/ui/GodUI.pet	943	missing-member	T has no method <name>.
+script/ui/GodUI.pet	946	missing-member	T has no method <name>.
+script/ui/GodUI.pet	947	missing-member	T has no method <name>.
+script/ui/GodUI.pet	948	missing-member	T has no method <name>.
+script/ui/GodUI.pet	949	missing-member	T has no property <name>.
+script/ui/GodUI.pet	953	missing-member	T has no property <name>.
+script/ui/GodUI.pet	954	missing-member	T has no property <name>.
+script/ui/GodUI.pet	963	missing-member	T has no property <name>.
+script/ui/GodUI.pet	964	missing-member	T has no property <name>.
+script/ui/GodUI.pet	965	missing-member	T has no property <name>.
+script/ui/GodUI.pet	966	missing-member	T has no property <name>.
+script/ui/GodUI.pet	967	missing-member	T has no property <name>.
+script/ui/GodUI.pet	968	missing-member	T has no property <name>.
+script/ui/GodUI.pet	969	missing-member	T has no property <name>.
+script/ui/GodUI.pet	970	missing-member	T has no property <name>.
+script/ui/GodUI.pet	971	missing-member	T has no property <name>.
+script/ui/GodUI.pet	972	missing-member	T has no property <name>.
+script/ui/GodUI.pet	980	missing-member	T has no method <name>.
+script/ui/GodUI.pet	981	missing-member	T has no method <name>.
+script/ui/GodUI.pet	990	missing-member	T has no property <name>.
+script/ui/GodUI.pet	990	missing-member	T has no method <name>.
+script/ui/GodUI.pet	991	missing-member	T has no property <name>.
+script/ui/GodUI.pet	991	missing-member	T has no method <name>.
+script/ui/GodUI.pet	1008	missing-member	T has no method <name>.
+script/ui/GodUI.pet	1026	missing-member	T has no method <name>.
+script/ui/GodUI.pet	1053	missing-member	T has no property <name>.
+script/ui/GodUI.pet	1057	missing-member	T has no method <name>.
+script/ui/GodUI.pet	1058	missing-member	T has no property <name>.
+script/ui/GodUI.pet	1067	missing-member	T has no method <name>.
+script/ui/GodUI.pet	1085	missing-member	T has no method <name>.
+script/ui/MainMenu.pet	5	other	$T/T/T is typed from the scenes that use this script, and no scene does.
+script/ui/MainMenu.pet	6	other	$T/T/T is typed from the scenes that use this script, and no scene does.
+script/ui/MainMenu.pet	7	other	$T/T/T is typed from the scenes that use this script, and no scene does.
+script/ui/MainMenu.pet	17	missing-member	T has no method <name>.
+script/ui/MapSelection.pet	5	other	$T/T/T/T/T/T is typed from the scenes that use this script, and no scene does.
+script/ui/MapSelection.pet	6	other	$T is typed from the scenes that use this script, and no scene does.
+script/ui/SaveLoadUI.pet	16	slot-unchecked	<name> needs a type or an initial value.
+script/ui/SaveLoadUI.pet	23	other	get_node_or_null(<name>) is the autoload T; write T.
+script/ui/SaveLoadUI.pet	132	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/SettingsManager.pet	88	variant	A condition must be T, found Variant.
+script/ui/SettingsManager.pet	89	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+script/ui/SettingsManager.pet	155	variant	A condition must be T, found Variant.
+script/ui/SettingsManager.pet	156	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+script/ui/SettingsManager.pet	174	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.

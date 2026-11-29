@@ -1,0 +1,220 @@
+file	line	cause	template
+CheatCodes.pet	20	stays-gdscript	T (<path>) cannot be read.
+CheatCodes.pet	28	missing-member	T has no property <name>.
+CheatCodes.pet	29	missing-member	T has no property <name>.
+CheatCodes.pet	47	cascade	<decl> has errors (<path>).
+CheatCodes.pet	47	cascade	<decl> has errors (<path>).
+GameScreen/Action/PlayAgainArea.pet	16	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Action/PlayAgainArea.pet	69	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Action/PlayAgainArea.pet	70	stays-gdscript	T is a class of another language, which has no interfaces.
+GameScreen/Action/RedrawCardArea.pet	16	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Action/RedrawCardArea.pet	65	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Action/RedrawCardArea.pet	66	stays-gdscript	T is a class of another language, which has no interfaces.
+GameScreen/Card/Card.pet	84	missing-member	T has no property <name>.
+GameScreen/Card/Card.pet	124	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+GameScreen/Card/Card.pet	278	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+GameScreen/Card/Card.pet	293	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Card/Cards.pet	28	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	29	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	30	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	31	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	32	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	33	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	34	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	35	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	36	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	37	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	38	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	39	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	40	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	43	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	44	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	45	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	46	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	47	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	48	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	49	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	50	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	51	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	52	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	53	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	54	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	55	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	58	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	59	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	60	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	61	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	62	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	63	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	64	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	65	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	66	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	67	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	68	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	69	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	70	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	73	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	74	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	75	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	76	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	77	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	78	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	79	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	80	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	81	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	82	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	83	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	84	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	85	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	91	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	92	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	93	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	94	missing-resource	There is no resource at <path>.
+GameScreen/Card/Cards.pet	99	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Card/Cards.pet	99	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Card/Cards.pet	132	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Card/Cards.pet	132	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Arrow.pet	4	missing-resource	There is no resource at <path>.
+GameScreen/Field/Clubs.pet	4	cascade	<decl> has errors (<path>).
+GameScreen/Field/Clubs.pet	58	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+GameScreen/Field/Clubs.pet	65	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Clubs.pet	69	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Clubs.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Clubs.pet	82	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+GameScreen/Field/Clubs.pet	119	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	5	cascade	<decl> has errors (<path>).
+GameScreen/Field/Diamonds.pet	9	missing-resource	There is no resource at <path>.
+GameScreen/Field/Diamonds.pet	114	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	140	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	148	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	152	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	155	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	170	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	171	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	171	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	178	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	178	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	181	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	206	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	207	missing-member	T has no property <name>.
+GameScreen/Field/Diamonds.pet	222	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	222	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Diamonds.pet	225	variant	<name> requires T operands, found Variant and T.
+GameScreen/Field/Diamonds.pet	225	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	28	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	28	rule	An empty array needs a declared type, for example var a: T = [].
+GameScreen/Field/Field.pet	30	missing-member	T has no property <name>.
+GameScreen/Field/Field.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	46	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	49	missing-member	T has no property <name>.
+GameScreen/Field/Field.pet	51	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	54	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	58	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	66	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	67	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	70	missing-member	T has no property <name>.
+GameScreen/Field/Field.pet	71	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	71	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	75	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	75	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	81	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	82	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	83	missing-member	T has no property <name>.
+GameScreen/Field/Field.pet	93	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	95	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	109	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	114	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	114	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	129	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	131	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Field.pet	139	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	146	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	146	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+GameScreen/Field/Field.pet	151	missing-member	T has no method <name>.
+GameScreen/Field/Field.pet	151	rule	An empty array needs a declared type, for example var a: T = [].
+GameScreen/Field/Field.pet	152	missing-member	T has no property <name>.
+GameScreen/Field/Hearts.pet	3	cascade	<decl> has errors (<path>).
+GameScreen/Field/Hearts.pet	72	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+GameScreen/Field/Hearts.pet	79	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Hearts.pet	83	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Hearts.pet	84	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Hearts.pet	95	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+GameScreen/Field/Hearts.pet	96	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Field/Hearts.pet	124	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Hearts.pet	124	variant	<name> requires T, found Variant.
+GameScreen/Field/Hearts.pet	129	variant	<name> requires T, found Variant.
+GameScreen/Field/Spades.pet	5	cascade	<decl> has errors (<path>).
+GameScreen/Field/Spades.pet	9	missing-resource	There is no resource at <path>.
+GameScreen/Field/Spades.pet	143	other	Cannot return a value of type T as T.
+GameScreen/Field/Spades.pet	151	other	T of type T have no members.
+GameScreen/Field/Spades.pet	155	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Field/Spades.pet	156	other	T of type T have no members.
+GameScreen/Field/Spades.pet	171	other	Cannot assign a value of type T as T.
+GameScreen/Field/Spades.pet	180	missing-member	T has no property <name>.
+GameScreen/Field/Spades.pet	186	missing-member	T has no property <name>.
+GameScreen/Field/Spades.pet	197	missing-member	T has no property <name>.
+GameScreen/Field/Spades.pet	203	missing-member	T has no property <name>.
+GameScreen/Field/Spades.pet	215	other	T of type T have no members.
+GameScreen/Field/Spades.pet	216	missing-member	T has no property <name>.
+GameScreen/Field/Spades.pet	237	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Field/Spades.pet	249	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Hand.pet	39	missing-member	T has no property <name>.
+GameScreen/Hand.pet	42	missing-member	T has no method <name>.
+GameScreen/Hand.pet	60	missing-member	T has no property <name>.
+GameScreen/Hand.pet	91	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+GameScreen/Hand.pet	92	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+GameScreen/Hand.pet	102	missing-member	T has no property <name>.
+GameScreen/Hand.pet	103	missing-member	T has no method <name>.
+GameScreen/Hand.pet	103	missing-member	T has no property <name>.
+GameScreen/Hand.pet	105	missing-member	T has no property <name>.
+GameScreen/Hand.pet	106	missing-member	T has no method <name>.
+GameScreen/Hand.pet	106	missing-member	T has no property <name>.
+GameScreen/Hand.pet	135	missing-member	T has no property <name>.
+GameScreen/Hand.pet	155	missing-member	T has no property <name>.
+GameScreen/Hand.pet	162	missing-member	T has no property <name>.
+GameScreen/Hand.pet	171	missing-member	T has no property <name>.
+GameScreen/Hand.pet	176	missing-member	T has no property <name>.
+GameScreen/Hand.pet	181	missing-member	T has no property <name>.
+GameScreen/Hand.pet	183	missing-member	T has no property <name>.
+GameScreen/Hand.pet	187	missing-member	T has no method <name>.
+GameScreen/Score.pet	5	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Score.pet	14	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Score.pet	15	stays-gdscript	T is a class of another language, which has no interfaces.
+GameScreen/Score.pet	56	missing-member	T has no property <name>.
+GameScreen/Score.pet	60	missing-member	T has no property <name>.
+GameScreen/Score.pet	62	missing-member	T has no property <name>.
+GameScreen/Score.pet	64	missing-member	T has no method <name>.
+GameScreen/Score.pet	70	missing-member	T has no method <name>.
+GameScreen/Score.pet	71	missing-member	T has no method <name>.
+GameScreen/Score.pet	73	missing-member	T has no property <name>.
+GameScreen/Slot/Marker.pet	11	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+GameScreen/Slot/Slot.pet	6	missing-resource	There is no resource at <path>.
+GameScreen/Slot/Slot.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+GameScreen/Slot/Slot.pet	25	missing-member	T has no property <name>.
+GameScreen/Slot/Slot.pet	31	cascade	<decl> has errors (<path>).
+GameScreen/Slot/Slot.pet	38	missing-member	T has no property <name>.
+GameScreen/Slot/Slot.pet	44	missing-member	T has no property <name>.
+GameScreen/Slot/Slot.pet	47	stays-gdscript	T (<path>) cannot be read.
+GameScreen/Slot/Slot.pet	61	variant	A condition must be T, found Variant.
+GameScreen/Slot/Slot.pet	62	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+GameScreen/Slot/Slot.pet	66	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+GameScreen/Slot/Slot.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+GameScreen/Turns/Round.pet	11	cascade	<decl> has errors (<path>).
+GameScreen/Turns/Round.pet	20	cascade	<decl> has errors (<path>).
+GameScreen/Turns/Turns.pet	13	missing-member	T has no property <name>.
+GameScreen/Tutorial.pet	55	missing-member	T has no property <name>.
+GameScreen/Tutorial.pet	56	missing-member	T has no property <name>.
+GameScreen/Tutorial.pet	74	missing-member	T has no property <name>.
+GameScreen/Tutorial.pet	77	missing-member	T has no property <name>.
+GameScreen/Tutorial.pet	78	missing-member	T has no property <name>.
+GameScreen/Tutorial.pet	80	missing-member	T has no property <name>.
+GameScreen/Tutorial.pet	88	no-class-name	Parameter <name> needs a type.
+GameScreen/Tutorial.pet	90	missing-member	T has no property <name>.
+Global/Camera.pet	59	variant	T constructor of T takes (Variant, Variant).
+Global/ColorPalette.pet	4	other	T() is deprecated in T and left out of this language; use T.from_rgba8() instead.
+Global/ColorPalette.pet	5	other	T() is deprecated in T and left out of this language; use T.from_rgba8() instead.
+Global/ColorPalette.pet	6	other	T() is deprecated in T and left out of this language; use T.from_rgba8() instead.
+Global/ColorPalette.pet	7	other	T() is deprecated in T and left out of this language; use T.from_rgba8() instead.
+Global/ColorPalette.pet	8	other	T() is deprecated in T and left out of this language; use T.from_rgba8() instead.
+Global/ColorPalette.pet	9	other	T() is deprecated in T and left out of this language; use T.from_rgba8() instead.
+Global/Events.pet	56	other	Parameter <name> needs a type: nothing the lambda goes to gives one.

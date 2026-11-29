@@ -1,0 +1,182 @@
+file	line	cause	template
+cameras/follow_cam/follow_cam_3d.pet	44	missing-member	T has no property <name>.
+cameras/follow_cam/follow_cam_3d.pet	46	missing-member	T has no property <name>.
+cameras/follow_cam/follow_cam_3d.pet	49	missing-member	T has no property <name>.
+cameras/follow_cam/follow_cam_3d.pet	108	slot-no-inflow	Parameter <name> needs a type.
+cameras/follow_cam/follow_cam_3d.pet	110	signature	Function <name> takes # argument(s), # given.
+cameras/follow_cam/follow_cam_3d.pet	114	slot-no-inflow	Parameter <name> needs a type.
+cameras/follow_cam/follow_cam_3d.pet	130	missing-member	T has no property <name>.
+enemy/enemy_area_target_sensor.pet	28	missing-member	T has no property <name>.
+enemy/enemy_area_target_sensor.pet	38	signature	Function <name> takes # argument(s), # given.
+enemy/enemy_base_root_motion.pet	28	rule	<path>: the root has no node at <name>.
+enemy/enemy_base_root_motion.pet	59	missing-member	T has no property <name>.
+enemy/enemy_base_root_motion.pet	60	missing-member	T has no property <name>.
+enemy/enemy_base_root_motion.pet	103	other	As the setter of <name>, <f>() takes one argument of type enemy_base_root_motion.pet.state and returns nothing.
+enemy/enemy_base_root_motion.pet	103	slot-no-inflow	Parameter <name> needs a type.
+enemy/enemy_base_root_motion.pet	105	signature	Function <name> takes # argument(s), # given.
+enemy/enemy_base_root_motion.pet	160	slot-no-inflow	Parameter <name> needs a type.
+enemy/enemy_base_root_motion.pet	179	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+enemy/enemy_base_root_motion.pet	187	signature	Function <name> takes # argument(s), # given.
+enemy/enemy_root_anim_tree.pet	6	other	T of type enemy_root_anim_tree.pet cannot be indexed.
+enemy/enemy_root_anim_tree.pet	9	other	An @onready member needs an initializer.
+enemy/enemy_root_anim_tree.pet	15	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	16	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	17	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	18	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	19	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	28	slot-unchecked	<name> needs a type or an initial value.
+enemy/enemy_root_anim_tree.pet	30	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	31	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	32	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	37	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	38	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	43	missing-member	T has no property <name>.
+enemy/enemy_root_anim_tree.pet	46	variant	The arguments of lerp() must have the same type, found Variant and T.
+enemy/enemy_root_anim_tree.pet	77	missing-member	T has no method <name>.
+enemy/health_system.pet	37	missing-member	T has no method <name>.
+enemy/health_system.pet	49	slot-no-inflow	Parameter <name> needs a type.
+enemy/health_system.pet	55	signature	Function <name> takes # argument(s), # given.
+enemy/health_system.pet	59	slot-no-inflow	Parameter <name> needs a type.
+enemy/health_system.pet	66	signature	Function <name> takes # argument(s), # given.
+enemy/health_system.pet	70	missing-member	T has no property <name>.
+enemy/health_system.pet	71	missing-member	T has no property <name>.
+enemy/health_system.pet	72	missing-member	T has no method <name>.
+enemy/health_system.pet	75	missing-member	T has no method <name>.
+interactable objects/ladder/ladder.pet	16	missing-member	T has no property <name>.
+interactable objects/ladder/ladder.pet	16	missing-member	T has no property <name>.
+interactable objects/ladder/ladder.pet	29	missing-member	T has no property <name>.
+interactable objects/ladder/ladder.pet	32	slot-unchecked	Parameter <name> needs a type.
+interactable objects/ladder/ladder.pet	36	slot-unchecked	Parameter <name> needs a type.
+interactable objects/lever/lever_object.pet	58	variant	<name> requires T, found Variant.
+interactable objects/spawn_site/spawn_site.pet	42	missing-member	T has no property <name>.
+player/equipment_system/equipment/TorchFlame.pet	3	other	$T is typed from the scenes that use this script, and no scene does.
+player/equipment_system/equipment/TorchFlame.pet	4	other	<name> is typed from the scenes that use this script, and no scene does.
+player/equipment_system/equipment/TorchFlame.pet	9	signature	T() passes # argument(s), but func(<error>) takes #.
+player/equipment_system/equipment/TorchFlame.pet	11	slot-no-inflow	Parameter <name> needs a type.
+player/equipment_system/equipment/equipment_object.pet	17	signature	Function <name> takes # argument(s), # given.
+player/equipment_system/equipment_system.pet	37	other	An @onready member needs an initializer.
+player/equipment_system/equipment_system.pet	39	other	An @onready member needs an initializer.
+player/equipment_system/equipment_system.pet	78	missing-member	T has no property <name>.
+player/equipment_system/equipment_system.pet	105	missing-member	T has no property <name>.
+player/equipment_system/equipment_system.pet	108	missing-member	T has no property <name>.
+player/equipment_system/equipment_system.pet	112	slot-unchecked	Parameter <name> needs a type.
+player/item_system/inventory_system.pet	19	other	An @onready member needs an initializer.
+player/item_system/inventory_system.pet	19	slot-unchecked	<name> needs a type or an initial value.
+player/item_system/inventory_system.pet	40	signature	Function <name> takes # argument(s), # given.
+player/item_system/inventory_system.pet	44	signature	Function <name> takes # argument(s), # given.
+player/item_system/inventory_system.pet	85	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+player/item_system/inventory_system.pet	85	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+player/item_system/inventory_system.pet	86	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+player/item_system/inventory_system.pet	86	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+player/item_system/inventory_system.pet	94	variant	A condition must be T, found Variant.
+player/item_system/item_object.pet	26	slot-unchecked	Parameter <name> needs a type.
+player/item_system/item_system.pet	28	other	T has no signal <name>.
+player/item_system/item_system.pet	30	slot-no-inflow	Parameter <name> needs a type.
+player/player_anim_tree.pet	12	other	T of type T cannot be indexed.
+player/player_anim_tree.pet	14	other	An @onready member needs an initializer.
+player/player_anim_tree.pet	18	other	An @onready member needs an initializer.
+player/player_anim_tree.pet	26	other	An @onready member needs an initializer.
+player/player_anim_tree.pet	26	slot-unchecked	<name> needs a type or an initial value.
+player/player_anim_tree.pet	44	missing-member	T has no property <name>.
+player/player_anim_tree.pet	45	missing-member	T has no property <name>.
+player/player_anim_tree.pet	46	missing-member	T has no property <name>.
+player/player_anim_tree.pet	47	missing-member	T has no property <name>.
+player/player_anim_tree.pet	49	missing-member	T has no property <name>.
+player/player_anim_tree.pet	50	missing-member	T has no property <name>.
+player/player_anim_tree.pet	53	missing-member	T has no property <name>.
+player/player_anim_tree.pet	54	missing-member	T has no property <name>.
+player/player_anim_tree.pet	55	missing-member	T has no property <name>.
+player/player_anim_tree.pet	57	missing-member	T has no property <name>.
+player/player_anim_tree.pet	58	missing-member	T has no property <name>.
+player/player_anim_tree.pet	59	missing-member	T has no property <name>.
+player/player_anim_tree.pet	61	missing-member	T has no property <name>.
+player/player_anim_tree.pet	62	missing-member	T has no property <name>.
+player/player_anim_tree.pet	63	missing-member	T has no property <name>.
+player/player_anim_tree.pet	65	missing-member	T has no property <name>.
+player/player_anim_tree.pet	66	missing-member	T has no property <name>.
+player/player_anim_tree.pet	67	missing-member	T has no property <name>.
+player/player_anim_tree.pet	69	missing-member	T has no property <name>.
+player/player_anim_tree.pet	71	missing-member	T has no property <name>.
+player/player_anim_tree.pet	72	missing-member	T has no property <name>.
+player/player_anim_tree.pet	73	missing-member	T has no property <name>.
+player/player_anim_tree.pet	77	missing-member	T has no property <name>.
+player/player_anim_tree.pet	82	missing-member	T has no property <name>.
+player/player_anim_tree.pet	82	missing-member	T has no property <name>.
+player/player_anim_tree.pet	97	missing-member	T has no property <name>.
+player/player_anim_tree.pet	97	missing-member	T has no property <name>.
+player/player_anim_tree.pet	101	variant	The arguments of lerp() must have the same type, found Variant and T.
+player/player_anim_tree.pet	120	missing-member	T has no property <name>.
+player/player_anim_tree.pet	120	missing-member	T has no property <name>.
+player/player_anim_tree.pet	147	slot-no-inflow	Parameter <name> needs a type.
+player/player_anim_tree.pet	159	slot-no-inflow	Parameter <name> needs a type.
+player/player_anim_tree.pet	161	missing-member	T has no method <name>.
+player/player_anim_tree.pet	166	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+player/player_anim_tree.pet	171	slot-no-inflow	Parameter <name> needs a type.
+player/player_anim_tree.pet	177	slot-no-inflow	Parameter <name> needs a type.
+player/player_anim_tree.pet	199	missing-member	T has no property <name>.
+player/player_anim_tree.pet	200	missing-member	T has no property <name>.
+player/player_anim_tree.pet	205	missing-member	T has no property <name>.
+player/player_anim_tree.pet	205	missing-member	T has no property <name>.
+player/player_anim_tree.pet	207	missing-member	T has no property <name>.
+player/player_anim_tree.pet	211	missing-member	T has no property <name>.
+player/player_anim_tree.pet	211	missing-member	T has no property <name>.
+player/player_anim_tree.pet	218	missing-member	T has no property <name>.
+player/player_anim_tree.pet	218	missing-member	T has no property <name>.
+player/player_anim_tree.pet	219	missing-member	T has no property <name>.
+player/player_anim_tree.pet	227	missing-member	T has no method <name>.
+player/player_anim_tree.pet	229	signature	Function <name> takes # argument(s), # given.
+player/player_charbody3D.pet	3	other	An @onready member needs an initializer.
+player/player_charbody3D.pet	16	other	An @onready member needs an initializer.
+player/player_charbody3D.pet	17	other	An @onready member needs an initializer.
+player/player_charbody3D.pet	17	slot-unchecked	<name> needs a type or an initial value.
+player/player_charbody3D.pet	121	missing-member	T has no property <name>.
+player/player_charbody3D.pet	125	cascade	<decl> has errors (<path>).
+player/player_charbody3D.pet	129	cascade	<decl> has errors (<path>).
+player/player_charbody3D.pet	132	signature	T() passes # argument(s), but func(<error>) takes #.
+player/player_charbody3D.pet	147	missing-member	T has no property <name>.
+player/player_charbody3D.pet	154	other	As the setter of <name>, <f>() takes one argument of type player_charbody3D.pet.state and returns nothing.
+player/player_charbody3D.pet	154	slot-no-inflow	Parameter <name> needs a type.
+player/player_charbody3D.pet	266	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+player/player_charbody3D.pet	325	null-literal	Cannot assign a value of type None as T.
+player/player_charbody3D.pet	349	missing-member	T has no property <name>.
+player/player_charbody3D.pet	357	slot-no-inflow	Parameter <name> needs a type.
+player/player_charbody3D.pet	363	missing-member	T has no method <name>.
+player/player_charbody3D.pet	391	slot-no-inflow	Parameter <name> needs a type.
+player/player_charbody3D.pet	407	other	Cannot pass a value of type T as T.
+player/player_charbody3D.pet	425	slot-unchecked	Parameter <name> needs a type.
+player/player_charbody3D.pet	431	missing-member	T has no method <name>.
+player/player_charbody3D.pet	448	missing-member	T has no property <name>.
+player/player_charbody3D.pet	455	missing-member	T has no property <name>.
+player/player_charbody3D.pet	464	missing-member	T has no property <name>.
+player/player_charbody3D.pet	487	missing-member	T has no property <name>.
+player/player_charbody3D.pet	496	missing-member	T has no property <name>.
+player/player_interact_sensors/sensor_cast.pet	12	missing-member	T has no property <name>.
+player/player_interact_sensors/sensor_cast.pet	20	missing-member	T has no property <name>.
+player/player_interact_sensors/sensor_cast.pet	21	missing-member	T has no property <name>.
+player/player_interact_sensors/sensor_cast.pet	21	missing-member	T has no property <name>.
+player/player_interact_sensors/sensor_cast.pet	24	missing-member	Object has no method <name>.
+player/player_interact_sensors/sensor_cast.pet	25	missing-member	T has no property <name>.
+player/player_interact_sensors/sensor_cast.pet	28	missing-member	T has no property <name>.
+player/player_targeting_system/eye_list.pet	27	slot-no-inflow	Parameter <name> needs a type.
+player/player_targeting_system/gui_reticle.pet	18	missing-member	T has no property <name>.
+player/player_targeting_system/gui_reticle.pet	23	slot-no-inflow	Parameter <name> needs a type.
+player/player_targeting_system/gui_reticle.pet	30	missing-member	T has no property <name>.
+player/player_targeting_system/player_targeting_system.pet	80	slot-no-inflow	Parameter <name> needs a type.
+player/player_targeting_system/player_targeting_system.pet	95	slot-no-inflow	Parameter <name> needs a type.
+player/player_targeting_system/player_targeting_system.pet	101	slot-no-inflow	Parameter <name> needs a type.
+player/player_targeting_system/player_targeting_system.pet	115	signature	Function <name> takes # argument(s), # given.
+ui/death_card.pet	9	other	$T is typed from the scenes that use this script, and no scene does.
+ui/health_bar.pet	11	signature	T() passes # argument(s), but func(<error>) takes #.
+ui/health_bar.pet	13	slot-no-inflow	Parameter <name> needs a type.
+ui/item_slot.pet	19	slot-no-inflow	Parameter <name> needs a type.
+utility scripts/mesh_streak.pet	112	cascade	<decl> has errors (<path>).
+utility scripts/mesh_streak.pet	113	cascade	<decl> has errors (<path>).
+utility scripts/signal_switch.pet	23	other	An @onready member needs an initializer.
+utility scripts/signal_switch.pet	23	slot-unchecked	<name> needs a type or an initial value.
+utility scripts/signal_switch.pet	24	other	An @onready member needs an initializer.
+utility scripts/torchlight.pet	5	other	An @onready member needs an initializer.
+player/footfall_system/foostep_sound_system.pet	14	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+player/footfall_system/foostep_sound_system.pet	13	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+player/footfall_system/foostep_sound_system.pet	14	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+player/item_system/item_resource.pet	15	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+player/item_system/item_resource.pet	15	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

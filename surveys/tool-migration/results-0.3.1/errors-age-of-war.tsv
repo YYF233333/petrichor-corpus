@@ -1,0 +1,256 @@
+file	line	cause	template
+UI/in_game_menu.pet	32	missing-member	T has no property <name>.
+UI/in_game_menu.pet	33	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+UI/in_game_menu.pet	33	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+UI/in_game_menu.pet	60	cascade	This call returns void and has no value.
+UI/in_game_menu.pet	61	undeclared	T <name> is not declared in the current scope.
+UI/in_game_menu.pet	63	missing-member	T has no method <name>.
+UI/in_game_menu.pet	106	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+UI/in_game_menu.pet	107	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+UI/in_game_menu.pet	108	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+UI/in_game_menu.pet	116	slot-no-inflow	Parameter <name> needs a type.
+UI/in_game_menu.pet	121	signature	T() passes # argument(s), but func(T) takes #.
+UI/in_game_menu.pet	126	missing-member	T has no property <name>.
+UI/in_game_menu.pet	140	unwrap	The value may be None (T); unwrap it first.
+UI/in_game_menu.pet	151	unwrap	The value may be None (T); unwrap it first.
+UI/in_game_menu.pet	162	unwrap	The value may be None (T); unwrap it first.
+UI/in_game_menu.pet	172	missing-member	T has no method <name>.
+UI/in_game_menu.pet	173	missing-member	T has no method <name>.
+UI/in_game_menu.pet	175	missing-member	T has no method <name>.
+UI/in_game_menu.pet	176	missing-member	T has no method <name>.
+UI/in_game_menu.pet	178	missing-member	T has no method <name>.
+UI/in_game_menu.pet	180	missing-member	T has no method <name>.
+UI/in_game_menu.pet	181	missing-member	T has no method <name>.
+UI/in_game_menu.pet	183	missing-member	T has no method <name>.
+UI/in_game_menu.pet	184	missing-member	T has no method <name>.
+UI/in_game_menu.pet	256	unwrap	The value may be None (T); unwrap it first.
+UI/in_game_menu.pet	274	missing-member	T has no method <name>.
+UI/in_game_menu.pet	281	missing-member	T has no method <name>.
+UI/in_game_menu.pet	283	missing-member	T has no property <name>.
+UI/in_game_menu.pet	287	unwrap	The value may be None (T); unwrap it first.
+UI/in_game_menu.pet	309	missing-member	T has no method <name>.
+UI/in_game_menu.pet	310	missing-member	T has no method <name>.
+UI/in_game_menu.pet	311	missing-member	T has no method <name>.
+UI/in_game_menu.pet	319	missing-member	T has no method <name>.
+UI/in_game_menu.pet	352	missing-member	T has no method <name>.
+UI/in_game_menu.pet	355	missing-member	T has no method <name>.
+UI/in_game_menu.pet	363	missing-member	T has no method <name>.
+UI/in_game_menu.pet	370	unwrap	The value may be None (T); unwrap it first.
+UI/in_game_menu.pet	388	missing-member	T has no method <name>.
+UI/in_game_menu.pet	398	cascade	This call returns void and has no value.
+UI/in_game_menu.pet	401	cascade	This call returns void and has no value.
+UI/in_game_menu.pet	408	missing-member	T has no method <name>.
+UI/in_game_menu.pet	419	unwrap	The value may be None (T); unwrap it first.
+UI/in_game_menu.pet	437	missing-member	T has no method <name>.
+ai_spawner.pet	36	missing-member	T has no method <name>.
+ai_spawner.pet	40	rule	<path>: the root has no node at <name>.
+ai_spawner.pet	43	missing-member	T has no method <name>.
+ai_spawner.pet	47	rule	<path>: the root has no node at <name>.
+ai_spawner.pet	50	missing-member	T has no method <name>.
+ai_spawner.pet	54	rule	<path>: the root has no node at <name>.
+ai_spawner.pet	142	missing-member	T has no method <name>.
+ai_spawner.pet	143	missing-member	T has no method <name>.
+ai_spawner.pet	148	missing-member	T has no method <name>.
+ai_spawner.pet	150	missing-member	T has no method <name>.
+ai_spawner.pet	154	missing-member	T has no method <name>.
+bases/cave_turret_1.pet	1	cascade	Base script <decl> has errors (line #).
+bases/cave_turret_2.pet	1	cascade	Base script <decl> has errors (line #).
+bases/cave_turret_3.pet	1	cascade	Base script <decl> has errors (line #).
+bases/future_turret_1.pet	1	cascade	Base script <decl> has errors (line #).
+bases/future_turret_2.pet	1	cascade	Base script <decl> has errors (line #).
+bases/future_turret_3.pet	1	cascade	Base script <decl> has errors (line #).
+bases/knight_turret_1.pet	1	cascade	Base script <decl> has errors (line #).
+bases/knight_turret_2.pet	1	cascade	Base script <decl> has errors (line #).
+bases/knight_turret_3.pet	1	cascade	Base script <decl> has errors (line #).
+bases/medival_turret_1.pet	1	cascade	Base script <decl> has errors (line #).
+bases/medival_turret_2.pet	1	cascade	Base script <decl> has errors (line #).
+bases/medival_turret_3.pet	1	cascade	Base script <decl> has errors (line #).
+bases/miltary_turret_1.pet	1	cascade	Base script <decl> has errors (line #).
+bases/miltary_turret_2.pet	1	cascade	Base script <decl> has errors (line #).
+bases/miltary_turret_3.pet	1	cascade	Base script <decl> has errors (line #).
+bases/player_base.pet	53	missing-member	T has no property <name>.
+bases/player_base.pet	55	missing-member	T has no method <name>.
+bases/player_base.pet	58	missing-member	T has no method <name>.
+bases/player_base.pet	61	missing-member	T has no property <name>.
+bases/player_base.pet	66	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	67	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+bases/player_base.pet	73	missing-member	T has no method <name>.
+bases/player_base.pet	78	missing-member	T has no property <name>.
+bases/player_base.pet	81	missing-member	T has no property <name>.
+bases/player_base.pet	84	missing-member	T has no property <name>.
+bases/player_base.pet	87	missing-member	T has no property <name>.
+bases/player_base.pet	92	missing-member	T has no property <name>.
+bases/player_base.pet	95	missing-member	T has no property <name>.
+bases/player_base.pet	98	missing-member	T has no property <name>.
+bases/player_base.pet	101	missing-member	T has no property <name>.
+bases/player_base.pet	105	missing-member	T has no property <name>.
+bases/player_base.pet	109	missing-member	T has no property <name>.
+bases/player_base.pet	113	missing-member	T has no method <name>.
+bases/player_base.pet	118	missing-member	T has no property <name>.
+bases/player_base.pet	120	missing-member	T has no method <name>.
+bases/player_base.pet	122	missing-member	T has no method <name>.
+bases/player_base.pet	125	missing-member	T has no property <name>.
+bases/player_base.pet	130	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	131	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	134	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+bases/player_base.pet	137	missing-member	T has no method <name>.
+bases/player_base.pet	173	missing-member	T has no property <name>.
+bases/player_base.pet	175	missing-member	T has no method <name>.
+bases/player_base.pet	177	missing-member	T has no method <name>.
+bases/player_base.pet	180	missing-member	T has no property <name>.
+bases/player_base.pet	185	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	186	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	189	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+bases/player_base.pet	192	missing-member	T has no method <name>.
+bases/player_base.pet	197	missing-member	T has no property <name>.
+bases/player_base.pet	199	missing-member	T has no method <name>.
+bases/player_base.pet	201	missing-member	T has no method <name>.
+bases/player_base.pet	204	missing-member	T has no property <name>.
+bases/player_base.pet	209	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	210	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	213	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+bases/player_base.pet	216	missing-member	T has no method <name>.
+bases/player_base.pet	296	missing-member	T has no method <name>.
+bases/player_base.pet	300	missing-member	T has no property <name>.
+bases/player_base.pet	315	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+bases/player_base.pet	319	missing-member	T has no method <name>.
+bases/player_base.pet	323	missing-member	T has no property <name>.
+bases/player_base.pet	332	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+bases/player_base.pet	338	missing-member	T has no method <name>.
+bases/player_base.pet	342	missing-member	T has no property <name>.
+bases/player_base.pet	360	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	366	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+bases/player_base.pet	398	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+bases/turret.pet	14	slot-unchecked	<name> needs a type or an initial value.
+bases/turret.pet	30	missing-member	T has no property <name>.
+bases/turret.pet	73	slot-unchecked	Parameter <name> needs a type.
+bases/turret.pet	86	missing-member	T has no property <name>.
+bases/turret.pet	89	missing-member	T has no property <name>.
+cave_special_projectile.pet	25	slot-unchecked	Parameter <name> needs a type.
+cave_special_projectile.pet	38	missing-member	T has no property <name>.
+future_special_laser.pet	14	slot-unchecked	Parameter <name> needs a type.
+globals/global_variables.pet	30	missing-member	T has no method <name>.
+globals/global_variables.pet	38	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+globals/global_variables.pet	42	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+globals/global_variables.pet	45	variant	A condition must be T, found Variant.
+globals/global_variables.pet	74	missing-member	T has no method <name>.
+globals/global_variables.pet	75	missing-member	T has no method <name>.
+globals/global_variables.pet	78	missing-member	T has no method <name>.
+globals/global_variables.pet	79	missing-member	T has no method <name>.
+globals/global_variables.pet	253	other	<name> returns void. Declare its return type, for example -> T.
+globals/global_variables.pet	255	other	<name> returns void. Declare its return type, for example -> T.
+globals/global_variables.pet	257	other	<name> returns void. Declare its return type, for example -> T.
+globals/global_variables.pet	259	other	<name> returns void. Declare its return type, for example -> T.
+globals/global_variables.pet	261	other	<name> returns void. Declare its return type, for example -> T.
+main_game.pet	12	signature	T() passes # argument(s), but func(T) takes #.
+main_game.pet	13	signature	T() passes # argument(s), but func(T) takes #.
+main_game.pet	14	signature	T() passes # argument(s), but func(T) takes #.
+main_game.pet	15	signature	T() passes # argument(s), but func(T) takes #.
+main_game.pet	31	missing-member	T has no property <name>.
+main_game.pet	32	missing-member	T has no method <name>.
+main_game.pet	57	missing-member	T has no method <name>.
+main_game.pet	67	missing-member	T has no method <name>.
+main_game.pet	77	missing-member	T has no method <name>.
+main_game.pet	96	slot-unchecked	Parameter <name> needs a type.
+main_game.pet	101	slot-unchecked	Parameter <name> needs a type.
+main_game.pet	116	missing-member	T has no property <name>.
+main_game.pet	131	missing-member	T has no property <name>.
+main_game.pet	132	missing-member	T has no property <name>.
+main_game.pet	147	missing-member	T has no property <name>.
+miltary_special_bomb.pet	20	slot-unchecked	Parameter <name> needs a type.
+projectile.pet	23	other	$T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+projectile.pet	27	slot-unchecked	Parameter <name> needs a type.
+projectile.pet	39	missing-member	T has no property <name>.
+projectile.pet	62	missing-member	T has no property <name>.
+projectile_miltary_special_bomb.pet	30	slot-unchecked	Parameter <name> needs a type.
+projectile_offspring.pet	30	slot-unchecked	Parameter <name> needs a type.
+projectile_offspring.pet	39	missing-member	T has no property <name>.
+projectile_offspring.pet	48	missing-member	T has no property <name>.
+range_unit.pet	7	other	<name> needs a type or an initial value.
+range_unit.pet	70	missing-member	T has no property <name>.
+range_unit.pet	100	missing-member	Object has no property <name>.
+range_unit.pet	101	other	Cannot pass a value of type T as T.
+range_unit.pet	138	missing-member	Object has no property <name>.
+range_unit.pet	162	missing-member	Object has no property <name>.
+range_unit.pet	163	other	Cannot pass a value of type T as T.
+range_unit.pet	164	missing-member	Object has no property <name>.
+range_unit.pet	165	missing-member	Object has no property <name>.
+range_unit.pet	165	missing-member	Object has no method <name>.
+range_unit.pet	173	missing-member	Object has no property <name>.
+range_unit.pet	173	missing-member	Object has no property <name>.
+range_unit.pet	173	missing-member	Object has no property <name>.
+range_unit.pet	175	missing-member	Object has no property <name>.
+range_unit.pet	175	missing-member	Object has no method <name>.
+range_unit.pet	185	missing-member	Object has no property <name>.
+range_unit.pet	185	missing-member	Object has no property <name>.
+range_unit.pet	185	missing-member	Object has no property <name>.
+range_unit.pet	188	missing-member	Object has no property <name>.
+range_unit.pet	188	missing-member	Object has no method <name>.
+range_unit.pet	219	missing-member	T has no property <name>.
+range_unit.pet	237	missing-member	T has no method <name>.
+scripts/camera_scroll.pet	23	missing-member	T has no method <name>.
+scripts/camera_scroll.pet	30	missing-member	T has no method <name>.
+scripts/image_tilt_effect.pet	17	missing-member	T has no method <name>.
+scripts/image_tilt_effect.pet	29	missing-member	T has no method <name>.
+scripts/image_tilt_effect.pet	29	missing-member	T has no method <name>.
+scripts/image_tilt_effect.pet	30	missing-member	T has no method <name>.
+scripts/image_tilt_effect.pet	30	missing-member	T has no method <name>.
+scripts/image_tilt_effect.pet	31	missing-member	T has no method <name>.
+scripts/image_tilt_effect.pet	32	missing-member	T has no method <name>.
+scripts/melee_unit.pet	11	other	<name> needs a type or an initial value.
+scripts/melee_unit.pet	19	slot-unchecked	<name> needs a type or an initial value.
+scripts/melee_unit.pet	73	missing-member	T has no property <name>.
+scripts/melee_unit.pet	131	missing-member	T has no property <name>.
+scripts/melee_unit.pet	158	missing-member	Object has no property <name>.
+scripts/melee_unit.pet	158	missing-member	Object has no property <name>.
+scripts/melee_unit.pet	158	missing-member	Object has no property <name>.
+scripts/melee_unit.pet	160	missing-member	Object has no property <name>.
+scripts/melee_unit.pet	160	missing-member	Object has no method <name>.
+scripts/melee_unit.pet	231	missing-member	T has no method <name>.
+scripts/menu_character_switcher.pet	16	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	17	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	24	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	27	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	28	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	29	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	32	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	33	missing-member	T has no property <name>.
+scripts/menu_character_switcher.pet	34	missing-member	T has no property <name>.
+units/cave/melee/cave_melee.pet	1	cascade	Base script <decl> has errors (line #).
+units/cave/melee/cave_melee.pet	8	cascade	<decl> has errors (<path>).
+units/cave/range/cave_range.pet	1	cascade	Base script <decl> has errors (line #).
+units/cave/range/cave_range.pet	5	cascade	<decl> has errors (<path>).
+units/cave/tank/cave_tank.pet	1	cascade	Base script <decl> has errors (line #).
+units/cave/tank/cave_tank.pet	7	cascade	<decl> has errors (<path>).
+units/future/melee/future_melee.pet	1	cascade	Base script <decl> has errors (line #).
+units/future/melee/future_melee.pet	6	cascade	<decl> has errors (<path>).
+units/future/range/future_range.pet	1	cascade	Base script <decl> has errors (line #).
+units/future/range/future_range.pet	6	cascade	<decl> has errors (<path>).
+units/future/super_soldier/future_super_soldier.pet	1	cascade	Base script <decl> has errors (line #).
+units/future/super_soldier/future_super_soldier.pet	6	cascade	<decl> has errors (<path>).
+units/future/tank/future_tank.pet	1	cascade	Base script <decl> has errors (line #).
+units/future/tank/future_tank.pet	7	cascade	<decl> has errors (<path>).
+units/knight/melee/knight_melee.pet	1	cascade	Base script <decl> has errors (line #).
+units/knight/melee/knight_melee.pet	7	cascade	<decl> has errors (<path>).
+units/knight/range/knight_range.pet	1	cascade	Base script <decl> has errors (line #).
+units/knight/range/knight_range.pet	6	cascade	<decl> has errors (<path>).
+units/knight/tank/knight_tank.pet	1	cascade	Base script <decl> has errors (line #).
+units/knight/tank/knight_tank.pet	7	cascade	<decl> has errors (<path>).
+units/medival/melee/medival_melee.pet	1	cascade	Base script <decl> has errors (line #).
+units/medival/melee/medival_melee.pet	6	cascade	<decl> has errors (<path>).
+units/medival/range/medival_range.pet	1	cascade	Base script <decl> has errors (line #).
+units/medival/range/medival_range.pet	6	cascade	<decl> has errors (<path>).
+units/medival/tank/medival_tank.pet	1	cascade	Base script <decl> has errors (line #).
+units/medival/tank/medival_tank.pet	8	cascade	<decl> has errors (<path>).
+units/miltary/melee/miltary_melee.pet	1	cascade	Base script <decl> has errors (line #).
+units/miltary/melee/miltary_melee.pet	6	cascade	<decl> has errors (<path>).
+units/miltary/range/miltary_range.pet	1	cascade	Base script <decl> has errors (line #).
+units/miltary/range/miltary_range.pet	6	cascade	<decl> has errors (<path>).
+units/miltary/tank/miltary_tank.pet	1	cascade	Base script <decl> has errors (line #).
+units/miltary/tank/miltary_tank.pet	8	cascade	<decl> has errors (<path>).
+camera.pet	1	other	<path>: the signal <name> of T/right_box is connected to <f>(), which this class does not declare.
+camera.pet	1	other	<path>: the signal <name> of T/left_box is connected to <f>(), which this class does not declare.
+scenes/main_menu.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+scenes/main_menu.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+range_unit.pet	4	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.

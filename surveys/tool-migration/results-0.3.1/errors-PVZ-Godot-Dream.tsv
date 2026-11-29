@@ -1,0 +1,1488 @@
+file	line	cause	template
+scripts/Almanac/almanac_portrait_card.pet	22	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	7	missing-resource	There is no resource at <path>.
+scripts/Almanac/panel_container.pet	8	missing-resource	There is no resource at <path>.
+scripts/Almanac/panel_container.pet	9	missing-resource	There is no resource at <path>.
+scripts/Almanac/panel_container.pet	10	missing-resource	There is no resource at <path>.
+scripts/Almanac/panel_container.pet	11	missing-resource	There is no resource at <path>.
+scripts/Almanac/panel_container.pet	12	missing-resource	There is no resource at <path>.
+scripts/Almanac/panel_container.pet	48	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	50	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	50	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/Almanac/panel_container.pet	51	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	52	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	54	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	54	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/Almanac/panel_container.pet	55	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	56	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	58	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	59	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/Almanac/panel_container.pet	59	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	63	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/Almanac/panel_container.pet	63	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/Almanac/panel_container.pet	67	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	70	missing-member	T has no property <name>.
+scripts/Almanac/panel_container.pet	70	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	71	missing-member	T has no property <name>.
+scripts/Almanac/panel_container.pet	71	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	81	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	88	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	92	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	107	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	109	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	111	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	113	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	115	dictionary-member	T has no member <name>.
+scripts/Almanac/panel_container.pet	124	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	127	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	137	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	138	missing-member	T has no property <name>.
+scripts/Almanac/panel_container.pet	139	missing-member	T has no property <name>.
+scripts/Almanac/panel_container.pet	142	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/panel_container.pet	143	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/plant_page.pet	16	cascade	<decl> has errors (<path>).
+scripts/Almanac/plant_page.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/plant_page.pet	18	dictionary-member	T has no member <name>.
+scripts/Almanac/plant_page.pet	19	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/Almanac/plant_page.pet	22	dictionary-member	T has no member <name>.
+scripts/Almanac/zombie_page.pet	19	cascade	<decl> has errors (<path>).
+scripts/Almanac/zombie_page.pet	20	dictionary-member	T has no member <name>.
+scripts/Almanac/zombie_page.pet	21	dictionary-member	T has no member <name>.
+scripts/Almanac/zombie_page.pet	46	dictionary-member	T has no member <name>.
+scripts/Almanac/zombie_page.pet	48	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/zombie_page.pet	48	dictionary-member	T has no member <name>.
+scripts/Almanac/zombie_page.pet	49	dictionary-member	T has no member <name>.
+scripts/Almanac/zombie_page.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Almanac/zombie_page.pet	51	dictionary-member	T has no member <name>.
+scripts/Almanac/zombie_page.pet	54	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	38	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	40	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	61	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	62	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	71	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	72	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	88	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	90	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	90	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	94	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	95	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	97	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	101	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	102	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	103	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	106	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	119	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/autoload/event_bus.pet	145	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	147	rule	The values have types event_bus.pet.T, which have no common type; declare the type.
+scripts/autoload/event_bus.pet	170	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	171	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	172	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	187	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/autoload/event_bus.pet	202	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	244	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	258	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	259	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	260	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	261	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	270	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	271	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/event_bus.pet	273	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/event_bus.pet	274	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	86	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	87	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	88	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	91	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	93	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	94	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	95	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	96	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	97	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	98	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	99	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/config_service.pet	100	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/global_game_state.pet	34	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/autoload/global/global_game_state.pet	35	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	38	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/autoload/global/global_game_state.pet	39	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	40	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	41	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	42	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	43	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	44	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	45	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	46	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	47	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	48	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	49	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	50	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	51	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	52	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	53	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	54	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	55	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	56	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	57	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	58	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	59	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	60	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	61	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	62	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	63	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	64	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	65	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	66	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	67	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	68	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	69	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	70	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	71	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	72	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	73	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	74	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	75	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	76	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	77	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	78	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	79	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	80	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	81	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	82	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	83	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	84	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	85	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	86	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	87	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	88	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	89	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	90	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	93	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/autoload/global/global_game_state.pet	94	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	95	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	96	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	97	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	98	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	99	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	100	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	101	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	102	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	103	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	104	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	105	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	106	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	107	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	108	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	109	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	110	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	111	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	112	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	113	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	114	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	115	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	116	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	117	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_game_state.pet	118	dictionary-member	T has no member <name>.
+scripts/autoload/global/global_read_data.pet	9	other	T set or get.
+scripts/autoload/global/global_read_data.pet	31	other	T set or get.
+scripts/autoload/global/global_read_data.pet	38	other	T set or get.
+scripts/autoload/global/main_scene_registry.pet	42	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/autoload/global/main_scene_registry.pet	43	dictionary-member	T has no member <name>.
+scripts/autoload/global/main_scene_registry.pet	44	dictionary-member	T has no member <name>.
+scripts/autoload/global/main_scene_registry.pet	45	dictionary-member	T has no member <name>.
+scripts/autoload/global/save_service.pet	43	other	<name> of T is not pub.
+scripts/autoload/global/save_service.pet	68	cascade	<decl> has errors (<path>).
+scripts/autoload/global/save_service.pet	69	cascade	<decl> has errors (<path>).
+scripts/autoload/global/save_service.pet	74	other	<name> of T is not pub.
+scripts/autoload/global/save_service.pet	92	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/save_service.pet	93	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/save_service.pet	94	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/global/save_service.pet	95	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/global/user_manager.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/global/user_manager.pet	20	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/autoload/sound_manager.pet	52	other	This is not a constant expression.
+scripts/autoload/sound_manager.pet	53	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	54	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	57	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	58	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	76	other	This is not a constant expression.
+scripts/autoload/sound_manager.pet	77	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	78	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	79	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	82	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	85	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	86	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	89	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	92	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	93	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	97	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	98	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	108	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	109	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	112	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	114	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	116	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	118	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	120	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	122	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	124	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	126	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	128	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	130	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	132	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	135	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	136	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	139	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	141	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	143	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	145	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	153	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	157	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	158	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	159	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	162	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	165	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	166	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	169	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	172	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	173	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	176	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	178	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	180	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	182	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	184	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	186	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	188	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	191	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	192	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	195	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	197	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	199	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	201	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	203	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	206	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	207	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	208	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	211	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	213	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	215	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	217	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	219	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	221	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	223	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	226	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	228	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	231	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	232	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	240	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	241	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	242	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	246	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	247	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	248	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	252	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	253	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	254	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	257	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	260	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	261	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	302	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/sound_manager.pet	305	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/autoload/sound_manager.pet	309	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/sound_manager.pet	312	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/autoload/sound_manager.pet	330	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/autoload/sound_manager.pet	346	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	348	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	350	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	352	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	354	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	356	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	358	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	360	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	362	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	363	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	364	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	365	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	369	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	371	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	373	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	375	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	377	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	379	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	381	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	383	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	388	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	390	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	392	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	394	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	396	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	398	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	399	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	401	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	402	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	404	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	406	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	408	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	412	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	413	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	414	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	415	missing-resource	There is no resource at <path>.
+scripts/autoload/sound_manager.pet	416	missing-resource	There is no resource at <path>.
+scripts/autoload/util/global_utils.pet	25	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/util/global_utils.pet	52	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/util/global_utils.pet	84	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scripts/autoload/util/global_utils.pet	111	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/autoload/util/global_utils.pet	113	dictionary-member	T has no member <name>.
+scripts/autoload/util/random_picker.pet	45	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/util/random_picker.pet	105	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/util/random_picker.pet	117	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/util/random_picker.pet	187	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoload/util/random_picker.pet	201	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/bullet/bullet_000_base.pet	11	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/bullet/bullet_000_base.pet	11	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_linear_base.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_000_linear_base.pet	31	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/bullet/bullet_000_linear_base.pet	52	other	The override widens its base return type.
+scripts/bullet/bullet_000_linear_base.pet	54	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_linear_base.pet	54	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_linear_base.pet	55	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_linear_base.pet	55	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_linear_base.pet	56	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_linear_base.pet	56	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_linear_base.pet	57	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_linear_base.pet	57	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_linear_base.pet	58	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_linear_base.pet	58	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_linear_base.pet	59	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_linear_base.pet	59	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_norm_base.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_000_norm_base.pet	7	other	$T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/bullet/bullet_000_norm_base.pet	78	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/bullet/bullet_000_norm_base.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/bullet/bullet_000_norm_base.pet	82	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/bullet/bullet_000_norm_base.pet	85	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/bullet/bullet_000_norm_base.pet	86	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/bullet/bullet_000_norm_base.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/bullet/bullet_000_norm_base.pet	118	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_norm_base.pet	118	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_norm_base.pet	124	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_norm_base.pet	124	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_norm_base.pet	130	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_norm_base.pet	130	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_parabola_base.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_000_parabola_base.pet	41	other	The override narrows its base parameter type.
+scripts/bullet/bullet_000_parabola_base.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/bullet/bullet_000_parabola_base.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/bullet/bullet_000_parabola_base.pet	73	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_parabola_base.pet	73	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_parabola_base.pet	97	other	The override widens its base return type.
+scripts/bullet/bullet_000_parabola_base.pet	99	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_parabola_base.pet	99	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_parabola_base.pet	100	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_parabola_base.pet	100	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_parabola_base.pet	101	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_parabola_base.pet	101	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_parabola_base.pet	102	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_parabola_base.pet	102	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_parabola_base.pet	103	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_parabola_base.pet	103	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_parabola_base.pet	104	cascade	<decl> has errors (<path>).
+scripts/bullet/bullet_000_parabola_base.pet	104	dictionary-member	T has no member <name>.
+scripts/bullet/bullet_000_track_base.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_000_track_base.pet	19	other	The override narrows its base parameter type.
+scripts/bullet/bullet_000_track_base.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/bullet/bullet_002_pea_snow.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_002_pea_snow.pet	14	missing-member	T has no property <name>.
+scripts/bullet/bullet_006_pea_fire.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_007_cactus.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_008_star.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_011_butter.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_012_melon.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_015_winter_melon.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_016_cob_cannon.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_1001_bowling.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_1002_bowling_bomb.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/bullet_1002_bowling_bomb.pet	16	other	The override narrows its base parameter type.
+scripts/bullet/bullet_1003_bowling_big.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/bullet/component/movement/bullet_movement_linear.pet	7	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_linear.pet	7	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_parabola.pet	52	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_parabola.pet	99	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	82	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	92	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	96	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	96	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	98	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	104	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	104	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	106	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	110	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	110	missing-member	T has no property <name>.
+scripts/bullet/component/movement/bullet_movement_track.pet	114	missing-member	T has no property <name>.
+scripts/camera/main_game_camera.pet	22	other	<name> of event_bus.pet is not pub.
+scripts/character/character_000_base.pet	9	other	%T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/character_000_base.pet	12	other	%T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/character_000_base.pet	14	other	%T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/character_000_base.pet	27	other	Cannot put a value of type None in T.
+scripts/character/character_000_base.pet	28	other	Cannot put a value of type None in T.
+scripts/character/character_000_base.pet	29	other	Cannot put a value of type None in T.
+scripts/character/character_000_base.pet	173	cascade	<decl> has errors (<path>).
+scripts/character/character_000_base.pet	181	other	get_node_or_null(<name>) is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/character_000_base.pet	190	cascade	<decl> has errors (<path>).
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	66	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	70	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	86	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	96	variant	<name> requires T operands, found T and Variant.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	100	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	122	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	127	variant	<name> requires T, found Variant.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	166	variant	<name> requires T, found Variant.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	170	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	170	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	170	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	176	other	T of type T cannot be indexed.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	177	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	179	cascade	<decl> has errors (<path>).
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	180	dictionary-member	T has no member <name>.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	181	other	T of type T cannot be indexed.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	183	other	T of type T cannot be indexed.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	184	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	205	cascade	<decl> has errors (<path>).
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	205	dictionary-member	T has no member <name>.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	211	rule	The values have types T, which have no common type; declare the type.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	214	cascade	<decl> has errors (<path>).
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	214	dictionary-member	T has no member <name>.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	220	rule	The values have types T, which have no common type; declare the type.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	226	rule	The values have types T, which have no common type; declare the type.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	232	rule	The values have types T, which have no common type; declare the type.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	241	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_manager.pet	243	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/009_jackson/zombie_jackson_state_machine.pet	120	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_state_machine.pet	120	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_state_machine.pet	120	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/009_jackson/zombie_jackson_state_machine.pet	120	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/anim_component/component_anim_norm.pet	9	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/attack_behavior_component/component_attack_bullet_base.pet	41	other	<name> of T is not pub.
+scripts/character/components/attack_behavior_component/component_attack_bullet_base.pet	88	missing-member	T has no method <name>.
+scripts/character/components/attack_behavior_component/component_attack_bullet_split_pea.pet	29	missing-member	T has no method <name>.
+scripts/character/components/attack_behavior_component/component_attack_bullet_split_pea.pet	44	missing-member	T has no method <name>.
+scripts/character/components/attack_behavior_component/component_attack_bullet_three_pea.pet	45	missing-member	T has no method <name>.
+scripts/character/components/attack_behavior_component/component_attack_zombie_gargantuar.pet	39	missing-member	T has no property <name>.
+scripts/character/components/body_character.pet	62	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/character/components/body_character.pet	75	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/character/components/body_character.pet	81	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/character/components/body_character.pet	136	missing-member	T has no method <name>.
+scripts/character/components/body_character.pet	136	missing-member	T has no method <name>.
+scripts/character/components/body_character.pet	153	missing-member	T has no method <name>.
+scripts/character/components/body_character.pet	154	missing-member	T has no property <name>.
+scripts/character/components/bomb_component/component_bomb_jackbox.pet	27	other	<name> of T is not pub.
+scripts/character/components/bomb_component/component_bomb_norm.pet	6	other	$T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/components/bomb_component/component_bomb_norm.pet	23	missing-member	T has no property <name>.
+scripts/character/components/bomb_component/component_bomb_norm.pet	55	missing-member	T has no method <name>.
+scripts/character/components/bomb_component/component_bomb_norm.pet	60	missing-member	T has no property <name>.
+scripts/character/components/bomb_component/component_bomb_norm.pet	60	missing-member	T has no property <name>.
+scripts/character/components/component_blink.pet	22	missing-member	T has no property <name>.
+scripts/character/components/component_blink.pet	62	missing-member	T has no property <name>.
+scripts/character/components/component_create_coin.pet	25	other	<name> of T is not pub.
+scripts/character/components/component_create_coin.pet	42	other	global.pet has no method <name>.
+scripts/character/components/component_create_sun.pet	50	other	<name> of T is not pub.
+scripts/character/components/component_create_sun.pet	55	other	<name> of event_bus.pet is not pub.
+scripts/character/components/component_create_sun.pet	115	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/character/components/component_create_sun.pet	118	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/character/components/component_drop_item.pet	32	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/character/components/component_drop_item.pet	33	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/character/components/component_drop_item.pet	44	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/character/components/component_drop_item.pet	45	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+scripts/character/components/component_hurt_box.pet	12	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	13	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	15	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	17	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	23	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	24	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	26	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	27	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	34	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	37	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box.pet	38	other	T mixes tabs and spaces.
+scripts/character/components/component_hurt_box_zombie.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/components/component_magnet.pet	27	other	<name> of T is not pub.
+scripts/character/components/component_magnet.pet	49	missing-member	T has no property <name>.
+scripts/character/components/component_magnet.pet	51	missing-member	T has no property <name>.
+scripts/character/components/component_magnet.pet	54	missing-member	T has no property <name>.
+scripts/character/components/detect_component/component_detect.pet	130	missing-member	T has no method <name>.
+scripts/character/components/detect_component/component_detect.pet	130	missing-member	T has no method <name>.
+scripts/character/components/detect_component/component_detect.pet	160	missing-member	T has no method <name>.
+scripts/character/components/detect_component/component_detect.pet	269	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	269	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	270	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	270	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	271	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	271	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	272	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	272	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	273	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	273	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	274	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	274	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	275	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	275	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	276	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	276	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	277	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	277	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	279	cascade	<decl> has errors (<path>).
+scripts/character/components/detect_component/component_detect.pet	279	dictionary-member	T has no member <name>.
+scripts/character/components/detect_component/component_detect.pet	297	missing-member	T has no method <name>.
+scripts/character/components/detect_component/component_detect_squash.pet	9	other	The override narrows its base parameter type.
+scripts/character/components/garden/component_garden.pet	15	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/character/components/garden/component_garden.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/character/components/garden/component_garden.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/garden/component_garden.pet	74	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/garden/component_garden.pet	75	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/garden/component_garden.pet	76	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/garden/component_garden.pet	77	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/garden/component_garden.pet	78	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/garden/component_garden.pet	79	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/garden/component_garden.pet	80	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/components/garden/component_garden.pet	183	cascade	<decl> has errors (<path>).
+scripts/character/components/garden/component_garden.pet	185	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/character/components/garden/component_garden_sprout.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/components/garden/component_garden_sprout.pet	28	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/character/components/garden/component_garden_sprout.pet	29	cascade	<decl> has errors (<path>).
+scripts/character/components/garden/component_garden_sprout.pet	29	cascade	<decl> has errors (<path>).
+scripts/character/components/hp_component/component_hp_stage_change.pet	7	other	%T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/components/hp_component/component_hp_stage_change.pet	56	missing-member	T has no property <name>.
+scripts/character/components/hp_component/component_hp_stage_change.pet	57	missing-member	T has no property <name>.
+scripts/character/components/hp_component/component_hp_stage_change.pet	58	missing-member	T has no property <name>.
+scripts/character/components/hp_component/component_hp_stage_change.pet	61	missing-member	T has no property <name>.
+scripts/character/components/hp_component/component_hp_stage_change.pet	62	missing-member	T has no property <name>.
+scripts/character/components/hp_component/component_hp_stage_change.pet	63	missing-member	T has no property <name>.
+scripts/character/components/hp_component/component_hp_stage_change.pet	137	missing-member	T has no property <name>.
+scripts/character/components/hp_component/component_hp_stage_change.pet	141	missing-member	T has no property <name>.
+scripts/character/components/swim_box_component/component_swim_box.pet	37	missing-member	T has no property <name>.
+scripts/character/components/swim_box_component/component_swim_box.pet	44	missing-member	T has no property <name>.
+scripts/character/components/swim_box_component/component_swim_box_norm.pet	13	missing-member	T has no property <name>.
+scripts/character/components/swim_box_component/component_swim_box_norm.pet	17	missing-member	T has no property <name>.
+scripts/character/components/swim_box_component/component_swim_box_norm.pet	44	missing-member	T has no property <name>.
+scripts/character/components/swim_box_component/component_swim_box_norm.pet	48	missing-member	T has no property <name>.
+scripts/character/components/zombie013Zamboni/zombie_013_death_bomb.pet	20	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/character/components/zombie013Zamboni/zombie_013_death_bomb.pet	20	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/character/components/zombie013Zamboni/zombie_013_death_bomb.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/character/components/zombie013Zamboni/zombie_013_death_bomb.pet	21	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/components/zombie013Zamboni/zombie_013_death_bomb.pet	23	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/plant/plant_000_base.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_000_base.pet	11	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/character/plant/plant_000_base.pet	82	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/plant/plant_000_base.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/plant/plant_000_base.pet	84	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/plant/plant_000_base.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/character/plant/plant_000_base.pet	97	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/plant/plant_000_base.pet	105	other	get_node_or_null(<name>) is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/plant/plant_000_base.pet	171	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	187	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	189	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	196	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	230	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	274	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	281	variant	<name> requires T, found Variant.
+scripts/character/plant/plant_000_base.pet	285	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	286	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_base.pet	286	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_000_down_base.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_001_pea_shooter_single.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_002_sun_flower.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_003_cherry_bomb.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_004_wall_nut.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_004_wall_nut.pet	9	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_005_potato_mine.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_006_snow_pea.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_007_chomper.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_008_pea_shooter_double.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_009_puff.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_010_sun_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_010_sun_shroom.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/plant/plant_011_fume_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_012_grave_buster.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_013_hypno_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_014_scaredy_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_015_ice_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_016_doom_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_017_lily_pad.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_018_squash.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_018_squash.pet	42	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_018_squash.pet	75	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/character/plant/plant_019_three_peater.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_020_tanglekelp.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_021_jalapeno.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_022_caltrop.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_022_caltrop.pet	28	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/character/plant/plant_022_caltrop.pet	41	missing-member	T has no method <name>.
+scripts/character/plant/plant_023_torch_wood.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_023_torch_wood.pet	23	missing-member	T has no property <name>.
+scripts/character/plant/plant_023_torch_wood.pet	37	missing-member	T has no method <name>.
+scripts/character/plant/plant_023_torch_wood.pet	37	missing-member	T has no method <name>.
+scripts/character/plant/plant_024_tall_nut.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_024_tall_nut.pet	9	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_025_sea_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_026_plantern.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_027_cactus.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_028_blover.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_028_blover.pet	12	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_029_split_pea.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_030_star_fruit.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_031_pumpkin.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_031_pumpkin.pet	15	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_032_magnet_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_033_cabbage_pult.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_035_corn_pult.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_036_coffee_bean.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_037_garlic.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_037_garlic.pet	9	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_038_umbrella_leaf.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_039_mari_gold.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_040_melon_pult.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_041_gatling_pea.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_042_twin_sun_flower.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_043_gloom_shroom.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_044_cattail.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_046_gold_magnet.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_047_spike_rock.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_047_spike_rock.pet	23	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_047_spike_rock.pet	31	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/character/plant/plant_047_spike_rock.pet	42	missing-member	T has no method <name>.
+scripts/character/plant/plant_047_spike_rock.pet	43	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_047_spike_rock.pet	43	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_048_cob_cannon.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_048_cob_cannon.pet	37	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_048_cob_cannon.pet	37	dictionary-member	T has no member <name>.
+scripts/character/plant/plant_048_cob_cannon.pet	38	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_048_cob_cannon.pet	38	dictionary-member	T has no member <name>.
+scripts/character/plant/plant_048_cob_cannon.pet	39	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_048_cob_cannon.pet	39	dictionary-member	T has no member <name>.
+scripts/character/plant/plant_1000_sprout.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_1001_wall_nut_bowling.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_999_imitater.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/plant/plant_999_imitater.pet	5	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/character/plant/plant_999_imitater.pet	5	dictionary-member	T has no member <name>.
+scripts/character/plant/plant_999_imitater.pet	12	cascade	<decl> has errors (<path>).
+scripts/character/plant/plant_999_imitater.pet	15	missing-member	T has no method <name>.
+scripts/character/zombie/zombie_000_base.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_000_base.pet	5	other	%T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/zombie/zombie_000_base.pet	7	other	%T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/zombie/zombie_000_base.pet	9	other	%T is a T in <path> but a T in <path> assign it to a variable typed with a class both extend.
+scripts/character/zombie/zombie_000_base.pet	13	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/character/zombie/zombie_000_base.pet	52	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/character/zombie/zombie_000_base.pet	52	dictionary-member	T has no member <name>.
+scripts/character/zombie/zombie_000_base.pet	153	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie/zombie_000_base.pet	154	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie/zombie_000_base.pet	156	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie/zombie_000_base.pet	159	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie/zombie_000_base.pet	160	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie/zombie_000_base.pet	161	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie/zombie_000_base.pet	165	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	166	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie/zombie_000_base.pet	208	dictionary-member	T has no member <name>.
+scripts/character/zombie/zombie_000_base.pet	208	dictionary-member	T has no member <name>.
+scripts/character/zombie/zombie_000_base.pet	218	dictionary-member	T has no member <name>.
+scripts/character/zombie/zombie_000_base.pet	221	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_000_base.pet	225	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_000_base.pet	230	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_000_base.pet	234	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_000_base.pet	277	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	279	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	281	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	283	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_000_base.pet	285	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	285	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	287	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	290	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	293	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	295	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	296	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	299	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	302	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	312	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	314	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	318	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	319	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	362	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	374	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	380	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	388	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	392	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	407	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	407	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	408	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	410	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	446	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	454	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	467	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	476	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	488	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	488	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	490	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	490	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	538	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	539	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	541	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	567	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	569	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	603	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	603	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	604	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_000_base.pet	606	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_001_norm.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_004_pole_vaulter.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_006_paper.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_006_paper.pet	10	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_006_paper.pet	10	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_006_paper.pet	11	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_006_paper.pet	13	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_006_paper.pet	13	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_006_paper.pet	13	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_009_jackson.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_009_jackson.pet	54	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_009_jackson.pet	60	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_009_jackson.pet	95	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_009_jackson.pet	96	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_009_jackson.pet	104	missing-member	T has no property <name>.
+scripts/character/zombie/zombie_010_dancer.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_010_dancer.pet	39	slot-no-inflow	Parameter <name> needs a type.
+scripts/character/zombie/zombie_010_dancer.pet	39	slot-no-inflow	Parameter <name> needs a type.
+scripts/character/zombie/zombie_010_dancer.pet	43	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_010_dancer.pet	44	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_010_dancer.pet	45	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_012_snorkle.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_013_zamboni.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_013_zamboni.pet	22	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_014_bobsled.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_014_bobsled.pet	47	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_014_bobsled.pet	74	dictionary-member	T has no member <name>.
+scripts/character/zombie/zombie_015_dolphinrider.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_016_jackbox.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_016_jackbox.pet	19	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_017_balloon.pet	11	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	17	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	17	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	18	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	18	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	23	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	24	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	35	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_017_balloon.pet	35	dictionary-member	T has no member <name>.
+scripts/character/zombie/zombie_017_balloon.pet	41	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_018_digger.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_018_digger.pet	31	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_018_digger.pet	34	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_018_digger.pet	65	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_018_digger.pet	73	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_019_pogo.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_019_pogo.pet	33	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_019_pogo.pet	55	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_019_pogo.pet	63	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_020_yeti.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_021_bungi.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_021_bungi.pet	63	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_021_bungi.pet	146	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_021_bungi.pet	161	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_021_bungi.pet	184	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/zombie/zombie_021_bungi.pet	186	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/zombie/zombie_022_ladder.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_022_ladder.pet	17	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	18	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	18	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	19	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	24	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	24	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	25	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	26	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	37	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	45	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	45	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_022_ladder.pet	49	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_023_catapult.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_023_catapult.pet	35	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_023_catapult.pet	47	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_023_catapult.pet	47	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_023_catapult.pet	48	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_023_catapult.pet	56	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_023_catapult.pet	110	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_024_gargantuar.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_024_gargantuar.pet	38	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_024_gargantuar.pet	66	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_024_gargantuar.pet	67	dictionary-member	T has no member <name>.
+scripts/character/zombie/zombie_025_imp.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie/zombie_025_imp.pet	26	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_025_imp.pet	26	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_025_imp.pet	27	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_025_imp.pet	32	cascade	<decl> has errors (<path>).
+scripts/character/zombie/zombie_025_imp.pet	49	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/001_doctor/data/z_b_001_doctor_spawn_entry.pet	6	other	T set or get.
+scripts/character/zombie_boss/001_doctor/objects/z_b_001_doctor_ball_base.pet	189	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/character/zombie_boss/001_doctor/objects/z_b_001_doctor_ball_base.pet	234	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/001_doctor/objects/z_b_001_doctor_fire_ball.pet	20	other	<name> of event_bus.pet is not pub.
+scripts/character/zombie_boss/001_doctor/objects/z_b_001_doctor_ice_ball.pet	20	other	<name> of event_bus.pet is not pub.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_area_crush.pet	27	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_area_crush.pet	35	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_area_crush.pet	39	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_bungee.pet	107	dictionary-member	T has no member <name>.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_bungee.pet	109	dictionary-member	T has no member <name>.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_bungee.pet	147	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_bungee.pet	264	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_bungee.pet	264	dictionary-member	T has no member <name>.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_bungee.pet	269	other	new() needs reference_cell = ..., a member of T that must be assigned.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_bungee.pet	269	other	new() needs start_cell = ..., a member of T that must be assigned.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	97	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	98	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_spawn.pet	8	other	T set or get.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_stomp.pet	93	other	new() needs action = ..., a member of T that must be assigned.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_stomp.pet	104	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_throw_rv.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_throw_rv.pet	47	dictionary-member	T has no member <name>.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_throw_rv.pet	49	dictionary-member	T has no member <name>.
+scripts/character/zombie_boss/001_doctor/utils/z_b_001_doctor_cell_query.pet	23	other	Cannot return a value of type T as T.
+scripts/character/zombie_boss/001_doctor/utils/z_b_001_doctor_cell_query.pet	31	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/character/zombie_boss/001_doctor/utils/z_b_001_doctor_cell_query.pet	33	other	Cannot return a value of type T as T.
+scripts/character/zombie_boss/001_doctor/utils/z_b_001_doctor_cell_query.pet	37	dictionary-member	T has no member <name>.
+scripts/character/zombie_boss/001_doctor/utils/z_b_001_doctor_cell_query.pet	38	other	Cannot return a value of type T as T.
+scripts/character/zombie_boss/001_doctor/z_b_001_doctor.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie_boss/001_doctor/z_b_001_doctor.pet	43	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/001_doctor/z_b_001_doctor.pet	94	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/z_b_000_base.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/character/zombie_boss/z_b_000_base.pet	24	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/z_b_000_base.pet	24	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/z_b_000_base.pet	44	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/z_b_000_base.pet	55	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/z_b_000_base.pet	65	cascade	<decl> has errors (<path>).
+scripts/character/zombie_boss/z_b_000_base.pet	116	cascade	<decl> has errors (<path>).
+scripts/choose_level/06_custom_chooes_level.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/choose_level/06_custom_chooes_level.pet	31	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/choose_level/06_custom_chooes_level.pet	31	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/choose_level/06_custom_chooes_level.pet	35	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/choose_level/06_custom_chooes_level.pet	36	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/choose_level/choose_level.pet	18	missing-resource	There is no resource at <path>.
+scripts/choose_level/choose_level.pet	36	missing-member	T has no property <name>.
+scripts/choose_level/choose_level.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/choose_level/choose_level.pet	63	variant	A condition must be T, found Variant.
+scripts/choose_level/choose_level_button.pet	42	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/choose_level/choose_level_button.pet	43	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/consts/const_level_data.pet	16	other	This is not a constant expression.
+scripts/consts/const_level_data.pet	17	missing-resource	There is no resource at <path>.
+scripts/consts/const_level_data.pet	18	missing-resource	There is no resource at <path>.
+scripts/consts/const_level_data.pet	19	missing-resource	There is no resource at <path>.
+scripts/consts/const_level_data.pet	20	missing-resource	There is no resource at <path>.
+scripts/consts/const_level_data.pet	21	missing-resource	There is no resource at <path>.
+scripts/consts/const_level_data.pet	22	missing-resource	There is no resource at <path>.
+scripts/fx/bullet_effect/bullet_effect_001_norm.pet	15	missing-member	T has no property <name>.
+scripts/fx/bullet_effect/bullet_effect_001_norm.pet	20	missing-member	T has no property <name>.
+scripts/fx/other_effect/canvas_layer_effect.pet	23	other	<name> of event_bus.pet is not pub.
+scripts/garden/Item/garden_item_01_wateringcan.pet	11	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/garden/Item/garden_item_01_wateringcan.pet	24	missing-member	T has no property <name>.
+scripts/garden/Item/garden_item_01_wateringcan.pet	28	missing-member	T has no property <name>.
+scripts/garden/Item/garden_item_01_wateringcan.pet	38	missing-member	T has no property <name>.
+scripts/garden/Item/garden_item_07_money_sign.pet	30	variant	The keys of T are T, not Variant.
+scripts/garden/Item/garden_item_08_wheel_barrow.pet	47	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/garden/Item/garden_item_plant_need_base.pet	24	missing-member	T has no property <name>.
+scripts/garden/Item/garden_item_plant_need_base.pet	25	missing-member	T has no property <name>.
+scripts/garden/garden_bg_page.pet	20	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/garden/garden_bg_page.pet	36	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/garden/garden_bg_page.pet	38	variant	A condition must be T, found Variant.
+scripts/garden/garden_bg_page.pet	39	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/garden/garden_bg_page.pet	46	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/garden/garden_bg_page.pet	50	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+scripts/garden/garden_flower_pot.pet	19	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/garden/garden_manager.pet	101	variant	A condition must be T, found Variant.
+scripts/garden/garden_manager.pet	102	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/garden/garden_manager.pet	113	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/garden/garden_manager.pet	113	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/garden/garden_manager.pet	146	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/garden/garden_manager.pet	152	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/garden/garden_manager.pet	168	missing-member	T has no method <name>.
+scripts/garden/garden_manager.pet	182	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/garden/garden_manager.pet	184	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/garden/garden_manager.pet	186	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/garden/garden_speech_bubble.pet	18	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/garden/garden_speech_bubble.pet	24	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/garden/garden_speech_bubble.pet	30	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/garden/garden_speech_bubble.pet	32	missing-member	T has no property <name>.
+scripts/garden/plant_cell_garden.pet	8	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/garden/plant_cell_garden.pet	8	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	19	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	20	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	21	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	22	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	34	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/garden/plant_cell_garden.pet	35	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/garden/plant_cell_garden.pet	71	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/garden/plant_cell_garden.pet	75	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	76	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	85	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/garden/plant_cell_garden.pet	85	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	86	cascade	<decl> has errors (<path>).
+scripts/garden/plant_cell_garden.pet	89	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	90	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	97	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	119	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	119	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	120	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	120	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	121	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	122	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	124	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	125	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	127	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	127	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	128	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	128	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	130	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/garden/plant_cell_garden.pet	130	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	201	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	201	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	202	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	202	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	204	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	205	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	206	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	207	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	209	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	209	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	210	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden.pet	210	dictionary-member	T has no member <name>.
+scripts/garden/plant_cell_garden_aquarium.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/main_game_canvas_layer/canvas_layer_card_slot.pet	11	other	<name> of event_bus.pet is not pub.
+scripts/main_game_item/back_ground/main_game_home.pet	11	other	Cannot put a value of type None in T.
+scripts/main_game_item/back_ground/main_game_home.pet	12	other	Cannot put a value of type None in T.
+scripts/main_game_item/brain_body.pet	10	missing-member	T has no method <name>.
+scripts/main_game_item/brain_body.pet	11	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	106	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	111	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	112	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	121	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	129	missing-member	T has no method <name>.
+scripts/main_game_item/fog.pet	130	missing-member	T has no method <name>.
+scripts/main_game_item/fog.pet	131	missing-member	T has no method <name>.
+scripts/main_game_item/fog.pet	132	missing-member	T has no method <name>.
+scripts/main_game_item/fog.pet	179	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	182	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	183	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	197	missing-member	T has no property <name>.
+scripts/main_game_item/fog.pet	246	variant	<name> requires T operands, found T and Variant.
+scripts/main_game_item/ice_road.pet	31	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/main_game_item/ice_road.pet	57	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/main_game_item/lawn_mover/lawn_mower.pet	80	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/main_game_item/mini_game_items/hammer.pet	19	other	<name> of event_bus.pet is not pub.
+scripts/main_game_item/mini_game_items/wallnut_bowling_stripe.pet	24	variant	<name> requires T, found Variant.
+scripts/main_game_item/mini_game_items/wallnut_bowling_stripe.pet	29	variant	<name> requires T, found Variant.
+scripts/main_game_item/mini_game_items/wallnut_bowling_stripe.pet	35	variant	<name> requires T, found Variant.
+scripts/main_game_item/mini_game_items/wallnut_bowling_stripe.pet	40	variant	<name> requires T, found Variant.
+scripts/main_game_item/plant_cell.pet	42	other	T set or get.
+scripts/main_game_item/pool.pet	9	missing-resource	There is no resource at <path>.
+scripts/main_game_item/pool.pet	10	missing-resource	There is no resource at <path>.
+scripts/main_game_item/pool.pet	13	missing-resource	There is no resource at <path>.
+scripts/main_game_item/pool.pet	14	missing-resource	There is no resource at <path>.
+scripts/main_game_item/scary_pot.pet	4	other	There is no resource with the uid uid://bcaaxvox84hq5.
+scripts/main_game_item/scary_pot.pet	34	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	36	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	59	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	61	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	82	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main_game_item/scary_pot.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main_game_item/scary_pot.pet	85	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	86	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	87	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	87	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	88	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/main_game_item/scary_pot.pet	90	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main_game_item/scary_pot.pet	150	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	152	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	167	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	169	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	169	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	170	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	172	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	174	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	174	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	175	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	178	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	180	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	204	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	211	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	219	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	262	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	263	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	264	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	265	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	289	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	292	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	305	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	305	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	307	dictionary-member	T has no member <name>.
+scripts/main_game_item/scary_pot.pet	318	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	318	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	321	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/scary_pot.pet	321	cascade	<decl> has errors (<path>).
+scripts/main_game_item/scary_pot.pet	323	dictionary-member	T has no member <name>.
+scripts/main_game_item/tombstone.pet	9	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/tombstone.pet	55	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/tombstone.pet	63	cascade	<decl> has errors (<path>).
+scripts/main_game_item/zombies_row.pet	7	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/main_game_item/zombies_row.pet	7	dictionary-member	T has no member <name>.
+scripts/manager/background_manager.pet	28	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/card_manager.pet	39	other	<name> of event_bus.pet is not pub.
+scripts/manager/card_manager.pet	40	other	<name> of event_bus.pet is not pub.
+scripts/manager/card_manager.pet	221	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/drop_item_manager/dim_coin.pet	12	other	<name> of event_bus.pet is not pub.
+scripts/manager/drop_item_manager/dim_coin.pet	25	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/manager/drop_item_manager/dim_coin.pet	27	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/manager/drop_item_manager/dim_garden_plant.pet	9	other	<name> of event_bus.pet is not pub.
+scripts/manager/drop_item_manager/drop_item_manager.pet	11	other	<name> of event_bus.pet is not pub.
+scripts/manager/game_item_manager/gim_lawn_mover.pet	39	other	<name> of event_bus.pet is not pub.
+scripts/manager/game_item_manager/gim_lawn_mover.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/game_item_manager/gim_lawn_mover.pet	60	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/game_item_manager/gim_lawn_mover.pet	77	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/hand_manager/hand_manager.pet	26	other	<name> of event_bus.pet is not pub.
+scripts/manager/hand_manager/hand_manager.pet	27	other	<name> of event_bus.pet is not pub.
+scripts/manager/hand_manager/hand_manager.pet	58	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hand_manager.pet	59	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	18	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/hand_manager/hm_character.pet	18	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	53	missing-member	T has no property <name>.
+scripts/manager/hand_manager/hm_character.pet	60	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	61	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/hand_manager/hm_character.pet	61	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	64	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	65	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	66	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	72	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/hand_manager/hm_character.pet	73	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	101	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	119	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	120	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	121	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	121	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	124	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	125	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	129	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	129	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	134	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	139	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	141	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	141	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	179	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	182	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	186	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	189	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	197	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	198	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	199	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	205	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	213	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	215	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	216	cascade	<decl> has errors (<path>).
+scripts/manager/hand_manager/hm_character.pet	228	dictionary-member	T has no member <name>.
+scripts/manager/hand_manager/hm_character.pet	230	dictionary-member	T has no member <name>.
+scripts/manager/main_game_manager.pet	90	missing-resource	There is no resource at <path>.
+scripts/manager/main_game_manager.pet	229	other	<name> of event_bus.pet is not pub.
+scripts/manager/main_game_manager.pet	231	other	<name> of event_bus.pet is not pub.
+scripts/manager/main_game_manager.pet	233	other	<name> of event_bus.pet is not pub.
+scripts/manager/main_game_manager.pet	235	other	<name> of event_bus.pet is not pub.
+scripts/manager/main_game_manager.pet	237	other	<name> of event_bus.pet is not pub.
+scripts/manager/main_game_manager.pet	239	other	<name> of event_bus.pet is not pub.
+scripts/manager/main_game_manager.pet	241	other	<name> of event_bus.pet is not pub.
+scripts/manager/main_game_manager.pet	312	variant	<name> requires T operands, found T and Variant.
+scripts/manager/main_game_manager.pet	321	variant	<name> requires T operands, found T and Variant.
+scripts/manager/main_game_manager.pet	488	variant	<name> requires T operands, found T and Variant.
+scripts/manager/main_game_manager.pet	509	variant	<name> requires T operands, found T and Variant.
+scripts/manager/main_game_manager.pet	562	variant	A condition must be T, found Variant.
+scripts/manager/main_game_manager.pet	667	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/main_game_manager.pet	675	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	16	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	25	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	30	other	<name> of event_bus.pet is not pub.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	32	other	<name> of event_bus.pet is not pub.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	45	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	46	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	55	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	60	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	91	signature	T() passes # argument(s), but func(T) takes #.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	113	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	118	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	123	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	127	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	131	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	133	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	134	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	155	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	163	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	164	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	165	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	206	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	213	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	214	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	215	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	221	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	222	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	224	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	225	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	230	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	230	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	231	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	231	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	232	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	235	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	235	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	236	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	236	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	237	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	243	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	243	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	257	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	269	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	269	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	274	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	274	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	296	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	296	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	299	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	300	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	303	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	304	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	308	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	308	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	309	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	309	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	311	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	312	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	324	variant	Cannot pass a value of type T as T.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	327	variant	Cannot pass a value of type T as T.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	330	variant	Cannot pass a value of type T as T.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	334	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	381	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	383	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	383	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	385	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	400	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	401	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	435	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	436	cascade	<decl> has errors (<path>).
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	493	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/plant_cell_manager.pet	495	dictionary-member	T has no member <name>.
+scripts/manager/plant_cell_manager/tomb_stone_manager.pet	13	other	<name> of event_bus.pet is not pub.
+scripts/manager/plant_cell_manager/tomb_stone_manager.pet	126	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+scripts/manager/plant_cell_manager/tomb_stone_manager.pet	130	variant	A condition must be T, found Variant.
+scripts/manager/zombie_manager/zm_hammer_zombie_manager.pet	45	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_hammer_zombie_manager.pet	45	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_hammer_zombie_manager.pet	95	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_hammer_zombie_manager.pet	152	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_hammer_zombie_manager.pet	159	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_hammer_zombie_manager.pet	211	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_hammer_zombie_manager.pet	213	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	6	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	26	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	26	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	27	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	27	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	30	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	31	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	32	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	55	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	71	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	72	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zm_zombie_choose_row_system.pet	94	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_show_in_start.pet	16	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_show_in_start.pet	17	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_show_in_start.pet	24	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_show_in_start.pet	26	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/manager/zombie_manager/zm_zombie_show_in_start.pet	26	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_show_in_start.pet	29	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_show_in_start.pet	46	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	18	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	43	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	54	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	62	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	65	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	76	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	77	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	77	missing-member	T has no property <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	77	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	79	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	79	missing-member	T has no property <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	79	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	81	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	81	missing-member	T has no property <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	81	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	94	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	105	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	121	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	134	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	156	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	157	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	159	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	159	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	159	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	165	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	167	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	176	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	177	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	183	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	184	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	189	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	190	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	196	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	209	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	210	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	242	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	242	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	248	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	248	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	248	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	251	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	280	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zm_zombie_wave_create_manager.pet	281	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_manager.pet	27	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zm_zombie_wave_manager.pet	27	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zm_zombie_wave_manager.pet	192	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zombie_manager.pet	26	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	100	other	<name> of event_bus.pet is not pub.
+scripts/manager/zombie_manager/zombie_manager.pet	102	other	<name> of event_bus.pet is not pub.
+scripts/manager/zombie_manager/zombie_manager.pet	103	other	<name> of event_bus.pet is not pub.
+scripts/manager/zombie_manager/zombie_manager.pet	104	other	<name> of event_bus.pet is not pub.
+scripts/manager/zombie_manager/zombie_manager.pet	106	other	<name> of event_bus.pet is not pub.
+scripts/manager/zombie_manager/zombie_manager.pet	107	other	<name> of event_bus.pet is not pub.
+scripts/manager/zombie_manager/zombie_manager.pet	138	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zombie_manager.pet	197	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zombie_manager.pet	206	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	210	missing-member	T has no property <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	214	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	221	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	228	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	234	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	270	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	279	missing-member	T has no property <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	283	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	348	variant	<name> requires T operands, found T and Variant.
+scripts/manager/zombie_manager/zombie_manager.pet	435	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	437	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	437	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	439	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	441	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	449	variant	A condition must be T, found Variant.
+scripts/manager/zombie_manager/zombie_manager.pet	484	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	492	missing-member	T has no property <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	495	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	499	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	499	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	500	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	501	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zombie_manager.pet	501	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	501	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zombie_manager.pet	508	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	538	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	554	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	571	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/manager/zombie_manager/zombie_manager.pet	578	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/manager/zombie_manager/zombie_manager.pet	578	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	585	missing-member	T has no property <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	617	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/manager/zombie_manager/zombie_manager.pet	618	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	644	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	668	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/manager/zombie_manager/zombie_manager.pet	668	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/manager/zombie_manager/zombie_manager.pet	669	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	774	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	775	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	776	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	778	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zombie_manager.pet	778	cascade	<decl> has errors (<path>).
+scripts/manager/zombie_manager/zombie_manager.pet	779	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	780	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	784	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	785	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	787	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	788	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	795	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	805	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/manager/zombie_manager/zombie_manager.pet	805	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	807	dictionary-member	T has no member <name>.
+scripts/manager/zombie_manager/zombie_manager.pet	807	dictionary-member	T has no member <name>.
+scripts/resources/level/level_data.pet	168	other	T set or get.
+scripts/resources/level/level_data.pet	178	other	T set or get.
+scripts/resources/level/level_data.pet	181	other	T set or get.
+scripts/resources/level/pre_plant_in_level.pet	6	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/resources/plant_condition/condition_000_plant_base.pet	10	other	T set or get.
+scripts/resources/plant_condition/condition_012_grave_buster.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/resources/plant_condition/condition_012_grave_buster.pet	7	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_012_grave_buster.pet	7	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_017_lily_pad.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/resources/plant_condition/condition_017_lily_pad.pet	10	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_017_lily_pad.pet	10	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_017_lily_pad.pet	12	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_017_lily_pad.pet	12	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_036_coffee_bean.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/resources/plant_condition/condition_036_coffee_bean.pet	8	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_036_coffee_bean.pet	8	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_036_coffee_bean.pet	8	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_036_coffee_bean.pet	8	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_048_CobCannon.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/resources/plant_condition/condition_048_CobCannon.pet	6	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_048_CobCannon.pet	12	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_048_CobCannon.pet	12	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_048_CobCannon.pet	13	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_048_CobCannon.pet	13	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_048_CobCannon.pet	13	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_048_CobCannon.pet	14	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_048_CobCannon.pet	14	dictionary-member	T has no member <name>.
+scripts/resources/plant_condition/condition_048_CobCannon.pet	18	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_048_CobCannon.pet	18	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/resources/plant_condition/condition_048_CobCannon.pet	22	cascade	<decl> has errors (<path>).
+scripts/resources/plant_condition/condition_048_CobCannon.pet	22	dictionary-member	T has no member <name>.
+scripts/resources/save_game/save_game_plant_cell.pet	8	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/resources/save_game/save_game_plant_cell_manager.pet	10	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/start_menu/garden_water_flag.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/start_menu/garden_water_flag.pet	29	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/start_menu/garden_water_flag.pet	29	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/start_menu/garden_water_flag.pet	31	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+scripts/start_menu/garden_water_flag.pet	40	variant	Cannot pass a value of type T as T.
+scripts/state_machine/base/animation_method_query.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_dying.pet	60	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_dying.pet	61	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_dying.pet	64	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_dying.pet	216	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_dying.pet	217	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_dying.pet	249	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_enter.pet	10	cascade	<decl> has errors (<path>).
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_head_enter.pet	7	cascade	<decl> has errors (<path>).
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_head_enter.pet	14	cascade	<decl> has errors (<path>).
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_head_leave.pet	13	cascade	<decl> has errors (<path>).
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_head_skill.pet	19	cascade	<decl> has errors (<path>).
+scripts/state_machine/zombie_boss/001_doctor/states/z_b_001_doctor_state_idle.pet	15	cascade	<decl> has errors (<path>).
+scripts/state_machine/zombie_boss/001_doctor/z_b_001_doctor_skill_state.pet	45	cascade	<decl> has errors (<path>).
+scripts/state_machine/zombie_boss/001_doctor/z_b_001_doctor_skill_state.pet	117	downcast	The elements are T, which the loop variable of type Variant cannot hold.
+scripts/state_machine/zombie_boss/001_doctor/z_b_001_doctor_skill_state.pet	119	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/state_machine/zombie_boss/001_doctor/z_b_001_doctor_skill_state.pet	177	missing-member	T has no method <name>.
+scripts/state_machine/zombie_boss/001_doctor/z_b_001_doctor_state.pet	17	other	Cannot return a value of type T as T.
+scripts/state_machine/zombie_boss/001_doctor/z_b_001_doctor_state_machine.pet	143	missing-member	T has no property <name>.
+scripts/store/goods_garden_bg.pet	17	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/card/all_cards.pet	98	dictionary-member	T has no member <name>.
+scripts/ui/card/all_cards.pet	99	dictionary-member	T has no member <name>.
+scripts/ui/card/all_cards.pet	100	dictionary-member	T has no member <name>.
+scripts/ui/card/all_cards.pet	102	dictionary-member	T has no member <name>.
+scripts/ui/card/card.pet	52	dictionary-member	T has no member <name>.
+scripts/ui/card/card.pet	116	dictionary-member	T has no member <name>.
+scripts/ui/card/card.pet	120	cascade	<decl> has errors (<path>).
+scripts/ui/card/card.pet	120	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card.pet	125	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card.pet	125	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card.pet	126	cascade	<decl> has errors (<path>).
+scripts/ui/card/card.pet	175	dictionary-member	T has no member <name>.
+scripts/ui/card/card.pet	187	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	55	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	57	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card_base.pet	57	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card_base.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/card_base.pet	58	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	59	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/card_base.pet	59	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	60	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/card/card_base.pet	60	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	66	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	68	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card_base.pet	68	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card_base.pet	69	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/card_base.pet	69	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/card_base.pet	70	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	71	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	73	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card_base.pet	73	stays-gdscript	T is a class of another language, which has no interfaces.
+scripts/ui/card/card_base.pet	74	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/card_base.pet	74	dictionary-member	T has no member <name>.
+scripts/ui/card/card_base.pet	75	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/card/card_base.pet	75	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_random_pool.pet	23	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_coin/card_slot_battle_coin.pet	68	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_coin/card_slot_battle_coin.pet	125	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_coin/card_slot_battle_coin.pet	128	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_coin/card_slot_coin.pet	17	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_coin/card_slot_coin.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_coin/card_slot_coin.pet	38	variant	<name> is T, which takes no Variant.
+scripts/ui/card/card_slot/card_slot_conveyor/card_slot_conveyor_belt.pet	85	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_conveyor/card_slot_conveyor_belt.pet	119	variant	<name> is T, which takes no Variant.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	25	other	<name> of event_bus.pet is not pub.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	25	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	26	other	<name> of event_bus.pet is not pub.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	26	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	27	other	<name> of event_bus.pet is not pub.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	89	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	92	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	95	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	104	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	108	cascade	<decl> has errors (<path>).
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	109	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_battle.pet	109	cascade	<decl> has errors (<path>).
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	34	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	35	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	36	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	60	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	61	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	108	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	109	cascade	<decl> has errors (<path>).
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	110	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	111	cascade	<decl> has errors (<path>).
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	112	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_candidate.pet	113	cascade	<decl> has errors (<path>).
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	73	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	95	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	102	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	116	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	127	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	157	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	160	dictionary-member	T has no member <name>.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	167	variant	<name> is T, which takes no Variant.
+scripts/ui/card/card_slot/card_slot_norm/card_slot_norm.pet	174	variant	<name> is T, which takes no Variant.
+scripts/ui/card/card_slot/card_slot_seed_rain.pet	36	dictionary-member	T has no member <name>.
+scripts/ui/coin/coin.pet	63	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/ui/main_game_ui/label_zombie_sum.pet	5	other	<name> of event_bus.pet is not pub.
+scripts/ui/main_game_ui/trophy.pet	4	other	An @onready member needs an initializer.
+scripts/ui/main_game_ui/trophy.pet	32	missing-member	T has no property <name>.
+scripts/ui/main_game_ui/trophy.pet	32	missing-member	T has no property <name>.
+scripts/ui/main_game_ui/trophy.pet	37	missing-member	T has no property <name>.
+scripts/ui/ui_main_game_menu/canvas_layer_control.pet	20	other	<name> of event_bus.pet is not pub.
+scripts/ui/ui_main_game_menu/main_game_menu_option_dialog.pet	62	missing-member	T has no method <name>.
+scripts/util/image_combiner.pet	4	rule	<path>: the root has no node at <name>.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/hp_component/component_hp.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_drop_item.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_drop_item.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_drop_item.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_drop_item.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_move.pet	1	other	<path>: the animation <name> of T calls _fade_and_remove() on T, which this class does not declare.
+scripts/character/components/component_move.pet	1	other	<path>: the animation <name> of T calls _fade_and_remove() on T, which this class does not declare.
+scripts/character/components/component_move.pet	1	other	<path>: the animation <name> of T calls _fade_and_remove() on T, which this class does not declare.
+scripts/character/components/component_move.pet	1	other	<path>: the animation <name> of T calls _fade_and_remove() on T, which this class does not declare.
+scripts/character/components/component_move.pet	1	other	<path>: the animation <name> of T calls _fade_and_remove() on T, which this class does not declare.
+scripts/character/components/component_move.pet	1	other	<path>: the animation <name> of T calls _fade_and_remove() on T, which this class does not declare.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	23	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	25	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	31	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	33	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	35	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/character/zombie_boss/001_doctor/skills/z_b_001_doctor_skill_ice_fire_ball.pet	37	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/component_norm_base.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/character/components/hp_component/component_hp.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+scripts/ui/start_menu/start_menu_root.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/garden/garden_manager.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scripts/ui/PVZ_button_base.pet	1	other	<path>: the signal <name> of T/T is connected to <f>(), which this class does not declare.
+scripts/ui/PVZ_button_base.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+scripts/ui/PVZ_button_base.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
