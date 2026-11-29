@@ -34,6 +34,14 @@ def autoloads(settings):
     return re.findall(r'(?m)^(\w+)="\*', section.group(1)) if section else []
 
 
+def itself(text, methods):
+    text = re.sub(r'Callable\(\s*self\s*,\s*(["\'])(\w+)\1\s*\)', r"\2", text)
+    text = re.sub(r'Callable\(\s*([A-Za-z_][\w.]*)\s*,\s*(["\'])(\w+)\2\s*\)', r"\1.\3", text)
+    for method in methods:
+        text = re.sub(r"(?<![\w.])self\." + method + r"\b", method, text)
+    return text
+
+
 # The rewrites that a migration converted back keeps by design (architecture §6.6), each applied to
 # both texts, or to the original as the migration wrote it.
 def known(original, back, names):
@@ -42,6 +50,9 @@ def known(original, back, names):
     for name in names:
         original = re.sub(r'\$(["\']?)/root/' + name + r'\1(?!\w)', name, original)
         original = re.sub(r'(?<![\w.])get_node\((["\'])/root/' + name + r'\1\)', name, original)
+    # Callable(obj, "m") is the method itself, obj.m, and on self m or self.m (0.3.1).
+    methods = set(re.findall(r'Callable\(\s*self\s*,\s*["\'](\w+)["\']\s*\)', original))
+    original, back = (itself(text, methods) for text in (original, back))
 
     def lines(text):
         text = re.sub(r"(?m)^[ \t]*_[ \t]*:[ \t]*pass[ \t]*\r?\n", "", text)
@@ -62,6 +73,7 @@ def words(tokens):
 # each side the tokens' texts joined by spaces (`!=` is two tokens). A hunk is named by the rules
 # its changes meet, parentheses aside; a change that meets none makes it "other".
 TYPE = r"[A-Za-z_]\w*( \. \w+)*( \[ [\w. ,\[\]]* \])?"
+BUILTIN = r"bool|int|float|String|StringName|NodePath|Vector[234]i?|Rect2i?|Color|Array|Dictionary|Packed\w+Array"
 RULES = [
     ("type-written", rf"^ => ((: |- > )?{TYPE}|\[ {TYPE} \]|{TYPE} :)$"),
     ("type-changed", rf"^{TYPE} => {TYPE}$"),
@@ -76,12 +88,22 @@ RULES = [
     ("by-name", r"=> \S+ \. (call|set) \( '\w+'"),
     ("preload-constant", r"^ => (const \w+ = preload \( '[^']*' \) ?)+$"),
     ("path-to-pet", r"^'([^']*)\.gd' => '\1\.pet'$"),
+    # Those of 0.3.1.
+    ("construct", rf"^ => ({BUILTIN}) \($|^as ({BUILTIN}) => \)$|^ => [A-Z]\w* \. [A-Z]\w* \($"),
+    ("key-index", r"^\. (?P<k>\w+) => \[ '(?P=k)' \]$"),
+    ("never-none", r"^[\w. ]+ ! = null => true$|^[\w. ]+ = = null => false$"),
+    ("get-null", r"^, null => $|^ => , null$"),
+    ("signal-parameters", rf"^ => \( \w+( : {TYPE})?( , \w+( : {TYPE})?)* \)$"),
+    ("guarded-node", r"^\$ (?P<n>\w+) => get_node_or_null \( '(?P=n)' \)$|^get_node => get_node_or_null$"),
+    ("runtime-load", r"^preload => load$"),
+    ("callable-narrowed", r"^Callable => $"),
 ]
 PARENTHESES = re.compile(r"^ => [()]$|^[()] => $")
 # The rules among the known rewrites of architecture §6.6, beside those known() applies:
 # typed-array-as from 49b6da7, cast and preload-constant from 7921875, cast-dropped from 2226c49,
-# the others added by this survey.
-KNOWN = {"type-written", "type-changed", "truth-test", "conversion", "method-or-signal-itself", "typed-array-as", "cast", "preload-constant", "cast-dropped"}
+# those of 0.3.1 from its architecture §6.6, the others added by this survey.
+KNOWN = {"type-written", "type-changed", "truth-test", "conversion", "method-or-signal-itself", "typed-array-as", "cast", "preload-constant", "cast-dropped",
+         "construct", "key-index", "never-none", "get-null", "signal-parameters", "guarded-node", "runtime-load", "callable-narrowed"}
 
 
 def changes(a, b):
