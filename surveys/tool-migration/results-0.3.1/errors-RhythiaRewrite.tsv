@@ -1,0 +1,414 @@
+file	line	cause	template
+assets/content/worlds/rings/Ring.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+assets/content/worlds/tri_tunnel/tunnel.pet	17	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+assets/content/worlds/tri_tunnel/tunnel.pet	18	variant	A condition must be T, found Variant.
+assets/content/worlds/tri_tunnel/tunnel.pet	19	signature	T() passes # argument(s), but func(T) takes #.
+assets/content/worlds/tri_tunnel/tunnel.pet	25	missing-member	T has no property <name>.
+assets/content/worlds/tri_tunnel/tunnel.pet	25	missing-member	T has no property <name>.
+scripts/Globals.pet	50	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Globals.pet	51	variant	The keys of T are T, not Variant.
+scripts/Globals.pet	51	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Globals.pet	52	variant	The keys of T are T, not Variant.
+scripts/Globals.pet	52	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Globals.pet	53	variant	The keys of T are T, not Variant.
+scripts/Globals.pet	53	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Globals.pet	54	variant	The keys of T are T, not Variant.
+scripts/Globals.pet	54	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Globals.pet	63	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/Globals.pet	90	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/Rhythia.pet	30	missing-member	T has no property <name>.
+scripts/Rhythia.pet	33	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Rhythia.pet	34	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/Rhythia.pet	35	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/Rhythia.pet	36	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/Rhythia.pet	77	missing-member	T has no property <name>.
+scripts/Rhythia.pet	135	missing-member	T has no property <name>.
+scripts/Rhythia.pet	136	missing-member	T has no property <name>.
+scripts/Rhythia.pet	137	missing-member	T has no property <name>.
+scripts/Rhythia.pet	138	missing-member	T has no property <name>.
+scripts/Rhythia.pet	140	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/SceneTreePlus.pet	21	other	<name> is a method of T that cannot be overridden.
+scripts/SceneTreePlus.pet	33	variant	<name> requires T operands, found T and Variant. T it explicitly, for example x != None.
+scripts/SceneTreePlus.pet	44	variant	A condition must be T, found Variant.
+scripts/SceneTreePlus.pet	65	variant	A condition must be T, found Variant.
+scripts/SceneTreePlus.pet	68	missing-resource	There is no resource at <path>.
+scripts/ViewportPlus.pet	8	missing-member	T has no property <name>.
+scripts/ViewportPlus.pet	9	missing-member	T has no method <name>.
+scripts/content/Registry.pet	19	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Map.pet	20	other	This is not a constant expression.
+scripts/content/maps/Map.pet	22	missing-resource	There is no resource at <path>.
+scripts/content/maps/Map.pet	23	missing-resource	There is no resource at <path>.
+scripts/content/maps/Map.pet	24	missing-resource	There is no resource at <path>.
+scripts/content/maps/Map.pet	25	missing-resource	There is no resource at <path>.
+scripts/content/maps/Map.pet	26	missing-resource	There is no resource at <path>.
+scripts/content/maps/Mapset.pet	43	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	65	missing-member	T has no property <name>.
+scripts/content/maps/Mapset.pet	88	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	91	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/content/maps/Mapset.pet	101	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/content/maps/Mapset.pet	101	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/content/maps/Mapset.pet	186	other	The constant <name> of T is not pub.
+scripts/content/maps/Mapset.pet	204	variant	Cannot assign a value of type T as T.
+scripts/content/maps/Mapset.pet	210	cascade	This call returns void and has no value.
+scripts/content/maps/Mapset.pet	225	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	225	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	227	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	234	other	The constant <name> of T is not pub.
+scripts/content/maps/Mapset.pet	264	cascade	This call returns void and has no value.
+scripts/content/maps/Mapset.pet	274	variant	Cannot assign a value of type T as T.
+scripts/content/maps/Mapset.pet	301	cascade	This call returns void and has no value.
+scripts/content/maps/Mapset.pet	301	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	302	variant	Cannot put a value of type Variant in T.
+scripts/content/maps/Mapset.pet	303	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/content/maps/Mapset.pet	307	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	314	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	314	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	316	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	321	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	322	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	323	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	324	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	325	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	326	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	332	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	334	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	335	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	336	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	337	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	338	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	345	cascade	This call returns void and has no value.
+scripts/content/maps/Mapset.pet	346	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	349	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	358	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/content/maps/Mapset.pet	361	cascade	This call returns void and has no value.
+scripts/content/maps/Mapset.pet	366	missing-member	T has no property <name>.
+scripts/content/maps/Mapset.pet	369	missing-member	T has no property <name>.
+scripts/content/maps/Mapset.pet	372	missing-member	T has no property <name>.
+scripts/content/maps/Mapset.pet	375	no-class-name	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	378	no-class-name	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	384	no-class-name	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	386	no-class-name	<name> returns void. Declare its return type, for example -> T.
+scripts/content/maps/Mapset.pet	388	cascade	This call returns void and has no value.
+scripts/content/maps/Mapset.pet	393	missing-member	T has no property <name>.
+scripts/content/maps/Mapset.pet	396	missing-member	T has no property <name>.
+scripts/content/maps/Mapset.pet	399	missing-member	T has no property <name>.
+scripts/content/maps/Mapset.pet	407	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/content/maps/Mapset.pet	410	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/content/maps/Mapset.pet	410	rule	An empty array needs a declared type, for example var a: T = [].
+scripts/content/maps/Mapset.pet	420	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	43	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	44	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	45	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	46	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	47	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	48	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/content/maps/MapsetLoader.pet	54	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	55	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	69	rule	Cannot assign a value of type T as T.
+scripts/content/maps/MapsetLoader.pet	79	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/maps/MapsetLoader.pet	79	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/Playlist.pet	17	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/Playlist.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/Playlist.pet	23	other	Cannot pass a value of type T as T.
+scripts/content/playlists/Playlist.pet	27	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/Playlist.pet	33	cascade	This call returns void and has no value.
+scripts/content/playlists/Playlist.pet	33	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/Playlist.pet	37	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/Playlist.pet	38	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/io/PlaylistWriter.pet	44	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/playlists/io/PlaylistWriter.pet	45	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/replays/Replay.pet	30	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	31	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	33	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	34	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	35	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	36	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	39	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	40	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	41	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	42	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	43	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	44	missing-member	T has no property <name>.
+scripts/content/replays/Replay.pet	58	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/content/replays/Replay.pet	59	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/content/replays/Replay.pet	60	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/content/replays/Replay.pet	61	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/content/replays/Replay.pet	97	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/content/replays/Replay.pet	98	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/content/replays/Replay.pet	99	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/content/replays/Replay.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/content/replays/frames/CameraRotationFrame.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/content/replays/frames/CursorPositionFrame.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/content/replays/frames/HitStateFrame.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/content/replays/frames/HitStateFrame.pet	13	conversion	Cannot assign a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/content/replays/frames/SyncFrame.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/content/resources/EnvironmentPlus.pet	4	exported-scene	An exported scene is written T, with the type of its root.
+scripts/game/GameScene.pet	33	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/GameScene.pet	34	variant	<name> takes T as argument #; found Variant.
+scripts/game/GameScene.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/GameScene.pet	38	variant	<name> takes T as argument #; found Variant.
+scripts/game/GameScene.pet	41	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/GameScene.pet	43	missing-member	T has no property <name>.
+scripts/game/GameScene.pet	46	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/GameScene.pet	47	missing-member	T has no property <name>.
+scripts/game/GameScene.pet	48	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/game/GameScene.pet	50	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/game/GameScene.pet	63	missing-member	T has no property <name>.
+scripts/game/GameScene.pet	98	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/GameScene.pet	99	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/game/GameScene.pet	102	cascade	This call returns void and has no value.
+scripts/game/GameScene.pet	107	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/GameScene.pet	108	missing-member	T has no property <name>.
+scripts/game/GameScene.pet	110	missing-member	T has no property <name>.
+scripts/game/GameScene.pet	113	cascade	This call returns void and has no value.
+scripts/game/GameScene.pet	115	missing-member	T has no property <name>.
+scripts/game/Score.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/Score.pet	40	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/StatisticsReporter.pet	24	other	<name> of T is not pub.
+scripts/game/controllers/PlayerController.pet	4	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/game/controllers/PlayerController.pet	5	other	This preload loads this script again (<path>); load one of them with load() where it is used.
+scripts/game/controllers/ReplayPlayerController.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/game/controllers/ReplayPlayerController.pet	11	other	T declares no class, interface, struct or enum <name>.
+scripts/game/controllers/ReplayPlayerController.pet	16	other	T declares no class, interface, struct or enum <name>.
+scripts/game/controllers/ReplayPlayerController.pet	33	other	T declares no class, interface, struct or enum <name>.
+scripts/game/controllers/ReplayPlayerController.pet	34	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	35	other	T declares no class, interface, struct or enum <name>.
+scripts/game/controllers/ReplayPlayerController.pet	35	other	T declares no class, interface, struct or enum <name>.
+scripts/game/controllers/ReplayPlayerController.pet	42	slot-unchecked	<name> needs a type or an initial value.
+scripts/game/controllers/ReplayPlayerController.pet	57	missing-member	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	65	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	69	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	78	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	79	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	83	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	85	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	86	other	T has no property <name>.
+scripts/game/controllers/ReplayPlayerController.pet	87	other	T has no property <name>.
+scripts/game/controllers/SoloPlayerController.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/game/controllers/SoloPlayerController.pet	7	missing-member	T has no property <name>.
+scripts/game/hud/EnergyHUD.pet	10	other	T mixes tabs and spaces.
+scripts/game/hud/EnergyHUD.pet	13	other	T mixes tabs and spaces.
+scripts/game/hud/EnergyHUD.pet	14	other	T mixes tabs and spaces.
+scripts/game/hud/EnergyHUD.pet	15	other	T mixes tabs and spaces.
+scripts/game/hud/EnergyHUD.pet	16	other	T mixes tabs and spaces.
+scripts/game/hud/EnergyHUD.pet	17	other	T mixes tabs and spaces.
+scripts/game/hud/EnergyHUD.pet	18	other	T mixes tabs and spaces.
+scripts/game/managers/AudioSyncManager.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/game/managers/AudioSyncManager.pet	23	missing-member	T has no property <name>.
+scripts/game/managers/AudioSyncManager.pet	25	missing-member	T has no property <name>.
+scripts/game/managers/AudioSyncManager.pet	27	missing-member	T has no property <name>.
+scripts/game/managers/ObjectManager.pet	4	slot-unchecked	<name> needs a type or an initial value.
+scripts/game/managers/ObjectManager.pet	21	missing-member	T has no property <name>.
+scripts/game/managers/ObjectManager.pet	36	missing-member	T has no property <name>.
+scripts/game/managers/ObjectManager.pet	39	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	41	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	41	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	42	missing-member	T has no property <name>.
+scripts/game/managers/ObjectManager.pet	60	downcast	T(T) passes T as argument #, which func(T) does not take.
+scripts/game/managers/ObjectManager.pet	81	missing-member	T has no property <name>.
+scripts/game/managers/ObjectManager.pet	101	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	104	variant	Cannot pass a value of type T as T.
+scripts/game/managers/ObjectManager.pet	105	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	110	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	118	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	119	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/game/managers/ObjectManager.pet	120	missing-member	T has no property <name>.
+scripts/game/managers/ObjectManager.pet	124	missing-member	T has no property <name>.
+scripts/game/managers/ObjectManager.pet	129	missing-member	T has no property <name>.
+scripts/game/managers/PauseHandler.pet	66	cascade	This call returns void and has no value.
+scripts/game/managers/ReplayManager.pet	23	signature	T() passes # argument(s), but func(T) takes #.
+scripts/game/managers/ReplayManager.pet	25	missing-member	T has no property <name>.
+scripts/game/managers/ReplayManager.pet	26	missing-member	T has no property <name>.
+scripts/game/managers/ReplayManager.pet	35	missing-member	T has no method <name>.
+scripts/game/managers/ReplayManager.pet	60	missing-member	T has no property <name>.
+scripts/game/managers/ReplayManager.pet	64	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ReplayManager.pet	65	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/managers/ReplayManager.pet	69	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ReplayManager.pet	70	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/managers/ReplayManager.pet	72	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/managers/ReplayManager.pet	79	missing-member	T has no property <name>.
+scripts/game/managers/ReplayManager.pet	80	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/managers/ReplayManager.pet	81	other	T has no property <name>.
+scripts/game/managers/ReplayManager.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/game/managers/ReplayManager.pet	85	other	T has no property <name>.
+scripts/game/managers/ReplayManager.pet	86	other	T has no property <name>.
+scripts/game/managers/SyncManager.pet	19	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	24	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	25	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	26	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	27	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	28	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	29	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	30	missing-member	T has no property <name>.
+scripts/game/map/objects/NoteObject.pet	34	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	19	variant	T(T, Variant) passes Variant as argument #, which func(T = ...) does not take.
+scripts/game/map/objects/PlayerObject.pet	49	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	50	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	53	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	54	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	60	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	70	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	77	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	87	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	92	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	93	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	104	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	115	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	133	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/map/objects/PlayerObject.pet	134	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	135	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	135	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	138	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/game/map/objects/PlayerObject.pet	146	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	147	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	147	missing-member	T has no property <name>.
+scripts/game/map/objects/PlayerObject.pet	154	signature	Function <name> takes # argument(s), # given.
+scripts/game/map/objects/WorldContainer.pet	12	missing-member	T has no property <name>.
+scripts/game/map/objects/WorldContainer.pet	13	missing-member	T has no property <name>.
+scripts/game/renderers/IndividualNoteRenderer.pet	18	missing-member	T has no property <name>.
+scripts/game/renderers/IndividualNoteRenderer.pet	19	missing-member	T has no property <name>.
+scripts/game/renderers/IndividualNoteRenderer.pet	22	missing-member	T has no property <name>.
+scripts/game/renderers/IndividualNoteRenderer.pet	28	missing-member	T has no property <name>.
+scripts/game/renderers/NoteRenderer.pet	9	missing-member	T has no property <name>.
+scripts/game/renderers/NoteRenderer.pet	21	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/game/renderers/NoteRenderer.pet	35	missing-member	T has no property <name>.
+scripts/menu/ResultsScreen.pet	27	cascade	This call returns void and has no value.
+scripts/menu/Warning.pet	21	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/Warning.pet	23	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/Warning.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/loading/Init.pet	3	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menu/loading/Init.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menu/loading/Init.pet	10	other	T.pet has no property <name>.
+scripts/menu/loading/Init.pet	26	other	T.pet has no property <name>.
+scripts/menu/loading/Init.pet	53	other	T.pet has no property <name>.
+scripts/menu/loading/Init.pet	56	other	T.pet has no property <name>.
+scripts/menu/loading/Init.pet	60	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menu/loading/Loading.pet	4	signature	T() passes # argument(s), but func(<error>, T = ...) takes # to #.
+scripts/menu/loading/Loading.pet	7	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/loading/Loading.pet	15	missing-member	T has no property <name>.
+scripts/menu/loading/Loading.pet	15	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/loading/Loading.pet	17	missing-member	T has no property <name>.
+scripts/menu/loading/Loading.pet	17	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/loading/Loading.pet	18	missing-member	T has no property <name>.
+scripts/menu/loading/Loading.pet	18	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/loading/Loading.pet	19	missing-member	T has no property <name>.
+scripts/menu/loading/Loading.pet	22	missing-member	T has no method <name>.
+scripts/menu/maplist/MapDetails.pet	12	slot-unchecked	<name> needs a type: None does not say which T it is.
+scripts/menu/maplist/MapDetails.pet	84	missing-member	T has no property <name>.
+scripts/menu/maplist/MapDetails.pet	95	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menu/maplist/MapDetails.pet	100	cascade	This call returns void and has no value.
+scripts/menu/maplist/MapList.pet	15	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/menu/maplist/MapList.pet	46	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/maplist/MapList.pet	60	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/maplist/MapList.pet	60	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/maplist/MapList.pet	65	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/maplist/MapList.pet	65	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/maplist/MapList.pet	85	rule	Cannot assign a value of type T as T.
+scripts/menu/maplist/MapList.pet	102	missing-member	T has no property <name>.
+scripts/menu/maplist/MapList.pet	105	missing-member	T has no property <name>.
+scripts/menu/maplist/MapList.pet	106	missing-member	T has no property <name>.
+scripts/menu/maplist/MapList.pet	107	missing-member	T has no property <name>.
+scripts/menu/maplist/MapList.pet	108	missing-member	T has no property <name>.
+scripts/menu/maplist/SortButton.pet	3	missing-resource	There is no resource at <path>.
+scripts/menu/maplist/SortButton.pet	4	missing-resource	There is no resource at <path>.
+scripts/menu/replays/LastReplayButton.pet	15	cascade	This call returns void and has no value.
+scripts/menu/replays/ReplayList.pet	10	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scripts/menu/replays/ReplayList.pet	28	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/replays/ReplayList.pet	39	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	40	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	44	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	45	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	46	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menu/replays/ReplayList.pet	51	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	52	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	53	missing-member	T has no property <name>.
+scripts/menu/replays/ReplayList.pet	65	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/replays/ReplayList.pet	66	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/menu/replays/ReplayList.pet	67	cascade	This call returns void and has no value.
+scripts/menu/replays/ReplayList.pet	73	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/menu/settings/EnumControl.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/menu/settings/EnumControl.pet	10	missing-member	T has no method <name>.
+scripts/menu/settings/EnumControl.pet	12	missing-member	T has no method <name>.
+scripts/menu/settings/RegistryControl.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/menu/settings/RegistryControl.pet	5	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/menu/settings/RegistryControl.pet	14	missing-member	T has no method <name>.
+scripts/menu/settings/RegistryControl.pet	17	missing-member	T has no method <name>.
+scripts/menu/settings/RegistryControl.pet	18	missing-member	T has no method <name>.
+scripts/menu/settings/RegistryControl.pet	19	missing-member	T has no method <name>.
+scripts/menu/settings/RegistryControl.pet	20	missing-member	T has no property <name>.
+scripts/menu/settings/RegistryControl.pet	22	cascade	<decl> has errors (<path>).
+scripts/menu/settings/RegistryControl.pet	23	cascade	<decl> has errors (<path>).
+scripts/menu/settings/SettingControl.pet	12	other	T declares no class, interface, struct or enum <name>.
+scripts/menu/settings/SettingControl.pet	18	other	T declares no class, interface, struct or enum <name>.
+scripts/menu/settings/SettingControl.pet	37	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/menu/settings/SettingControl.pet	41	signature	Function <name> takes # argument(s), # given.
+scripts/menu/settings/SettingControl.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/menu/settings/SettingControl.pet	59	missing-member	T has no property <name>.
+scripts/menu/settings/SettingControl.pet	60	missing-member	T has no property <name>.
+scripts/menu/settings/SettingControl.pet	68	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/settings/SettingControl.pet	78	slot-no-inflow	Parameter <name> needs a type.
+scripts/menu/settings/SettingControl.pet	84	signature	Function <name> takes # argument(s), # given.
+scripts/menu/settings/SpinBoxControl.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/menu/settings/SpinBoxControl.pet	18	missing-member	T has no property <name>.
+scripts/menu/settings/SpinBoxControl.pet	19	missing-member	T has no property <name>.
+scripts/menu/settings/SpinBoxControl.pet	20	missing-member	T has no property <name>.
+scripts/menu/settings/SpinBoxControl.pet	21	missing-member	T has no property <name>.
+scripts/menu/settings/SpinBoxControl.pet	22	missing-member	T has no property <name>.
+scripts/menu/settings/SpinBoxControl.pet	23	missing-member	T has no property <name>.
+scripts/menu/settings/SpinBoxControl.pet	24	missing-member	T has no property <name>.
+scripts/menu/settings/SpinBoxControl.pet	25	missing-member	T has no property <name>.
+scripts/menu/settings/ToggleControl.pet	1	cascade	Base script <decl> has errors (line #).
+scripts/settings/Setting.pet	45	other	<name> returns void. Declare its return type, for example -> T.
+scripts/settings/Setting.pet	48	other	<name> returns void. Declare its return type, for example -> T.
+scripts/settings/Setting.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/Setting.pet	52	variant	Cannot assign a value of type Variant as T.pet.T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/Setting.pet	54	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/Setting.pet	57	rule	Function <name> not found in the class or its base Object.
+scripts/settings/Setting.pet	58	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Setting.pet	60	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/Setting.pet	68	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/settings/Setting.pet	69	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Setting.pet	73	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/settings/Setting.pet	74	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Setting.pet	74	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Setting.pet	75	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Setting.pet	78	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/settings/Setting.pet	79	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Setting.pet	80	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Settings.pet	122	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/Settings.pet	123	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Settings.pet	125	rule	Function <name> not found in the class or its base T.
+scripts/settings/Settings.pet	136	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Settings.pet	137	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Settings.pet	140	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Settings.pet	141	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/Settings.pet	145	slot-unchecked	Parameter <name> needs a type.
+scripts/settings/Settings.pet	145	slot-unchecked	Parameter <name> needs a type.
+scripts/settings/Settings.pet	153	slot-unchecked	Parameter <name> needs a type.
+scripts/settings/Settings.pet	165	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/Settings.pet	176	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/Settings.pet	180	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings/SettingsCallbacks.pet	10	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	13	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	14	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	15	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	18	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	19	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	20	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	23	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/SettingsCallbacks.pet	26	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/SettingsCallbacks.pet	29	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/settings/SettingsCallbacks.pet	33	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	36	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	40	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	40	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	40	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	43	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	43	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	43	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	46	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	46	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	46	missing-member	T has no property <name>.
+scripts/settings/SettingsCallbacks.pet	63	missing-member	T has no property <name>.

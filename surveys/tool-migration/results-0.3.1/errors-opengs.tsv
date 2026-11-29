@@ -1,0 +1,89 @@
+file	line	cause	template
+core/database/base_importer.pet	19	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/database/country_importer.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/database/country_importer.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/database/country_importer.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/database/country_importer.pet	27	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/database/province_importer.pet	30	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/database/province_importer.pet	32	variant	The keys of T are T, not Variant.
+core/database/province_importer.pet	34	variant	The keys of T are T, not Variant.
+core/database/territory_importer.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/database/territory_importer.pet	27	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/ui/map_modes.pet	29	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+core/utils/camera_controller.pet	55	cascade	Base script <decl> has errors (line #).
+core/utils/camera_controller.pet	59	cascade	<decl> has errors (<path>).
+core/utils/camera_controller.pet	68	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	68	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	69	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	83	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	84	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	85	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	86	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	90	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+core/utils/camera_controller.pet	91	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/utils/camera_controller.pet	103	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	125	cascade	Base script <decl> has errors (line #).
+core/utils/camera_controller.pet	126	slot-unchecked	<name> needs a type: None does not say which T it is.
+core/utils/camera_controller.pet	129	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	131	cascade	<decl> has errors (<path>).
+core/utils/camera_controller.pet	132	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	147	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	148	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	149	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/utils/camera_controller.pet	155	cascade	Base script <decl> has errors (line #).
+core/utils/camera_controller.pet	157	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	159	cascade	<decl> has errors (<path>).
+core/utils/camera_controller.pet	160	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	169	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	171	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	173	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	175	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	176	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/utils/camera_controller.pet	182	cascade	Base script <decl> has errors (line #).
+core/utils/camera_controller.pet	184	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	186	cascade	<decl> has errors (<path>).
+core/utils/camera_controller.pet	187	missing-member	T has no property <name>.
+core/utils/camera_controller.pet	191	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	194	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	196	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	199	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+core/utils/camera_controller.pet	208	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	210	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	309	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/camera_controller.pet	309	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/coordination_controller.pet	13	missing-member	T has no property <name>.
+core/utils/pva_calculator.pet	35	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/pva_calculator.pet	37	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/pva_calculator.pet	43	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+core/utils/pva_calculator.pet	54	slot-unchecked	Parameter <name> needs a type.
+core/utils/pva_calculator.pet	77	variant	The arguments of clamp() must have the same type, found T and Variant.
+core/utils/pva_calculator.pet	79	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+editor/controller/controller.pet	1	cascade	Base script <decl> has errors (line #).
+editor/controller/controller.pet	7	missing-member	T has no property <name>.
+editor/database/province_converter.pet	9	rule	A value of type T is never None.
+editor/database/province_converter.pet	13	rule	A value of type T is never None.
+editor/province_mutator.pet	13	other	<name> looks for a value of type T in T, not T.
+game/player/player.pet	1	cascade	Base script <decl> has errors (line #).
+map/country_label.pet	47	variant	The elements are Variant, which the loop variable of type T cannot hold.
+map/country_label.pet	58	variant	The elements are Variant, which the loop variable of type T cannot hold.
+map/country_label.pet	63	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+map/country_label.pet	63	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+map/country_label.pet	63	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+map/country_label.pet	64	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+map/country_label.pet	64	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+map/country_label.pet	65	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+map/country_label.pet	80	variant	The elements are Variant, which the loop variable of type T cannot hold.
+map/country_label.pet	108	variant	The elements are Variant, which the loop variable of type T cannot hold.
+map/country_label.pet	131	variant	The elements are Variant, which the loop variable of type T cannot hold.
+map/map.pet	10	missing-member	T has no property <name>.
+map/map.pet	142	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/map.pet	143	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/map.pet	144	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+map/map_texture_cache.pet	60	variant	Cannot assign a value of type Variant as T. Narrow it first with `T`.
+map/map_texture_generator.pet	423	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+map/map_texture_generator.pet	447	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+core/ui/map_modes.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+core/ui/map_modes.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+core/ui/map_modes.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+core/ui/map_modes.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.
+core/ui/map_modes.pet	1	other	<path>: the signal <name> of T/T/T is connected to <f>(), which this class does not declare.

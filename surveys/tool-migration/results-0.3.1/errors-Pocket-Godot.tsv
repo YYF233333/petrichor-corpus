@@ -1,0 +1,25 @@
+file	line	cause	template
+scripts/controls/joystick_touch_pad.pet	40	missing-member	T has no property <name>.
+scripts/controls/joystick_touch_pad.pet	41	missing-member	T has no property <name>.
+scripts/controls/joystick_touch_pad.pet	75	null-literal	Cannot assign a value of type None as T.
+scripts/controls/joystick_touch_pad.pet	78	null-literal	Cannot assign a value of type None as T.
+scripts/menu/menu_manager.pet	8	other	T mixes tabs and spaces.
+scripts/menu/menu_manager.pet	12	other	T mixes tabs and spaces.
+scripts/menu/menu_manager.pet	16	other	T mixes tabs and spaces.
+scripts/menu/menu_manager.pet	20	other	T mixes tabs and spaces.
+scripts/menu/menu_manager.pet	21	other	T mixes tabs and spaces.
+scripts/menu/menu_manager.pet	25	other	T mixes tabs and spaces.
+scripts/menu/menu_manager.pet	26	other	T mixes tabs and spaces.
+scripts/players/first_person_player.pet	19	slot-no-inflow	Parameter <name> needs a type.
+scripts/players/first_person_player.pet	21	missing-member	T has no property <name>.
+scripts/players/first_person_player.pet	30	missing-member	T has no method <name>.
+scripts/players/first_person_player.pet	34	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/players/first_person_player.pet	43	missing-member	T has no method <name>.
+scripts/players/third_person_player.pet	23	slot-no-inflow	Parameter <name> needs a type.
+scripts/players/third_person_player.pet	24	missing-member	T has no property <name>.
+scripts/players/third_person_player.pet	38	missing-member	T has no method <name>.
+scripts/players/third_person_player.pet	42	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/players/third_person_player.pet	51	missing-member	T has no method <name>.
+scripts/players/top_down_player.pet	26	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/players/top_down_player.pet	35	missing-member	T has no method <name>.
+scripts/players/top_down_player.pet	68	missing-member	T has no method <name>.

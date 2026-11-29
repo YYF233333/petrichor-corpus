@@ -1,0 +1,77 @@
+file	line	cause	template
+components/transfer.pet	21	slot-no-inflow	Parameter <name> needs a type.
+components/transfer.pet	45	cascade	This call returns void and has no value.
+components/transfer.pet	62	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+entities/character_entity.pet	136	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+entities/character_entity.pet	160	slot-no-inflow	Parameter <name> needs a type.
+entities/character_entity.pet	165	slot-no-inflow	Parameter <name> needs a type.
+entities/character_entity.pet	215	missing-member	T has no property <name>.
+entities/character_entity.pet	217	missing-member	T has no property <name>.
+entities/player/player_entity.pet	4	cascade	Base script <decl> has errors (line #).
+entities/player/player_entity.pet	20	cascade	This call returns void and has no value.
+entities/player/player_entity.pet	25	cascade	This call returns void and has no value.
+entities/player/player_entity.pet	41	missing-member	T has no property <name>.
+entities/player/player_entity.pet	42	missing-member	T has no property <name>.
+entities/player/player_entity.pet	44	missing-member	T has no property <name>.
+entities/player/player_entity.pet	45	missing-member	T has no property <name>.
+entities/player/player_entity.pet	57	missing-member	T has no property <name>.
+scenes/props/get_contents.pet	8	slot-no-inflow	Parameter <name> needs a type.
+scenes/props/get_contents.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scenes/props/get_contents.pet	22	other	T() has no member <name>.
+scenes/system/game_camera.pet	9	signature	T(T) passes # argument(s), but func() takes #.
+scenes/system/game_camera.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/Direction.pet	21	other	The keys of a dictionary in a constant must be known at compile time.
+scripts/autoloads/DataManager.pet	19	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoloads/DataManager.pet	30	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	32	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoloads/DataManager.pet	33	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoloads/DataManager.pet	36	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	38	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoloads/DataManager.pet	39	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoloads/DataManager.pet	59	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	63	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	66	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	72	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	84	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	87	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	90	cascade	This call returns void and has no value.
+scripts/autoloads/DataManager.pet	93	other	T of type T cannot be indexed.
+scripts/autoloads/DataManager.pet	96	cascade	This call returns void and has no value.
+scripts/autoloads/Globals.pet	33	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoloads/Globals.pet	43	cascade	This call returns void and has no value.
+scripts/autoloads/Globals.pet	44	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/autoloads/Globals.pet	50	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoloads/Globals.pet	56	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/autoloads/Globals.pet	63	cascade	This call returns void and has no value.
+scripts/autoloads/Globals.pet	68	variant	A condition must be T, found Variant.
+scripts/autoloads/SceneManager.pet	167	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/autoloads/SceneManager.pet	175	missing-member	T has no method <name>.
+scripts/autoloads/SceneManager.pet	202	slot-unchecked	Parameter <name> needs a type.
+scripts/autoloads/SceneManager.pet	208	missing-member	T has no method <name>.
+scripts/autoloads/SceneManager.pet	229	missing-member	T has no property <name>.
+scripts/autoloads/debugger.pet	33	cascade	This call returns void and has no value.
+scripts/autoloads/debugger.pet	39	cascade	This call returns void and has no value.
+scripts/autoloads/debugger.pet	45	cascade	This call returns void and has no value.
+scripts/autoloads/debugger.pet	50	cascade	This call returns void and has no value.
+scripts/checks/check.pet	6	slot-unchecked	Parameter <name> needs a type.
+scripts/checks/check_direction.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/checks/check_direction.pet	11	cascade	<decl> has errors (<path>).
+scripts/checks/check_items.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/checks/check_items.pet	7	cascade	<decl> has errors (<path>).
+scripts/checks/check_items.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/checks/check_prop_value.pet	2	cascade	Base script <decl> has errors (line #).
+scripts/checks/check_prop_value.pet	7	cascade	<decl> has errors (<path>).
+scripts/settings_menu.pet	47	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings_menu.pet	68	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings_menu.pet	69	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/settings_menu.pet	70	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/start_screen.pet	34	cascade	This call returns void and has no value.
+scripts/state_machine/change_state_listener.pet	31	slot-unchecked	Parameter <name> needs a type.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.
+scenes/props/get_contents.pet	1	other	<path>: the animation <name> of T animates <name> of the root, which this class does not declare.

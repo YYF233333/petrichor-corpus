@@ -1,0 +1,308 @@
+file	line	cause	template
+src/1812.pet	34	missing-member	T has no method <name>.
+src/1812.pet	40	missing-member	T has no method <name>.
+src/CampFire.pet	20	cascade	<decl> has errors (<path>).
+src/credits.pet	32	missing-member	T has no method <name>.
+src/entities/entity.pet	67	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	67	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	68	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	68	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	69	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	69	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	80	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	80	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	108	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	108	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	116	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	116	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	121	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	121	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	122	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	122	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	123	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	123	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	124	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	124	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	128	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	128	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	129	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	129	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	130	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	130	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	131	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	131	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	135	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	135	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	136	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	136	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	137	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	137	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	138	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	138	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	139	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	139	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	144	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	144	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	148	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	148	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	152	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	152	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	203	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	203	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	232	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	232	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	236	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	236	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	239	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	239	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	241	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	241	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	251	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	251	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	262	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	262	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	276	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	276	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	277	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	277	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	278	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	278	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	279	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	279	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	280	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	280	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	281	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	281	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	282	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	282	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	307	slot-no-inflow	Parameter <name> needs a type.
+src/entities/entity.pet	307	slot-no-inflow	Parameter <name> needs a type.
+src/entities/entity.pet	307	slot-no-inflow	Parameter <name> needs a type.
+src/entities/entity.pet	313	slot-no-inflow	Parameter <name> needs a type.
+src/entities/entity.pet	313	slot-no-inflow	Parameter <name> needs a type.
+src/entities/entity.pet	318	slot-unchecked	Parameter <name> needs a type.
+src/entities/entity.pet	318	slot-unchecked	Parameter <name> needs a type.
+src/entities/entity.pet	318	slot-unchecked	Parameter <name> needs a type.
+src/entities/entity.pet	343	rule	<path>: the root has no node at <name>.
+src/entities/entity.pet	343	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	5	cascade	Base script <decl> has errors (line #).
+src/entities/monster.pet	21	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+src/entities/monster.pet	26	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	72	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	73	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	74	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	75	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	92	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	118	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	127	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	129	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	130	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	130	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	133	cascade	<decl> has errors (<path>).
+src/entities/monster.pet	159	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	163	rule	<path>: the root has no node at <name>.
+src/entities/monster.pet	222	cascade	<decl> has errors (<path>).
+src/entities/monster.pet	223	cascade	<decl> has errors (<path>).
+src/entities/monster.pet	232	missing-member	T has no method <name>.
+src/entities/player.pet	5	cascade	Base script <decl> has errors (line #).
+src/entities/player.pet	31	slot-no-inflow	Parameter <name> needs a type.
+src/entities/player.pet	32	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	65	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	66	cascade	<decl> has errors (<path>).
+src/entities/player.pet	68	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	78	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	81	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/entities/player.pet	85	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/entities/player.pet	90	missing-member	T has no method <name>.
+src/entities/player.pet	91	missing-member	T has no method <name>.
+src/entities/player.pet	104	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	115	missing-member	T has no method <name>.
+src/entities/player.pet	120	other	<name> of T is not pub.
+src/entities/player.pet	133	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	140	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/entities/player.pet	152	missing-member	T has no method <name>.
+src/entities/player.pet	153	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	159	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	179	cascade	<decl> has errors (<path>).
+src/entities/player.pet	185	cascade	<decl> has errors (<path>).
+src/entities/player.pet	193	cascade	<decl> has errors (<path>).
+src/entities/player.pet	194	cascade	<decl> has errors (<path>).
+src/entities/player.pet	235	cascade	<decl> has errors (<path>).
+src/entities/player.pet	238	cascade	<decl> has errors (<path>).
+src/entities/player.pet	243	rule	<path>: the root has no node at <name>.
+src/entities/player.pet	247	cascade	<decl> has errors (<path>).
+src/equipment/weapon.pet	41	rule	<path>: the root has no node at <name>.
+src/equipment/weapon.pet	50	missing-member	T has no method <name>.
+src/equipment/weapon.pet	54	missing-member	T has no method <name>.
+src/equipment/weapon.pet	57	missing-member	T has no method <name>.
+src/equipment/weapon.pet	97	slot-no-inflow	Parameter <name> needs a type.
+src/equipment/weapon.pet	100	rule	<path>: the root has no node at <name>.
+src/global.pet	31	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+src/global.pet	35	cascade	This call returns void and has no value.
+src/global.pet	38	slot-unchecked	Parameter <name> needs a type.
+src/global.pet	38	slot-unchecked	Parameter <name> needs a type.
+src/global.pet	39	cascade	This call returns void and has no value.
+src/global.pet	52	other	Cannot pass a value of type T as T.
+src/global.pet	73	missing-member	T has no property <name>.
+src/global.pet	75	cascade	<decl> has errors (<path>).
+src/global.pet	75	missing-resource	There is no resource at <path>.
+src/global.pet	76	cascade	<decl> has errors (<path>).
+src/global.pet	76	missing-resource	There is no resource at <path>.
+src/global.pet	77	cascade	<decl> has errors (<path>).
+src/global.pet	77	missing-resource	There is no resource at <path>.
+src/global.pet	80	missing-member	T has no property <name>.
+src/global.pet	81	missing-member	T has no property <name>.
+src/global.pet	126	missing-member	T has no method <name>.
+src/global.pet	133	missing-member	T has no method <name>.
+src/interact/NPC.pet	32	cascade	<decl> has errors (<path>).
+src/interact/NPC.pet	32	missing-resource	There is no resource at <path>.
+src/interact/NPC.pet	33	cascade	<decl> has errors (<path>).
+src/interact/NPC.pet	33	missing-resource	There is no resource at <path>.
+src/interact/NPC.pet	34	cascade	<decl> has errors (<path>).
+src/interact/NPC.pet	34	missing-resource	There is no resource at <path>.
+src/interact/NPC.pet	35	cascade	<decl> has errors (<path>).
+src/interact/NPC.pet	35	missing-resource	There is no resource at <path>.
+src/interact/NPC.pet	36	cascade	<decl> has errors (<path>).
+src/interact/NPC.pet	36	missing-resource	There is no resource at <path>.
+src/interact/NPC.pet	46	missing-member	T has no method <name>.
+src/interact/NPC.pet	47	cascade	<decl> has errors (<path>).
+src/interact/NPC.pet	50	missing-member	T has no property <name>.
+src/interact/NPC.pet	51	cascade	<decl> has errors (<path>).
+src/interact/cannon.pet	40	other	<name> of T is not pub.
+src/interact/cannon.pet	43	no-class-name	Parameter <name> needs a type.
+src/interact/chest.pet	9	rule	<path>: the root has no node at <name>.
+src/interact/chest.pet	35	rule	<path>: the root has no node at <name>.
+src/interact/chest.pet	40	missing-member	T has no method <name>.
+src/interact/chest.pet	41	missing-member	T has no property <name>.
+src/interact/chest.pet	47	missing-member	T has no property <name>.
+src/interact/chest.pet	48	missing-member	T has no method <name>.
+src/interact/chest.pet	49	rule	<path>: the root has no node at <name>.
+src/interact/gathering.pet	8	other	<name> needs a type or an initial value.
+src/interact/gathering.pet	30	missing-member	T has no method <name>.
+src/interact/gathering.pet	32	missing-member	T has no method <name>.
+src/interact/monster drop.pet	5	cascade	Base script <decl> has errors (line #).
+src/interact/monster drop.pet	8	cascade	<decl> has errors (<path>).
+src/interact/monster drop.pet	8	missing-resource	There is no resource at <path>.
+src/interact/monster drop.pet	9	cascade	<decl> has errors (<path>).
+src/interact/monster drop.pet	9	missing-resource	There is no resource at <path>.
+src/interact/monster drop.pet	10	cascade	<decl> has errors (<path>).
+src/interact/monster drop.pet	10	missing-resource	There is no resource at <path>.
+src/interact/mushroom.pet	5	cascade	Base script <decl> has errors (line #).
+src/interact/mushroom.pet	8	cascade	<decl> has errors (<path>).
+src/interact/mushroom.pet	8	missing-resource	There is no resource at <path>.
+src/interact/mushroom.pet	9	cascade	<decl> has errors (<path>).
+src/interact/mushroom.pet	9	missing-resource	There is no resource at <path>.
+src/interact/mushroom.pet	10	cascade	<decl> has errors (<path>).
+src/interact/mushroom.pet	10	missing-resource	There is no resource at <path>.
+src/interact/mushroom.pet	11	cascade	<decl> has errors (<path>).
+src/interact/mushroom.pet	11	missing-resource	There is no resource at <path>.
+src/interact/mushroom.pet	12	cascade	<decl> has errors (<path>).
+src/interact/mushroom.pet	12	missing-resource	There is no resource at <path>.
+src/interface/hud/inventory.pet	18	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/interface/hud/inventory.pet	19	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/interface/hud/names.pet	8	other	get_node(<name>) is the autoload global; write global.
+src/interface/hud/names.pet	41	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/interface/hud/names.pet	42	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/interface/hud/names.pet	51	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+src/interface/hud/players_list.pet	8	other	get_node(<name>) is the autoload global; write global.
+src/interface/items_bar.pet	8	missing-resource	There is no resource at <path>.
+src/interface/items_bar.pet	57	missing-member	T has no method <name>.
+src/interface/items_bar.pet	65	missing-member	T has no method <name>.
+src/interface/items_bar.pet	77	missing-member	T has no property <name>.
+src/interface/items_bar.pet	83	missing-member	T has no property <name>.
+src/interface/shop-item.pet	23	rule	Cannot assign a value of type T as T.
+src/interface/shop.pet	10	rule	An empty array needs a declared type, for example var a: T = [].
+src/interface/shop.pet	15	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+src/interface/shop.pet	21	missing-member	T has no method <name>.
+src/interface/status.pet	8	slot-no-inflow	Parameter <name> needs a type.
+src/interface/status.pet	8	slot-no-inflow	Parameter <name> needs a type.
+src/interface/status.pet	8	slot-no-inflow	Parameter <name> needs a type.
+src/interface/status.pet	24	slot-no-inflow	Parameter <name> needs a type.
+src/interface/status.pet	24	slot-no-inflow	Parameter <name> needs a type.
+src/inventory.pet	24	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	25	other	new() needs stack = ..., a member of T that must be assigned.
+src/inventory.pet	25	other	new() needs inventory = ..., a member of T that must be assigned.
+src/inventory.pet	29	other	new() needs stack = ..., a member of T that must be assigned.
+src/inventory.pet	29	other	new() needs inventory = ..., a member of T that must be assigned.
+src/inventory.pet	42	variant	A condition must be T, found Variant.
+src/inventory.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/inventory.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/inventory.pet	50	missing-member	T has no property <name>.
+src/inventory.pet	57	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	58	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/inventory.pet	68	missing-member	T has no method <name>.
+src/inventory.pet	69	missing-member	T has no property <name>.
+src/inventory.pet	77	missing-member	T has no method <name>.
+src/inventory.pet	89	variant	Cannot return a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/inventory.pet	93	missing-member	T has no method <name>.
+src/inventory.pet	102	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	103	missing-member	T has no method <name>.
+src/inventory.pet	125	slot-unchecked	Parameter <name> needs a type.
+src/inventory.pet	142	slot-unchecked	Parameter <name> needs a type.
+src/inventory.pet	157	missing-member	T has no method <name>.
+src/inventory.pet	173	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	173	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	174	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	174	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	177	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/inventory.pet	178	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+src/items/collectibles.pet	10	other	T <name>, found <name>.
+src/items/consumable.pet	17	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/barrel.pet	12	slot-no-inflow	Parameter <name> needs a type.
+src/items/consumables/barrel.pet	24	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/cannon_ball.pet	10	missing-resource	There is no resource at <path>.
+src/items/consumables/cannon_ball.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/firework.pet	12	slot-no-inflow	Parameter <name> needs a type.
+src/items/consumables/firework.pet	25	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/meat.pet	12	slot-no-inflow	Parameter <name> needs a type.
+src/items/consumables/meat.pet	26	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/potion.pet	12	slot-no-inflow	Parameter <name> needs a type.
+src/items/consumables/potion.pet	26	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/whetstone.pet	12	slot-no-inflow	Parameter <name> needs a type.
+src/items/consumables/whetstone.pet	18	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/whetstone.pet	19	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/consumables/whetstone.pet	26	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/item.pet	21	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+src/items/scenes/barrel-scene.pet	9	other	<path>: barrel has no node at <name>.
+src/items/scenes/barrel-scene.pet	10	other	<path>: barrel has no node at <name>.
+src/items/scenes/barrel-scene.pet	11	other	<path>: barrel has no node at <name>.
+src/items/scenes/cannon_ball-scene.pet	21	cascade	<decl> has errors (<path>).
+src/items/scenes/cannon_ball-scene.pet	34	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+src/main_menu.pet	7	other	get_node(<name>) is the autoload global; write global.
+src/multiplayer/lobby-ui.pet	29	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	35	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	107	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	108	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	111	slot-no-inflow	Parameter <name> needs a type.
+src/multiplayer/lobby-ui.pet	115	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	122	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	125	slot-unchecked	Parameter <name> needs a type.
+src/multiplayer/lobby-ui.pet	147	slot-no-inflow	Parameter <name> needs a type.
+src/multiplayer/lobby-ui.pet	172	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/multiplayer/lobby-ui.pet	173	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/multiplayer/lobby-ui.pet	175	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/multiplayer/lobby-ui.pet	176	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/multiplayer/lobby-ui.pet	177	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/multiplayer/lobby-ui.pet	179	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/multiplayer/lobby-ui.pet	216	missing-member	T has no method <name>.
+src/multiplayer/lobby-ui.pet	218	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	219	other	T has no signal <name>.
+src/multiplayer/lobby-ui.pet	220	other	T has no signal <name>.
+src/multiplayer/lobby-ui.pet	225	missing-member	T has no method <name>.
+src/multiplayer/lobby-ui.pet	227	rule	<path>: the root has no node at <name>.
+src/multiplayer/lobby-ui.pet	229	other	T has no signal <name>.
+src/multiplayer/lobby.pet	37	slot-no-inflow	Parameter <name> needs a type.
+src/multiplayer/lobby.pet	58	slot-no-inflow	Parameter <name> needs a type.
+src/multiplayer/networking.pet	10	other	get_node(<name>) is the autoload global; write global.
+src/multiplayer/networking.pet	85	slot-no-inflow	Parameter <name> needs a type.
+src/multiplayer/networking.pet	88	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+src/multiplayer/networking.pet	100	cascade	<decl> has errors (<path>).
+src/multiplayer/networking.pet	102	cascade	<decl> has errors (<path>).
+src/multiplayer/networking.pet	124	missing-member	T has no method <name>.
+src/multiplayer/networking.pet	125	missing-member	T has no method <name>.
+src/onscreen_controls.pet	35	missing-member	T has no property <name>.
+src/onscreen_controls.pet	44	missing-member	T has no property <name>.
+src/onscreen_controls.pet	56	missing-member	T has no method <name>.
+src/onscreen_controls.pet	57	missing-member	T has no method <name>.
+src/pause_menu.pet	7	other	get_node(<name>) is the autoload global; write global.
+src/items/scenes/firework-scene.pet	6	other	<path>: the signal <name> of animation is connected to <f>(), which this class does not declare.

@@ -1,0 +1,62 @@
+file	line	cause	template
+test.pet	34	cascade	<decl> has errors (<path>).
+test.pet	38	cascade	<decl> has errors (<path>).
+test.pet	42	cascade	<decl> has errors (<path>).
+toolkit/debug/DebugPrint.pet	14	missing-member	T has no method <name>.
+toolkit/nodes/effect.pet	10	slot-unchecked	Parameter <name> needs a type.
+toolkit/nodes/effects/damage.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/damage.pet	3	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/explosion.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/hit_stop.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/hit_stop.pet	8	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/parallel_effect.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/parallel_effect.pet	8	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/parallel_effect.pet	12	missing-member	T has no method <name>.
+toolkit/nodes/effects/particles_effect.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/particles_effect.pet	3	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/round_hit.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/round_hit.pet	5	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/serial_effect.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/serial_effect.pet	8	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/serial_effect.pet	10	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+toolkit/nodes/effects/shader_swap.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/shader_swap.pet	5	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/shader_swap.pet	12	slot-no-inflow	Parameter <name> needs a type.
+toolkit/nodes/effects/shake.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/shake.pet	14	slot-unchecked	<name> needs a type or an initial value.
+toolkit/nodes/effects/shake.pet	23	slot-no-inflow	Parameter <name> needs a type.
+toolkit/nodes/effects/shake.pet	38	slot-unchecked	Parameter <name> needs a type.
+toolkit/nodes/effects/shake.pet	49	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/squash.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/squash.pet	5	cascade	<decl> has errors (<path>).
+toolkit/nodes/effects/stretch.pet	1	cascade	Base script <decl> has errors (line #).
+toolkit/nodes/effects/stretch.pet	5	cascade	<decl> has errors (<path>).
+toolkit/nodes/reset_node_2d.pet	12	other	@onready and @export do not go together: the node's ready would overwrite what the scene assigned.
+toolkit/nodes/reset_node_2d.pet	12	other	An @onready member needs an initializer.
+toolkit/nodes/reset_node_2d.pet	37	variant	<name> requires T, found Variant.
+toolkit/nodes/reset_node_2d.pet	42	missing-member	T has no method <name>.
+toolkit/nodes/state_machine.pet	9	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+toolkit/nodes/state_machine.pet	16	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+toolkit/singletons/Globals.pet	8	slot-no-inflow	Parameter <name> needs a type.
+toolkit/singletons/Globals.pet	14	slot-no-inflow	Parameter <name> needs a type.
+toolkit/singletons/Globals.pet	16	other	T has no method <name>.
+toolkit/singletons/Music.pet	30	slot-no-inflow	Parameter <name> needs a type.
+toolkit/singletons/Music.pet	33	slot-no-inflow	Parameter <name> needs a type.
+toolkit/singletons/SaverLoader.pet	20	slot-unchecked	Parameter <name> needs a type.
+toolkit/singletons/SaverLoader.pet	35	slot-no-inflow	Parameter <name> needs a type.
+toolkit/singletons/SaverLoader.pet	39	slot-unchecked	Parameter <name> needs a type.
+toolkit/singletons/SceneChanger.pet	6	no-class-name	Parameter <name> needs a type.
+toolkit/singletons/SceneChanger.pet	17	no-class-name	Parameter <name> needs a type.
+toolkit/singletons/SceneChanger.pet	19	cascade	<decl> has errors (<path>).
+toolkit/singletons/SceneStack.pet	18	missing-member	T has no method <name>.
+toolkit/singletons/SceneStack.pet	29	slot-unchecked	Parameter <name> needs a type.
+toolkit/singletons/SceneStack.pet	44	other	as only converts objects, not T?.
+toolkit/singletons/SpecialEffects.pet	11	slot-unchecked	Parameter <name> needs a type.
+toolkit/singletons/SpecialEffects.pet	11	slot-unchecked	Parameter <name> needs a type.
+toolkit/singletons/SpecialEffects.pet	23	cascade	<decl> has errors (<path>).
+toolkit/singletons/SpecialEffects.pet	29	slot-unchecked	Parameter <name> needs a type.
+toolkit/singletons/SpecialEffects.pet	40	cascade	<decl> has errors (<path>).
+toolkit/singletons/SpecialEffects.pet	44	slot-unchecked	Parameter <name> needs a type.
+toolkit/singletons/SpecialEffects.pet	54	cascade	<decl> has errors (<path>).
+toolkit/nodes/ui/mouseover_control_sfx.pet	4	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+toolkit/nodes/effects/hit_stop.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

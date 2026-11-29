@@ -1,0 +1,718 @@
+file	line	cause	template
+Scenes/deck_info.pet	12	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/deck_info.pet	13	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/deck_info.pet	18	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/INTJSON.pet	4	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/INTJSON.pet	9	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/INTJSON.pet	17	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/INTJSON.pet	20	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/INTJSON.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/INTJSON.pet	32	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/INTJSON.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/INTJSON.pet	39	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	10	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Multiplayer.pet	17	missing-resource	There is no resource at <path>.
+Scripts/Multiplayer.pet	18	missing-resource	There is no resource at <path>.
+Scripts/Multiplayer.pet	19	missing-resource	There is no resource at <path>.
+Scripts/Multiplayer.pet	29	slot-unchecked	<name> needs a type or an initial value.
+Scripts/Multiplayer.pet	105	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	107	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	122	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	123	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	124	variant	<name> requires T, found Variant.
+Scripts/Multiplayer.pet	125	variant	<name> requires T, found Variant.
+Scripts/Multiplayer.pet	126	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	127	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	129	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	130	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	131	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	132	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	136	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	137	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	138	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	139	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	144	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	146	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	149	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	151	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	153	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	155	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	164	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	166	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	168	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	170	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	220	missing-member	T has no property <name>.
+Scripts/Multiplayer.pet	226	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	229	cascade	<decl> has errors (<path>).
+Scripts/Multiplayer.pet	231	other	confirm_dialog.pet has no property <name>.
+Scripts/Multiplayer.pet	242	cascade	<decl> has errors (<path>).
+Scripts/Multiplayer.pet	260	missing-member	T has no method <name>.
+Scripts/Multiplayer.pet	265	missing-member	T has no method <name>.
+Scripts/Multiplayer.pet	271	missing-member	T has no method <name>.
+Scripts/Multiplayer.pet	275	cascade	<decl> has errors (<path>).
+Scripts/Multiplayer.pet	329	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Multiplayer.pet	368	cascade	<decl> has errors (<path>).
+Scripts/Multiplayer.pet	368	cascade	<decl> has errors (<path>).
+Scripts/Multiplayer.pet	368	cascade	<decl> has errors (<path>).
+Scripts/Multiplayer.pet	407	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Multiplayer.pet	447	variant	<name> requires T, found Variant.
+Scripts/Multiplayer.pet	448	variant	<name> requires T, found Variant.
+Scripts/Multiplayer.pet	604	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	610	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/Multiplayer.pet	727	missing-member	T has no property <name>.
+Scripts/Multiplayer.pet	783	variant	The elements are Variant, which the loop variable of type T cannot hold.
+Scripts/Multiplayer.pet	784	missing-member	T has no property <name>.
+Scripts/Multiplayer.pet	792	missing-member	T has no property <name>.
+Scripts/Multiplayer.pet	797	slot-unchecked	Parameter <name> needs a type.
+Scripts/Multiplayer.pet	802	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/Multiplayer.pet	816	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Multiplayer.pet	826	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/Multiplayer.pet	828	slot-no-inflow	Parameter <name> needs a type.
+Scripts/Multiplayer.pet	842	cascade	<decl> has errors (<path>).
+Scripts/Multiplayer.pet	855	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/Multiplayer.pet	882	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	895	cascade	This call returns void and has no value.
+Scripts/Multiplayer.pet	898	cascade	This call returns void and has no value.
+Scripts/Multiplayer.pet	905	variant	A condition must be T, found Variant.
+Scripts/Multiplayer.pet	906	variant	A condition must be T, found Variant.
+Scripts/Multiplayer.pet	955	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	955	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	955	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	955	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	955	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	955	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	955	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	958	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	958	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	968	variant	A condition must be T, found Variant.
+Scripts/Multiplayer.pet	982	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	987	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	987	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	987	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	987	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	987	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1005	variant	A condition must be T, found Variant.
+Scripts/Multiplayer.pet	1017	variant	A condition must be T, found Variant.
+Scripts/Multiplayer.pet	1045	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1045	variant	<name> requires T, found Variant.
+Scripts/Multiplayer.pet	1048	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1048	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1049	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1062	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1062	variant	<name> requires T, found Variant.
+Scripts/Multiplayer.pet	1064	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1107	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1107	variant	<name> requires T, found Variant.
+Scripts/Multiplayer.pet	1110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1110	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1111	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1154	slot-unchecked	Parameter <name> needs a type.
+Scripts/Multiplayer.pet	1173	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1394	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1395	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1398	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1442	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1443	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1482	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1488	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1489	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1495	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1508	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1511	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1513	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1513	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1514	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1519	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1526	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1532	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1536	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/Multiplayer.pet	1537	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/RemapButton.pet	18	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/RemapButton.pet	45	missing-member	T has no method <name>.
+Scripts/card.pet	61	slot-unchecked	<name> needs a type or an initial value.
+Scripts/card.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/card.pet	211	slot-unchecked	Parameter <name> needs a type.
+Scripts/card.pet	211	slot-unchecked	Parameter <name> needs a type.
+Scripts/card.pet	227	cascade	This call returns void and has no value.
+Scripts/card.pet	254	slot-no-inflow	Parameter <name> needs a type.
+Scripts/card.pet	358	slot-unchecked	Parameter <name> needs a type.
+Scripts/card.pet	364	slot-no-inflow	Parameter <name> needs a type.
+Scripts/card.pet	370	no-class-name	<name> returns void. Declare its return type, for example -> T.
+Scripts/card.pet	372	no-class-name	<name> returns void. Declare its return type, for example -> T.
+Scripts/card.pet	374	no-class-name	<name> returns void. Declare its return type, for example -> T.
+Scripts/card.pet	375	no-class-name	<name> returns void. Declare its return type, for example -> T.
+Scripts/card.pet	459	slot-no-inflow	Parameter <name> needs a type.
+Scripts/card_front.pet	3	slot-unchecked	<name> needs a type or an initial value.
+Scripts/card_front.pet	4	slot-unchecked	<name> needs a type or an initial value.
+Scripts/card_front.pet	13	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/card_front.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	22	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	22	variant	<name> requires T, found Variant.
+Scripts/card_front.pet	27	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	28	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	31	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	32	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	35	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	35	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	36	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_front.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/card_front.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/card_front.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/card_front.pet	75	slot-unchecked	Parameter <name> needs a type.
+Scripts/card_info.pet	18	cascade	<decl> has errors (<path>).
+Scripts/card_info.pet	79	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	80	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	82	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/card_info.pet	83	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	86	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/card_info.pet	87	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	92	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	94	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	97	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	100	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	110	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	111	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	112	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	116	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	117	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	119	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	122	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	125	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	144	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	144	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	146	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/card_info.pet	147	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	149	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	150	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	152	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/card_info.pet	153	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	216	variant	The keys of T are T, not Variant.
+Scripts/card_info.pet	217	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/card_info.pet	221	variant	The keys of T are T, not Variant.
+Scripts/card_info.pet	222	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/card_info.pet	223	other	<name> returns void. Declare its return type, for example -> T.
+Scripts/card_info.pet	249	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	250	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	252	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	253	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	255	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	256	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	259	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	285	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/card_info.pet	286	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/card_info.pet	292	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	294	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	296	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	298	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	300	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	302	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	304	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	306	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	307	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	309	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	309	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	311	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	313	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	316	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	317	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	317	rule	None does not say which T the elements are; declare the type.
+Scripts/card_info.pet	318	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	319	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	320	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	322	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	322	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	324	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	325	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	355	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/card_info.pet	459	cascade	<decl> has errors (<path>).
+Scripts/card_info.pet	466	cascade	<decl> has errors (<path>).
+Scripts/card_info.pet	482	cascade	<decl> has errors (<path>).
+Scripts/cheer_count.pet	7	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/collection.pet	7	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/collection.pet	15	slot-no-inflow	Parameter <name> needs a type.
+Scripts/collection.pet	15	slot-no-inflow	Parameter <name> needs a type.
+Scripts/collection.pet	85	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/confirm_dialog.pet	28	other	confirm_dialog.pet has no member <name>.
+Scripts/database.pet	26	slot-unchecked	Parameter <name> needs a type.
+Scripts/database.pet	26	slot-unchecked	Parameter <name> needs a type.
+Scripts/database.pet	32	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/database.pet	33	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/database.pet	34	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/database.pet	42	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/database.pet	43	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/database.pet	58	variant	Cannot look for a value in a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/database.pet	58	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/database.pet	59	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	20	missing-resource	There is no resource at <path>.
+Scripts/deck_creation.pet	21	missing-resource	There is no resource at <path>.
+Scripts/deck_creation.pet	37	slot-unchecked	<name> needs a type or an initial value.
+Scripts/deck_creation.pet	132	variant	A condition must be T, found Variant.
+Scripts/deck_creation.pet	160	variant	A condition must be T, found Variant.
+Scripts/deck_creation.pet	171	variant	A condition must be T, found Variant.
+Scripts/deck_creation.pet	173	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	174	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	174	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	180	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	181	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	206	variant	<name> looks for a value of type T in T, not Variant.
+Scripts/deck_creation.pet	207	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	237	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/deck_creation.pet	239	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/deck_creation.pet	241	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/deck_creation.pet	249	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	254	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	265	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	270	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	279	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	308	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	320	cascade	<decl> has errors (<path>).
+Scripts/deck_creation.pet	326	cascade	<decl> has errors (<path>).
+Scripts/deck_creation.pet	338	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	359	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	364	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	407	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	413	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	418	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	437	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	453	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	455	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	461	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	463	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	469	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	471	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	493	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	504	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	548	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	559	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	602	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	629	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	631	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	702	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	720	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	720	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	730	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	730	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	763	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	763	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	793	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	793	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	815	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	815	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	842	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	842	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	844	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	844	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	847	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	849	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	855	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	861	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	871	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	877	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	909	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	930	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	942	cascade	<decl> has errors (<path>).
+Scripts/deck_creation.pet	943	cascade	<decl> has errors (<path>).
+Scripts/deck_creation.pet	964	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	993	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	993	slot-no-inflow	Parameter <name> needs a type.
+Scripts/deck_creation.pet	1011	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1011	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1012	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/deck_creation.pet	1014	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	1026	cascade	This call returns void and has no value.
+Scripts/deck_creation.pet	1035	cascade	This call returns void and has no value.
+Scripts/deck_creation.pet	1052	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	1059	slot-unchecked	<name> needs a type or an initial value.
+Scripts/deck_creation.pet	1061	cascade	This call returns void and has no value.
+Scripts/deck_creation.pet	1069	cascade	This call returns void and has no value.
+Scripts/deck_creation.pet	1088	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	1112	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	1170	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1170	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1172	missing-member	T has no method <name>.
+Scripts/deck_creation.pet	1173	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1174	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1175	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1176	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1176	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1177	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1183	missing-member	T has no method <name>.
+Scripts/deck_creation.pet	1184	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1185	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1186	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1187	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1187	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1188	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1191	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	1196	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	1222	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	1223	cascade	<decl> has errors (<path>).
+Scripts/deck_creation.pet	1240	rule	An empty array needs a declared type, for example var a: T = [].
+Scripts/deck_creation.pet	1253	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/deck_creation.pet	1297	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	1297	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1297	missing-member	T has no method <name>.
+Scripts/deck_creation.pet	1297	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1300	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	1300	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1300	missing-member	T has no method <name>.
+Scripts/deck_creation.pet	1300	missing-member	T has no property <name>.
+Scripts/deck_creation.pet	1320	slot-unchecked	Parameter <name> needs a type.
+Scripts/deck_creation.pet	1386	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	1387	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	1388	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	1388	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_creation.pet	1390	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	1390	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/deck_creation.pet	1390	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_creation.pet	1390	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/deck_list.pet	36	variant	A condition must be T, found Variant.
+Scripts/deck_list.pet	38	cascade	This call returns void and has no value.
+Scripts/deck_list.pet	38	cascade	<decl> has errors (<path>).
+Scripts/deck_list.pet	40	cascade	<decl> has errors (<path>).
+Scripts/deck_list.pet	41	cascade	This call returns void and has no value.
+Scripts/deck_list.pet	44	cascade	<decl> has errors (<path>).
+Scripts/deck_list.pet	45	cascade	This call returns void and has no value.
+Scripts/deck_list.pet	51	cascade	<decl> has errors (<path>).
+Scripts/deck_list.pet	52	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/deck_list.pet	53	cascade	<decl> has errors (<path>).
+Scripts/deck_list.pet	61	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+Scripts/deck_list.pet	62	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_list.pet	62	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+Scripts/deck_list.pet	62	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_list.pet	62	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/deck_list.pet	72	cascade	<decl> has errors (<path>).
+Scripts/deck_list.pet	76	cascade	<decl> has errors (<path>).
+Scripts/die.pet	51	rule	<path>: the root has no node at <name>.
+Scripts/fuda.pet	74	cascade	<decl> has errors (<path>).
+Scripts/fuda.pet	75	cascade	<decl> has errors (<path>).
+Scripts/fuda.pet	94	missing-member	T has no property <name>.
+Scripts/fuda.pet	95	missing-member	T has no property <name>.
+Scripts/fuda.pet	97	missing-member	T has no property <name>.
+Scripts/game_state.pet	4	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/info_panel.pet	20	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	28	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	28	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	29	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	29	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	30	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	30	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	31	missing-resource	There is no resource at <path>.
+Scripts/info_panel.pet	38	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	39	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	39	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	43	slot-unchecked	Parameter <name> needs a type.
+Scripts/info_panel.pet	43	slot-unchecked	Parameter <name> needs a type.
+Scripts/info_panel.pet	77	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/info_panel.pet	82	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/info_panel.pet	109	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/info_panel.pet	127	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	128	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	128	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	141	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/info_panel.pet	148	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	160	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/info_panel.pet	161	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	163	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	171	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	172	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	180	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/info_panel.pet	186	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/info_panel.pet	188	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/look_at.pet	72	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	72	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	73	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	74	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+Scripts/look_at.pet	74	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	75	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+Scripts/look_at.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	76	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	79	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	80	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	81	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	82	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	83	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	83	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	83	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	84	variant	A condition must be T, found Variant.
+Scripts/look_at.pet	86	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	89	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	90	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	91	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/look_at.pet	93	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/look_at.pet	96	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/settings.pet	30	cascade	<decl> has errors (<path>).
+Scripts/settings.pet	52	variant	<name> looks for a value of type T in T, not Variant.
+Scripts/settings.pet	100	variant	The keys of T are T, not Variant.
+Scripts/settings.pet	103	variant	<name> looks for a value of type T in T, not Variant.
+Scripts/settings.pet	114	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/settings.pet	119	variant	<name> looks for a value of type T in T, not Variant.
+Scripts/settings.pet	120	variant	The keys of T are T, not Variant.
+Scripts/settings.pet	124	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	31	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/side.pet	32	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/side.pet	54	missing-resource	There is no resource at <path>.
+Scripts/side.pet	55	missing-resource	There is no resource at <path>.
+Scripts/side.pet	101	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scripts/side.pet	148	missing-member	T has no property <name>.
+Scripts/side.pet	159	missing-member	T has no property <name>.
+Scripts/side.pet	160	missing-member	T has no property <name>.
+Scripts/side.pet	161	missing-member	T has no property <name>.
+Scripts/side.pet	163	missing-member	T has no property <name>.
+Scripts/side.pet	164	missing-member	T has no property <name>.
+Scripts/side.pet	165	missing-member	T has no property <name>.
+Scripts/side.pet	167	missing-member	T has no property <name>.
+Scripts/side.pet	168	missing-member	T has no property <name>.
+Scripts/side.pet	169	missing-member	T has no property <name>.
+Scripts/side.pet	186	variant	<name> requires T operands, found T and Variant.
+Scripts/side.pet	193	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	205	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	206	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	206	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	227	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	228	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	228	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	246	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	263	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	282	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	284	variant	<name> requires T operands, found T and Variant.
+Scripts/side.pet	295	rule	An empty dictionary needs a declared type, for example var d: T = {}.
+Scripts/side.pet	319	missing-member	T has no method <name>.
+Scripts/side.pet	327	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	328	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	331	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	414	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	422	missing-member	T has no property <name>.
+Scripts/side.pet	435	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	435	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	439	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	440	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	466	missing-member	T has no method <name>.
+Scripts/side.pet	468	missing-member	T has no method <name>.
+Scripts/side.pet	470	missing-member	T has no method <name>.
+Scripts/side.pet	473	missing-member	T has no property <name>.
+Scripts/side.pet	477	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	509	cascade	<decl> has errors (<path>).
+Scripts/side.pet	516	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/side.pet	518	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/side.pet	538	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	547	cascade	<decl> has errors (<path>).
+Scripts/side.pet	554	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/side.pet	556	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+Scripts/side.pet	663	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	669	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	670	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	670	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/side.pet	674	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	675	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	675	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/side.pet	679	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	680	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	711	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	712	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	714	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	777	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	837	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	851	slot-unchecked	<name> needs a type or an initial value.
+Scripts/side.pet	853	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	853	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	855	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	856	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	858	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	859	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/side.pet	861	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/side.pet	863	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Scripts/side.pet	868	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	868	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	870	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	871	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	878	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	878	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	880	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	882	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	883	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	890	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	891	cascade	<decl> has errors (<path>).
+Scripts/side.pet	891	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	893	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	897	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	901	cascade	This call returns void and has no value.
+Scripts/side.pet	909	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	925	cascade	This call returns void and has no value.
+Scripts/side.pet	933	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	933	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	934	cascade	This call returns void and has no value.
+Scripts/side.pet	935	cascade	This call returns void and has no value.
+Scripts/side.pet	948	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	949	cascade	This call returns void and has no value.
+Scripts/side.pet	955	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	958	cascade	This call returns void and has no value.
+Scripts/side.pet	967	cascade	This call returns void and has no value.
+Scripts/side.pet	974	cascade	This call returns void and has no value.
+Scripts/side.pet	986	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	991	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	991	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	1002	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/side.pet	1003	other	The arguments of max() must have the same type, found T. T the T argument as a T, for example #.#.
+Scripts/side.pet	1013	missing-member	T has no property <name>.
+Scripts/side.pet	1014	missing-member	T has no property <name>.
+Scripts/side.pet	1015	missing-member	T has no property <name>.
+Scripts/side.pet	1017	missing-member	T has no method <name>.
+Scripts/side.pet	1022	missing-member	T has no property <name>.
+Scripts/side.pet	1029	missing-member	T has no property <name>.
+Scripts/side.pet	1030	missing-member	T has no property <name>.
+Scripts/side.pet	1032	missing-member	T has no method <name>.
+Scripts/side.pet	1037	missing-member	T has no property <name>.
+Scripts/side.pet	1047	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1047	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1048	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1049	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1050	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1051	missing-member	T has no property <name>.
+Scripts/side.pet	1051	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1053	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1059	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1060	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1073	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	1083	missing-member	T has no property <name>.
+Scripts/side.pet	1086	missing-member	T has no property <name>.
+Scripts/side.pet	1119	cascade	This call returns void and has no value.
+Scripts/side.pet	1119	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/side.pet	1121	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1122	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1132	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1133	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1139	missing-member	T has no property <name>.
+Scripts/side.pet	1170	missing-member	T has no property <name>.
+Scripts/side.pet	1171	missing-member	T has no property <name>.
+Scripts/side.pet	1172	missing-member	T has no property <name>.
+Scripts/side.pet	1211	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	1237	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	1237	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	1258	other	Cannot put a value of type T in T.
+Scripts/side.pet	1261	cascade	This call returns void and has no value.
+Scripts/side.pet	1288	cascade	This call returns void and has no value.
+Scripts/side.pet	1290	cascade	This call returns void and has no value.
+Scripts/side.pet	1297	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1299	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1301	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1307	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1307	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1312	cascade	This call returns void and has no value.
+Scripts/side.pet	1312	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+Scripts/side.pet	1329	cascade	This call returns void and has no value.
+Scripts/side.pet	1334	cascade	This call returns void and has no value.
+Scripts/side.pet	1336	cascade	This call returns void and has no value.
+Scripts/side.pet	1338	cascade	This call returns void and has no value.
+Scripts/side.pet	1342	cascade	This call returns void and has no value.
+Scripts/side.pet	1342	cascade	This call returns void and has no value.
+Scripts/side.pet	1378	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1381	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1383	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1387	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1387	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1387	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1388	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1388	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1388	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1391	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1391	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1392	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1392	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1392	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1393	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1393	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1406	cascade	This call returns void and has no value.
+Scripts/side.pet	1426	cascade	This call returns void and has no value.
+Scripts/side.pet	1433	cascade	This call returns void and has no value.
+Scripts/side.pet	1440	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1442	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1444	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1460	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	1464	cascade	This call returns void and has no value.
+Scripts/side.pet	1505	missing-member	T has no property <name>.
+Scripts/side.pet	1543	missing-member	T has no property <name>.
+Scripts/side.pet	1579	slot-no-inflow	Parameter <name> needs a type.
+Scripts/side.pet	1594	cascade	This call returns void and has no value.
+Scripts/side.pet	1611	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1618	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	1671	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	1730	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1734	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1738	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1764	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1767	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1775	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1783	missing-member	T has no property <name>.
+Scripts/side.pet	1794	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1795	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1800	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1806	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1810	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1814	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1892	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1899	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1909	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1914	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	1921	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1931	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1941	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1951	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	1980	missing-member	T has no property <name>.
+Scripts/side.pet	1985	missing-member	T has no property <name>.
+Scripts/side.pet	1992	missing-member	T has no property <name>.
+Scripts/side.pet	1997	other	Cannot put a value of type T in T.
+Scripts/side.pet	2009	missing-member	T has no property <name>.
+Scripts/side.pet	2011	missing-member	T has no property <name>.
+Scripts/side.pet	2013	cascade	<decl> has errors (<path>).
+Scripts/side.pet	2018	missing-member	T has no property <name>.
+Scripts/side.pet	2023	missing-member	T has no property <name>.
+Scripts/side.pet	2027	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	2031	missing-member	T has no property <name>.
+Scripts/side.pet	2046	missing-member	T has no property <name>.
+Scripts/side.pet	2047	cascade	This call returns void and has no value.
+Scripts/side.pet	2067	missing-member	T has no method <name>.
+Scripts/side.pet	2075	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	2078	slot-unchecked	Parameter <name> needs a type.
+Scripts/side.pet	2088	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	2088	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	2089	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	2090	cascade	This call returns void and has no value.
+Scripts/side.pet	2092	cascade	This call returns void and has no value.
+Scripts/side.pet	2096	missing-member	T has no property <name>.
+Scripts/side.pet	2103	missing-member	T has no method <name>.
+Scripts/side.pet	2134	missing-member	T has no method <name>.
+Scripts/side.pet	2138	missing-member	T has no method <name>.
+Scripts/side.pet	2140	missing-member	T has no method <name>.
+Scripts/side.pet	2143	missing-member	T has no property <name>.
+Scripts/side.pet	2175	missing-member	T has no method <name>.
+Scripts/side.pet	2181	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2184	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2194	missing-member	T has no method <name>.
+Scripts/side.pet	2195	missing-member	T has no method <name>.
+Scripts/side.pet	2230	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2240	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2243	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2243	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2252	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2288	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Scripts/side.pet	2329	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scripts/side.pet	2350	missing-member	T has no property <name>.
+Scripts/side.pet	2360	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2360	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2363	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2363	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2366	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/side.pet	2419	missing-member	T has no property <name>.
+Scripts/side.pet	2422	missing-member	T has no property <name>.
+Scripts/side.pet	2424	missing-member	T has no property <name>.
+Scripts/side.pet	2431	cascade	<decl> has errors (<path>).
+Scripts/side.pet	2438	variant	<name> looks for a value of type T in T, not Variant.
+Scripts/side.pet	2476	missing-member	T has no method <name>.
+Scripts/side.pet	2478	slot-no-inflow	Parameter <name> needs a type.
+Scripts/webUtils.pet	17	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scripts/sleeveSelect.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/sleeveSelect.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/deck_creation.pet	832	variant	<path>: the signal <name> of T/T is connected to <f>(), which passes Variant here.
+Scripts/sleeveSelect.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+Scripts/sleeveSelect.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

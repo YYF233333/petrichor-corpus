@@ -1,0 +1,58 @@
+file	line	cause	template
+components/drag_and_drop.pet	18	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+components/modifier.pet	63	dictionary-member	T has no member <name>.
+components/modifier.pet	68	dictionary-member	T has no member <name>.
+components/modifier.pet	73	dictionary-member	T has no member <name>.
+components/one_time_animation.pet	9	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+components/outline_highlighter.pet	10	missing-member	T has no method <name>.
+components/outline_highlighter.pet	14	missing-member	T has no method <name>.
+components/outline_highlighter.pet	18	missing-member	T has no method <name>.
+custom_nodes/battle_handler.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+custom_nodes/item_handler.pet	34	null-literal	Cannot assign a value of type None as T.
+custom_nodes/play_area.pet	11	other	T constructor of T takes (T).
+custom_nodes/unit_combiner.pet	35	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+custom_nodes/unit_combiner.pet	35	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+custom_nodes/unit_combiner.pet	35	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+custom_nodes/unit_combiner.pet	77	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+custom_nodes/unit_grid.pet	44	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+custom_nodes/unit_grid.pet	45	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+custom_nodes/unit_grid.pet	54	variant	The elements are Variant, which the loop variable of type T cannot hold.
+custom_nodes/unit_grid.pet	64	variant	The elements are Variant, which the loop variable of type T cannot hold.
+custom_nodes/unit_grid.pet	65	variant	A condition must be T, found Variant.
+custom_nodes/unit_mover.pet	75	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+custom_nodes/unit_tooltip_handler.pet	16	missing-member	T has no property <name>.
+custom_nodes/unit_tooltip_handler.pet	17	missing-member	T has no property <name>.
+data/player/player_stats.pet	52	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+data/units/unit_stats.pet	23	missing-resource	There is no resource at <path>.
+data/units/unit_stats.pet	24	missing-resource	There is no resource at <path>.
+scenes/_abilities/hail_of_arrows.pet	16	other	T() has no member <name>.
+scenes/arena/arena.pet	25	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scenes/battle_unit/ai/auto_attack_state.pet	51	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scenes/battle_unit/ai/cast_state.pet	15	other	T() has no member <name>.
+scenes/battle_unit/ai/unit_ai.pet	17	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/battle_unit/battle_unit.pet	39	no-class-name	The type of <member> is not known here; declare it, as in `T`.
+scenes/battle_unit/battle_unit.pet	41	missing-member	T has no property <name>.
+scenes/bench_items/bench_items.pet	36	missing-member	T has no property <name>.
+scenes/item_ui/item_ui.pet	16	missing-member	T has no property <name>.
+scenes/tier_icon/tier_icon.pet	5	missing-resource	There is no resource at <path>.
+scenes/tier_icon/tier_icon.pet	6	missing-resource	There is no resource at <path>.
+scenes/tier_icon/tier_icon.pet	7	missing-resource	There is no resource at <path>.
+scenes/traits/traits.pet	49	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scenes/unit_card/unit_card.pet	63	missing-member	T has no property <name>.
+data/traits/trait.pet	7	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+data/traits/trait.pet	7	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+data/traits/trait.pet	7	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+data/traits/trait.pet	7	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+data/traits/trait.pet	7	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+data/traits/trait.pet	7	other	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+custom_nodes/unit_ability.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+custom_nodes/unit_ability.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+custom_nodes/unit_combiner.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+custom_nodes/unit_mover.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/arena/arena.pet	8	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/reroll_button/reroll_button.pet	5	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/sell_portal/sell_portal.pet	8	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/sell_portal/sell_portal.pet	50	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/sell_portal/sell_portal.pet	57	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.
+scenes/unit_card/unit_card.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+scenes/xp_button/xp_button.pet	7	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

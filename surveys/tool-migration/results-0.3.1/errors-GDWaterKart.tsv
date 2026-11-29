@@ -1,0 +1,53 @@
+file	line	cause	template
+environment/levels/island/tire_marks_manager.pet	51	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+environment/levels/island/tire_marks_manager.pet	88	missing-member	T has no method <name>.
+environment/levels/island/tire_marks_manager.pet	107	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+environment/levels/island/tire_marks_manager.pet	108	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+environment/levels/island/tire_marks_manager.pet	145	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+environment/levels/island/tire_marks_manager.pet	146	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+environment/levels/island/tire_marks_manager.pet	154	variant	A condition must be T, found Variant.
+environment/levels/island/tire_marks_manager.pet	155	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+player/karts/steering_wheel.pet	9	missing-member	T has no property <name>.
+player/karts/steering_wheel.pet	10	missing-member	T has no property <name>.
+player/karts/steering_wheel.pet	12	missing-member	T has no property <name>.
+player/karts/steering_wheel.pet	13	missing-member	T has no property <name>.
+player/player.pet	29	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+player/player.pet	30	other	The arguments of clamp() must have the same type, found T. T the T argument as a T, for example #.#.
+player/player.pet	34	missing-member	T has no method <name>.
+player/player.pet	37	missing-member	T has no method <name>.
+player/player.pet	39	missing-member	T has no method <name>.
+water/buoyant_body3d.pet	19	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/fft_waves/components/fft_ocean.pet	430	missing-member	T has no method <name>.
+water/fft_waves/components/fft_ocean.pet	435	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	437	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	461	missing-member	T has no method <name>.
+water/fft_waves/components/fft_ocean.pet	465	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	466	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	467	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	524	missing-member	T has no method <name>.
+water/fft_waves/components/fft_ocean.pet	535	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	537	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	538	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+water/fft_waves/components/fft_ocean.pet	567	missing-member	T has no method <name>.
+water/fft_waves/components/fft_ocean.pet	571	missing-member	T has no method <name>.
+water/waves/water_foam.pet	64	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_foam.pet	127	missing-member	T has no method <name>.
+water/waves/water_foam.pet	146	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_foam.pet	147	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_foam.pet	194	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_foam.pet	195	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_foam.pet	205	variant	A condition must be T, found Variant.
+water/waves/water_foam.pet	206	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	36	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	67	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	110	missing-member	T has no method <name>.
+water/waves/water_waves.pet	132	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	135	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	175	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	176	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	177	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	189	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+water/waves/water_waves.pet	193	variant	A condition must be T, found Variant.
+water/waves/water_waves.pet	194	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+player/items/item_type.pet	6	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+water/ocean.pet	11	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

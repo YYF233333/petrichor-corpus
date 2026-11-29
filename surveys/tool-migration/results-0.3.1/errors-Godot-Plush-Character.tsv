@@ -1,0 +1,8 @@
+file	line	cause	template
+components/ball/ball.pet	11	missing-member	T has no property <name>.
+components/godot_plush/godot_plush_skin.pet	3	rule	<path>: the root has no node at <name>.
+components/godot_plush/godot_plush_skin.pet	6	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+components/godot_plush/godot_plush_skin.pet	53	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+components/orbit_control/orbit_view.pet	27	missing-member	T has no property <name>.
+preview/character_preview.pet	31	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+preview/character_preview.pet	32	missing-member	T has no method <name>.

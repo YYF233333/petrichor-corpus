@@ -1,0 +1,82 @@
+file	line	cause	template
+Scenes/enemies/enemy_mover.pet	6	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/enemies/enemy_mover.pet	7	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/enemies/enemy_mover.pet	8	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/enemies/enemy_mover.pet	40	missing-member	T has no method <name>.
+Scenes/enemies/enemy_mover.pet	51	missing-member	T has no property <name>.
+Scenes/main/Globals.pet	25	missing-member	T has no method <name>.
+Scenes/main/main.pet	5	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/main/main.pet	6	missing-member	T has no method <name>.
+Scenes/maps/EnemySpawner.pet	7	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	8	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	25	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	39	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	39	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/maps/EnemySpawner.pet	39	variant	A condition must be T, found Variant.
+Scenes/maps/EnemySpawner.pet	39	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/baseMap.pet	6	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/baseMap.pet	7	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/maps/baseMap.pet	8	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/meleeTurret/melee_turret.pet	9	missing-member	T has no method <name>.
+Scenes/turrets/projectileTurret/bullet/bulletBase.pet	8	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scenes/turrets/projectileTurret/bullet/bulletBase.pet	26	missing-member	T has no method <name>.
+Scenes/turrets/projectileTurret/projectileTurret.pet	10	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/projectileTurret/projectileTurret.pet	16	cascade	<decl> has errors (<path>).
+Scenes/turrets/projectileTurret/projectileTurret.pet	16	missing-member	T has no property <name>.
+Scenes/turrets/rayTurret/ray_turret.pet	24	missing-member	T has no method <name>.
+Scenes/turrets/rayTurret/ray_turret.pet	35	missing-member	T has no property <name>.
+Scenes/turrets/rayTurret/ray_turret.pet	38	missing-member	T has no property <name>.
+Scenes/turrets/rayTurret/ray_turret.pet	43	missing-member	T has no property <name>.
+Scenes/turrets/turretBase/turret_base.pet	9	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	10	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	10	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	11	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	12	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	13	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	30	missing-member	T has no property <name>.
+Scenes/turrets/turretBase/turret_base.pet	37	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	37	other	This expression has no effect.
+Scenes/turrets/turretBase/turret_base.pet	37	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	40	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	40	other	This expression has no effect.
+Scenes/turrets/turretBase/turret_base.pet	40	missing-member	T has no property <name>.
+Scenes/turrets/turretBase/turret_base.pet	40	cascade	This call returns void and has no value.
+Scenes/turrets/turretBase/turret_base.pet	111	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	112	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	113	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/turrets/turretBase/turret_base.pet	115	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/mainMenu/map_container.pet	6	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/mainMenu/map_container.pet	7	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/mainMenu/select_map_container.pet	10	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_buy_container.pet	7	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_buy_container.pet	8	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	19	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	20	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	22	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	23	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	27	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	29	variant	round() takes numbers or vectors, not Variant.
+Scenes/ui/turretUI/turret_details.pet	34	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turret_details.pet	34	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	39	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+Scenes/ui/turretUI/turret_details.pet	39	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	42	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	44	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	45	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+Scenes/ui/turretUI/turret_details.pet	48	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_details.pet	52	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turret_details.pet	52	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_details.pet	58	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turret_details.pet	58	cascade	This call returns void and has no value.
+Scenes/ui/turretUI/turret_drag_texture.pet	8	slot-unchecked	<name> needs a type: None does not say which T it is.
+Scenes/ui/turretUI/turret_drag_texture.pet	14	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	28	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	44	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	44	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_drag_texture.pet	53	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_drag_texture.pet	54	missing-member	T has no method <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	62	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Scenes/ui/turretUI/turret_drag_texture.pet	63	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turret_drag_texture.pet	65	missing-member	T has no property <name>.
+Scenes/ui/turretUI/turrets_panel.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.

@@ -1,0 +1,19 @@
+file	line	cause	template
+autoloads/global.pet	13	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+entities/enemies/helicopters/helicopter_move_state.pet	3	other	An @onready member needs an initializer.
+entities/enemies/helicopters/helicopter_shoot_stationary_state.pet	4	other	An @onready member needs an initializer.
+entities/enemies/states/shooter_move_state.pet	3	other	An @onready member needs an initializer.
+entities/projectiles/missile/missile.pet	1	cascade	Base script <decl> has errors (line #).
+entities/projectiles/projectile.pet	27	slot-unchecked	Parameter <name> needs a type.
+entities/shooter.pet	79	missing-member	T has no property <name>.
+entities/towers/tower.pet	15	other	$T is a T in <path> but a shooter_alternating.pet in <path> assign it to a variable typed with a class both extend.
+entities/towers/tower.pet	34	missing-member	T has no property <name>.
+entities/towers/tower_slot.pet	17	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+entities/towers/tower_slot.pet	44	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+entities/towers/tower_slot.pet	49	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+entities/towers/tower_slot.pet	61	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+entities/towers/tower_slot.pet	79	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+maps/map.pet	19	missing-member	T has no property <name>.
+maps/map.pet	40	missing-member	T has no property <name>.
+maps/spawner/spawner.pet	60	missing-member	T has no property <name>.
+ui/entity_hud.pet	32	other	<path>: the signal <name> of T/T is connected to <f>(), which passes T here.

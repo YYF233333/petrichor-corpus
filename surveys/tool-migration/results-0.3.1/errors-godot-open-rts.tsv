@@ -1,0 +1,840 @@
+file	line	cause	template
+source/Constants.pet	13	cascade	Base script <decl> has errors (line #).
+source/Globals.pet	6	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/Globals.pet	7	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/Logos.pet	10	missing-member	T has no property <name>.
+source/Logos.pet	10	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+source/Logos.pet	11	missing-member	T has no method <name>.
+source/Utils.pet	9	cascade	Base script <decl> has errors (line #).
+source/Utils.pet	20	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/Utils.pet	21	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/Utils.pet	68	slot-no-inflow	Parameter <name> needs a type.
+source/Utils.pet	75	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/Utils.pet	77	slot-no-inflow	Parameter <name> needs a type.
+source/Utils.pet	82	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/generic-scenes-and-nodes/3d/MouseClickAnimation3D.pet	6	missing-member	T has no property <name>.
+source/generic-scenes-and-nodes/3d/MouseClickAnimation3D.pet	7	missing-member	T has no method <name>.
+source/generic-scenes-and-nodes/3d/RectangularSelection3D.pet	13	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/generic-scenes-and-nodes/3d/RectangularSelection3D.pet	19	cascade	This call returns void and has no value.
+source/generic-scenes-and-nodes/3d/RectangularSelection3D.pet	39	missing-member	T has no property <name>.
+source/generic-scenes-and-nodes/3d/RectangularSelection3D.pet	41	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/generic-scenes-and-nodes/3d/RectangularSelection3D.pet	99	missing-member	T has no method <name>.
+source/generic-scenes-and-nodes/control/RectangularSelection2D.pet	8	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/generic-scenes-and-nodes/control/RectangularSelection2D.pet	17	cascade	This call returns void and has no value.
+source/generic-scenes-and-nodes/control/RectangularSelection2D.pet	37	missing-member	T has no property <name>.
+source/generic-scenes-and-nodes/control/RectangularSelection2D.pet	39	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/main-menu/Credits.pet	7	missing-member	T has no property <name>.
+source/main-menu/Credits.pet	8	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	6	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/main-menu/Loading.pet	13	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	15	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	18	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	20	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	22	missing-member	T has no method <name>.
+source/main-menu/Loading.pet	23	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	25	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	28	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	30	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	34	cascade	<decl> has errors (<path>).
+source/main-menu/Loading.pet	35	missing-member	T has no property <name>.
+source/main-menu/Loading.pet	37	missing-member	T has no property <name>.
+source/main-menu/Options.pet	8	missing-member	T has no property <name>.
+source/main-menu/Options.pet	8	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	9	missing-member	T has no property <name>.
+source/main-menu/Options.pet	9	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	13	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	13	missing-member	T has no property <name>.
+source/main-menu/Options.pet	14	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	14	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/main-menu/Options.pet	18	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	19	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	20	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	22	cascade	<decl> has errors (<path>).
+source/main-menu/Options.pet	22	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/main-menu/Play.pet	19	missing-member	T has no property <name>.
+source/main-menu/Play.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/main-menu/Play.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/main-menu/Play.pet	26	missing-member	T has no method <name>.
+source/main-menu/Play.pet	28	missing-member	T has no method <name>.
+source/main-menu/Play.pet	28	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/main-menu/Play.pet	29	missing-member	T has no method <name>.
+source/main-menu/Play.pet	38	missing-member	T has no property <name>.
+source/main-menu/Play.pet	52	missing-member	T has no property <name>.
+source/main-menu/Play.pet	55	other	T.pet has no property <name>.
+source/main-menu/Play.pet	61	missing-member	T has no method <name>.
+source/main-menu/Play.pet	68	cascade	<decl> has errors (<path>).
+source/main-menu/Play.pet	78	slot-no-inflow	Parameter <name> needs a type.
+source/main-menu/Play.pet	83	missing-member	T has no property <name>.
+source/main-menu/Play.pet	84	missing-member	T has no property <name>.
+source/main-menu/Play.pet	88	missing-member	T has no property <name>.
+source/main-menu/Play.pet	94	missing-member	T has no property <name>.
+source/main-menu/Play.pet	96	missing-member	T has no property <name>.
+source/main-menu/Play.pet	100	missing-member	T has no property <name>.
+source/main-menu/Play.pet	103	missing-member	T has no property <name>.
+source/main-menu/Play.pet	108	missing-member	T has no property <name>.
+source/main-menu/Play.pet	109	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/main-menu/Play.pet	109	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/main-menu/Play.pet	109	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/AirNavigation.pet	16	missing-member	T has no method <name>.
+source/match/AirNavigation.pet	19	missing-member	T has no property <name>.
+source/match/AirNavigation.pet	22	slot-unchecked	Parameter <name> needs a type.
+source/match/AirNavigation.pet	24	missing-member	T has no property <name>.
+source/match/AirNavigation.pet	29	missing-member	T has no property <name>.
+source/match/AirNavigation.pet	30	missing-member	T has no property <name>.
+source/match/AirNavigation.pet	31	missing-member	T has no property <name>.
+source/match/AirNavigation.pet	32	missing-member	T has no method <name>.
+source/match/AirNavigation.pet	38	missing-member	T has no property <name>.
+source/match/AirNavigation.pet	45	missing-member	T has no property <name>.
+source/match/AirNavigation.pet	51	missing-member	T has no property <name>.
+source/match/FogOfWar.pet	21	missing-member	T has no property <name>.
+source/match/FogOfWar.pet	22	missing-member	T has no property <name>.
+source/match/FogOfWar.pet	23	missing-member	T has no property <name>.
+source/match/FogOfWar.pet	26	missing-member	T has no method <name>.
+source/match/FogOfWar.pet	34	missing-member	T has no method <name>.
+source/match/FogOfWar.pet	46	missing-member	T has no method <name>.
+source/match/FogOfWar.pet	50	missing-member	T has no property <name>.
+source/match/FogOfWar.pet	51	missing-member	T has no property <name>.
+source/match/FogOfWar.pet	58	slot-unchecked	Parameter <name> needs a type.
+source/match/FogOfWar.pet	70	slot-unchecked	Parameter <name> needs a type.
+source/match/FogOfWar.pet	78	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/FogOfWar.pet	79	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/IsometricCamera3D.pet	89	missing-member	T has no property <name>.
+source/match/IsometricCamera3D.pet	204	missing-member	T has no property <name>.
+source/match/IsometricCamera3D.pet	205	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/IsometricCamera3D.pet	234	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/IsometricCamera3D.pet	243	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/IsometricCamera3D.pet	262	missing-member	T has no property <name>.
+source/match/IsometricCamera3D.pet	266	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/Match.pet	14	slot-unchecked	<name> needs a type or an initial value.
+source/match/Match.pet	19	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/Match.pet	41	missing-member	T has no property <name>.
+source/match/Match.pet	43	missing-member	T has no property <name>.
+source/match/Match.pet	43	missing-member	T has no property <name>.
+source/match/Match.pet	55	slot-no-inflow	Parameter <name> needs a type.
+source/match/Match.pet	67	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/Match.pet	77	missing-member	T has no property <name>.
+source/match/Match.pet	77	missing-member	T has no property <name>.
+source/match/Match.pet	78	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/Match.pet	79	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/Match.pet	83	cascade	<decl> has errors (<path>).
+source/match/Match.pet	96	missing-member	T has no property <name>.
+source/match/Match.pet	107	missing-member	T has no property <name>.
+source/match/Match.pet	124	missing-member	T has no property <name>.
+source/match/Match.pet	131	slot-no-inflow	Parameter <name> needs a type.
+source/match/Match.pet	144	slot-unchecked	Parameter <name> needs a type.
+source/match/Match.pet	183	missing-member	T has no property <name>.
+source/match/Match.pet	186	missing-member	T has no property <name>.
+source/match/Match.pet	194	missing-member	T has no property <name>.
+source/match/Match.pet	203	missing-member	T has no property <name>.
+source/match/MatchConstants.pet	238	other	This is not a constant expression.
+source/match/MatchConstants.pet	240	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	242	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	244	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	246	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	248	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	252	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	254	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	256	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	258	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	260	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	262	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	264	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	266	missing-resource	There is no resource at <path>.
+source/match/MatchConstants.pet	268	missing-resource	There is no resource at <path>.
+source/match/MatchSignals.pet	10	other	The argument <name> of a signal needs a type.
+source/match/MatchUtils.pet	19	missing-member	T has no property <name>.
+source/match/MatchUtils.pet	20	missing-member	T has no property <name>.
+source/match/MatchUtils.pet	34	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/Navigation.pet	16	no-class-name	Parameter <name> needs a type.
+source/match/Navigation.pet	17	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/match/Navigation.pet	18	missing-member	T has no property <name>.
+source/match/Navigation.pet	19	missing-member	T has no property <name>.
+source/match/Navigation.pet	25	missing-member	T has no method <name>.
+source/match/Navigation.pet	26	missing-member	T has no method <name>.
+source/match/Navigation.pet	37	cascade	This call returns void and has no value.
+source/match/Navigation.pet	45	missing-member	T has no property <name>.
+source/match/Navigation.pet	46	missing-member	T has no property <name>.
+source/match/Navigation.pet	46	missing-member	T has no property <name>.
+source/match/Navigation.pet	47	missing-member	T has no property <name>.
+source/match/Terrain.pet	10	slot-no-inflow	Parameter <name> needs a type.
+source/match/Terrain.pet	11	missing-member	T has no property <name>.
+source/match/Terrain.pet	20	missing-member	T has no method <name>.
+source/match/TerrainNavigation.pet	23	cascade	<decl> has errors (<path>).
+source/match/TerrainNavigation.pet	37	slot-unchecked	Parameter <name> needs a type.
+source/match/TerrainNavigation.pet	39	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	44	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	48	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	53	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	62	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	68	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	75	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	75	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	81	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	88	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	94	missing-member	T has no property <name>.
+source/match/TerrainNavigation.pet	102	no-class-name	Parameter <name> needs a type.
+source/match/debug/DiagnosticHud.pet	16	missing-member	T has no property <name>.
+source/match/debug/FogOfWarManager.pet	7	missing-member	T has no property <name>.
+source/match/debug/FogOfWarManager.pet	7	missing-member	T has no property <name>.
+source/match/debug/FogOfWarManager.pet	8	missing-member	T has no property <name>.
+source/match/debug/FogOfWarManager.pet	8	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	24	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	32	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	38	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	49	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	54	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	54	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	64	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	73	missing-member	T has no property <name>.
+source/match/debug/UnitsManager.pet	73	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	11	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	12	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	12	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	14	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	15	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	15	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	16	missing-member	T has no property <name>.
+source/match/debug/VisiblePlayerManager.pet	19	slot-no-inflow	Parameter <name> needs a type.
+source/match/debug/VisiblePlayerManager.pet	21	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	15	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	16	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	17	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	22	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/handlers/ArealUnitSelectionHandler.pet	31	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/handlers/ArealUnitSelectionHandler.pet	37	no-class-name	Parameter <name> needs a type.
+source/match/handlers/ArealUnitSelectionHandler.pet	43	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	43	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	45	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	45	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	51	slot-unchecked	Parameter <name> needs a type.
+source/match/handlers/ArealUnitSelectionHandler.pet	58	missing-member	T has no method <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	64	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	67	slot-no-inflow	Parameter <name> needs a type.
+source/match/handlers/ArealUnitSelectionHandler.pet	71	cascade	<decl> has errors (<path>).
+source/match/handlers/ArealUnitSelectionHandler.pet	88	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	93	slot-no-inflow	Parameter <name> needs a type.
+source/match/handlers/ArealUnitSelectionHandler.pet	94	missing-member	T has no property <name>.
+source/match/handlers/ArealUnitSelectionHandler.pet	100	cascade	<decl> has errors (<path>).
+source/match/handlers/ArealUnitSelectionHandler.pet	108	missing-member	T has no method <name>.
+source/match/handlers/DoubleClickUnitSelectionHandler.pet	18	missing-member	T has no property <name>.
+source/match/handlers/DoubleClickUnitSelectionHandler.pet	18	missing-member	T has no property <name>.
+source/match/handlers/DoubleClickUnitSelectionHandler.pet	20	missing-member	T has no property <name>.
+source/match/handlers/DoubleClickUnitSelectionHandler.pet	22	missing-member	T has no method <name>.
+source/match/handlers/DoubleClickUnitSelectionHandler.pet	25	slot-unchecked	Parameter <name> needs a type.
+source/match/handlers/MatchEndHandler.pet	17	missing-member	T has no method <name>.
+source/match/handlers/MatchEndHandler.pet	18	missing-member	T has no method <name>.
+source/match/handlers/MatchEndHandler.pet	19	missing-member	T has no method <name>.
+source/match/handlers/MatchEndHandler.pet	27	missing-member	T has no method <name>.
+source/match/handlers/MatchEndHandler.pet	33	missing-member	T has no method <name>.
+source/match/handlers/MatchEndHandler.pet	39	missing-member	T has no method <name>.
+source/match/handlers/MatchEndHandler.pet	57	missing-member	T has no property <name>.
+source/match/handlers/MouseClickAnimationsHandler.pet	10	slot-unchecked	Parameter <name> needs a type.
+source/match/handlers/UnitGroupSelectionHandler.pet	17	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/handlers/UnitGroupSelectionHandler.pet	20	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/handlers/UnitGroupSelectionHandler.pet	27	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/handlers/UnitGroupSelectionHandler.pet	29	missing-member	T has no method <name>.
+source/match/handlers/UnitGroupSelectionHandler.pet	33	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/handlers/UnitGroupSelectionHandler.pet	34	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/handlers/UnitGroupSelectionHandler.pet	37	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/match/handlers/UnitVisibilityHandler.pet	30	slot-unchecked	Parameter <name> needs a type.
+source/match/handlers/UnitVisibilityHandler.pet	42	missing-member	T has no method <name>.
+source/match/handlers/UnitVisibilityHandler.pet	43	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	45	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	48	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	56	slot-unchecked	Parameter <name> needs a type.
+source/match/handlers/UnitVisibilityHandler.pet	74	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	74	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	85	slot-unchecked	Parameter <name> needs a type.
+source/match/handlers/UnitVisibilityHandler.pet	93	missing-member	T has no method <name>.
+source/match/handlers/UnitVisibilityHandler.pet	94	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	96	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	99	missing-member	T has no property <name>.
+source/match/handlers/UnitVisibilityHandler.pet	109	slot-unchecked	Parameter <name> needs a type.
+source/match/hud/Minimap.pet	23	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	24	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	26	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	45	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	70	slot-unchecked	Parameter <name> needs a type.
+source/match/hud/Minimap.pet	89	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	90	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	91	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	95	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/Minimap.pet	102	missing-member	T has no method <name>.
+source/match/hud/Minimap.pet	113	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	113	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	116	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	117	missing-member	T has no property <name>.
+source/match/hud/Minimap.pet	132	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/hud/Minimap.pet	133	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/hud/Minimap.pet	137	cascade	This call returns void and has no value.
+source/match/hud/Minimap.pet	143	missing-member	T has no method <name>.
+source/match/hud/Minimap.pet	147	cascade	This call returns void and has no value.
+source/match/hud/Minimap.pet	154	missing-member	T has no method <name>.
+source/match/hud/ProductionQueue.pet	5	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/hud/ProductionQueue.pet	49	missing-member	T has no property <name>.
+source/match/hud/ProductionQueue.pet	51	missing-member	T has no property <name>.
+source/match/hud/ProductionQueue.pet	69	cascade	<decl> has errors (<path>).
+source/match/hud/ProductionQueue.pet	70	cascade	<decl> has errors (<path>).
+source/match/hud/ProductionQueue.pet	83	missing-member	T has no property <name>.
+source/match/hud/ProductionQueueElement.pet	3	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/hud/ProductionQueueElement.pet	4	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/hud/ProductionQueueElement.pet	15	missing-member	T has no property <name>.
+source/match/hud/ProductionQueueElement.pet	19	missing-member	T has no property <name>.
+source/match/hud/Resources.pet	18	missing-member	T has no property <name>.
+source/match/hud/Resources.pet	18	missing-member	T has no property <name>.
+source/match/hud/Resources.pet	28	missing-member	T has no method <name>.
+source/match/hud/Resources.pet	35	missing-member	T has no method <name>.
+source/match/hud/Resources.pet	41	missing-member	T has no property <name>.
+source/match/hud/Resources.pet	42	missing-member	T has no method <name>.
+source/match/hud/ResourcesBar.pet	12	missing-member	T has no property <name>.
+source/match/hud/ResourcesBar.pet	13	missing-member	T has no property <name>.
+source/match/hud/ResourcesBar.pet	20	missing-member	T has no property <name>.
+source/match/hud/ResourcesBar.pet	24	missing-member	T has no property <name>.
+source/match/hud/ResourcesBar.pet	24	missing-member	T has no property <name>.
+source/match/hud/ResourcesBar.pet	25	missing-member	T has no property <name>.
+source/match/hud/ResourcesBar.pet	25	missing-member	T has no property <name>.
+source/match/hud/UnitMenus.pet	31	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	32	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	33	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	34	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	35	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	45	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	47	missing-member	T has no property <name>.
+source/match/hud/UnitMenus.pet	48	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	53	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	55	missing-member	T has no property <name>.
+source/match/hud/UnitMenus.pet	56	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	61	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	63	missing-member	T has no property <name>.
+source/match/hud/UnitMenus.pet	64	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	67	missing-member	T has no method <name>.
+source/match/hud/UnitMenus.pet	69	missing-member	T has no property <name>.
+source/match/hud/UnitMenus.pet	70	missing-member	T has no method <name>.
+source/match/hud/unit-menus/AircraftFactoryMenu.pet	6	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/hud/unit-menus/AircraftFactoryMenu.pet	16	missing-member	T has no property <name>.
+source/match/hud/unit-menus/AircraftFactoryMenu.pet	20	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/AircraftFactoryMenu.pet	21	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/AircraftFactoryMenu.pet	21	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/AircraftFactoryMenu.pet	28	missing-member	T has no property <name>.
+source/match/hud/unit-menus/AircraftFactoryMenu.pet	32	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/CommandCenterMenu.pet	5	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/hud/unit-menus/CommandCenterMenu.pet	11	missing-member	T has no property <name>.
+source/match/hud/unit-menus/CommandCenterMenu.pet	15	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/GenericMenu.pet	9	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/hud/unit-menus/GenericMenu.pet	10	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/hud/unit-menus/GenericMenu.pet	13	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/VehicleFactoryMenu.pet	5	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/hud/unit-menus/VehicleFactoryMenu.pet	12	missing-member	T has no property <name>.
+source/match/hud/unit-menus/VehicleFactoryMenu.pet	16	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/VehicleFactoryMenu.pet	17	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/VehicleFactoryMenu.pet	17	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	20	missing-member	T has no property <name>.
+source/match/hud/unit-menus/WorkerMenu.pet	24	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	25	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	25	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	45	missing-member	T has no property <name>.
+source/match/hud/unit-menus/WorkerMenu.pet	49	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	50	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	50	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	57	missing-member	T has no property <name>.
+source/match/hud/unit-menus/WorkerMenu.pet	61	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	68	missing-member	T has no property <name>.
+source/match/hud/unit-menus/WorkerMenu.pet	72	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/hud/unit-menus/WorkerMenu.pet	84	missing-member	T has no property <name>.
+source/match/hud/unit-menus/WorkerMenu.pet	88	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/Player.pet	20	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/Player.pet	27	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/Player.pet	34	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/human/StructurePlacementHandler.pet	20	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/players/human/StructurePlacementHandler.pet	32	missing-member	T has no method <name>.
+source/match/players/human/StructurePlacementHandler.pet	99	cascade	This call returns void and has no value.
+source/match/players/human/StructurePlacementHandler.pet	101	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	107	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	109	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	118	missing-member	T has no method <name>.
+source/match/players/human/StructurePlacementHandler.pet	118	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/match/players/human/StructurePlacementHandler.pet	127	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	132	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	135	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	137	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	139	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	141	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	149	missing-member	T has no method <name>.
+source/match/players/human/StructurePlacementHandler.pet	164	cascade	<decl> has errors (<path>).
+source/match/players/human/StructurePlacementHandler.pet	166	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	175	missing-member	T has no method <name>.
+source/match/players/human/StructurePlacementHandler.pet	179	missing-member	T has no property <name>.
+source/match/players/human/StructurePlacementHandler.pet	184	other	preload() takes one literal path, a T.
+source/match/players/human/StructurePlacementHandler.pet	186	other	preload() takes one literal path, a T.
+source/match/players/human/StructurePlacementHandler.pet	195	missing-member	T has no method <name>.
+source/match/players/human/StructurePlacementHandler.pet	201	cascade	This call returns void and has no value.
+source/match/players/human/StructurePlacementHandler.pet	205	missing-member	T has no method <name>.
+source/match/players/human/StructurePlacementHandler.pet	228	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	32	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	33	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	40	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	41	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	44	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	47	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	64	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	65	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	76	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	80	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	93	slot-unchecked	Parameter <name> needs a type.
+source/match/players/human/UnitActionsController.pet	93	slot-unchecked	Parameter <name> needs a type.
+source/match/players/human/UnitActionsController.pet	94	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	97	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	100	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	105	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	109	missing-member	T has no method <name>.
+source/match/players/human/UnitActionsController.pet	117	slot-unchecked	Parameter <name> needs a type.
+source/match/players/human/UnitActionsController.pet	120	cascade	<decl> has errors (<path>).
+source/match/players/human/UnitActionsController.pet	127	missing-member	T has no property <name>.
+source/match/players/human/UnitActionsController.pet	131	slot-unchecked	Parameter <name> needs a type.
+source/match/players/human/UnitActionsController.pet	136	slot-unchecked	Parameter <name> needs a type.
+source/match/players/human/UnitActionsController.pet	147	slot-unchecked	Parameter <name> needs a type.
+source/match/players/human/UnitActionsController.pet	151	variant	Cannot assign a value of type Variant as T.pet?. Convert it first with v as T.pet, or narrow it with `T`.
+source/match/players/human/UnitVoicesController.pet	18	no-class-name	Parameter <name> needs a type.
+source/match/players/human/UnitVoicesController.pet	19	missing-member	T has no property <name>.
+source/match/players/human/UnitVoicesController.pet	21	missing-member	T has no property <name>.
+source/match/players/human/UnitVoicesController.pet	22	missing-member	T has no method <name>.
+source/match/players/human/UnitVoicesController.pet	25	slot-unchecked	Parameter <name> needs a type.
+source/match/players/human/UnitVoicesController.pet	33	missing-member	T has no property <name>.
+source/match/players/human/VoiceNarratorController.pet	9	no-class-name	<name> needs a type: None does not say which T it is.
+source/match/players/human/VoiceNarratorController.pet	33	variant	T(Variant) passes Variant as argument #, which func(T) does not take.
+source/match/players/human/VoiceNarratorController.pet	38	no-class-name	Parameter <name> needs a type.
+source/match/players/human/VoiceNarratorController.pet	40	missing-member	T has no property <name>.
+source/match/players/human/VoiceNarratorController.pet	51	missing-member	T has no property <name>.
+source/match/players/human/VoiceNarratorController.pet	52	missing-member	T has no method <name>.
+source/match/players/human/VoiceNarratorController.pet	56	cascade	<decl> has errors (<path>).
+source/match/players/human/VoiceNarratorController.pet	79	missing-member	T has no property <name>.
+source/match/players/human/VoiceNarratorController.pet	84	missing-member	T has no property <name>.
+source/match/players/human/VoiceNarratorController.pet	89	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	32	slot-no-inflow	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	47	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	52	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	57	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	64	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	64	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	67	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	70	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	74	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	75	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/simple-clairvoyant-ai/AutoAttackingBattlegroup.pet	77	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/players/simple-clairvoyant-ai/ConstructionWorksController.pet	26	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/ConstructionWorksController.pet	28	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/ConstructionWorksController.pet	28	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/ConstructionWorksController.pet	32	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/ConstructionWorksController.pet	38	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	35	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	38	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	71	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	83	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	87	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	91	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	103	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	107	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	111	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	124	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	128	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	132	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	133	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	134	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	135	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	143	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/DefenseController.pet	159	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	16	rule	An empty array needs a declared type, for example var a: T = [].
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	17	rule	An empty array needs a declared type, for example var a: T = [].
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	66	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	69	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	74	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	87	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	96	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	100	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	113	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	117	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	132	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	136	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	138	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	139	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	147	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	170	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	172	no-class-name	<name> needs a type: None does not say which T it is.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	181	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	183	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	185	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/EconomyController.pet	227	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/IntelligenceController.pet	35	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/IntelligenceController.pet	39	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/IntelligenceController.pet	43	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/IntelligenceController.pet	50	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/IntelligenceController.pet	63	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	41	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	41	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	46	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	46	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	51	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	51	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	56	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	56	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	72	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	74	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	86	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	92	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	100	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	100	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	114	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	115	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	125	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	136	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	145	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	150	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	153	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	157	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	157	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	159	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	161	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	162	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	170	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	177	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	183	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	198	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	202	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	205	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	206	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	224	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	224	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	227	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	230	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	239	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	239	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	242	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	245	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	249	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	250	cascade	This call returns void and has no value.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	251	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	273	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	273	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	274	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	279	slot-unchecked	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	287	cascade	<decl> has errors (<path>).
+source/match/players/simple-clairvoyant-ai/OffenseController.pet	288	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	40	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	43	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	44	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	47	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	48	missing-member	T has no property <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	51	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	52	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	53	missing-member	T has no method <name>.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	63	slot-no-inflow	Parameter <name> needs a type.
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	83	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	84	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	86	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	93	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	94	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/players/simple-clairvoyant-ai/SimpleClairvoyantAI.pet	105	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/units/AircraftFactory.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/AntiAirTurret.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/AntiAirTurret.pet	8	missing-member	T has no property <name>.
+source/match/units/AntiAirTurret.pet	9	missing-member	T has no property <name>.
+source/match/units/AntiGroundTurret.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/AntiGroundTurret.pet	8	missing-member	T has no property <name>.
+source/match/units/AntiGroundTurret.pet	9	missing-member	T has no property <name>.
+source/match/units/CommandCenter.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/Drone.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/Helicopter.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/Helicopter.pet	15	missing-member	T has no property <name>.
+source/match/units/Structure.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/Structure.pet	24	cascade	<decl> has errors (<path>).
+source/match/units/Structure.pet	26	cascade	<decl> has errors (<path>).
+source/match/units/Structure.pet	32	cascade	<decl> has errors (<path>).
+source/match/units/Structure.pet	34	cascade	<decl> has errors (<path>).
+source/match/units/Structure.pet	36	cascade	<decl> has errors (<path>).
+source/match/units/Structure.pet	42	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/Structure.pet	44	cascade	<decl> has errors (<path>).
+source/match/units/Structure.pet	66	missing-member	T has no property <name>.
+source/match/units/Tank.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/Unit.pet	14	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/Unit.pet	16	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/Unit.pet	22	slot-unchecked	<name> needs a type or an initial value.
+source/match/units/Unit.pet	29	slot-unchecked	<name> needs a type or an initial value.
+source/match/units/Unit.pet	60	slot-no-inflow	Parameter <name> needs a type.
+source/match/units/Unit.pet	77	missing-member	T has no property <name>.
+source/match/units/Unit.pet	79	missing-member	T has no property <name>.
+source/match/units/Unit.pet	85	missing-member	T has no property <name>.
+source/match/units/Unit.pet	87	missing-member	T has no property <name>.
+source/match/units/Unit.pet	91	variant	As the getter of <name>, <f>() takes no argument and returns Variant.
+source/match/units/Unit.pet	93	missing-member	T has no property <name>.
+source/match/units/Unit.pet	93	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/Unit.pet	94	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/Unit.pet	98	cascade	This call returns void and has no value.
+source/match/units/Unit.pet	103	missing-member	T has no method <name>.
+source/match/units/Unit.pet	128	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/Unit.pet	170	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/VehicleFactory.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/Worker.pet	1	cascade	Base script <decl> has errors (line #).
+source/match/units/Worker.pet	5	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/actions/Action.pet	5	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/actions/AttackingWhileInRange.pet	23	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	24	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	50	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	50	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	52	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	52	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	52	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	61	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/actions/AttackingWhileInRange.pet	62	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/actions/AttackingWhileInRange.pet	72	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	74	missing-member	T has no method <name>.
+source/match/units/actions/AttackingWhileInRange.pet	76	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/actions/AttackingWhileInRange.pet	89	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	89	missing-member	T has no property <name>.
+source/match/units/actions/AttackingWhileInRange.pet	90	missing-member	T has no property <name>.
+source/match/units/actions/AutoAttacking.pet	16	slot-unchecked	Parameter <name> needs a type.
+source/match/units/actions/AutoAttacking.pet	20	cascade	<decl> has errors (<path>).
+source/match/units/actions/AutoAttacking.pet	39	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/match/units/actions/AutoAttacking.pet	40	missing-member	T has no property <name>.
+source/match/units/actions/AutoAttacking.pet	40	missing-member	T has no property <name>.
+source/match/units/actions/AutoAttacking.pet	41	missing-member	T has no property <name>.
+source/match/units/actions/AutoAttacking.pet	48	cascade	This call returns void and has no value.
+source/match/units/actions/AutoAttacking.pet	49	missing-member	T has no property <name>.
+source/match/units/actions/AutoAttacking.pet	53	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	24	slot-unchecked	Parameter <name> needs a type.
+source/match/units/actions/CollectingResourcesSequentially.pet	71	cascade	This call returns void and has no value.
+source/match/units/actions/CollectingResourcesSequentially.pet	77	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	80	variant	A condition must be T, found Variant.
+source/match/units/actions/CollectingResourcesSequentially.pet	86	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	88	cascade	This call returns void and has no value.
+source/match/units/actions/CollectingResourcesSequentially.pet	93	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	118	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	118	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	119	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	119	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	120	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	121	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	125	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	125	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/match/units/actions/CollectingResourcesSequentially.pet	134	cascade	<decl> has errors (<path>).
+source/match/units/actions/CollectingResourcesSequentially.pet	134	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	134	missing-member	T has no method <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	138	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/actions/CollectingResourcesSequentially.pet	143	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	144	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	149	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/actions/CollectingResourcesSequentially.pet	149	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/actions/CollectingResourcesSequentially.pet	150	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/units/actions/CollectingResourcesSequentially.pet	150	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/actions/CollectingResourcesSequentially.pet	156	cascade	This call returns void and has no value.
+source/match/units/actions/CollectingResourcesSequentially.pet	160	missing-member	T has no method <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	170	missing-member	T has no method <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	171	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesSequentially.pet	182	cascade	This call returns void and has no value.
+source/match/units/actions/CollectingResourcesSequentially.pet	193	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	18	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	28	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	29	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	31	missing-member	T has no method <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	35	missing-member	T has no method <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	49	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	53	other	T.pet has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	54	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	56	other	T.pet has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	57	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	58	missing-member	T has no method <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	63	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	63	missing-member	T has no property <name>.
+source/match/units/actions/CollectingResourcesWhileInRange.pet	66	missing-member	T has no property <name>.
+source/match/units/actions/Constructing.pet	23	cascade	<decl> has errors (<path>).
+source/match/units/actions/Constructing.pet	23	cascade	<decl> has errors (<path>).
+source/match/units/actions/Constructing.pet	29	missing-member	T has no property <name>.
+source/match/units/actions/Constructing.pet	39	missing-member	T has no property <name>.
+source/match/units/actions/Constructing.pet	44	missing-member	T has no property <name>.
+source/match/units/actions/ConstructingWhileInRange.pet	14	missing-member	T has no property <name>.
+source/match/units/actions/ConstructingWhileInRange.pet	15	missing-member	T has no method <name>.
+source/match/units/actions/ConstructingWhileInRange.pet	19	missing-member	T has no method <name>.
+source/match/units/actions/ConstructingWhileInRange.pet	24	missing-member	T has no property <name>.
+source/match/units/actions/ConstructingWhileInRange.pet	25	missing-member	T has no method <name>.
+source/match/units/actions/ConstructingWhileInRange.pet	29	missing-member	T has no method <name>.
+source/match/units/actions/Following.pet	7	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/actions/Following.pet	52	missing-member	T has no property <name>.
+source/match/units/actions/Following.pet	57	missing-member	T has no property <name>.
+source/match/units/actions/FollowingToReachDistance.pet	8	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/actions/FollowingToReachDistance.pet	24	missing-member	T has no property <name>.
+source/match/units/actions/FollowingToReachDistance.pet	29	missing-member	T has no method <name>.
+source/match/units/actions/FollowingToReachDistance.pet	40	missing-member	T has no property <name>.
+source/match/units/actions/FollowingToReachDistance.pet	40	missing-member	T has no property <name>.
+source/match/units/actions/FollowingToReachDistance.pet	51	missing-member	T has no property <name>.
+source/match/units/actions/FollowingToReachDistance.pet	53	missing-member	T has no method <name>.
+source/match/units/actions/FollowingToReachDistance.pet	53	missing-member	T has no property <name>.
+source/match/units/actions/FollowingToReachDistance.pet	54	missing-member	T has no property <name>.
+source/match/units/actions/FollowingToReachDistance.pet	58	missing-member	T has no method <name>.
+source/match/units/actions/FollowingToReachDistance.pet	58	missing-member	T has no property <name>.
+source/match/units/actions/Moving.pet	18	missing-member	T has no method <name>.
+source/match/units/actions/Moving.pet	19	missing-member	T has no property <name>.
+source/match/units/actions/Moving.pet	24	missing-member	T has no method <name>.
+source/match/units/actions/MovingToUnit.pet	11	missing-member	T has no property <name>.
+source/match/units/actions/MovingToUnit.pet	18	missing-member	T has no property <name>.
+source/match/units/actions/MovingToUnit.pet	20	missing-member	T has no property <name>.
+source/match/units/actions/MovingToUnit.pet	20	missing-member	T has no property <name>.
+source/match/units/actions/MovingToUnit.pet	21	missing-member	T has no property <name>.
+source/match/units/actions/MovingToUnit.pet	28	missing-member	T has no property <name>.
+source/match/units/actions/MovingToUnit.pet	31	missing-member	T has no property <name>.
+source/match/units/actions/MovingToUnit.pet	32	missing-member	T has no method <name>.
+source/match/units/actions/WaitingForTargets.pet	35	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	35	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	36	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	36	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	38	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	38	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	39	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	48	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	52	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	65	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	69	slot-unchecked	Parameter <name> needs a type.
+source/match/units/actions/WaitingForTargets.pet	71	missing-member	T has no property <name>.
+source/match/units/actions/WaitingForTargets.pet	76	missing-member	T has no property <name>.
+source/match/units/non-player/ResourceA.pet	23	other	preload() takes one literal path, a T.
+source/match/units/non-player/ResourceA.pet	24	missing-member	T has no method <name>.
+source/match/units/non-player/ResourceB.pet	23	other	preload() takes one literal path, a T.
+source/match/units/non-player/ResourceB.pet	24	missing-member	T has no method <name>.
+source/match/units/non-player/ResourceUnit.pet	7	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	3	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/projectiles/CannonShell.pet	12	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	12	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	15	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	19	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	20	missing-member	T has no method <name>.
+source/match/units/projectiles/CannonShell.pet	20	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	26	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	28	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	30	missing-member	T has no property <name>.
+source/match/units/projectiles/CannonShell.pet	31	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	3	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/projectiles/Rocket.pet	15	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	15	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	16	missing-member	T has no method <name>.
+source/match/units/projectiles/Rocket.pet	17	missing-member	T has no method <name>.
+source/match/units/projectiles/Rocket.pet	19	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	19	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+source/match/units/projectiles/Rocket.pet	24	missing-member	T has no method <name>.
+source/match/units/projectiles/Rocket.pet	28	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	33	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	35	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	37	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	38	missing-member	T has no property <name>.
+source/match/units/projectiles/Rocket.pet	42	missing-member	T has no property <name>.
+source/match/units/traits/AirToTerrainMarker.pet	15	missing-member	T has no property <name>.
+source/match/units/traits/AirToTerrainMarker.pet	16	missing-member	T has no property <name>.
+source/match/units/traits/AirToTerrainMarker.pet	17	missing-member	T has no property <name>.
+source/match/units/traits/AirToTerrainMarker.pet	17	missing-member	T has no property <name>.
+source/match/units/traits/AirToTerrainMarker.pet	22	missing-member	T has no property <name>.
+source/match/units/traits/AirToTerrainMarker.pet	24	missing-member	T has no property <name>.
+source/match/units/traits/AirToTerrainMarker.pet	31	missing-member	T has no method <name>.
+source/match/units/traits/Movement.pet	25	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+source/match/units/traits/Movement.pet	29	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+source/match/units/traits/Movement.pet	31	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/traits/Movement.pet	41	cascade	This call returns void and has no value.
+source/match/units/traits/Movement.pet	46	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	54	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	58	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	62	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	78	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	80	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	87	slot-no-inflow	<name> returns void. Declare its return type, for example -> T.
+source/match/units/traits/Movement.pet	87	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	93	cascade	This call returns void and has no value.
+source/match/units/traits/Movement.pet	96	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/traits/Movement.pet	99	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	103	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/traits/Movement.pet	109	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	110	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	112	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/traits/Movement.pet	113	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/units/traits/Movement.pet	117	cascade	This call returns void and has no value.
+source/match/units/traits/Movement.pet	137	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	140	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+source/match/units/traits/Movement.pet	160	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	163	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	165	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	165	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	171	cascade	This call returns void and has no value.
+source/match/units/traits/Movement.pet	184	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	184	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	185	missing-member	T has no property <name>.
+source/match/units/traits/Movement.pet	187	missing-member	T has no property <name>.
+source/match/units/traits/MovementObstacle.pet	13	missing-member	T has no property <name>.
+source/match/units/traits/MovementObstacle.pet	21	cascade	<decl> has errors (<path>).
+source/match/units/traits/MovementObstacle.pet	36	cascade	<decl> has errors (<path>).
+source/match/units/traits/ProductionQueue.pet	51	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	52	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	54	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	74	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	91	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	96	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	97	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	98	cascade	<decl> has errors (<path>).
+source/match/units/traits/ProductionQueue.pet	102	missing-member	T has no property <name>.
+source/match/units/traits/ProductionQueue.pet	109	missing-member	T has no property <name>.
+source/match/units/traits/RallyPoint.pet	3	slot-unchecked	<name> needs a type: None does not say which T it is.
+source/match/units/traits/RallyPoint.pet	20	missing-member	T has no method <name>.
+source/match/units/traits/RallyPoint.pet	22	missing-member	T has no property <name>.
+source/match/units/traits/RallyPoint.pet	23	missing-member	T has no property <name>.
+source/match/units/traits/RallyPoint.pet	41	missing-member	T has no property <name>.
+source/match/units/traits/RotateRandomlyWhenLookingForTargetsIdle.pet	19	missing-member	T has no property <name>.
+source/match/units/traits/RotateRandomlyWhenLookingForTargetsIdle.pet	20	missing-member	T has no method <name>.
+source/match/units/traits/RotateRandomlyWhenLookingForTargetsIdle.pet	28	missing-member	T has no method <name>.
+source/match/units/traits/RotateRandomlyWhenLookingForTargetsIdle.pet	32	missing-member	T has no property <name>.
+source/match/units/traits/RotateRandomlyWhenLookingForTargetsIdle.pet	33	missing-member	T has no property <name>.
+source/match/units/traits/RotateRandomlyWhenLookingForTargetsIdle.pet	35	missing-member	T has no property <name>.
+source/match/units/traits/RotateRandomlyWhenLookingForTargetsIdle.pet	42	missing-member	T has no method <name>.
+source/match/units/traits/Sparkling.pet	17	missing-member	T has no property <name>.
+source/match/units/traits/debug/ActionCaption.pet	7	missing-member	T has no property <name>.
+source/match/units/traits/debug/ActionCaption.pet	8	missing-member	T has no property <name>.
+source/match/units/traits/debug/ActionCaption.pet	9	missing-member	T has no property <name>.
+source/match/units/traits/debug/ActionCaption.pet	20	missing-member	T has no property <name>.
+source/match/utils/ResourceDecayAnimation.pet	8	missing-member	T has no property <name>.
+source/match/utils/ResourceDecayAnimation.pet	9	missing-member	T has no property <name>.
+source/match/utils/ResourceUtils.pet	2	no-class-name	Parameter <name> needs a type.
+source/match/utils/ResourceUtils.pet	8	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+source/match/utils/ResourceUtils.pet	11	missing-member	T has no property <name>.
+source/match/utils/ResourceUtils.pet	17	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/ResourceUtils.pet	19	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/ResourceUtils.pet	19	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/ResourceUtils.pet	21	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/SparklingAnimation.pet	8	missing-member	T has no property <name>.
+source/match/utils/UnitMovementUtils.pet	28	slot-unchecked	Parameter <name> needs a type.
+source/match/utils/UnitMovementUtils.pet	30	slot-no-inflow	An empty array needs a declared type, for example var a: T = [].
+source/match/utils/UnitMovementUtils.pet	33	cascade	This call returns void and has no value.
+source/match/utils/UnitMovementUtils.pet	33	cascade	This call returns void and has no value.
+source/match/utils/UnitMovementUtils.pet	34	cascade	This call returns void and has no value.
+source/match/utils/UnitMovementUtils.pet	34	cascade	This call returns void and has no value.
+source/match/utils/UnitMovementUtils.pet	45	missing-member	T has no property <name>.
+source/match/utils/UnitMovementUtils.pet	46	missing-member	T has no property <name>.
+source/match/utils/UnitMovementUtils.pet	49	missing-member	T has no property <name>.
+source/match/utils/UnitMovementUtils.pet	49	missing-member	T has no property <name>.
+source/match/utils/UnitMovementUtils.pet	53	slot-unchecked	Parameter <name> needs a type.
+source/match/utils/UnitMovementUtils.pet	61	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/utils/UnitMovementUtils.pet	62	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitMovementUtils.pet	72	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitMovementUtils.pet	74	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitMovementUtils.pet	80	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitMovementUtils.pet	86	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitMovementUtils.pet	91	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitMovementUtils.pet	95	slot-unchecked	Parameter <name> needs a type.
+source/match/utils/UnitMovementUtils.pet	102	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/match/utils/UnitMovementUtils.pet	109	slot-unchecked	Parameter <name> needs a type.
+source/match/utils/UnitMovementUtils.pet	118	slot-unchecked	Parameter <name> needs a type.
+source/match/utils/UnitMovementUtils.pet	118	slot-unchecked	Parameter <name> needs a type.
+source/match/utils/UnitMovementUtils.pet	136	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/utils/UnitMovementUtils.pet	140	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/utils/UnitMovementUtils.pet	144	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/utils/UnitMovementUtils.pet	148	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+source/match/utils/UnitMovementUtils.pet	154	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitMovementUtils.pet	154	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/match/utils/UnitPlacementUtils.pet	66	slot-unchecked	Parameter <name> needs a type.
+source/utils/IconRenderBooth.pet	15	missing-member	T has no property <name>.
+source/utils/IconRenderBooth.pet	22	missing-member	T has no property <name>.
+source/utils/Set.pet	8	slot-unchecked	Parameter <name> needs a type.
+source/utils/Set.pet	27	slot-no-inflow	Parameter <name> needs a type.
+tests/manual/Match.pet	1	cascade	Base script <decl> has errors (line #).

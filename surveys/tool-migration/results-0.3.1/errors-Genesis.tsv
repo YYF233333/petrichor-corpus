@@ -1,0 +1,99 @@
+file	line	cause	template
+scenes/scripts/autoloads/food.pet	71	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/food.pet	72	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/food.pet	73	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/food.pet	74	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/food.pet	75	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/food.pet	76	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/food.pet	77	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	70	slot-unchecked	Parameter <name> needs a type.
+scenes/scripts/autoloads/units.pet	134	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	135	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	136	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	137	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	138	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	139	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	140	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	141	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	142	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	143	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	144	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	145	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	146	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	147	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	148	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	149	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	150	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	151	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/autoloads/units.pet	152	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scenes/scripts/food_spawn.pet	64	slot-unchecked	Parameter <name> needs a type.
+scenes/scripts/graphs/PopulationAgainstGeneration.pet	3	other	$T is typed from the scenes that use this script, and no scene does.
+scenes/scripts/program_control.pet	3	other	$T is typed from the scenes that use this script, and no scene does.
+scenes/scripts/program_control.pet	4	other	$T is typed from the scenes that use this script, and no scene does.
+scenes/scripts/program_control.pet	10	missing-member	T has no method <name>.
+scenes/scripts/program_control.pet	11	missing-member	T has no method <name>.
+scenes/scripts/units_spawn.pet	69	variant	T has no member <name>.
+scenes/scripts/units_spawn.pet	70	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	71	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	72	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	73	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	78	variant	T has no member <name>.
+scenes/scripts/units_spawn.pet	79	variant	T has no member <name>.
+scenes/scripts/units_spawn.pet	80	variant	T has no member <name>.
+scenes/scripts/units_spawn.pet	83	variant	The arguments of max() must have the same type, found T and Variant.
+scenes/scripts/units_spawn.pet	84	variant	T has no member <name>.
+scenes/scripts/units_spawn.pet	84	variant	T has no member <name>.
+scenes/scripts/units_spawn.pet	85	variant	The arguments of max() must have the same type, found T and Variant.
+scenes/scripts/units_spawn.pet	86	variant	The arguments of max() must have the same type, found T and Variant.
+scenes/scripts/units_spawn.pet	87	variant	The arguments of clamp() must have the same type, found Variant and T.
+scenes/scripts/units_spawn.pet	98	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	99	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	100	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	101	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	102	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	110	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	111	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	112	dictionary-member	T has no member <name>.
+scenes/scripts/units_spawn.pet	113	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	114	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	123	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	123	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	123	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	123	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	123	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	123	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	128	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	128	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	128	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	128	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	128	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	128	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	134	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+scenes/scripts/units_spawn.pet	139	missing-member	T has no method <name>.
+scenes/scripts/units_spawn.pet	158	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	182	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	182	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	183	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	183	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scenes/scripts/units_spawn.pet	190	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	208	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	224	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	226	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	237	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	261	dictionary-member	T has no member <name>.
+scenes/scripts/units_spawn.pet	261	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	262	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	263	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	264	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	265	missing-member	T has no property <name>.
+scenes/scripts/units_spawn.pet	269	dictionary-member	T has no member <name>.
+scenes/units/scripts/spawned_unit.pet	57	missing-member	T has no property <name>.
+scenes/units/scripts/spawned_unit.pet	117	missing-member	T has no property <name>.
+scenes/units/scripts/spawned_unit.pet	145	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/units/scripts/spawned_unit.pet	150	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/units/scripts/spawned_unit.pet	161	slot-unchecked	<name> needs a type: None does not say which T it is.
+scenes/units/scripts/spawned_unit.pet	166	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scenes/units/scripts/spawned_unit.pet	183	missing-member	T has no property <name>.
+scenes/units/scripts/spawned_unit.pet	195	missing-member	T has no property <name>.
+scenes/units/scripts/spawned_unit.pet	196	missing-member	T has no method <name>.
+scenes/units/scripts/spawned_unit.pet	196	missing-member	T has no property <name>.

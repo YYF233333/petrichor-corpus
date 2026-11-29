@@ -1,0 +1,34 @@
+file	line	cause	template
+characters/enemies/sargent/sarge_collision.pet	24	missing-member	T has no property <name>.
+characters/enemies/sargent/sarge_collision.pet	24	missing-member	T has no property <name>.
+characters/enemies/sargent/sarge_collision.pet	27	missing-member	T has no property <name>.
+ui/_base/DoubleMaskMarginContainer.pet	62	other	T of type T.pet cannot be indexed.
+ui/_base/DoubleMaskMarginContainer.pet	67	other	T of type T.pet cannot be indexed.
+ui/gameplay_hud/enemy_health_bar/enemy_health_bar.pet	1	cascade	Base script <decl> has errors (line #).
+ui/gameplay_hud/player_health_bar/heath_bar.pet	21	missing-member	T has no method <name>.
+ui/gameplay_hud/player_health_bar/heath_bar.pet	60	missing-member	T has no method <name>.
+ui/gameplay_hud/player_health_bar/heath_bar.pet	67	missing-member	T has no method <name>.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+ui/_base/DoubleMaskTextureButton.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

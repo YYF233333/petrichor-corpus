@@ -1,0 +1,16 @@
+file	line	cause	template
+Objects/Scripts/Enemy/enemy_state_machine.pet	41	variant	<name> requires T, found T.
+Objects/Scripts/Enemy/enemy_state_machine.pet	49	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+Objects/Scripts/Enemy/enemy_state_machine.pet	50	variant	Cannot assign a value of type T as T.
+Player/Scripts/player_weapon.pet	25	missing-member	T has no property <name>.
+Player/Scripts/player_weapon.pet	26	missing-member	T has no property <name>.
+Util/Strategy/base_bullet_strategy.pet	11	missing-resource	There is no resource at <path>.
+Util/Strategy/damage_bullet_strategy.pet	2	cascade	Base script <decl> has errors (line #).
+Util/Strategy/particle_bullet_strategy.pet	2	cascade	Base script <decl> has errors (line #).
+Util/Strategy/pierce_bullet_strategy.pet	2	cascade	Base script <decl> has errors (line #).
+Util/Strategy/speed_bullet_strategy.pet	2	cascade	Base script <decl> has errors (line #).
+Util/Strategy/base_bullet_strategy.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource T does not fit its type: expected T, found T.
+Util/Strategy/base_bullet_strategy.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Util/Strategy/base_bullet_strategy.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Util/Strategy/base_bullet_strategy.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Util/Strategy/base_bullet_strategy.pet	11	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

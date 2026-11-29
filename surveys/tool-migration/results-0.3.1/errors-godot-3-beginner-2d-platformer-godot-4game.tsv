@@ -1,0 +1,3 @@
+file	line	cause	template
+src/Actors/Player.pet	11	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+src/Objects/Coin.pet	9	other	<path>: the signal <name> of . is connected to <f>(), which passes T here.

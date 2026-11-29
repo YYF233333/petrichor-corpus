@@ -1,0 +1,28 @@
+file	line	cause	template
+scripts/audio.pet	39	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/audio.pet	40	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/builder.pet	32	cascade	This call returns void and has no value.
+scripts/builder.pet	32	cascade	<decl> has errors (<path>).
+scripts/builder.pet	57	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/builder.pet	57	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/builder.pet	74	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/builder.pet	74	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+scripts/builder.pet	78	slot-no-inflow	Parameter <name> needs a type.
+scripts/builder.pet	92	slot-no-inflow	Parameter <name> needs a type.
+scripts/builder.pet	129	cascade	<decl> has errors (<path>).
+scripts/structure.pet	5	exported-scene	An exported scene is written T, with the type of its root.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+scripts/structure.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

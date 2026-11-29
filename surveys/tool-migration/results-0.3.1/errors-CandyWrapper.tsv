@@ -1,0 +1,18 @@
+file	line	cause	template
+src/game/falling_candy.pet	18	missing-member	T has no property <name>.
+src/game/falling_candy.pet	18	missing-member	T has no property <name>.
+src/game/falling_candy.pet	18	missing-member	T has no property <name>.
+src/game/falling_candy.pet	18	missing-member	T has no property <name>.
+src/game/falling_candy.pet	19	missing-member	T has no property <name>.
+src/game/falling_candy.pet	19	missing-member	T has no property <name>.
+src/game/falling_candy.pet	37	slot-unchecked	<name> needs a type or an initial value.
+src/game/game.pet	19	slot-unchecked	<name> needs a type or an initial value.
+src/game/game.pet	86	missing-member	T has no method <name>.
+src/game/game.pet	104	other	T constructor of T takes (T).
+src/game/game.pet	105	missing-member	T has no property <name>.
+src/game/game.pet	145	missing-member	T has no property <name>.
+src/game/goober.pet	7	slot-unchecked	<name> needs a type or an initial value.
+src/game/player.pet	8	slot-unchecked	<name> needs a type or an initial value.
+src/game/player.pet	81	missing-member	T has no property <name>.
+src/game/falling_candy.pet	3	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+src/game/game.pet	6	missing-resource	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.

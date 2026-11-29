@@ -1,0 +1,419 @@
+file	line	cause	template
+scripts/abyss/beacon_modifier_system.pet	144	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/beacon_modifier_system.pet	153	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/beacon_modifier_system.pet	166	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/abyss/enemy_spawner.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/abyss/enemy_spawner.pet	142	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/enemy_spawner.pet	144	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/enemy_spawner.pet	163	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/abyss/enemy_spawner.pet	277	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/enemy_spawner.pet	281	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/enemy_spawner.pet	344	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/enemy_spawner.pet	364	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/abyss/enemy_spawner.pet	371	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/abyss/enemy_spawner.pet	378	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/autoload/data_manager.pet	53	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	53	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	56	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	56	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	144	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	162	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	170	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	174	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	197	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	205	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	209	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	235	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	236	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	250	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	251	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	262	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	263	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	264	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	265	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	320	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	324	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	333	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	337	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	347	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	350	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	361	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	362	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	366	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	427	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	435	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	457	variant	<name> requires T operands, found T and Variant.
+scripts/autoload/data_manager.pet	469	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	470	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	475	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/data_manager.pet	478	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/data_manager.pet	479	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/data_manager.pet	480	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/autoload/game_manager.pet	343	missing-member	T has no method <name>.
+scripts/autoload/game_manager.pet	372	missing-member	T has no method <name>.
+scripts/autoload/game_manager.pet	384	missing-member	T has no method <name>.
+scripts/autoload/game_manager.pet	403	missing-member	T has no method <name>.
+scripts/autoload/game_manager.pet	458	missing-member	T has no method <name>.
+scripts/autoload/game_manager.pet	460	missing-member	T has no method <name>.
+scripts/autoload/game_manager.pet	470	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/autoload/localization_service.pet	55	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/localization_service.pet	59	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/autoload/tutorial_service.pet	101	missing-member	T has no method <name>.
+scripts/autoload/tutorial_service.pet	186	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/crafting/crafting_system.pet	83	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/crafting/crafting_system.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/crafting/crafting_system.pet	117	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/crafting/crafting_system.pet	120	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/crafting/crafting_system.pet	130	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/crafting/crafting_system.pet	134	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/crafting/crafting_system.pet	137	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/gems/gem_link.pet	37	null-literal	Cannot assign a value of type None as T.
+scripts/core/gems/gem_link.pet	101	null-literal	Cannot pass a value of type None as T.
+scripts/core/gems/gem_link.pet	120	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/core/gems/gem_link.pet	126	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/gems/gem_link.pet	128	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/gems/gem_link.pet	153	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/gems/support_gem.pet	100	rule	is tests classes, not T.
+scripts/core/gems/support_gem.pet	100	rule	is tests classes, not T.
+scripts/core/loot/drop_system.pet	160	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/drop_system.pet	170	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/drop_system.pet	345	missing-member	T has no property <name>.
+scripts/core/loot/drop_system.pet	346	missing-member	T has no property <name>.
+scripts/core/loot/drop_system.pet	347	missing-member	T has no property <name>.
+scripts/core/loot/drop_system.pet	348	missing-member	T has no property <name>.
+scripts/core/loot/drop_system.pet	349	missing-member	T has no property <name>.
+scripts/core/loot/drop_system.pet	350	missing-member	T has no property <name>.
+scripts/core/loot/drop_system.pet	351	missing-member	T has no property <name>.
+scripts/core/loot/item_generator.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	31	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	33	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	69	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	70	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/core/loot/item_generator.pet	72	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	73	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	75	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	187	conversion	Cannot assign a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/core/loot/item_generator.pet	190	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	196	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	202	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	204	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	207	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	208	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/core/loot/item_generator.pet	210	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	212	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	219	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	220	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	234	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	238	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	243	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	247	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	262	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	282	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	284	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	343	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	345	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	408	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	410	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	551	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	600	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/loot/item_generator.pet	609	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/player/player_build_facade.pet	55	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/core/player/player_state.pet	47	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/core/player/player_state.pet	109	conversion	Cannot assign a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/core/run/beacon_drop_service.pet	45	missing-member	T has no property <name>.
+scripts/core/run/operation_inventory_service.pet	59	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	61	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	63	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	100	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	112	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	120	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	123	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	127	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	130	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	134	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	137	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	141	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	144	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	201	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	212	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	215	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	218	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	221	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	361	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	389	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	403	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	404	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	405	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	406	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	421	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	449	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	450	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	451	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	452	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	453	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	453	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/operation_inventory_service.pet	460	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	465	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	472	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/run/operation_inventory_service.pet	475	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/run/run_session_service.pet	51	missing-member	T has no property <name>.
+scripts/core/stats/damage_calculator.pet	44	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	51	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	52	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	65	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	66	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	67	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	68	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	167	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	168	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	169	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	175	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	176	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	177	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	182	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	183	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	184	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	236	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	240	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	241	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/damage_calculator.pet	256	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	34	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	38	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	44	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/stats/stat_container.pet	44	rule	The values have types T, which have no common type; declare the type.
+scripts/core/stats/stat_container.pet	50	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/stats/stat_container.pet	51	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/core/stats/stat_container.pet	59	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/stats/stat_container.pet	59	rule	The values have types T, which have no common type; declare the type.
+scripts/core/stats/stat_container.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/stats/stat_container.pet	66	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+scripts/core/stats/stat_container.pet	73	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	75	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	94	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	100	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	110	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	113	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	119	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	122	variant	Cannot iterate over a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/core/stats/stat_container.pet	157	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/stats/stat_container.pet	159	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/status/status_controller.pet	29	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/core/status/status_controller.pet	45	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/core/status/status_controller.pet	55	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/core/status/status_controller.pet	58	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/core/status/status_controller.pet	70	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/core/status/status_controller.pet	133	missing-member	T has no method <name>.
+scripts/core/status/status_controller.pet	165	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/core/status/status_controller.pet	172	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/effects/arrow_rain_effect.pet	53	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/effects/hit_effect.pet	31	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/effects/hit_effect.pet	37	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/effects/hit_effect.pet	39	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/effects/hit_effect.pet	40	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/effects/hit_effect.pet	41	dictionary-member	T has no member <name>.
+scripts/entities/enemies/enemy_base.pet	350	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	477	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemies/enemy_base.pet	487	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemies/enemy_base.pet	530	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/entities/enemies/enemy_base.pet	666	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	668	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	676	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	678	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	689	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	691	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	782	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	784	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	872	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	892	missing-member	T has no property <name>.
+scripts/entities/enemies/enemy_base.pet	903	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_base.pet	917	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_projectile.pet	69	missing-member	T has no method <name>.
+scripts/entities/enemies/enemy_projectile.pet	71	missing-member	T has no method <name>.
+scripts/entities/player/components/build/gems/gem_inventory_service.pet	333	missing-member	T has no property <name>.
+scripts/entities/player/components/build/gems/gem_inventory_service.pet	333	missing-member	T has no property <name>.
+scripts/entities/player/components/build/gems/gem_inventory_service.pet	333	missing-member	T has no property <name>.
+scripts/entities/player/components/build/gems/gem_inventory_service.pet	333	missing-member	T has no property <name>.
+scripts/entities/player/components/build/gems/gem_inventory_service.pet	333	missing-member	T has no property <name>.
+scripts/entities/player/components/build/gems/gem_inventory_service.pet	339	missing-member	T has no property <name>.
+scripts/entities/player/components/build/inventory/equipment_inventory_service.pet	55	variant	as only converts objects, not T.
+scripts/entities/player/components/build/query/build_query_service.pet	18	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/entities/player/components/build/query/build_query_service.pet	31	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/entities/player/components/build/query/build_query_service.pet	130	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/entities/player/components/build/query/build_query_service.pet	131	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/entities/player/components/build/query/build_query_service.pet	195	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/entities/player/components/combat/attack/attack_flow_service.pet	112	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/entities/player/components/combat/attack/attack_targeting_service.pet	69	missing-member	T has no method <name>.
+scripts/entities/player/components/combat/status/status_service.pet	39	missing-member	T has no method <name>.
+scripts/entities/player/components/combat/status/status_service.pet	85	conversion	Cannot assign a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/entities/player/components/combat/status/status_service.pet	116	missing-member	T has no method <name>.
+scripts/entities/player/components/runtime/bridge/runtime_bridge.pet	18	missing-member	T has no method <name>.
+scripts/entities/player/components/runtime/bridge/runtime_bridge.pet	32	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/entities/player/components/runtime/bridge/runtime_bridge.pet	39	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/entities/player/components/runtime/state/runtime_state_service.pet	31	missing-member	T has no method <name>.
+scripts/entities/player/player.pet	534	missing-member	T has no method <name>.
+scripts/entities/player/player_ai.pet	44	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/entities/player/player_ai.pet	63	missing-member	T has no method <name>.
+scripts/entities/player/player_ai.pet	66	missing-member	T has no property <name>.
+scripts/entities/player/player_ai.pet	224	missing-member	T has no method <name>.
+scripts/entities/player/player_ai.pet	235	variant	<name> requires T operands, found Variant and Variant.
+scripts/entities/player/player_ai.pet	235	missing-member	T has no property <name>.
+scripts/entities/player/player_ai.pet	235	missing-member	T has no property <name>.
+scripts/entities/player/player_ai.pet	281	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/entities/projectile.pet	120	missing-member	T has no method <name>.
+scripts/entities/projectile.pet	123	missing-member	T has no method <name>.
+scripts/entities/projectile.pet	172	missing-member	T has no method <name>.
+scripts/entities/projectile.pet	193	missing-member	T has no method <name>.
+scripts/entities/projectile.pet	219	missing-member	T has no method <name>.
+scripts/entities/projectile.pet	228	missing-member	T has no method <name>.
+scripts/loot/dropped_item.pet	128	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/loot/dropped_item.pet	171	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/loot/dropped_item.pet	180	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/loot/dropped_item.pet	190	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/loot/dropped_item.pet	210	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/loot/dropped_item.pet	470	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/loot/dropped_item.pet	472	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/loot/dropped_item.pet	476	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/loot/dropped_item.pet	504	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/main/game.pet	224	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/game.pet	225	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/game.pet	234	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/game.pet	336	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/main/game/run_panel_coordinator.pet	36	missing-member	T has no method <name>.
+scripts/main/game/run_panel_coordinator.pet	45	missing-member	T has no method <name>.
+scripts/main/game/run_panel_coordinator.pet	82	other	T has no signal <name>.
+scripts/main/game/run_panel_coordinator.pet	89	missing-member	T has no method <name>.
+scripts/main/game/run_pickup_service.pet	74	rule	The values have types T, which have no common type; declare the type.
+scripts/main/game/run_scene_flow_service.pet	67	missing-member	T has no method <name>.
+scripts/main/game/run_scene_flow_service.pet	77	missing-member	T has no method <name>.
+scripts/main/game/run_scene_flow_service.pet	86	missing-member	T has no method <name>.
+scripts/main/game/run_scene_flow_service.pet	109	missing-member	T has no method <name>.
+scripts/main/game/run_scene_flow_service.pet	121	missing-member	T has no method <name>.
+scripts/main/game/run_scene_flow_service.pet	125	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/game/run_scene_flow_service.pet	134	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby.pet	177	missing-member	T has no method <name>.
+scripts/main/lobby.pet	205	other	T has no signal <name>.
+scripts/main/lobby.pet	206	other	T has no signal <name>.
+scripts/main/lobby.pet	207	other	T has no signal <name>.
+scripts/main/lobby.pet	208	other	T has no signal <name>.
+scripts/main/lobby.pet	378	variant	as only converts objects, not T.
+scripts/main/lobby/lobby_build_panel_coordinator.pet	45	missing-member	T has no method <name>.
+scripts/main/lobby/lobby_build_panel_coordinator.pet	69	missing-member	T has no method <name>.
+scripts/main/lobby/lobby_build_panel_coordinator.pet	110	missing-member	T has no method <name>.
+scripts/main/lobby/lobby_build_panel_coordinator.pet	112	other	T has no signal <name>.
+scripts/main/lobby/lobby_build_panel_coordinator.pet	114	other	T has no signal <name>.
+scripts/main/lobby/lobby_build_session_service.pet	45	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	71	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	97	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	101	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	112	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	116	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	130	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	163	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	164	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	168	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	188	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	212	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	213	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	217	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	218	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	222	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	223	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	232	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/main/lobby/lobby_build_session_service.pet	239	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/main/lobby/lobby_build_session_service.pet	285	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	292	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	313	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	318	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/main/lobby/lobby_build_session_service.pet	380	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	387	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	392	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	393	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	394	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	397	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	409	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	411	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	412	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	413	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	418	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	423	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	428	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	434	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	438	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	458	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	492	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	495	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_build_session_service.pet	514	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	517	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	525	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	530	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	543	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	553	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	558	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	568	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	573	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_build_session_service.pet	584	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/main/lobby/lobby_grid_renderer.pet	52	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_grid_renderer.pet	84	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_grid_renderer.pet	196	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_grid_renderer.pet	221	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scripts/main/lobby/lobby_grid_renderer.pet	223	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scripts/main/lobby/lobby_grid_renderer.pet	225	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scripts/main/lobby/lobby_grid_renderer.pet	308	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+scripts/main/lobby/lobby_prep_service.pet	27	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	40	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	96	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	97	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	100	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	106	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	108	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	109	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	117	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	118	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_prep_service.pet	123	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	127	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	128	variant	Cannot return a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_prep_service.pet	133	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	155	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	164	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	172	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	177	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	181	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	187	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	192	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	196	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	260	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	261	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	309	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	329	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/main/lobby/lobby_prep_service.pet	349	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/main/lobby/lobby_prep_service.pet	358	other	get_node_or_null(<name>) is the autoload T; write T.
+scripts/main/lobby/lobby_state_service.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_view_binder.pet	19	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_view_binder.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/main/lobby/lobby_view_binder.pet	22	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/equipment_panel.pet	304	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/equipment_panel.pet	305	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/equipment_panel.pet	313	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/equipment_panel.pet	340	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/ui/equipment_panel.pet	408	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/equipment_panel.pet	410	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/equipment_panel.pet	696	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/ui/equipment_panel.pet	697	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/equipment_panel.pet	698	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/equipment_panel.pet	732	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/ui/equipment_panel.pet	753	other	<name> looks for a value of type T in T, not T.
+scripts/ui/hud.pet	339	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/hud.pet	370	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+scripts/ui/hud.pet	979	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/hud.pet	1004	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/hud.pet	1206	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+scripts/ui/skill_link_panel.pet	408	conversion	Cannot pass a value of type T as T. Convert explicitly with T(x), which checks that it is one of the values.
+scripts/utils/weighted_random.pet	14	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/utils/weighted_random.pet	15	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utils/weighted_random.pet	18	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/utils/weighted_random.pet	23	variant	The elements are Variant, which the loop variable of type T cannot hold.
+scripts/utils/weighted_random.pet	24	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+scripts/utils/weighted_random.pet	28	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+scripts/utils/weighted_random.pet	45	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().

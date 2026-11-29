@@ -1,0 +1,24 @@
+file	line	cause	template
+Objects/Scripts/level_transition.pet	9	downcast	T(T) passes T as argument #, which func(T) does not take.
+Objects/Scripts/stun_handler.pet	19	signature	T() passes # argument(s), but func(T) takes #.
+Player/Scripts/player.pet	25	slot-unchecked	<name> needs a type or an initial value.
+Player/Scripts/player.pet	31	missing-member	T has no method <name>.
+Player/Scripts/player.pet	50	signature	Function <name> takes # argument(s), # given.
+Player/Scripts/player_weapon.pet	16	missing-resource	There is no resource at <path>.
+Player/Scripts/player_weapon.pet	32	cascade	<decl> has errors (<path>).
+Player/sword.pet	6	other	$T is typed from the scenes that use this script, and no scene does.
+Player/sword.pet	7	other	$T is typed from the scenes that use this script, and no scene does.
+UI/Scenes/crafting_menu.pet	50	missing-member	T has no property <name>.
+UI/Scenes/crafting_menu.pet	58	missing-member	T has no property <name>.
+Util/Autoload/hit_pause.pet	44	variant	The elements are Variant, which the loop variable of type T cannot hold.
+Util/Autoload/hit_pause.pet	46	variant	Cannot use <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+Util/Autoload/sound_manager.pet	23	cascade	This call returns void and has no value.
+Util/Autoload/sound_manager.pet	31	cascade	This call returns void and has no value.
+Util/Autoload/sound_manager.pet	40	cascade	This call returns void and has no value.
+Util/Autoload/sound_manager.pet	49	cascade	This call returns void and has no value.
+Util/Autoload/sound_manager.pet	54	other	This expression has no effect.
+Util/Autoload/sound_manager.pet	63	slot-unchecked	<name> returns void. Declare its return type, for example -> T.
+Util/Enemy/enemy_stats.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Util/Enemy/enemy_stats.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Util/Enemy/enemy_stats.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.
+Util/Enemy/enemy_stats.pet	5	missing-resource	<path>: the value stored for <name> of <node> resource does not fit its type: expected T, found T.

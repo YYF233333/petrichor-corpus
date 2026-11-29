@@ -1,0 +1,29 @@
+file	line	cause	template
+scripts/audioplayer.pet	6	missing-resource	There is no resource at <path>.
+scripts/audioplayer.pet	7	missing-resource	There is no resource at <path>.
+scripts/audioplayer.pet	8	missing-resource	There is no resource at <path>.
+scripts/autoloads/keymanager.pet	55	missing-member	T has no property <name>.
+scripts/autoloads/keymanager.pet	76	missing-member	T has no property <name>.
+scripts/autoloads/keymanager.pet	82	missing-member	T has no property <name>.
+scripts/debug/debugwindow.pet	31	missing-member	T has no method <name>.
+scripts/keywindow.pet	53	missing-member	T has no method <name>.
+scripts/keywindow.pet	54	missing-member	T has no method <name>.
+scripts/keywindow.pet	109	missing-member	T has no method <name>.
+scripts/keywindow.pet	113	missing-member	T has no method <name>.
+scripts/keywindow.pet	214	other	<name> fills new elements with a default value, which T does not have; declare the array as T.
+scripts/limbobackground.pet	71	missing-member	T has no property <name>.
+scripts/limbobackground.pet	74	missing-member	T has no property <name>.
+scripts/limbobackground.pet	78	missing-member	T has no property <name>.
+scripts/main.pet	94	slot-no-inflow	Parameter <name> needs a type.
+scripts/main.pet	100	missing-member	T has no method <name>.
+scripts/main.pet	102	missing-member	T has no method <name>.
+scripts/main.pet	107	missing-member	T has no method <name>.
+scripts/main.pet	128	missing-member	T has no method <name>.
+scripts/main.pet	156	variant	A condition must be T, found Variant.
+scripts/main.pet	264	missing-member	T has no method <name>.
+scripts/main.pet	295	missing-member	T has no method <name>.
+scripts/main.pet	300	missing-member	T has no method <name>.
+scripts/settings_menu.pet	27	missing-member	T has no method <name>.
+scripts/settings_menu.pet	28	missing-member	T has no property <name>.
+scripts/settings_menu.pet	46	missing-member	T has no method <name>.
+scripts/settings_menu.pet	46	missing-member	T has no method <name>.

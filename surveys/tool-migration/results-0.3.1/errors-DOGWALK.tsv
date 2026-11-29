@@ -1,0 +1,873 @@
+file	line	cause	template
+assets/char/birds/bird.pet	29	other	T of type T cannot be indexed.
+assets/char/birds/bird.pet	64	cascade	<decl> has errors (<path>).
+assets/char/birds/bird.pet	65	cascade	<decl> has errors (<path>).
+assets/char/birds/bird.pet	132	other	T of type T cannot be indexed.
+assets/char/birds/bird.pet	142	other	T of type T cannot be indexed.
+source/audio/audio_manager.pet	22	cascade	<decl> has errors (<path>).
+source/audio/audio_manager.pet	27	other	<name> takes T as argument #; found T.
+source/audio/audio_manager.pet	38	missing-resource	There is no resource at <path>.
+source/audio/audio_manager.pet	39	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	70	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	71	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	75	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	110	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	122	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	123	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	126	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	129	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	130	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	133	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	140	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	141	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	142	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	145	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	146	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	147	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	150	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	153	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	156	cascade	<decl> has errors (<path>).
+source/audio/music/music_state_gameplay.pet	157	cascade	<decl> has errors (<path>).
+source/audio/music_manager.pet	37	cascade	<decl> has errors (<path>).
+source/audio/music_manager.pet	145	missing-member	T has no method <name>.
+source/audio/music_manager.pet	145	missing-member	T has no method <name>.
+source/audio/music_manager.pet	148	missing-member	T has no method <name>.
+source/audio/music_manager.pet	155	missing-member	T has no method <name>.
+source/audio/music_manager.pet	155	missing-member	T has no method <name>.
+source/audio/sfx/chocomel/chocomel_sfx.pet	11	no-class-name	Parameter <name> needs a type.
+source/audio/sfx/chocomel/chocomel_sfx.pet	11	no-class-name	Parameter <name> needs a type.
+source/audio/sfx/chocomel/chocomel_sfx.pet	12	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	13	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	19	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	24	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	29	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	33	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	37	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	46	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	47	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	50	cascade	<decl> has errors (<path>).
+source/audio/sfx/chocomel/chocomel_sfx.pet	51	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	58	no-class-name	Parameter <name> needs a type.
+source/audio/sfx/pinda/pinda_sfx.pet	58	no-class-name	Parameter <name> needs a type.
+source/audio/sfx/pinda/pinda_sfx.pet	65	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	73	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	74	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	77	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	77	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	80	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	81	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	84	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	85	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	88	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	91	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	98	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	101	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	104	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	107	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	111	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	115	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	120	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	127	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	137	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	157	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	169	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	171	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	177	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	185	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	186	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	215	no-class-name	Parameter <name> needs a type.
+source/audio/sfx/pinda/pinda_sfx.pet	215	slot-unchecked	Parameter <name> needs a type.
+source/audio/sfx/pinda/pinda_sfx.pet	252	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	253	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	254	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	261	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	262	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	276	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	280	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	281	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	282	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	286	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	289	cascade	<decl> has errors (<path>).
+source/audio/sfx/pinda/pinda_sfx.pet	294	cascade	<decl> has errors (<path>).
+source/audio/sfx/world/item_hint_sound.pet	32	cascade	<decl> has errors (<path>).
+source/audio/sfx/world/object_pool.pet	48	variant	Cannot pass a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/audio/sfx/world/object_pool.pet	53	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/audio/sfx/world/object_pool.pet	54	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/audio/sfx/world/object_pool.pet	55	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/audio/sfx/world/object_pool.pet	63	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/audio/sfx/world/object_pool.pet	64	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/audio/sfx/world/object_pool.pet	65	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/audio/sfx/world/object_pool.pet	87	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/audio/sfx_manager.pet	16	cascade	<decl> has errors (<path>).
+source/audio/sfx_manager.pet	17	cascade	<decl> has errors (<path>).
+source/audio/sfx_manager.pet	26	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/audio/sfx_manager.pet	32	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/audio/sfx_manager.pet	38	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/audio/ui_sound_manager.pet	15	other	Cannot assign a value of type T as T.
+source/audio/ui_sound_manager.pet	51	signature	T(T) passes # argument(s), but func() takes #.
+source/audio/ui_sound_manager.pet	55	signature	T(T) passes # argument(s), but func() takes #.
+source/audio/ui_sound_manager.pet	75	missing-member	T has no property <name>.
+source/entities/camera_magnet_zone.pet	12	missing-member	T has no property <name>.
+source/entities/gate.pet	36	cascade	<decl> has errors (<path>).
+source/entities/music_zone_trigger.pet	10	cascade	<decl> has errors (<path>).
+source/entities/music_zone_trigger.pet	12	cascade	<decl> has errors (<path>).
+source/entities/player.pet	96	cascade	<decl> has errors (<path>).
+source/entities/player.pet	108	slot-unchecked	Parameter <name> needs a type.
+source/entities/player_entities/camera.pet	79	cascade	<decl> has errors (<path>).
+source/entities/player_entities/camera.pet	85	missing-member	T has no property <name>.
+source/entities/player_entities/camera.pet	104	cascade	<decl> has errors (<path>).
+source/entities/player_entities/camera.pet	127	cascade	<decl> has errors (<path>).
+source/entities/player_entities/camera.pet	170	rule	Cannot assign a value of type T as T.
+source/entities/player_entities/camera.pet	176	other	lerp() interpolates T, vectors, T, not T.
+source/entities/player_entities/camera.pet	177	other	lerp() interpolates T, vectors, T, not T.
+source/entities/player_entities/camera.pet	205	missing-member	T has no property <name>.
+source/entities/player_entities/camera.pet	236	signature	T() passes # argument(s), but func(T) takes #.
+source/entities/player_entities/chocomel.pet	56	other	<name> is set when the node is ready, after this initializer runs.
+source/entities/player_entities/chocomel.pet	146	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/chocomel.pet	186	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	187	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	188	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	189	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	190	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	191	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	192	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	193	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	194	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	195	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	196	missing-member	T has no property <name>.
+source/entities/player_entities/chocomel.pet	205	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	233	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	236	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/entities/player_entities/chocomel.pet	246	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	249	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	398	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	398	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	407	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	407	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	416	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	519	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	519	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	598	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	635	missing-member	T has no method <name>.
+source/entities/player_entities/chocomel.pet	664	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	664	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	833	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	833	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	913	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	934	conversion	Cannot assign a value of type T as T.character_states. Convert explicitly with character_states(x), which checks that it is one of the values.
+source/entities/player_entities/chocomel.pet	957	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/chocomel.pet	965	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/chocomel.pet	972	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	979	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	982	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	987	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1073	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1074	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1080	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1083	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1104	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1107	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1130	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1133	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1142	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1151	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1160	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1172	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1178	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1184	other	T of type T cannot be indexed.
+source/entities/player_entities/chocomel.pet	1205	conversion	Cannot use a value of type T as T.feet. Convert explicitly with feet(x), which checks that it is one of the values.
+source/entities/player_entities/chocomel.pet	1205	conversion	Cannot use a value of type T as T.feet. Convert explicitly with feet(x), which checks that it is one of the values.
+source/entities/player_entities/chocomel.pet	1205	conversion	Cannot use a value of type T as T.feet. Convert explicitly with feet(x), which checks that it is one of the values.
+source/entities/player_entities/chocomel.pet	1267	cascade	<decl> has errors (<path>).
+source/entities/player_entities/chocomel.pet	1284	cascade	<decl> has errors (<path>).
+source/entities/player_entities/emote_bubble.pet	115	null-literal	Cannot pass a value of type None as T.
+source/entities/player_entities/emote_bubble.pet	178	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/entities/player_entities/emote_bubble.pet	221	missing-member	T has no method <name>.
+source/entities/player_entities/leash.pet	30	slot-unchecked	An empty array needs a declared type, for example var a: T = [].
+source/entities/player_entities/leash.pet	49	other	An @onready member needs an initializer.
+source/entities/player_entities/leash.pet	67	cascade	<decl> has errors (<path>).
+source/entities/player_entities/leash.pet	78	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	78	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	82	cascade	<decl> has errors (<path>).
+source/entities/player_entities/leash.pet	83	cascade	<decl> has errors (<path>).
+source/entities/player_entities/leash.pet	156	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	162	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/entities/player_entities/leash.pet	177	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/entities/player_entities/leash.pet	181	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/entities/player_entities/leash.pet	209	variant	An index must be T, found Variant.
+source/entities/player_entities/leash.pet	233	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	238	variant	An index must be T, found Variant.
+source/entities/player_entities/leash.pet	250	slot-unchecked	Parameter <name> needs a type.
+source/entities/player_entities/leash.pet	251	variant	<name> requires T, found Variant.
+source/entities/player_entities/leash.pet	307	slot-unchecked	Parameter <name> needs a type.
+source/entities/player_entities/leash.pet	307	slot-unchecked	Parameter <name> needs a type.
+source/entities/player_entities/leash.pet	333	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	333	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	334	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	335	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	338	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	338	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	358	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	358	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	359	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	360	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	360	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	362	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	362	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/leash.pet	424	cascade	<decl> has errors (<path>).
+source/entities/player_entities/leash.pet	428	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	84	conversion	Cannot assign a value of type T as T.character_states. Convert explicitly with character_states(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	90	conversion	Cannot assign a value of type T as T.interaction_types. Convert explicitly with interaction_types(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	300	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	339	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	342	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	346	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	363	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	400	other	An @onready member needs an initializer.
+source/entities/player_entities/pinda.pet	411	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	412	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	413	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	415	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	416	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	417	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	419	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	420	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	421	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	422	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	424	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	425	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	426	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	429	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	431	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	432	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	433	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	435	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	436	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	437	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	438	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	440	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	441	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	442	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	444	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	447	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	448	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	449	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	450	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	451	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	454	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	456	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	458	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	459	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	461	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	462	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	463	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	464	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	467	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	469	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	471	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	473	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	474	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	501	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	518	conversion	Cannot assign a value of type T as T.character_states. Convert explicitly with character_states(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	617	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	706	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	712	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	718	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	762	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	765	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	806	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	808	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/entities/player_entities/pinda.pet	816	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	824	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	837	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	842	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	862	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	865	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/entities/player_entities/pinda.pet	929	missing-member	T has no method <name>.
+source/entities/player_entities/pinda.pet	987	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1130	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	1145	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1147	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	1241	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1248	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1280	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1285	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1291	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1296	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1364	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1366	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1406	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1444	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1446	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	1458	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1461	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1463	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1468	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1474	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1482	undeclared	T <name> is not declared in the current scope.
+source/entities/player_entities/pinda.pet	1487	conversion	Cannot assign a value of type T as constants.pet.interactable_ids. Convert explicitly with constants.pet.interactable_ids(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	1498	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/entities/player_entities/pinda.pet	1501	conversion	Cannot assign a value of type T as constants.pet.interactable_ids. Convert explicitly with constants.pet.interactable_ids(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	1557	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1560	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1610	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	1611	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	1649	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1680	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1774	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1937	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	1977	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/entities/player_entities/pinda.pet	1990	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	2004	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2088	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2088	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2218	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2219	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2311	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	2312	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	2330	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2333	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	2518	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2540	conversion	Cannot assign a value of type T as T.character_states. Convert explicitly with character_states(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	2556	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	2562	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	2563	conversion	Cannot assign a value of type T as T.character_states. Convert explicitly with character_states(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	2572	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2659	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2662	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2667	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2676	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2679	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2688	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2691	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2781	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/entities/player_entities/pinda.pet	2827	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2839	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2851	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2854	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2860	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2864	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2873	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2884	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2900	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2912	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2924	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2927	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2939	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2942	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2958	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2961	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2964	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2969	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2975	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2979	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	2990	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2992	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	2999	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	3006	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	3013	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	3066	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	3073	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	3087	other	T of type T cannot be indexed.
+source/entities/player_entities/pinda.pet	3089	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/entities/player_entities/pinda.pet	3136	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	3150	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	3156	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	3170	conversion	Cannot use a value of type T as T.feet. Convert explicitly with feet(x), which checks that it is one of the values.
+source/entities/player_entities/pinda.pet	3206	missing-member	T has no property <name>.
+source/entities/player_entities/pinda.pet	3256	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	3261	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda.pet	3263	cascade	<decl> has errors (<path>).
+source/entities/player_entities/pinda_animation_tree/pinda_animation_tree.pet	8	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/entities/player_entities/terrain_detector.pet	9	conversion	Cannot assign a value of type T as constants.pet.terrain_states. Convert explicitly with constants.pet.terrain_states(x), which checks that it is one of the values.
+source/entities/player_entities/terrain_detector.pet	25	missing-member	Object has no method <name>.
+source/entities/player_entities/touch_detector.pet	34	other	<name> looks for a value of type T in T, not T.
+source/entities/snowman.pet	32	missing-member	T has no property <name>.
+source/entities/snowman.pet	33	missing-member	T has no property <name>.
+source/entities/snowman.pet	45	cascade	<decl> has errors (<path>).
+source/entities/snowman.pet	58	cascade	<decl> has errors (<path>).
+source/entities/snowman.pet	59	missing-member	T has no property <name>.
+source/entities/snowman.pet	61	cascade	<decl> has errors (<path>).
+source/entities/snowman.pet	62	missing-member	T has no property <name>.
+source/entities/snowman.pet	64	cascade	<decl> has errors (<path>).
+source/entities/snowman.pet	65	missing-member	T has no property <name>.
+source/entities/snowman.pet	69	missing-member	T has no property <name>.
+source/entities/snowman.pet	70	missing-member	T has no property <name>.
+source/entities/snowman.pet	71	missing-member	T has no property <name>.
+source/fx/footstep_fx/footsteps.pet	29	missing-member	T has no property <name>.
+source/fx/ice_fx/ice_interaction.pet	15	missing-member	T has no property <name>.
+source/fx/ice_fx/ice_interaction.pet	20	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_interaction.pet	16	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_interaction.pet	27	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_interaction.pet	27	cascade	<decl> has errors (<path>).
+source/fx/snow_fx/snow_interaction.pet	31	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_interaction.pet	32	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_trail.pet	41	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_trail.pet	49	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_trail.pet	50	missing-member	T has no property <name>.
+source/fx/snow_fx/snow_trail.pet	69	missing-member	T has no property <name>.
+source/fx/title.pet	55	cascade	<decl> has errors (<path>).
+source/fx/title.pet	56	cascade	<decl> has errors (<path>).
+source/fx/title.pet	58	cascade	<decl> has errors (<path>).
+source/fx/title.pet	66	cascade	<decl> has errors (<path>).
+source/globals/assignment.pet	17	missing-member	T has no method <name>.
+source/globals/assignment.pet	28	missing-member	T has no method <name>.
+source/globals/context.pet	22	other	An @onready member needs an initializer.
+source/globals/context.pet	23	other	An @onready member needs an initializer.
+source/globals/context.pet	24	other	An @onready member needs an initializer.
+source/globals/context.pet	25	other	An @onready member needs an initializer.
+source/globals/context.pet	26	other	An @onready member needs an initializer.
+source/globals/context.pet	27	other	An @onready member needs an initializer.
+source/globals/context.pet	28	other	An @onready member needs an initializer.
+source/globals/context.pet	29	other	An @onready member needs an initializer.
+source/globals/context.pet	30	other	An @onready member needs an initializer.
+source/globals/context.pet	31	other	An @onready member needs an initializer.
+source/globals/context.pet	32	other	An @onready member needs an initializer.
+source/globals/context.pet	33	other	An @onready member needs an initializer.
+source/globals/context.pet	34	other	An @onready member needs an initializer.
+source/globals/context.pet	35	other	An @onready member needs an initializer.
+source/globals/context.pet	36	other	An @onready member needs an initializer.
+source/globals/context.pet	37	other	An @onready member needs an initializer.
+source/globals/context.pet	38	other	An @onready member needs an initializer.
+source/globals/game_status.pet	27	slot-unchecked	<name> needs a type or an initial value.
+source/globals/game_status.pet	44	other	Cannot put a value of type T in T.
+source/globals/game_status.pet	45	other	Cannot put a value of type T in T.
+source/globals/game_status.pet	46	other	Cannot put a value of type T in T.
+source/globals/game_status.pet	47	other	Cannot put a value of type T in T.
+source/globals/game_status.pet	69	cascade	<decl> has errors (<path>).
+source/globals/game_status.pet	70	cascade	<decl> has errors (<path>).
+source/globals/game_status.pet	71	cascade	<decl> has errors (<path>).
+source/globals/game_status.pet	81	slot-unchecked	Parameter <name> needs a type.
+source/globals/game_status.pet	84	cascade	<decl> has errors (<path>).
+source/globals/game_status.pet	86	variant	<name> looks for a value of type constants.pet.interactable_ids in T, not Variant.
+source/globals/game_status.pet	88	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/game_status.pet	92	variant	<name> looks for a value of type constants.pet.interactable_ids in T, not Variant.
+source/globals/game_status.pet	94	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/game_status.pet	98	variant	<name> looks for a value of type constants.pet.interactable_ids in T, not Variant.
+source/globals/game_status.pet	100	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/game_status.pet	107	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/game_status.pet	114	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/globals/game_status.pet	116	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/game_status.pet	120	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/game_status.pet	121	cascade	<decl> has errors (<path>).
+source/globals/input_controller.pet	44	missing-member	T has no property <name>.
+source/globals/input_controller.pet	59	other	There is no resource with the uid uid://c4rkp4jj27c0c.
+source/globals/input_controller.pet	60	other	There is no resource with the uid uid://kcwun8id06o2.
+source/globals/input_controller.pet	245	missing-member	T has no property <name>.
+source/globals/input_controller.pet	246	missing-member	T has no property <name>.
+source/globals/save_manager.pet	9	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	10	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	12	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	12	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	60	missing-member	T has no method <name>.
+source/globals/save_manager.pet	79	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	80	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	80	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	81	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	88	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	100	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	101	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	102	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	103	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	108	cascade	<decl> has errors (<path>).
+source/globals/save_manager.pet	137	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/save_manager.pet	138	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/globals/save_manager.pet	139	missing-member	T has no property <name>.
+source/globals/save_manager.pet	139	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/save_manager.pet	140	missing-member	T has no property <name>.
+source/globals/save_manager.pet	140	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/save_manager.pet	141	missing-member	T has no property <name>.
+source/globals/save_manager.pet	141	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/save_manager.pet	144	missing-member	T has no method <name>.
+source/globals/save_manager.pet	147	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/globals/settings.pet	23	cascade	<decl> has errors (<path>).
+source/globals/settings.pet	112	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/settings.pet	123	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/globals/settings.pet	144	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/globals/settings.pet	147	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/globals/settings.pet	236	missing-member	T has no property <name>.
+source/globals/settings.pet	241	missing-member	T has no property <name>.
+source/globals/wiggle_manager.pet	10	missing-member	T has no method <name>.
+source/levels/clearing.pet	6	cascade	<decl> has errors (<path>).
+source/levels/world.pet	4	cascade	<decl> has errors (<path>).
+source/obstacles/bushes.pet	83	missing-member	T has no property <name>.
+source/obstacles/bushes.pet	108	cascade	<decl> has errors (<path>).
+source/obstacles/generic_tripping_hazard.pet	12	other	generic_tripping_hazard.pet has no signal <name>.
+source/obstacles/reeds.pet	6	other	reeds.pet has no signal <name>.
+source/obstacles/reeds.pet	9	cascade	<decl> has errors (<path>).
+source/obstacles/shrubs.pet	6	other	shrubs.pet has no signal <name>.
+source/obstacles/shrubs.pet	9	cascade	<decl> has errors (<path>).
+source/obstacles/topple_entity_class.pet	26	other	T has no member <name>.
+source/obstacles/topple_entity_class.pet	94	cascade	<decl> has errors (<path>).
+source/obstacles/topple_entity_class.pet	101	cascade	<decl> has errors (<path>).
+source/sequences/background_elements/background_elements_ui.pet	10	cascade	<decl> has errors (<path>).
+source/sequences/background_elements/background_elements_ui.pet	22	missing-member	T has no property <name>.
+source/sequences/credits/credits.pet	29	cascade	<decl> has errors (<path>).
+source/sequences/credits/credits.pet	36	other	<name> looks for a value of type T.sequence_states in T, not T.
+source/sequences/credits/credits.pet	37	other	The keys of T are T.sequence_states, not T.
+source/sequences/credits/credits.pet	39	cascade	<decl> has errors (<path>).
+source/sequences/credits/credits.pet	47	other	The keys of T are T.sequence_states, not T.
+source/sequences/credits/credits.pet	51	cascade	<decl> has errors (<path>).
+source/sequences/credits/credits.pet	56	cascade	<decl> has errors (<path>).
+source/sequences/credits/credits.pet	59	cascade	<decl> has errors (<path>).
+source/sequences/credits/credits.pet	70	cascade	<decl> has errors (<path>).
+source/sequences/credits/credits.pet	88	cascade	<decl> has errors (<path>).
+source/sequences/credits/credits.pet	91	missing-resource	There is no resource at <path>.
+source/sequences/credits/credits.pet	108	missing-member	T has no method <name>.
+source/sequences/credits/credits.pet	110	missing-member	T has no property <name>.
+source/sequences/credits/credits.pet	117	missing-member	T has no property <name>.
+source/sequences/ending.pet	43	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	49	other	<name> looks for a value of type T.sequence_states in T, not T.
+source/sequences/ending.pet	50	other	The keys of T are T.sequence_states, not T.
+source/sequences/ending.pet	55	other	The keys of T are T.sequence_states, not T.
+source/sequences/ending.pet	59	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	68	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	69	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	69	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	74	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	75	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	76	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	77	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/ending.pet	81	missing-member	T has no property <name>.
+source/sequences/ending.pet	84	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	87	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/ending.pet	91	other	<name> of T is not pub.
+source/sequences/ending.pet	91	missing-member	T has no property <name>.
+source/sequences/ending.pet	94	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	109	missing-member	T has no property <name>.
+source/sequences/ending.pet	109	missing-member	T has no property <name>.
+source/sequences/ending.pet	110	missing-member	T has no property <name>.
+source/sequences/ending.pet	126	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	126	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	127	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	127	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	135	other	<name> of T is not pub.
+source/sequences/ending.pet	136	missing-member	T has no property <name>.
+source/sequences/ending.pet	137	missing-member	T has no property <name>.
+source/sequences/ending.pet	139	other	<name> of T is not pub.
+source/sequences/ending.pet	140	missing-member	T has no property <name>.
+source/sequences/ending.pet	141	missing-member	T has no property <name>.
+source/sequences/ending.pet	165	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	166	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	176	cascade	<decl> has errors (<path>).
+source/sequences/ending.pet	176	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	66	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	77	other	<name> looks for a value of type T.sequence_states in T, not T.
+source/sequences/intro.pet	78	other	The keys of T are T.sequence_states, not T.
+source/sequences/intro.pet	81	missing-member	T has no property <name>.
+source/sequences/intro.pet	88	other	The keys of T are T.sequence_states, not T.
+source/sequences/intro.pet	92	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	104	other	<name> of T is not pub.
+source/sequences/intro.pet	105	missing-member	T has no property <name>.
+source/sequences/intro.pet	106	missing-member	T has no property <name>.
+source/sequences/intro.pet	112	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	113	other	<name> of T is not pub.
+source/sequences/intro.pet	114	missing-member	T has no property <name>.
+source/sequences/intro.pet	115	missing-member	T has no property <name>.
+source/sequences/intro.pet	119	other	<name> of T is not pub.
+source/sequences/intro.pet	119	missing-member	T has no property <name>.
+source/sequences/intro.pet	122	missing-member	T has no property <name>.
+source/sequences/intro.pet	130	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	131	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	132	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	133	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/intro.pet	134	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/intro.pet	137	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	139	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	147	missing-member	T has no property <name>.
+source/sequences/intro.pet	149	missing-member	T has no property <name>.
+source/sequences/intro.pet	155	cascade	<decl> has errors (<path>).
+source/sequences/intro.pet	157	other	<name> of T is not pub.
+source/sequences/intro.pet	158	missing-member	T has no property <name>.
+source/sequences/intro.pet	159	missing-member	T has no property <name>.
+source/sequences/intro.pet	163	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/intro.pet	166	other	<name> of T is not pub.
+source/sequences/intro.pet	167	missing-member	T has no property <name>.
+source/sequences/intro.pet	168	missing-member	T has no property <name>.
+source/sequences/intro.pet	172	other	<name> of T is not pub.
+source/sequences/intro.pet	172	missing-member	T has no property <name>.
+source/sequences/intro.pet	187	missing-member	T has no property <name>.
+source/sequences/intro.pet	187	missing-member	T has no property <name>.
+source/sequences/intro.pet	188	missing-member	T has no property <name>.
+source/sequences/intro.pet	197	missing-member	T has no property <name>.
+source/sequences/intro.pet	197	missing-member	T has no property <name>.
+source/sequences/intro.pet	198	missing-member	T has no property <name>.
+source/sequences/intro.pet	203	missing-member	T has no property <name>.
+source/sequences/intro.pet	220	other	<name> of T is not pub.
+source/sequences/intro.pet	221	missing-member	T has no property <name>.
+source/sequences/intro.pet	222	missing-member	T has no property <name>.
+source/sequences/intro.pet	254	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/sequences/intro.pet	275	other	<name> of T is not pub.
+source/sequences/intro.pet	276	missing-member	T has no property <name>.
+source/sequences/intro.pet	277	missing-member	T has no property <name>.
+source/sequences/intro.pet	284	missing-member	T has no property <name>.
+source/sequences/intro.pet	289	other	<name> of T is not pub.
+source/sequences/intro.pet	290	missing-member	T has no property <name>.
+source/sequences/intro.pet	291	missing-member	T has no property <name>.
+source/sequences/intro.pet	313	other	<name> of T is not pub.
+source/sequences/intro.pet	314	missing-member	T has no property <name>.
+source/sequences/intro.pet	315	missing-member	T has no property <name>.
+source/sequences/intro.pet	347	missing-member	T has no property <name>.
+source/sequences/intro.pet	347	missing-member	T has no property <name>.
+source/sequences/intro.pet	351	other	<name> of T is not pub.
+source/sequences/intro.pet	352	missing-member	T has no property <name>.
+source/sequences/intro.pet	353	missing-member	T has no property <name>.
+source/sequences/intro.pet	366	other	<name> of T is not pub.
+source/sequences/intro.pet	367	missing-member	T has no property <name>.
+source/sequences/intro.pet	368	missing-member	T has no property <name>.
+source/sequences/intro.pet	378	missing-member	T has no property <name>.
+source/sequences/intro.pet	378	missing-member	T has no property <name>.
+source/sequences/intro.pet	423	other	<name> of T is not pub.
+source/sequences/intro.pet	424	missing-member	T has no property <name>.
+source/sequences/intro.pet	425	missing-member	T has no property <name>.
+source/sequences/intro.pet	440	other	<name> of T is not pub.
+source/sequences/intro.pet	441	missing-member	T has no property <name>.
+source/sequences/intro.pet	442	missing-member	T has no property <name>.
+source/sequences/intro.pet	452	other	<name> of T is not pub.
+source/sequences/intro.pet	452	missing-member	T has no property <name>.
+source/sequences/intro.pet	454	other	<name> of T is not pub.
+source/sequences/intro.pet	455	missing-member	T has no property <name>.
+source/sequences/intro.pet	456	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	75	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	87	other	<name> looks for a value of type T.sequence_states in T, not T.
+source/sequences/sequence_gate.pet	88	other	The keys of T are T.sequence_states, not T.
+source/sequences/sequence_gate.pet	94	other	The keys of T are T.sequence_states, not T.
+source/sequences/sequence_gate.pet	100	other	The keys of T are T.sequence_states, not T.
+source/sequences/sequence_gate.pet	109	other	The keys of T are T.sequence_states, not T.
+source/sequences/sequence_gate.pet	128	downcast	T(T) passes T as argument #, which func(constants.pet.interactable_ids) does not take.
+source/sequences/sequence_gate.pet	133	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	134	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	135	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	136	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	139	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/sequence_gate.pet	140	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/sequence_gate.pet	149	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	152	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/sequences/sequence_gate.pet	154	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	159	downcast	T(T) passes T as argument #, which func(constants.pet.interactable_ids) does not take.
+source/sequences/sequence_gate.pet	170	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	171	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	171	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	172	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	173	cascade	<decl> has errors (<path>).
+source/sequences/sequence_gate.pet	173	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	195	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	196	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	197	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	225	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	226	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	227	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	254	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	255	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	256	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	271	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	272	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	273	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	275	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	292	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	293	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	294	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	321	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	322	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	323	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	341	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	342	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	343	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	380	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	381	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	382	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	454	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	455	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	456	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	466	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	484	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	485	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	486	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	489	downcast	T(T) passes T as argument #, which func(constants.pet.interactable_ids = ...) does not take.
+source/sequences/sequence_gate.pet	505	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	506	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	507	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	565	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	572	other	<name> of T is not pub.
+source/sequences/sequence_gate.pet	573	missing-member	T has no property <name>.
+source/sequences/sequence_gate.pet	574	missing-member	T has no property <name>.
+source/user_interface/debug_ui.pet	24	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/user_interface/debug_ui.pet	27	missing-member	T has no property <name>.
+source/user_interface/debug_ui.pet	28	missing-member	T has no property <name>.
+source/user_interface/launch_logos.pet	13	cascade	<decl> has errors (<path>).
+source/user_interface/launch_logos.pet	17	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	13	missing-member	T has no property <name>.
+source/user_interface/menus/main_menu.pet	44	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/user_interface/menus/main_menu.pet	66	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	70	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	70	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	71	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	72	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	85	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	85	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	88	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	100	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	133	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	133	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	169	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	172	missing-member	T has no method <name>.
+source/user_interface/menus/main_menu.pet	177	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	178	cascade	<decl> has errors (<path>).
+source/user_interface/menus/main_menu.pet	178	cascade	<decl> has errors (<path>).
+source/user_interface/menus/menu_ui.pet	11	other	Cannot return a value of type T as T.
+source/user_interface/menus/menu_ui.pet	14	cascade	<decl> has errors (<path>).
+source/user_interface/menus/menu_ui.pet	20	missing-member	T has no property <name>.
+source/user_interface/menus/menu_ui.pet	20	missing-member	T has no property <name>.
+source/user_interface/menus/pause.pet	28	missing-member	T has no property <name>.
+source/user_interface/menus/pause.pet	30	missing-member	T has no property <name>.
+source/user_interface/menus/pause.pet	59	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	65	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	66	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	72	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	80	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	80	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	84	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	102	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	108	cascade	<decl> has errors (<path>).
+source/user_interface/menus/pause.pet	123	cascade	<decl> has errors (<path>).
+source/user_interface/menus/settings_menu.pet	58	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	81	cascade	<decl> has errors (<path>).
+source/user_interface/menus/settings_menu.pet	82	cascade	<decl> has errors (<path>).
+source/user_interface/menus/settings_menu.pet	84	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	84	other	Parameter <name> needs a type: nothing the lambda goes to gives one.
+source/user_interface/menus/settings_menu.pet	120	no-class-name	Parameter <name> needs a type.
+source/user_interface/menus/settings_menu.pet	121	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	121	missing-resource	There is no resource at <path>.
+source/user_interface/menus/settings_menu.pet	121	missing-resource	There is no resource at <path>.
+source/user_interface/menus/settings_menu.pet	122	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	122	missing-resource	There is no resource at <path>.
+source/user_interface/menus/settings_menu.pet	123	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	123	missing-resource	There is no resource at <path>.
+source/user_interface/menus/settings_menu.pet	123	missing-resource	There is no resource at <path>.
+source/user_interface/menus/settings_menu.pet	124	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	124	missing-resource	There is no resource at <path>.
+source/user_interface/menus/settings_menu.pet	124	missing-resource	There is no resource at <path>.
+source/user_interface/menus/settings_menu.pet	127	variant	<name> requires T, found Variant.
+source/user_interface/menus/settings_menu.pet	129	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	157	cascade	<decl> has errors (<path>).
+source/user_interface/menus/settings_menu.pet	159	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	159	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	160	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	166	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/user_interface/menus/settings_menu.pet	172	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/user_interface/menus/settings_menu.pet	176	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	178	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	179	missing-member	T has no property <name>.
+source/user_interface/menus/settings_menu.pet	198	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	211	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	212	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	213	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	214	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	218	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	222	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	226	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	230	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	276	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	284	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	291	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/menus/settings_menu.pet	294	variant	Cannot read <name> of a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/user_interface/mouse_cursor.pet	53	cascade	<decl> has errors (<path>).
+source/user_interface/mouse_cursor.pet	54	cascade	<decl> has errors (<path>).
+source/user_interface/mouse_cursor.pet	68	no-class-name	Parameter <name> needs a type.
+source/user_interface/mouse_cursor.pet	68	no-class-name	Parameter <name> needs a type.
+source/user_interface/transition_screen.pet	22	missing-member	T has no property <name>.
+source/utility/collectable_item.pet	9	cascade	<decl> has errors (<path>).
+source/utility/collectable_item.pet	12	cascade	<decl> has errors (<path>).
+source/utility/collectable_item.pet	71	downcast	Cannot assign a value of type T as T.
+source/utility/collectable_item.pet	76	downcast	Cannot assign a value of type T as T.
+source/utility/collectable_item.pet	79	other	T has no member <name>.
+source/utility/collectable_item.pet	80	other	T has no method <name>.
+source/utility/collectable_item.pet	105	conversion	Cannot pass a value of type T as game_status.pet.item_states. Convert explicitly with game_status.pet.item_states(x), which checks that it is one of the values.
+source/utility/collectable_item.pet	118	cascade	<decl> has errors (<path>).
+source/utility/collectable_item.pet	119	cascade	<decl> has errors (<path>).
+source/utility/collectable_item.pet	123	other	T has no member <name>.
+source/utility/collectable_item.pet	130	variant	Cannot assign a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/utility/collectable_item.pet	132	other	T has no member <name>.
+source/utility/collectable_item.pet	133	other	T has no member <name>.
+source/utility/collectable_item.pet	159	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/utility/debug_settings.pet	13	cascade	<decl> has errors (<path>).
+source/utility/pivot_grid.pet	11	variant	Cannot pass a value of type Variant as T. Convert it first with T(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	15	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/utility/pivot_grid.pet	16	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	18	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	43	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	57	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	57	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	58	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	58	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/utility/pivot_grid.pet	69	slot-unchecked	Parameter <name> needs a type.
+source/utility/pivot_grid.pet	76	slot-no-inflow	Parameter <name> needs a type.
+source/utility/pivot_grid.pet	84	variant	Cannot call <name> on a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`. To call a method by name, convert it to Object and use call().
+source/utility/pivot_grid.pet	86	variant	Cannot index a Variant. Convert it first with T(v), decode it into a struct with T.try_from(v), or narrow it with `T`.
+source/entities/player_entities/emote_bubble.pet	59	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	32	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	33	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	35	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	7	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	8	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	10	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	11	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	14	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	17	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/gate.pet	18	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/fx/title.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	32	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	33	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	35	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/player_entities/emote_bubble.pet	59	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/player_entities/emote_bubble.pet	59	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/player_entities/emote_bubble.pet	59	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/player_entities/emote_bubble.pet	59	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/snowman.pet	12	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/snowman.pet	13	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/snowman.pet	14	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/snowman.pet	15	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/snowman.pet	16	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	32	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	33	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	35	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	32	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	33	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	35	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/collectable_item.pet	31	other	<path>: the value stored for <name> of <node> does not fit its type: expected constants.pet.interactable_ids, found #, which is none of its values.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T is connected to <f>(), which passes T here.
+source/entities/player_entities/chocomel.pet	169	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/player_entities/leash.pet	26	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/player_entities/pinda.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/entities/player_entities/pinda.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/entities/player_entities/pinda.pet	384	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/utility/light_area.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/utility/light_area.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/utility/light_area.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/utility/light_area.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/audio/sfx/world/item_hint_sound.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/audio/sfx/world/item_hint_sound.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/audio/sfx/world/item_hint_sound.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/audio/sfx/world/item_hint_sound.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/audio/sfx/world/item_hint_sound.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/audio/sfx/world/item_hint_sound.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/audio/sfx/world/item_hint_sound.pet	3	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found null.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T/T/T is connected to <f>(), which passes T here.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T/T/T is connected to <f>(), which passes T here.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T/T/T is connected to <f>(), which passes T here.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T/T/T is connected to <f>(), which passes T here.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T/T/T is connected to <f>(), which passes T here.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T/T/T is connected to <f>(), which passes T here.
+source/entities/music_zone_trigger.pet	20	other	<path>: the signal <name> of T/T/T is connected to <f>(), which passes T here.
+source/user_interface/menus/main_menu.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/user_interface/menus/main_menu.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/user_interface/menus/main_menu.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/user_interface/menus/pause.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/user_interface/menus/pause.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.
+source/user_interface/menus/pause.pet	1	other	<path>: the signal <name> of T is connected to <f>(), which this class does not declare.

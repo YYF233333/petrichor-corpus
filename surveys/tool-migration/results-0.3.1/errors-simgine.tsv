@@ -1,0 +1,45 @@
+file	line	cause	template
+character_editor/appearance/appearance_panel.pet	21	variant	Cannot assign a value of type Variant as T. Convert it first with v as T, or narrow it with `T`.
+character_editor/appearance/appearance_panel.pet	44	other	T(T) has no member <name>.
+character_editor/appearance/appearance_panel.pet	47	other	<name> is a virtual engine method.
+character_editor/appearance/appearance_panel.pet	49	other	T(T) has no member <name>.
+character_editor/appearance/appearance_panel.pet	50	other	T(T) has no member <name>.
+character_editor/appearance/appearance_panel.pet	53	other	T(T) has no member <name>.
+character_editor/appearance/appearance_panel.pet	54	other	T(T) has no member <name>.
+character_editor/appearance/appearance_panel.pet	57	other	<name> is a virtual engine method.
+character_editor/appearance/body/body_tab.pet	10	other	<name> is a virtual engine method.
+character_editor/appearance/body/body_tab.pet	11	other	<name> is a virtual engine method.
+character_editor/appearance/body/body_tab.pet	19	other	<name> is a virtual engine method.
+character_editor/appearance/body/body_tab.pet	20	other	<name> is a virtual engine method.
+character_editor/appearance/body/body_tab.pet	39	other	T(T) has no member <name>.
+character_editor/appearance/body/modifier_list.pet	18	other	T(T) has no member <name>.
+character_editor/appearance/body/modifier_slider.pet	93	other	<name> is a virtual engine method.
+character_editor/appearance/body/modifier_slider.pet	94	other	<name> is a virtual engine method.
+character_editor/appearance/body/modifier_slider.pet	105	other	<name> is a virtual engine method.
+character_editor/appearance/items/look_item_list.pet	25	rule	A signal is connected to a function value, such as a method name, whose parameters it can check; found T.
+character_editor/appearance/items/look_item_preview.pet	43	variant	The elements are Variant, which the loop variable of type T cannot hold.
+character_editor/appearance/items/look_items_tab.pet	37	other	T(T) has no member <name>.
+character_editor/appearance/items/look_items_tab.pet	38	other	T(T) has no member <name>.
+character_editor/appearance/items/look_items_tab.pet	39	other	T(T) has no member <name>.
+character_editor/editor_family.pet	38	other	T(T) has no member <name>.
+character_editor/editor_family.pet	39	other	T(T) has no member <name>.
+character_editor/editor_family.pet	45	other	T(T) has no member <name>.
+character_editor/editor_family.pet	46	other	T(T) has no member <name>.
+character_editor/editor_family.pet	58	stays-gdscript	T is a class of another language, which has no interfaces.
+character_editor/members/character_portrait.pet	30	other	<name> is a virtual engine method.
+character_editor/members/member_button.pet	17	other	T() has no member <name>.
+character_editor/profile.pet	3	stays-gdscript	T is a class of another language, which has no interfaces.
+character_editor/profile.pet	21	downcast	T(T) passes T as argument #, which func(T) does not take.
+character_editor/profile.pet	22	downcast	T(T) passes T as argument #, which func(T) does not take.
+character_editor/profile.pet	32	dictionary-member	T has no member <name>.
+character_editor/profile.pet	41	dictionary-member	T has no member <name>.
+character_editor/profile.pet	43	dictionary-member	T has no member <name>.
+character_editor/profile.pet	51	dictionary-member	T has no member <name>.
+character_editor/profile.pet	53	dictionary-member	T has no member <name>.
+character_editor/profile.pet	56	stays-gdscript	T is a class of another language, which has no interfaces.
+character_editor/profile.pet	65	stays-gdscript	T is a class of another language, which has no interfaces.
+character_editor/profile.pet	67	dictionary-member	T has no member <name>.
+character_editor/profile.pet	69	dictionary-member	T has no member <name>.
+characters/animations/animation_clip.pet	81	other	Cannot assign a value of type T as T. T elements may be of any type; narrow it with `T`, or copy them in with assign().
+characters/animations/animation_clip.pet	83	other	as only converts objects; convert to T with T(x) or T.try_from(x).
+characters/animations/animation_clip.pet	110	variant	The elements are Variant, which the loop variable of type T cannot hold.

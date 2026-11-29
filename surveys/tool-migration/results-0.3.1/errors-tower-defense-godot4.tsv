@@ -1,0 +1,17 @@
+file	line	cause	template
+entities/projectiles/missile/homing_missile.pet	1	cascade	Base script <decl> has errors (line #).
+entities/projectiles/missile/homing_missile.pet	10	cascade	<decl> has errors (<path>).
+entities/projectiles/missile/homing_missile.pet	20	cascade	<decl> has errors (<path>).
+entities/projectiles/projectile.pet	18	slot-unchecked	<name> needs a type or an initial value.
+entities/state_machine.pet	31	missing-member	T has no property <name>.
+interfaces/HUD/entity/entity_hud.pet	30	slot-no-inflow	Parameter <name> needs a type.
+scenes/maps/map.pet	29	missing-member	T has no property <name>.
+scenes/maps/map.pet	30	missing-member	T has no property <name>.
+scenes/maps/map.pet	31	missing-member	T has no property <name>.
+scenes/maps/map.pet	32	missing-member	T has no property <name>.
+scenes/maps/map.pet	33	missing-member	T has no property <name>.
+scenes/maps/map.pet	35	missing-member	T has no property <name>.
+scenes/maps/turret_slot/turret_slot.pet	34	rule	<path>: the root has no node at <name>.
+scenes/maps/turret_slot/turret_slot.pet	49	missing-member	T has no method <name>.
+entities/turrets/turret.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
+entities/turrets/turret.pet	9	other	<path>: the value stored for <name> of <node> does not fit its type: expected T, found T.
