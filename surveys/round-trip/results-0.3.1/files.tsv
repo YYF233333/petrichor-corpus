@@ -180,7 +180,7 @@ Godot-2D-Action-Game/scripts/Resource/Effects.gd	identical
 Godot-2D-Action-Game/scripts/Resource/RoleTalents.gd	identical
 Godot-2D-Action-Game/scripts/StateMachine/EnemyStateMachine.gd	known
 Godot-2D-Action-Game/scripts/StateMachine/StateMachine.gd	known
-Godot-4-Tower-Defense-Template/Scenes/main/Data.gd	other
+Godot-4-Tower-Defense-Template/Scenes/main/Data.gd	known
 Godot-4-Tower-Defense-Template/Scenes/ui/gameOver/game_over_panel.gd	identical
 Godot-4-Tower-Defense-Template/Scenes/ui/hud.gd	known
 Godot-4-Tower-Defense-Template/Scenes/ui/mainMenu/main_menu.gd	known
@@ -310,7 +310,7 @@ GodotProjectZero/scenes/language_selection/language_buttons/language_button_zh/l
 GodotProjectZero/scenes/manager/screen_manager/screen_manager.gd	identical
 GodotProjectZero/scenes/ui/event_tracker/event_tracker_item/event_tracker_item.gd	identical
 GodotProjectZero/scenes/ui/screen/darkness_screen/enemy/enemy_progress_bar/enemy_progress_bar.gd	identical
-GodotProjectZero/scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.gd	other
+GodotProjectZero/scenes/ui/screen/darkness_screen/enemy/enemy_texture/enemy_texture.gd	known
 GodotProjectZero/scenes/ui/screen/managment_screen/manager_settings_container/scale_button/scale_button.gd	identical
 GodotProjectZero/scenes/ui/screen/settings_screen/settings_slider/settings_slider.gd	known
 GodotProjectZero/scenes/ui/screen/unknown_screen/unknown_screen.gd	identical
@@ -358,7 +358,7 @@ Legacy_SM63Redux/classes/pickup/coin/coin_particles.gd	identical
 Legacy_SM63Redux/classes/pickup/fludd_box/box_break.gd	identical
 Legacy_SM63Redux/classes/pickup/fludd_box/fludd_entity.gd	identical
 Legacy_SM63Redux/classes/solid/breakable_box/box_particle.gd	known
-Legacy_SM63Redux/classes/solid/wooden_platform/wooden_platform.gd	other
+Legacy_SM63Redux/classes/solid/wooden_platform/wooden_platform.gd	known
 Legacy_SM63Redux/gui/hud/pause_content.gd	known
 Legacy_SM63Redux/gui/life_meter/coin_charge.gd	known
 Legacy_SM63Redux/gui/pause/map_course.gd	identical
@@ -400,11 +400,11 @@ Lost-Pilot/scripts/room_generator.gd	identical
 Lost-Pilot/scripts/ui/base/wheel_option.gd	identical
 Lost-Pilot/scripts/walker.gd	identical
 Microverse/script/CameraController.gd	known
-Microverse/script/CharacterPersonality.gd	other
+Microverse/script/CharacterPersonality.gd	known
 Microverse/script/RoomArea.gd	identical
 Microverse/script/RoomData.gd	identical
 Microverse/script/ui/SaveLoadUIManager.gd	identical
-OpMon/Objects/Enumerations.gd	other
+OpMon/Objects/Enumerations.gd	known
 OpMon/Scenes/Battle/BaseDialog.gd	identical
 OpMon/Scenes/Interface/Camera.gd	identical
 OpMon/Scenes/Intro/IntroScene.gd	identical
@@ -855,7 +855,7 @@ Super-Mario-Bros.-Remastered-Public/Scripts/Classes/Resources/RandomizedResource
 Super-Mario-Bros.-Remastered-Public/Scripts/Classes/Resources/SettingsResource.gd	known
 Super-Mario-Bros.-Remastered-Public/Scripts/Classes/Resources/ThemedResource.gd	identical
 Super-Mario-Bros.-Remastered-Public/Scripts/Classes/Resources/TimedResource.gd	identical
-Super-Mario-Bros.-Remastered-Public/Scripts/Classes/Singletons/ChallengeModeHandler.gd	other
+Super-Mario-Bros.-Remastered-Public/Scripts/Classes/Singletons/ChallengeModeHandler.gd	known
 Super-Mario-Bros.-Remastered-Public/Scripts/Classes/States/StateMachine.gd	known
 Super-Mario-Bros.-Remastered-Public/Scripts/Classes/UI/CustomLineEdit.gd	identical
 Super-Mario-Bros.-Remastered-Public/Scripts/Classes/UI/PackAnimatedSprite2D.gd	identical
@@ -904,7 +904,7 @@ Super-Mario-World-Remastered-Public/Scripts/Classes/Blocks/flying_question_block
 Super-Mario-World-Remastered-Public/Scripts/Classes/Blocks/on_off_block.gd	known
 Super-Mario-World-Remastered-Public/Scripts/Classes/Blocks/p_switch_question_block_secret.gd	identical
 Super-Mario-World-Remastered-Public/Scripts/Classes/Blocks/spinning_spin_block.gd	identical
-Super-Mario-World-Remastered-Public/Scripts/Classes/Characters/Luigi.gd	other
+Super-Mario-World-Remastered-Public/Scripts/Classes/Characters/Luigi.gd	known
 Super-Mario-World-Remastered-Public/Scripts/Classes/ConditionalReplace.gd	identical
 Super-Mario-World-Remastered-Public/Scripts/Classes/CustomGFX.gd	known
 Super-Mario-World-Remastered-Public/Scripts/Classes/CustomParticle.gd	identical
@@ -969,7 +969,7 @@ Super-Mario-World-Remastered-Public/Scripts/LevelGimicks/spotlight.gd	identical
 Super-Mario-World-Remastered-Public/Scripts/LevelGimicks/sprite_test.gd	other
 Super-Mario-World-Remastered-Public/Scripts/LevelGimicks/tilemap_switch_rise.gd	known
 Super-Mario-World-Remastered-Public/Scripts/Parts/onetimeparticle.gd	identical
-Super-Mario-World-Remastered-Public/Scripts/Parts/tile_map_layer.gd	other
+Super-Mario-World-Remastered-Public/Scripts/Parts/tile_map_layer.gd	known
 Super-Mario-World-Remastered-Public/Scripts/Projectile/PlayerHammerProjectile.gd	identical
 Super-Mario-World-Remastered-Public/Scripts/Projectile/map_switch_palace_block_particle.gd	identical
 Super-Mario-World-Remastered-Public/Scripts/UI/CoopHUD.gd	identical
@@ -1333,14 +1333,14 @@ godot-2d-builder/godot/Systems/Power/PowerReceiver.gd	known
 godot-2d-builder/godot/Systems/Power/PowerSource.gd	known
 godot-2d-builder/godot/Systems/Recipes.gd	known
 godot-2d-builder/start-project-2/Autoload/Events.gd	known
-godot-2d-builder/start-project-2/Entities/Blueprints/PowerDirection.gd	other
+godot-2d-builder/start-project-2/Entities/Blueprints/PowerDirection.gd	known
 godot-2d-builder/start-project-2/Entities/Player/Player.gd	identical
 godot-2d-builder/start-project-2/Shared/Types.gd	identical
 godot-2d-builder/start-project-2/Systems/EntityTracker.gd	known
 godot-2d-builder/start-project-2/Systems/Power/PowerReceiver.gd	known
 godot-2d-builder/start-project-2/Systems/Power/PowerSource.gd	known
 godot-2d-builder/start-project-3/Autoload/Events.gd	known
-godot-2d-builder/start-project-3/Entities/Blueprints/PowerDirection.gd	other
+godot-2d-builder/start-project-3/Entities/Blueprints/PowerDirection.gd	known
 godot-2d-builder/start-project-3/Entities/Player/Player.gd	known
 godot-2d-builder/start-project-3/GUI/Inventory/QuickbarInventoryPanel.gd	identical
 godot-2d-builder/start-project-3/Shared/Types.gd	identical
@@ -1718,7 +1718,7 @@ opengs/editor/ui/province_editor.gd	identical
 opengs/game/main_game.gd	identical
 opengs/game/ui/province_selected.gd	identical
 opengs/map/map_highlight.gd	identical
-opengs/map/map_mode.gd	other
+opengs/map/map_mode.gd	known
 opengs/map/map_texture_sdf.gd	identical
 paddles_balls_blocks_walls/scripts/GameStateManager.gd	known
 paddles_balls_blocks_walls/scripts/block_explosion.gd	identical
@@ -1945,8 +1945,8 @@ threadbare/scenes/game_elements/props/hint/resources/input_device_textures.gd	id
 threadbare/scenes/game_elements/props/hint/resources/joypad_axis_textures.gd	identical
 threadbare/scenes/game_elements/props/hint/resources/joypad_textures.gd	identical
 threadbare/scenes/game_elements/props/hint/resources/keyboard_mouse_textures.gd	identical
-threadbare/scenes/game_elements/props/hookable_area/components/hookable_indicator.gd	other
-threadbare/scenes/game_elements/props/interact_area/interact_indicator.gd	other
+threadbare/scenes/game_elements/props/hookable_area/components/hookable_indicator.gd	known
+threadbare/scenes/game_elements/props/interact_area/interact_indicator.gd	known
 threadbare/scenes/game_elements/props/player_follower/player_follower.gd	identical
 threadbare/scenes/game_elements/props/repellable_ball/components/repellable_ball.gd	identical
 threadbare/scenes/game_logic/health_component.gd	identical

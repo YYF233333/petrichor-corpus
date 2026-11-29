@@ -13,7 +13,7 @@ GDWaterKart	1bd4030	20	10	5	4	1	10
 Galaxy-Defiance	1bd4030	32	18	17	1	0	14
 Genesis	1bd4030	21	14	8	6	0	7
 Godot-2D-Action-Game	1bd4030	76	21	14	7	0	55
-Godot-4-Tower-Defense-Template	1bd4030	21	5	2	2	1	16
+Godot-4-Tower-Defense-Template	1bd4030	21	5	2	3	0	16
 Godot-GameTemplate	1bd4030	0	0	0	0	0	0
 Godot-Inventory	1bd4030	33	12	6	6	0	21
 Godot-Plush-Character	1bd4030	7	3	2	1	0	4
@@ -23,15 +23,15 @@ Godot4SourceEngineMovement	1bd4030	14	5	3	2	0	9
 Godot4ThirdPersonCombatPrototype	1bd4030	134	34	28	6	0	100
 GodotDynamicInventorySystem	1bd4030	24	8	6	2	0	16
 GodotFPS-Template	1bd4030	25	16	10	5	1	9
-GodotProjectZero	1bd4030	141	46	39	6	1	95
+GodotProjectZero	1bd4030	141	46	39	7	0	95
 Godot_Universal-Controller-tutorial	1bd4030	51	13	10	3	0	38
 Improved-KCC	1bd4030	15	8	7	1	0	7
-Legacy_SM63Redux	1bd4030	154	38	21	16	1	116
+Legacy_SM63Redux	1bd4030	154	38	21	17	0	116
 LibreAim	1bd4030	33	8	7	1	0	25
 Lost-Pilot	1bd4030	29	9	7	1	1	20
-Microverse	1bd4030	30	5	3	1	1	25
+Microverse	1bd4030	30	5	3	2	0	25
 MultiplayerFPSTutorial	1bd4030	2	0	0	0	0	2
-OpMon	1bd4030	26	4	3	0	1	22
+OpMon	1bd4030	26	4	3	1	0	22
 OpenLiberty	1bd4030	28	17	15	2	0	11
 OpenVic/game	1bd4030	62	16	13	3	0	46
 PSGodotTemplateRepo	1bd4030	33	10	7	3	0	23
@@ -52,8 +52,8 @@ Starter-Kit-FPS	1bd4030	7	3	2	1	0	4
 Starter-Kit-Match-3	1bd4030	4	2	1	1	0	2
 Starter-Kit-Racing	1bd4030	3	1	1	0	0	2
 Strategy-GDScript	1bd4030	26	19	12	7	0	7
-Super-Mario-Bros.-Remastered-Public	1bd4030	370	84	57	26	1	286
-Super-Mario-World-Remastered-Public	1bd4030	507	86	61	22	3	421
+Super-Mario-Bros.-Remastered-Public	1bd4030	370	84	57	27	0	286
+Super-Mario-World-Remastered-Public	1bd4030	507	86	61	24	1	421
 SurvivorsClone_Complete	1bd4030	17	7	4	3	0	10
 TakinGodotTemplate/godot	1bd4030	105	24	18	6	0	81
 TopdownStarter	1bd4030	25	8	6	2	0	17
@@ -72,8 +72,8 @@ game-base-2D	1bd4030	53	31	22	9	0	22
 godot-2d-adventure-tutorial	1bd4030	25	8	4	4	0	17
 godot-2d-builder/godot	1bd4030	48	11	3	8	0	37
 godot-2d-builder/start-project	1bd4030	0	0	0	0	0	0
-godot-2d-builder/start-project-2	1bd4030	16	7	2	4	1	9
-godot-2d-builder/start-project-3	1bd4030	27	8	2	5	1	19
+godot-2d-builder/start-project-2	1bd4030	16	7	2	5	0	9
+godot-2d-builder/start-project-3	1bd4030	27	8	2	6	0	19
 godot-2d-space-game/project	1bd4030	91	22	16	6	0	69
 godot-2d-topdown-template	1bd4030	36	19	11	8	0	17
 godot-3-beginner-2d-platformer/godot-4game	1bd4030	9	5	5	0	0	4
@@ -101,7 +101,7 @@ limbo-godot	1bd4030	11	4	1	3	0	7
 malware-slayer	1bd4030	120	15	8	7	0	105
 moddable-platformer	1bd4030	6	3	2	0	1	3
 museum-of-all-things	1bd4030	60	15	8	7	0	45
-opengs	1bd4030	31	14	9	4	1	17
+opengs	1bd4030	31	14	9	5	0	17
 paddles_balls_blocks_walls	1bd4030	57	17	7	10	0	40
 poder-solar	1bd4030	11	8	5	3	0	3
 shotcaller-godot	1bd4030	125	11	4	7	0	114
@@ -113,7 +113,7 @@ starship-olympics/godot	1bd4030	398	67	43	24	0	331
 super-godot-galaxy	1bd4030	12	5	2	3	0	7
 tanks-of-freedom-ii	1bd4030	292	29	5	24	0	263
 template-beat-em-up	1bd4030	20	14	11	3	0	6
-threadbare	1bd4030	224	90	67	21	2	134
+threadbare	1bd4030	224	90	67	23	0	134
 top-down-action-rpg-template	1bd4030	21	8	3	5	0	13
 tower-defense-godot4	1bd4030	39	31	25	6	0	8
 tower-defense-tutorial	1bd4030	30	12	10	2	0	18
@@ -123,4 +123,4 @@ voxelgame/project	1bd4030	57	15	7	4	4	42
 wutw-public/wutw	1bd4030	353	22	21	0	1	331
 yipiantian/Game	1bd4030	131	11	8	2	1	120
 youtd2	1bd4030	653	42	34	8	0	611
-total	1bd4030	9278	2163	1449	688	26	7115
+total	1bd4030	9278	2163	1449	701	13	7115
