@@ -72,6 +72,9 @@ STEPS = {
         ("property-accessors/count.py", ["{out}"], "report.txt", [("report.txt", "property-accessors/results/report.txt")]),
         ("property-accessors/automatic.py", ["{out}"], "automatic.json", [("automatic.json", "property-accessors/results/automatic.json")]),
     ],
+    "async-setters": [
+        ("async-setters/setters.py", [CORPUS, "{out}"], "summary.txt", [("summary.txt", "async-setters/results/summary.txt"), ("setters.tsv", "async-setters/results/setters.tsv")]),
+    ],
     "implementation-coverage": [
         ("implementation-coverage/coverage.py", [CORPUS, API], "coverage.txt", [("coverage.txt", "implementation-coverage/results/coverage.txt")]),
         ("implementation-coverage/remaining.py", [CORPUS, API], "remaining.txt", [("remaining.txt", "implementation-coverage/results/remaining.txt")]),

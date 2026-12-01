@@ -1,0 +1,29 @@
+corpus: 20 repositories, 2393 first-party .gd files, 254145 lines
+setters containing await: 42 in 5 repositories
+getters containing await: 0
+exported setters: 28
+
+where the setter stores its property, relative to the first await:
+  before: 30
+  before and after: 3
+  on some paths before: 0
+  after: 9
+  never: 0
+
+a path reaches an await before any store: 9
+a store follows an await: 12
+either: 12
+
+condition around the first await:
+  not is_inside_tree(): 21
+  not is_node_ready(): 16
+  other condition: 3
+  member is null: 1
+  none: 1
+
+what the first await waits for:
+  ready: 37
+  frame: 4
+  other signal: 1
+
+setters with more than one await: 3

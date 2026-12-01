@@ -1,0 +1,11 @@
+Godot 4.7.2-stable built from ed1daf0bf0 (editor, dev_build), Windows, run 2026-12-02:
+godot --headless --path surveys/async-setters/getter_probe --script probe.gd -- <case>
+
+untyped:        exit 0          untyped: type=24 value=<GDScriptFunctionState#-9223372010397104694>
+int_to_variant: exit 0          int read into untyped local: type=24 value=<GDScriptFunctionState#-9223372010397104694>
+int_to_int:     exit 0          int into int local: <GDScriptFunctionState#-9223372010397104694>
+int_add:        exit 0          int + 1: -9223372010397104693
+by_name:        exit 0          get("i"): type=24 value=<GDScriptFunctionState#-9223372010397104694>
+transform:      exit 0xC0000005 crash in GDScriptFunction::call (modules/gdscript/gdscript_vm.cpp:1301)
+
+type 24 is Variant::OBJECT.

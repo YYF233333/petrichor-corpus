@@ -1,0 +1,48 @@
+repo	file	line	label	note
+Cats-Godot4-Modular-Souls-like-Template	utility scripts/mesh_streak.gd	36	pulse	flips `emitting` back after `lifetime` seconds
+deck_builder_tutorial	scenes/card_ui/card_ui.gd	81	habit
+deck_builder_tutorial	scenes/relic_handler/relic_ui.gd	10	habit
+deck_builder_tutorial	scenes/shop/shop_card.gd	31	habit
+deck_builder_tutorial	scenes/shop/shop_relic.gd	29	habit
+deck_builder_tutorial	scenes/status_handler/status_ui.gd	11	habit
+deck_builder_tutorial	scenes/ui/card_menu_ui.gd	27	habit
+deck_builder_tutorial	scenes/ui/card_visuals.gd	12	habit
+deck_builder_tutorial	scenes/ui/status_tooltip.gd	10	habit
+godot-2d-builder	godot/GUI/GUI.gd	183	forward	passes the value to a child; the property keeps its default
+godot-2d-builder	start-project-3/GUI/GUI.gd	118	forward	passes the value to a child; the property keeps its default
+godot-open-rpg	src/combat/battlers/battler.gd	41	reset	sets the property to null when the scene does not instantiate the expected class
+godot-open-rpg	src/field/gamepieces/gamepiece.gd	31	reset	sets the property to null when the scene does not instantiate the expected class
+godot-open-rpg	src/field/gamepieces/animation/gamepiece_animation.gd	48	validate	stores the name only if the AnimationPlayer child has that animation
+godot-port	Assets/UI/BasicControls/CheckBoxEx.gd	18	habit
+godot-port	Assets/UI/BasicControls/CheckBoxEx.gd	26	habit
+godot-port	Assets/UI/BasicControls/HSliderEx.gd	22	habit
+godot-port	Assets/UI/BasicControls/HSliderEx.gd	46	clamp	compares with `max_value` and `value`, which other setters store
+godot-port	Assets/UI/BasicControls/HSliderEx.gd	63	clamp	compares with `min_value` and `value`, which other setters store
+godot-port	Assets/UI/BasicControls/HSliderEx.gd	81	habit
+godot-port	Assets/UI/BasicControls/HSliderEx.gd	89	clamp	snaps to `step` and clamps to `min_value` and `max_value`
+godot-port	Assets/UI/BasicControls/LineEditEx.gd	32	habit
+godot-port	Assets/UI/BasicControls/LineEditEx.gd	40	habit
+godot-port	Assets/UI/BasicControls/LineEditEx.gd	48	habit
+godot-port	Assets/UI/BasicControls/OptionButtonEx.gd	20	habit
+godot-port	Assets/UI/BasicControls/OptionButtonEx.gd	28	habit
+godot-port	Assets/UI/BasicControls/OptionButtonEx.gd	44	clamp	clamps to `options.size()`, which another setter stores
+godot-port	Assets/UI/BasicControls/OptionButtonEx.gd	52	habit
+godot-port	Assets/UI/BookMenu/BookMenu.gd	32	habit
+godot-port	Assets/UI/BookMenu/BookMenu.gd	43	habit
+godot-port	Assets/UI/BookMenu/BookMenu.gd	62	habit
+godot-port	Assets/UI/InfoWidgets/BalanceInfoButton.gd	19	habit
+godot-port	Assets/UI/InfoWidgets/BalanceInfoItem.gd	36	habit
+godot-port	Assets/UI/InfoWidgets/BalanceInfoItem.gd	45	habit
+godot-port	Assets/UI/InfoWidgets/CityInfo.gd	37	habit
+godot-port	Assets/UI/InfoWidgets/CityInfo.gd	46	habit
+godot-port	Assets/UI/InfoWidgets/ResInfo.gd	10	habit
+godot-port	Assets/UI/InfoWidgets/ResInfo.gd	17	habit
+godot-port	Assets/UI/TabWidgets/ViewComponents/ProductionChain.gd	121	habit
+godot-port	Assets/UI/TabWidgets/ViewComponents/ProductionChain.gd	187	clamp	reads the value back from a child that clamps it
+godot-port	Assets/World/AStarMap.gd	82	habit
+godot-visual-effects	godot/shockwave/player_camera.gd	48	habit
+moddable-platformer	scripts/dangerzone.gd	7	forward	passes the value to a child; the property keeps its default
+phantom-camera	addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd	1855	reset	resets the path when the target CollisionShape2D has no shape
+Project-Heartbeat	menus/HBTextInput.gd	12	forward	passes the value to a child; the property keeps its default
+starship-olympics	godot/ui/minigame_list/DeckListItem.gd	17	habit
+unto-deepest-depths-prototype	src/unit/unit.gd	82	delay	stores the health after the hit animation; the caller writes `health -= 1`
