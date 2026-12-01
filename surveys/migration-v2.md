@@ -331,7 +331,7 @@ SonicWorldsNext 的三步都在 700 秒上下，构建和反向转换也要再�
 Petrichor 0.3.1 的迁移改写在 main 的 `1bd40303` 上齐备（[架构 §6.6](https://github.com/YYF233333/Petrichor/blob/1bd40303/docs/architecture.md#66-迁移工具)）。
 本节用它在同样的 125 个项目上重跑，与上文的 0.3.0 比较。
 本节只列计数。
-【待定】持平的原因、别处冒出的错误怎样计入验收，owner 尚未裁定。
+验收按 owner 的裁定：持平的原因算通过（2026-12-01），改写暴露出的错误算挪动（2026-11-30）。
 
 ### 方法
 
@@ -421,7 +421,7 @@ Petrichor 0.3.1 的迁移改写在 main 的 `1bd40303` 上齐备（[架构 §6.6
 各项目的数目在 [`compare-0.3.1/projects.tsv`](migration-v2/compare-0.3.1/projects.tsv)，各位置在 `moved.tsv` 和 `new.tsv`。
 
 - 减去挪入后仍多于 0.3.0 的原因有两个：`variant` 多 600 个，`missing-member` 多 440 个。
-- 两者的仅新错误是 688 个和 562 个。
+- 两者的仅新错误是 688 个和 562 个。抽读其中 22 个：12 个是别处写上类型后暴露的，9 个是 `@parent`、`@owner` 或 `return None` 使行号偏移，1 个在修过的字面量旁。
 - 持平的原因有五个：`stays-gdscript`、`undeclared`、`setter-await`、`exported-scene` 和 `implicit-null`。
 - `downcast` 多 2 个，减去挪入后少 2 个。
 
