@@ -6,24 +6,33 @@ This repository holds the evidence behind the design of [Petrichor](https://gith
 
 ## Surveys
 
-The write-ups are in Chinese. Each ends with the commands that reproduce it.
+Most write-ups are in Chinese. Those marked (English) also have an English version, linked first. Each write-up ends with the commands that reproduce it.
 
-- [What does the migration tool leave in the games of corpus v2?](surveys/migration-v2.md)
-- [Where do files migrated and converted back differ from their originals?](surveys/round-trip.md)
-- [What does the migration tool leave in three games?](surveys/tool-migration.md)
-- [Rerunning the design evidence on corpus v2](surveys/v2-rerun.md)
-- [Do scripts see more than one scene structure?](surveys/scene-structures.md)
-- [How much code is duplicated because native base classes differ?](surveys/cross-branch-duplication.md)
-- [Pitfalls of the engine, GDScript and the C# bridge](surveys/pitfalls.md)
+### Language rules
+
+- [Where do setters containing `await` store their value?](surveys/async-setters.en.md) (English · [中文](surveys/async-setters.md))
 - [How do real Godot 4 projects use property getters and setters?](surveys/property-accessors.md)
 - [How often are the results of awaiting multi-argument signals used?](surveys/await-signal-results.md)
 - [Where are script members used: in their file, in subclasses, in other scripts?](surveys/member-visibility.md)
 - [Members the engine accesses by name](surveys/by-name-access.md)
+- [What does computing the constants of real code take?](surveys/constant-expressions.md)
+- [Do scripts see more than one scene structure?](surveys/scene-structures.md)
+- [How much code is duplicated because native base classes differ?](surveys/cross-branch-duplication.md)
+- [Pitfalls of the engine, GDScript and the C# bridge](surveys/pitfalls.md)
+- [Single counts in the corpus](surveys/corpus-counts.md)
+
+### Migration
+
+- [What does the migration tool leave in the games of corpus v2?](surveys/migration-v2.md)
+- [Where do files migrated and converted back differ from their originals?](surveys/round-trip.md)
+- [What does the migration tool leave in three games?](surveys/tool-migration.md)
 - [The cost of migrating real code under the current design](surveys/paper-migration-2.md)
 - [The cost of migrating real code under spec v0.1](surveys/paper-migration.md)
-- [What does computing the constants of real code take?](surveys/constant-expressions.md)
+
+### Corpus and implementation
+
+- [Rerunning the design evidence on corpus v2](surveys/v2-rerun.md)
 - [Which constructs does real code use that the implementation does not support yet?](surveys/implementation-coverage.md)
-- [Single counts in the corpus](surveys/corpus-counts.md)
 
 ## Corpus
 

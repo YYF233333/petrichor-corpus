@@ -6,24 +6,33 @@
 
 ## 调查
 
-报告用中文写成，每篇末尾附复现命令。
+报告大多只有中文。标有 English 的另有英文版。每篇末尾附复现命令。
 
-- [迁移工具在 corpus v2 的游戏上留下了什么？](surveys/migration-v2.md)
-- [迁移再转回的文件与原文差在哪里？](surveys/round-trip.md)
-- [迁移工具在三个游戏中留下了什么？](surveys/tool-migration.md)
-- [在语料 v2 上重跑设计证据](surveys/v2-rerun.md)
-- [脚本会见到不止一种场景结构吗？](surveys/scene-structures.md)
-- [原生基类不同造成了多少代码重复？](surveys/cross-branch-duplication.md)
-- [引擎、GDScript 和 C# 桥接的暗坑](surveys/pitfalls.md)
+### 语言规则
+
+- [含 await 的 setter 在哪里存值？](surveys/async-setters.md)（[English](surveys/async-setters.en.md)）
 - [真实的 Godot 4 项目怎样使用属性的 getter 和 setter？](surveys/property-accessors.md)
 - [await 多参数信号的结果有多常被使用？](surveys/await-signal-results.md)
 - [脚本成员在哪里被使用：本文件、子类、其他脚本？](surveys/member-visibility.md)
 - [引擎按名字访问的成员](surveys/by-name-access.md)
+- [计算真实代码中的常量需要什么？](surveys/constant-expressions.md)
+- [脚本会见到不止一种场景结构吗？](surveys/scene-structures.md)
+- [原生基类不同造成了多少代码重复？](surveys/cross-branch-duplication.md)
+- [引擎、GDScript 和 C# 桥接的暗坑](surveys/pitfalls.md)
+- [语料中的零散计数](surveys/corpus-counts.md)
+
+### 迁移
+
+- [迁移工具在 corpus v2 的游戏上留下了什么？](surveys/migration-v2.md)
+- [迁移再转回的文件与原文差在哪里？](surveys/round-trip.md)
+- [迁移工具在三个游戏中留下了什么？](surveys/tool-migration.md)
 - [按现行设计迁移真实代码的成本](surveys/paper-migration-2.md)
 - [按 v0.1 规范迁移真实代码的成本](surveys/paper-migration.md)
-- [计算真实代码中的常量需要什么？](surveys/constant-expressions.md)
+
+### 语料与实现
+
+- [在语料 v2 上重跑设计证据](surveys/v2-rerun.md)
 - [真实代码用到而实现尚不支持的写法有哪些？](surveys/implementation-coverage.md)
-- [语料中的零散计数](surveys/corpus-counts.md)
 
 ## 语料
 

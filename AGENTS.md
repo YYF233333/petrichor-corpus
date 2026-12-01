@@ -51,7 +51,9 @@ Requirements: Python 3.11 with the standard library only, and git. `README.md` g
 - `README.md` (English) and `README.zh.md` (Chinese) say the same thing and change in the same commit.
 - `decisions.md` and `decisions.zh.md` hold the same rows and change in the same commit. A row gives the rule (spec section and concept, linked to the spec), its evidence (a link to the survey or count) and the Petrichor commit that decided it.
 - When a survey adds or changes evidence for a rule, update the decision index in the same commit.
-- Write-ups are in Chinese.
+- Write-ups are in Chinese. One cited in an English-language discussion also gets an English version, `surveys/<name>.en.md`.
+  - The two say the same thing and change in the same commit.
+  - Each links to the other at the top, and the README pair links both.
 - Write one idea per sentence. Keep sentences under 60 Chinese characters or 30 English words.
   - Turn an embedded list or a chain of "or" into a list.
   - Put the condition before the result.
