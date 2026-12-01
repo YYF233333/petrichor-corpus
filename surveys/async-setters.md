@@ -2,13 +2,13 @@
 
 [English](async-setters.en.md)
 
-**2026-12-02** · 关联：[语言规范](https://github.com/YYF233333/Petrichor/blob/main/docs/language-spec.zh.md) §4.4、§6.5；[godot-proposals#15822](https://github.com/godotengine/godot-proposals/issues/15822)
+**2026-12-02** · 关联：[语言规范](https://github.com/YYF233333/Petrichor/blob/main/docs/language-spec.zh.md) §4.4、§6.5
 
 ## 问题
 
 GDScript 的函数体含 `await` 时，这个函数就是协程。属性的 setter 和 getter 也可以是协程。
 
-godot-proposals#15822 提议：协程 getter 和 setter 在 4.x 给出警告，在 5.x 报错。它给 setter 的替代写法是：setter 同步存值，再调用一个不被等待的协程。
+协程 getter 和 setter 是否该给出警告或报错，是 GDScript 尚未定下的设计问题。若禁止协程 setter，替代写法是：setter 同步存值，再调用一个不被等待的协程。
 
 本调查回答四个问题：
 

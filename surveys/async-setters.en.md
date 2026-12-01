@@ -2,13 +2,13 @@
 
 [中文](async-setters.md)
 
-**2026-12-02** · Related: [Petrichor spec](https://github.com/YYF233333/Petrichor/blob/main/docs/language-spec.zh.md) §4.4, §6.5; [godot-proposals#15822](https://github.com/godotengine/godot-proposals/issues/15822)
+**2026-12-02** · Related: [Petrichor spec](https://github.com/YYF233333/Petrichor/blob/main/docs/language-spec.zh.md) §4.4, §6.5
 
 ## Question
 
 A GDScript function whose body contains `await` is a coroutine. Property setters and getters can be coroutines too.
 
-godot-proposals#15822 proposes a warning in 4.x and an error in 5.x for coroutine getters and setters. For setters, it suggests this instead: store the value synchronously, then call a coroutine without awaiting it.
+Whether coroutine getters and setters should get a warning or an error is an open design question for GDScript. If coroutine setters were forbidden, a setter would store the value synchronously, then call a coroutine without awaiting it.
 
 This survey answers four questions:
 
