@@ -1,12 +1,13 @@
-"""Select survey corpus v2: about 200 Godot 4 repositories, by the rule in selection.md.
+"""Select a survey corpus by the rule in selection.md: v2, 200 Godot 4 repositories, or v3, every eligible one.
 
-    python -I selection/select.py
+    python -I selection/select.py [v2|v3] [--dump-judge]
 
 (-I keeps this file from shadowing the standard `select` module.) Every GitHub response is cached under
 selection/cache/, so a rerun reproduces the same selection offline once selection/labels.tsv is complete.
 Delete selection/cache/ to select again from the live GitHub state (HEADs move).
 Needs `gh auth login` when cache is cold; uses only read-only GitHub API calls. Python 3.11 stdlib only.
-Writes corpus/v2.json and selection/candidates.tsv, and prints the statistics for selection/selection.md.
+Writes corpus/vN.json and selection/candidates.tsv (v2) or candidates-v3.tsv, and prints the statistics
+for selection/selection.md.
 """
 import argparse
 import collections
@@ -31,14 +32,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CACHE = os.path.join(HERE, "cache")
 V1_PATH = os.path.join(ROOT, "corpus", "v1.json")
-V2_PATH = os.path.join(ROOT, "corpus", "v2.json")
 LABELS_PATH = os.path.join(HERE, "labels.tsv")
 CANDIDATES_PATH = os.path.join(HERE, "candidates.tsv")
 
 # ---------------------------------------------------------------------------------------------
 # The rule
 
-STAR_SLICES = [(1000, None), (300, 999), (150, 299), (80, 149), (50, 79), (35, 49), (25, 29), (20, 24)]
+# v2 searched these slices, which leave out 30..34 stars; its 200 are unaffected, as none has fewer than
+# 73 stars. They stay so that v2 replays.
+V2_STAR_SLICES = [(1000, None), (300, 999), (150, 299), (80, 149), (50, 79), (35, 49), (25, 29), (20, 24)]
+STAR_BOUNDS = [20, 25, 30, 35, 50, 80, 150, 300, 1000]
+STAR_SLICES = [(STAR_BOUNDS[-1], None)] + [(lo, hi - 1) for lo, hi in reversed(list(zip(STAR_BOUNDS, STAR_BOUNDS[1:])))]
 BYTES_PER_LINE = 34.4  # first-party .gd bytes per line, measured on corpus v1 (10,020,320 B / 291,043 lines)
 MIN_STARS = 20
 MIN_LINES = 100
@@ -193,9 +197,9 @@ def _search_slice(s_lo, s_hi, d_lo=None, d_hi=None, found=None):
     return found
 
 
-def search():
+def search(slices):
     found = {}
-    for lo, hi in STAR_SLICES:
+    for lo, hi in slices:
         _search_slice(lo, hi, found=found)
     return found
 
@@ -646,15 +650,22 @@ def load_labels():
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("version", nargs="?", default="v2", choices=("v2", "v3"))
     ap.add_argument("--dump-judge", action="store_true", help="Write work/to_judge.jsonl for candidates needing review")
     args = ap.parse_args()
 
     labels = load_labels()
-    found = search()
+    found = search(V2_STAR_SLICES)
     for v1 in V1_REPOS:
         found.setdefault(v1["full"].lower(), v1["full"])
-    print(f"search: {len(found)} repositories", flush=True)
+    # Metadata is cached by batch, so v2's candidates keep v2's batches and their state of
+    # 2026-11-15; what v3 adds is a batch of its own, at the date it was searched.
     meta = metadata(found.values())
+    if args.version == "v3":
+        added = {k: v for k, v in search(STAR_SLICES).items() if k not in found}
+        found.update(added)
+        meta.update(metadata(added.values()))
+    print(f"search: {len(found)} repositories", flush=True)
 
     # Resolve v1 repositories by current nameWithOwner
     v1_by_key = {}
@@ -797,12 +808,14 @@ def main():
     for r in remaining:
         r["ev"] = ev.get(r["m"]["nameWithOwner"].lower(), {})
 
+    missing = [r["m"]["nameWithOwner"] for r in remaining if r["m"]["nameWithOwner"].lower() not in labels]
     if args.dump_judge:
-        dump_for_judging(remaining)
+        dump_for_judging([r for r in remaining if r["m"]["nameWithOwner"] in missing])
         return
 
     # Apply labels & completeness
-    missing = [r["m"]["nameWithOwner"] for r in remaining if r["m"]["nameWithOwner"].lower() not in labels]
+    if missing and args.version == "v3":
+        sys.exit(f"{len(missing)} remaining candidates missing from labels.tsv; run --dump-judge and label them")
     if missing:
         print(f"WARNING: {len(missing)} remaining candidates missing from labels.tsv (run --dump-judge)", flush=True)
         for r in remaining:
@@ -819,8 +832,13 @@ def main():
             r["drop"] = "incomplete"
 
     eligible = [r for r in remaining if not r["drop"]]
-    pick_200(eligible)
-    write(rows, eligible)
+    if args.version == "v2":
+        pick_200(eligible)
+    else:
+        for r in eligible:
+            r["selected"] = True
+            r["weight"] = r["v1"]["weight"] if r["v1"] else "normal"
+    write(rows, args.version)
 
 
 def sample_gd_paths(a, k=3):
@@ -960,7 +978,7 @@ def lic_json(m):
     return None if not s or s == "NOASSERTION" else s
 
 
-def write(rows, eligible):
+def write(rows, version):
     cols = [
         "name", "url", "stars", "pushed", "created", "license", "archived", "is_template", "group",
         "authorship", "complete", "projects_v5", "projects_other", "gd_files", "est_lines", "gd_bytes",
@@ -983,7 +1001,8 @@ def write(rows, eligible):
             "selected" if row.get("selected") else "dropped: " + (row["drop"] or "?"),
             re.sub(r"\s+", " ", m.get("description") or "")[:160],
         ])
-    with open(CANDIDATES_PATH, "w", encoding="utf-8", newline="\n") as fh:
+    candidates = CANDIDATES_PATH if version == "v2" else os.path.join(HERE, f"candidates-{version}.tsv")
+    with open(candidates, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\t".join(cols) + "\n")
         for r in out:
             fh.write("\t".join(str(x).replace("\t", " ") for x in r) + "\n")
@@ -992,7 +1011,7 @@ def write(rows, eligible):
     sel.sort(key=lambda r: (["game", "plugin", "tool", "demo"].index(r["group"]), -r["m"]["stargazerCount"], r["m"]["createdAt"]))
     names = collections.Counter(r["m"]["nameWithOwner"].split("/")[-1].lower() for r in sel)
     manifest = {
-        "version": 2,
+        "version": int(version[1:]),
         "line_cap": LINE_CAP,
         "line_cap_seed": LINE_CAP_SEED,
         "sparse": V1_DATA["sparse"],
@@ -1015,7 +1034,7 @@ def write(rows, eligible):
             for r in sel
         ],
     }
-    with open(V2_PATH, "w", encoding="utf-8", newline="\n") as fh:
+    with open(os.path.join(ROOT, "corpus", version + ".json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump(manifest, fh, indent=2)
         fh.write("\n")
     stats(rows, sel)
@@ -1031,7 +1050,8 @@ def stats(rows, sel):
           f"plugin-only (no project.godot): judged={sum(not r['a']['has_pg'] for r in judged)}, "
           f"selected={sum(not r['a']['has_pg'] for r in sel)}")
 
-    for label, sub in [("ALL 200", sel), ("NORMAL 199 (excl. Ring)", [r for r in sel if r["weight"] == "normal"])]:
+    normal = [r for r in sel if r["weight"] == "normal"]
+    for label, sub in [(f"ALL {len(sel)}", sel), (f"NORMAL {len(normal)} (excl. Ring)", normal)]:
         total_raw = sum(r["a"]["est_lines"] for r in sub)
         total_cap = sum(min(r["a"]["est_lines"], LINE_CAP) for r in sub)
         print(f"\n=== {label} (n={len(sub)}) === raw={total_raw} capped={total_cap}")
